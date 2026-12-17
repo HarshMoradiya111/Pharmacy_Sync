@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797504614902-bd939620",
+  "device_id": "laptop",
+  "created_at": "2026-12-17T10:50:14.902Z",
+  "changes": [
+    {
+      "sync_uuid": "fc846c37-c26e-48d1-85d7-63c6cce55a2e",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320059",
+        "customer": null,
+        "customer_name": "j",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-17",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 216,
+        "discount_amount": 43.2,
+        "cgst": 4.11,
+        "sgst": 4.11,
+        "igst": 0,
+        "round_off": 0.2,
+        "other_amount": 0,
+        "net_amount": 173,
+        "payment_mode": "cash",
+        "paid_amount": 173,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "4015add9-0ccb-46a7-9426-63fc14f679a3",
+            "item": {
+              "name": "ACONERV P TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 67.5
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-12",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 72,
+            "sale_rate": 68.57,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 164.57,
+            "cgst": 4.11,
+            "sgst": 4.11,
+            "igst": 0,
+            "total_amount": 172.8
+          }
+        ]
+      },
+      "created_at": "2026-12-17 10:44:08"
+    }
+  ]
+}
