@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797509818459-37d5d59e",
+  "device_id": "laptop",
+  "created_at": "2026-12-17T12:16:58.459Z",
+  "changes": [
+    {
+      "sync_uuid": "5da4368c-7517-46f9-ac0e-463018dc7dc2",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320060",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-17",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 105.19,
+        "discount_amount": 48.88,
+        "cgst": 1.34,
+        "sgst": 1.34,
+        "igst": 0,
+        "round_off": -0.31,
+        "other_amount": 0,
+        "net_amount": 56,
+        "payment_mode": "cash",
+        "paid_amount": 56,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "c7588b13-ef82-4c6a-b8fa-e5ea6293d662",
+            "item": {
+              "name": "METROGYL 200MG TAB",
+              "company": "UNIQUE PHARMA.LAB.LTD.",
+              "pack": "15TAB",
+              "gst_percent": 5,
+              "units_per_pack": 15,
+              "mrp": 18.59
+            },
+            "batch_no": "BM224009",
+            "expiry": "2028-01",
+            "qty_packs": 0,
+            "units_sold": 6,
+            "mrp": 18.59,
+            "sale_rate": 17.7,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 7.08,
+            "cgst": 0.18,
+            "sgst": 0.18,
+            "igst": 0,
+            "total_amount": 7.44
+          },
+          {
+            "item_sync_uuid": "77a9d540-2db3-4742-9483-3f57cabb4b04",
+            "item": {
+              "name": "GEENOXI CV 625MG",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 195.51
+            },
+            "batch_no": "BT0226",
+            "expiry": "2027-08",
+            "qty_packs": 0,
+            "units_sold": 5,
+            "mrp": 195.51,
+            "sale_rate": 186.2,
+            "discount_percent": 50,
+            "gst_percent": 5,
+            "taxable_amount": 46.55,
+            "cgst": 1.16,
+            "sgst": 1.16,
+            "igst": 0,
+            "total_amount": 48.88
+          }
+        ]
+      },
+      "created_at": "2026-12-17 11:43:48"
+    }
+  ]
+}
