@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797502769433-e7e1f42a",
+  "device_id": "laptop",
+  "created_at": "2026-12-17T10:19:29.433Z",
+  "changes": [
+    {
+      "sync_uuid": "579b8f23-fa12-447d-bcc7-ff01abc3ad12",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320056",
+        "customer": null,
+        "customer_name": "j",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "j",
+        "bill_date": "2026-12-17",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 125,
+        "discount_amount": 13,
+        "cgst": 5.81,
+        "sgst": 5.81,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 112,
+        "payment_mode": "cash",
+        "paid_amount": 112,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "be9dcee8-367f-4620-8ccd-aa505131d0c7",
+            "item": {
+              "name": "SOFRAMYCIN CREAM 30GM",
+              "company": "AVENTIS PHARMA LTD.",
+              "pack": "30GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 53.53
+            },
+            "batch_no": "3CH74",
+            "expiry": "2028-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 65,
+            "sale_rate": 65,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 49.52,
+            "cgst": 1.24,
+            "sgst": 1.24,
+            "igst": 0,
+            "total_amount": 52
+          },
+          {
+            "item_sync_uuid": "a7d7c2cb-7a6f-49a5-b7f7-c912bd34a3c5",
+            "item": {
+              "name": "VASELINE BODY LOTION",
+              "company": "HINDUSTAN UNILEVER LTD.",
+              "pack": "25 ML",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 60
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 60,
+            "sale_rate": 50.85,
+            "discount_percent": 0,
+            "gst_percent": 18,
+            "taxable_amount": 50.85,
+            "cgst": 4.58,
+            "sgst": 4.58,
+            "igst": 0,
+            "total_amount": 60
+          }
+        ]
+      },
+      "created_at": "2026-12-17 10:19:23"
+    }
+  ]
+}
