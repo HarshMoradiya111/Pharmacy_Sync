@@ -1,0 +1,139 @@
+{
+  "batch_id": "1797504029915-e451c58a",
+  "device_id": "desktop",
+  "created_at": "2026-12-17T10:40:29.915Z",
+  "changes": [
+    {
+      "sync_uuid": "53cc8527-eeb2-4f30-9cbd-41eac4f2ccfe",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-292897",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-17",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 335,
+        "discount_amount": 19.75,
+        "cgst": 19.93,
+        "sgst": 19.93,
+        "igst": 0,
+        "round_off": -0.25,
+        "other_amount": 0,
+        "net_amount": 315,
+        "payment_mode": "cash",
+        "paid_amount": 315,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "1a8529dd-cca4-4e3b-863e-c756aab47e80",
+            "item": {
+              "name": "LACTODEX-1POW.(1KG)",
+              "company": "RAPTAKOS BRETT & CO.",
+              "pack": "1KG",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 275
+            },
+            "batch_no": "DG55260521",
+            "expiry": "2028-02",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 275,
+            "sale_rate": 233.05,
+            "discount_percent": 5,
+            "gst_percent": 18,
+            "taxable_amount": 221.4,
+            "cgst": 19.93,
+            "sgst": 19.93,
+            "igst": 0,
+            "total_amount": 261.25
+          },
+          {
+            "item_sync_uuid": "4b2ea153-b083-4c32-862c-250fac98fbc6",
+            "item": {
+              "name": "MEGHA MEHNDI",
+              "company": "GENERAL",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 60
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 60,
+            "sale_rate": 60,
+            "discount_percent": 10,
+            "gst_percent": 0,
+            "taxable_amount": 54,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 54
+          }
+        ]
+      },
+      "created_at": "2026-12-17 10:33:46"
+    },
+    {
+      "sync_uuid": "b8ddcf08-f5af-45f3-9dee-44d741149e1d",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-292898",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-17",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 109,
+        "discount_amount": 5.45,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0.45,
+        "other_amount": 0,
+        "net_amount": 104,
+        "payment_mode": "cash",
+        "paid_amount": 104,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "8e084f91-894b-4789-9d77-173e804b8f66",
+            "item": {
+              "name": "VICKS BABYRUB 25ML",
+              "company": "PROCTER & GEMBLE LTD.",
+              "pack": "25ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 109
+            },
+            "batch_no": "123",
+            "expiry": "2029-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 109,
+            "sale_rate": 109,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 103.55,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 103.55
+          }
+        ]
+      },
+      "created_at": "2026-12-17 10:39:46"
+    }
+  ]
+}
