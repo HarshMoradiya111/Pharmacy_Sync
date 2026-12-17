@@ -1,0 +1,115 @@
+{
+  "batch_id": "1797507534974-e3ca3669",
+  "device_id": "laptop",
+  "created_at": "2026-12-17T11:38:54.974Z",
+  "changes": [
+    {
+      "sync_uuid": "daaa052f-0c16-4a04-aa9f-4221d221e04b",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320058",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-17",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 113,
+        "discount_amount": 22.6,
+        "cgst": 2.15,
+        "sgst": 2.15,
+        "igst": 0,
+        "round_off": -0.4,
+        "other_amount": 0,
+        "net_amount": 90,
+        "payment_mode": "cash",
+        "paid_amount": 90,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "9af10b6e-c77a-4c9e-befa-c664d5a83a66",
+            "item": {
+              "name": "TUSQ-DX SYRUP 100ML",
+              "company": "BLUE CROSS LAB.LTD.",
+              "pack": "100ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 113
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-04",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 113,
+            "sale_rate": 107.62,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 86.1,
+            "cgst": 2.15,
+            "sgst": 2.15,
+            "igst": 0,
+            "total_amount": 90.4
+          }
+        ]
+      },
+      "created_at": "2026-12-17 11:37:59"
+    },
+    {
+      "sync_uuid": "bc719a75-5ff8-4e9e-b03d-c56227a0db8e",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320059",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-17",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 80,
+        "discount_amount": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 80,
+        "payment_mode": "cash",
+        "paid_amount": 80,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "e640b7b8-860c-4edc-bc76-41779430cb13",
+            "item": {
+              "name": "SHINER BIG",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 70
+            },
+            "batch_no": "123",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 80,
+            "sale_rate": 80,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 80,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 80
+          }
+        ]
+      },
+      "created_at": "2026-12-17 11:38:10"
+    }
+  ]
+}
