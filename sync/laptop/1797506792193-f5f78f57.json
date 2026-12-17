@@ -1,0 +1,115 @@
+{
+  "batch_id": "1797506792193-f5f78f57",
+  "device_id": "laptop",
+  "created_at": "2026-12-17T11:26:32.193Z",
+  "changes": [
+    {
+      "sync_uuid": "f6446cb3-a1fe-4729-a7fc-e0d6a6a831bc",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320056",
+        "customer": null,
+        "customer_name": "harsh",
+        "customer_phone": "8160730726",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-17",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 40.32,
+        "discount_amount": 8.06,
+        "cgst": 0.77,
+        "sgst": 0.77,
+        "igst": 0,
+        "round_off": -0.26,
+        "other_amount": 0,
+        "net_amount": 32,
+        "payment_mode": "cash",
+        "paid_amount": 32,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "bee2a8bc-4c48-421c-a1f3-f0e246c8bef5",
+            "item": {
+              "name": "GLIMISON-M1 TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "15TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 40.32
+            },
+            "batch_no": "241110954",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 40.32,
+            "sale_rate": 38.4,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 30.72,
+            "cgst": 0.77,
+            "sgst": 0.77,
+            "igst": 0,
+            "total_amount": 32.26
+          }
+        ]
+      },
+      "created_at": "2026-12-17 11:14:32"
+    },
+    {
+      "sync_uuid": "bf44f69a-8455-47c4-bedd-9093ee317708",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320057",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-17",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 31.65,
+        "discount_amount": 6.33,
+        "cgst": 0.6,
+        "sgst": 0.6,
+        "igst": 0,
+        "round_off": -0.32,
+        "other_amount": 0,
+        "net_amount": 25,
+        "payment_mode": "cash",
+        "paid_amount": 25,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "18871641-f719-440b-88f4-3a48c6777167",
+            "item": {
+              "name": "DOLO 650MG TAB",
+              "company": "MICRO PHARMA LTD.",
+              "pack": "15TAB",
+              "gst_percent": 5,
+              "units_per_pack": 15,
+              "mrp": 32.28
+            },
+            "batch_no": "DOBS3307",
+            "expiry": "2027-06",
+            "qty_packs": 1,
+            "units_sold": 15,
+            "mrp": 31.65,
+            "sale_rate": 30.14,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 24.11,
+            "cgst": 0.6,
+            "sgst": 0.6,
+            "igst": 0,
+            "total_amount": 25.32
+          }
+        ]
+      },
+      "created_at": "2026-12-17 11:25:20"
+    }
+  ]
+}
