@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797593726717-e35bdb4c",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T11:35:26.717Z",
+  "changes": [
+    {
+      "sync_uuid": "a655ad41-d357-40c9-a042-b534bff9660f",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320169",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-18",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 184,
+        "discount_amount": 36.8,
+        "cgst": 4.55,
+        "sgst": 4.55,
+        "igst": 0,
+        "round_off": -0.2,
+        "other_amount": 0,
+        "net_amount": 147,
+        "payment_mode": "cash",
+        "paid_amount": 147,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "2803b9c7-5e12-4251-9986-7f3679ec7f69",
+            "item": {
+              "name": "AGEEN SP TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 12,
+              "units_per_pack": 10,
+              "mrp": 110
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-06",
+            "qty_packs": 0,
+            "units_sold": 4,
+            "mrp": 110,
+            "sale_rate": 98.21,
+            "discount_percent": 20,
+            "gst_percent": 12,
+            "taxable_amount": 31.43,
+            "cgst": 1.89,
+            "sgst": 1.89,
+            "igst": 0,
+            "total_amount": 35.2
+          },
+          {
+            "item_sync_uuid": "9624fc7e-7576-49b2-95a1-876b4086ac78",
+            "item": {
+              "name": "PILESOFT ANO CREAM",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 140
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-04",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 140,
+            "sale_rate": 133.33,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 106.67,
+            "cgst": 2.67,
+            "sgst": 2.67,
+            "igst": 0,
+            "total_amount": 112
+          }
+        ]
+      },
+      "created_at": "2026-12-18 11:35:24"
+    }
+  ]
+}
