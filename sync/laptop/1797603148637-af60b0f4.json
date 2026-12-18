@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797603148637-af60b0f4",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T14:12:28.638Z",
+  "changes": [
+    {
+      "sync_uuid": "f1d60a6e-1f92-4bc6-aecb-4864c54de750",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320203",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-17",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 778.2,
+        "discount_amount": 155.64,
+        "cgst": 14.82,
+        "sgst": 14.82,
+        "igst": 0,
+        "round_off": 0.44,
+        "other_amount": 0,
+        "net_amount": 623,
+        "payment_mode": "cash",
+        "paid_amount": 623,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "99a5a744-16d0-4f93-97fe-6911f84d47f1",
+            "item": {
+              "name": "AEROCORT ROTACAP",
+              "company": "CIPLA LTD",
+              "pack": "30 CAP",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 142.67
+            },
+            "batch_no": "4SA0814",
+            "expiry": "2027-02",
+            "qty_packs": 6,
+            "units_sold": 6,
+            "mrp": 129.7,
+            "sale_rate": 123.52,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 592.91,
+            "cgst": 14.82,
+            "sgst": 14.82,
+            "igst": 0,
+            "total_amount": 622.56
+          }
+        ]
+      },
+      "created_at": "2026-12-18 14:12:26"
+    }
+  ]
+}
