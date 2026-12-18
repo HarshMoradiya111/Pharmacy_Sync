@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797590868021-e8bf984b",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T10:47:48.021Z",
+  "changes": [
+    {
+      "sync_uuid": "adfa0ef4-e70c-4e6a-8de7-bdc9aa7e268e",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320157",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-18",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 258.54,
+        "discount_amount": 51.71,
+        "cgst": 4.92,
+        "sgst": 4.92,
+        "igst": 0,
+        "round_off": 0.17,
+        "other_amount": 0,
+        "net_amount": 207,
+        "payment_mode": "cash",
+        "paid_amount": 207,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "a36b1c3e-3dc1-43f6-870d-a50cc119b6e1",
+            "item": {
+              "name": "ISRYL-M2 TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 69
+            },
+            "batch_no": "MT022615",
+            "expiry": "2028-04",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 69,
+            "sale_rate": 65.71,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 105.14,
+            "cgst": 2.63,
+            "sgst": 2.63,
+            "igst": 0,
+            "total_amount": 110.4
+          },
+          {
+            "item_sync_uuid": "7a6c0910-13aa-45ba-8ca4-82ee6bc44ee8",
+            "item": {
+              "name": "OZOMET-PG2 TAB",
+              "company": "OZONE PHARMACUTICALS",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 60.27
+            },
+            "batch_no": "BE32614",
+            "expiry": "2028-01",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 60.27,
+            "sale_rate": 57.4,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 91.84,
+            "cgst": 2.3,
+            "sgst": 2.3,
+            "igst": 0,
+            "total_amount": 96.43
+          }
+        ]
+      },
+      "created_at": "2026-12-18 10:47:45"
+    }
+  ]
+}
