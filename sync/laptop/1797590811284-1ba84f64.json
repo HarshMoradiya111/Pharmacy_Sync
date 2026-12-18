@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797590811284-1ba84f64",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T10:46:51.285Z",
+  "changes": [
+    {
+      "sync_uuid": "6c660fa7-d737-46a4-86dc-10f839ee1dc6",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320154",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-18",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 125,
+        "discount_amount": 6.25,
+        "cgst": 9.06,
+        "sgst": 9.06,
+        "igst": 0,
+        "round_off": 0.25,
+        "other_amount": 0,
+        "net_amount": 119,
+        "payment_mode": "cash",
+        "paid_amount": 119,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "4fcc6b26-2134-4898-b22f-1c23a6a46204",
+            "item": {
+              "name": "DENTOSHINE PAST 80GM",
+              "company": "HIMALAYA DRUG CO.",
+              "pack": "",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 125
+            },
+            "batch_no": "MRP-125",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 125,
+            "sale_rate": 105.93,
+            "discount_percent": 5,
+            "gst_percent": 18,
+            "taxable_amount": 100.64,
+            "cgst": 9.06,
+            "sgst": 9.06,
+            "igst": 0,
+            "total_amount": 118.75
+          }
+        ]
+      },
+      "created_at": "2026-12-18 10:46:48"
+    }
+  ]
+}
