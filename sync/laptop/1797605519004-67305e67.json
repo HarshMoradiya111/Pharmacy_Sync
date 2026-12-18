@@ -1,0 +1,109 @@
+{
+  "batch_id": "1797605519004-67305e67",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T14:51:59.004Z",
+  "changes": [
+    {
+      "sync_uuid": "ef18c983-0c37-46b7-a7d5-8c082ee0bb03",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320215",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-17",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 400,
+        "discount_amount": 10,
+        "cgst": 2.71,
+        "sgst": 2.71,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 390,
+        "payment_mode": "cash",
+        "paid_amount": 390,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "90074f91-c355-44d2-aa5c-20908677630f",
+            "item": {
+              "name": "HOT AND COOL PACK",
+              "company": "ROMSON SURGICAL LTD",
+              "pack": "1PC",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 200
+            },
+            "batch_no": "MRP-200",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 200,
+            "sale_rate": 200,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 200,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 200
+          },
+          {
+            "item_sync_uuid": "f2580878-a44b-4c4e-b9b7-59d817b2fe09",
+            "item": {
+              "name": "BLACK TIL OIL 100 ML",
+              "company": "HARINARAYAN PHARMACY",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 110
+            },
+            "batch_no": "123",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 120,
+            "sale_rate": 114.29,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 108.57,
+            "cgst": 2.71,
+            "sgst": 2.71,
+            "igst": 0,
+            "total_amount": 114
+          },
+          {
+            "item_sync_uuid": "81819e01-e9e5-4c21-8b89-f1e2844f0d1d",
+            "item": {
+              "name": "KAPUR 80",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 80
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 80,
+            "sale_rate": 80,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 76,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 76
+          }
+        ]
+      },
+      "created_at": "2026-12-18 14:51:56"
+    }
+  ]
+}
