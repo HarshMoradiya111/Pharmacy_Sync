@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797606989308-56158d5b",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T15:16:29.308Z",
+  "changes": [
+    {
+      "sync_uuid": "98aa7139-081d-4740-af7d-0f3e9c4d29f2",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320221",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-17",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 146.2,
+        "discount_amount": 29.24,
+        "cgst": 2.78,
+        "sgst": 2.78,
+        "igst": 0,
+        "round_off": 0.04,
+        "other_amount": 0,
+        "net_amount": 117,
+        "payment_mode": "cash",
+        "paid_amount": 117,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "ca54e195-76e4-47b1-8ede-ac93fa0fb4f2",
+            "item": {
+              "name": "GRILINCTUS SYRUP",
+              "company": "FRANCO-INDIA LTD.",
+              "pack": "100 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 156.7
+            },
+            "batch_no": "CN2175049",
+            "expiry": "2027-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 146.2,
+            "sale_rate": 139.24,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 111.39,
+            "cgst": 2.78,
+            "sgst": 2.78,
+            "igst": 0,
+            "total_amount": 116.96
+          }
+        ]
+      },
+      "created_at": "2026-12-18 15:16:26"
+    }
+  ]
+}
