@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797598903899-cb2cf7f7",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T13:01:43.899Z",
+  "changes": [
+    {
+      "sync_uuid": "4ceb3f4a-a611-44f8-b4aa-2df36c78a4cf",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320184",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-18",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 140,
+        "discount_amount": 5.5,
+        "cgst": 3.2,
+        "sgst": 3.2,
+        "igst": 0,
+        "round_off": 0.5,
+        "other_amount": 0,
+        "net_amount": 135,
+        "payment_mode": "cash",
+        "paid_amount": 135,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "234ac75d-fc50-4126-afbd-1e27ca0d7b07",
+            "item": {
+              "name": "SHREEJI HONEY 100GM",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 45
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 30,
+            "sale_rate": 28.57,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 28.57,
+            "cgst": 0.71,
+            "sgst": 0.71,
+            "igst": 0,
+            "total_amount": 30
+          },
+          {
+            "item_sync_uuid": "cf7c19f9-d9dd-4158-835b-89c6f4e44754",
+            "item": {
+              "name": "CASTOR NF 25GM CREAM",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 110
+            },
+            "batch_no": "MRP-110",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 110,
+            "sale_rate": 104.76,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 99.52,
+            "cgst": 2.49,
+            "sgst": 2.49,
+            "igst": 0,
+            "total_amount": 104.5
+          }
+        ]
+      },
+      "created_at": "2026-12-18 13:01:43"
+    }
+  ]
+}
