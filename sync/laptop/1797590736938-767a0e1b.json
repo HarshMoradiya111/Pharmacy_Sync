@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797590736938-767a0e1b",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T10:45:36.938Z",
+  "changes": [
+    {
+      "sync_uuid": "0915b269-0788-4dca-b6fb-03a3271f3bc5",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320150",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-18",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 55,
+        "discount_amount": 11,
+        "cgst": 1.05,
+        "sgst": 1.05,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 44,
+        "payment_mode": "cash",
+        "paid_amount": 44,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "27046c99-c50e-4ae1-800b-4d965d3dc01c",
+            "item": {
+              "name": "COLDAX DROP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 55
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-03",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 55,
+            "sale_rate": 52.38,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 41.9,
+            "cgst": 1.05,
+            "sgst": 1.05,
+            "igst": 0,
+            "total_amount": 44
+          }
+        ]
+      },
+      "created_at": "2026-12-18 10:45:34"
+    }
+  ]
+}
