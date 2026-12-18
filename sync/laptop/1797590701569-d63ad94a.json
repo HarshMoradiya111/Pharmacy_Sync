@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797590701569-d63ad94a",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T10:45:01.569Z",
+  "changes": [
+    {
+      "sync_uuid": "c7cd50ad-22b9-4536-a722-d4c1298b55d6",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320147",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-18",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 153.18,
+        "discount_amount": 30.64,
+        "cgst": 2.92,
+        "sgst": 2.92,
+        "igst": 0,
+        "round_off": 0.46,
+        "other_amount": 0,
+        "net_amount": 123,
+        "payment_mode": "cash",
+        "paid_amount": 123,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "48eaf5da-0465-44ed-9794-00c3678e30bc",
+            "item": {
+              "name": "TORVATE-CHRONO 500MG TAB",
+              "company": "TORRENT PHARMACEUTICALS LTD",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 76.59
+            },
+            "batch_no": "OSN8M005",
+            "expiry": "2028-05",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 76.59,
+            "sale_rate": 72.94,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 116.71,
+            "cgst": 2.92,
+            "sgst": 2.92,
+            "igst": 0,
+            "total_amount": 122.54
+          }
+        ]
+      },
+      "created_at": "2026-12-18 10:44:59"
+    }
+  ]
+}
