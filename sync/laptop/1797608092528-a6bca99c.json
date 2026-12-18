@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797608092528-a6bca99c",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T15:34:52.528Z",
+  "changes": [
+    {
+      "sync_uuid": "7538875d-d990-4e1d-a918-ce152cd0cbf1",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320227",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-17",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 113.43,
+        "discount_amount": 22.69,
+        "cgst": 2.16,
+        "sgst": 2.16,
+        "igst": 0,
+        "round_off": 0.26,
+        "other_amount": 0,
+        "net_amount": 91,
+        "payment_mode": "cash",
+        "paid_amount": 91,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "c0260802-8855-4336-88f4-f015207e855c",
+            "item": {
+              "name": "ASTHAKIND EXPECTORANT",
+              "company": "MANKIND PHARMACEUTICALS",
+              "pack": "100 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 103.12
+            },
+            "batch_no": "A3AIX065",
+            "expiry": "2027-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 113.43,
+            "sale_rate": 108.03,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 86.42,
+            "cgst": 2.16,
+            "sgst": 2.16,
+            "igst": 0,
+            "total_amount": 90.74
+          }
+        ]
+      },
+      "created_at": "2026-12-18 15:34:50"
+    }
+  ]
+}
