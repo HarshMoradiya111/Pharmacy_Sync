@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797595993691-124ce697",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T12:13:13.691Z",
+  "changes": [
+    {
+      "sync_uuid": "40e28df7-6ad7-480e-bb28-c7ee02c24d09",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320174",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-18",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 185,
+        "discount_amount": 5.75,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": -0.25,
+        "other_amount": 0,
+        "net_amount": 179,
+        "payment_mode": "cash",
+        "paid_amount": 179,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "b02548ac-bba2-49c8-bf8f-75be1cc2bcd4",
+            "item": {
+              "name": "JAKHME RUZ 40GM",
+              "company": "BHAWSHAR CHEMICALS PVT. LTD.",
+              "pack": "40 GM.",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 70
+            },
+            "batch_no": "406A",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 70,
+            "sale_rate": 70,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 70,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 70
+          },
+          {
+            "item_sync_uuid": "a6b2c69b-c4ef-4075-a796-a3379d967f3c",
+            "item": {
+              "name": "HIMALAYA BABY SHAMPOO 100 ML",
+              "company": "HIMALAYA DRUG CO.",
+              "pack": "100 ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 115
+            },
+            "batch_no": "MRP-115",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 115,
+            "sale_rate": 115,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 109.25,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 109.25
+          }
+        ]
+      },
+      "created_at": "2026-12-18 12:13:11"
+    }
+  ]
+}
