@@ -1,0 +1,130 @@
+{
+  "batch_id": "1797603178601-ae3ea28b",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T14:12:58.601Z",
+  "changes": [
+    {
+      "sync_uuid": "f4303b1a-47c0-4751-a179-800aec6d4ea8",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47517",
+        "supplier": {
+          "name": "G.M MEDICO",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "2859",
+        "bill_date": "2026-12-16",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 5500,
+        "discount_amount": 0,
+        "cgst": 137.5,
+        "sgst": 137.5,
+        "igst": 0,
+        "round_off": 0,
+        "net_amount": 5775,
+        "items": [
+          {
+            "item_sync_uuid": "dfc08ddc-5193-4df4-b2e8-f7ed1e29df38",
+            "item": {
+              "name": "GSOS ORA GEL",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "35",
+            "expiry": "2028-06",
+            "qty": 20,
+            "free_qty": 8,
+            "mrp": 70,
+            "purchase_rate": 30.5,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 610,
+            "cgst": 15.25,
+            "sgst": 15.25,
+            "igst": 0,
+            "total_amount": 640.5
+          },
+          {
+            "item_sync_uuid": "10da0ba9-1130-4fdd-a296-a6cae4560146",
+            "item": {
+              "name": "GEEKOF T SYP 100ML",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "73",
+            "expiry": "2028-05",
+            "qty": 20,
+            "free_qty": 8,
+            "mrp": 110,
+            "purchase_rate": 42.5,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 850,
+            "cgst": 21.25,
+            "sgst": 21.25,
+            "igst": 0,
+            "total_amount": 892.5
+          },
+          {
+            "item_sync_uuid": "72f796b7-2e12-42ef-a201-ed2160277e64",
+            "item": {
+              "name": "DEXSOS SYP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "137",
+            "expiry": "2028-09",
+            "qty": 20,
+            "free_qty": 8,
+            "mrp": 120,
+            "purchase_rate": 42.5,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 850,
+            "cgst": 21.25,
+            "sgst": 21.25,
+            "igst": 0,
+            "total_amount": 892.5
+          },
+          {
+            "item_sync_uuid": "45c4d05a-3810-4e3d-b005-ddc33c159d94",
+            "item": {
+              "name": "RABISOS DSR CAP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 12,
+              "units_per_pack": 10
+            },
+            "batch_no": "60",
+            "expiry": "2028-06",
+            "qty": 100,
+            "free_qty": 40,
+            "mrp": 100,
+            "purchase_rate": 31.9,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 3190,
+            "cgst": 79.75,
+            "sgst": 79.75,
+            "igst": 0,
+            "total_amount": 3349.5
+          }
+        ]
+      },
+      "created_at": "2026-12-18 14:12:56"
+    }
+  ]
+}
