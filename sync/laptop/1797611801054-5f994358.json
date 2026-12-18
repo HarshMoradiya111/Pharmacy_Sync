@@ -1,0 +1,153 @@
+{
+  "batch_id": "1797611801054-5f994358",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T16:36:41.054Z",
+  "changes": [
+    {
+      "sync_uuid": "c406b592-b39b-4b06-8576-efdb5d14e63c",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47519",
+        "supplier": {
+          "name": "GLOBAL PHARMA",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "1439",
+        "bill_date": "2026-12-16",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 1336.82,
+        "discount_amount": 0,
+        "cgst": 33.42,
+        "sgst": 33.42,
+        "igst": 0,
+        "round_off": 0.34,
+        "net_amount": 1404,
+        "items": [
+          {
+            "item_sync_uuid": "bb7fd45c-07e1-451f-9e8f-5bd44498d570",
+            "item": {
+              "name": "SYSTANE-ULTRA EYE DROPS",
+              "company": "ALCON LABORATORIES",
+              "pack": "10ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "6",
+            "expiry": "2028-05",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 590,
+            "purchase_rate": 374.6,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 374.6,
+            "cgst": 9.37,
+            "sgst": 9.37,
+            "igst": 0,
+            "total_amount": 393.33
+          },
+          {
+            "item_sync_uuid": "5483d247-581a-42ef-9cf8-d5949d5bfc20",
+            "item": {
+              "name": "RESPICURE P DS SUS",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "30",
+            "expiry": "2028-04",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 125.91,
+            "purchase_rate": 73.79,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 221.37,
+            "cgst": 5.53,
+            "sgst": 5.53,
+            "igst": 0,
+            "total_amount": 232.44
+          },
+          {
+            "item_sync_uuid": "53d74f59-5613-4234-bc96-2a052032e4ae",
+            "item": {
+              "name": "PROLOMET XL 25MG TAB",
+              "company": "SUN PHARMA",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "55",
+            "expiry": "2027-12",
+            "qty": 4,
+            "free_qty": 0,
+            "mrp": 68.03,
+            "purchase_rate": 47.85,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 191.4,
+            "cgst": 4.79,
+            "sgst": 4.79,
+            "igst": 0,
+            "total_amount": 200.97
+          },
+          {
+            "item_sync_uuid": "78a297ca-9f35-4341-9086-8b929c2ad264",
+            "item": {
+              "name": "KEPPRA-500MG TAB",
+              "company": "UCB INDIA PVT. LTD.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10
+            },
+            "batch_no": "32",
+            "expiry": "2028-04",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 195.27,
+            "purchase_rate": 133.9,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 401.7,
+            "cgst": 10.04,
+            "sgst": 10.04,
+            "igst": 0,
+            "total_amount": 421.79
+          },
+          {
+            "item_sync_uuid": "9a9521c3-b5e4-44fd-a5ca-3ece8f30b62c",
+            "item": {
+              "name": "ECONORM SACHET",
+              "company": "DR.REDDY'S  LABORATORIES LTD.",
+              "pack": "1 SACHET",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "9551",
+            "expiry": "2028-11",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 71.11,
+            "purchase_rate": 49.25,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 147.75,
+            "cgst": 3.69,
+            "sgst": 3.69,
+            "igst": 0,
+            "total_amount": 155.14
+          }
+        ]
+      },
+      "created_at": "2026-12-18 16:36:38"
+    }
+  ]
+}
