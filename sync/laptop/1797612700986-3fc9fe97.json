@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797612700986-3fc9fe97",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T16:51:40.986Z",
+  "changes": [
+    {
+      "sync_uuid": "d3991736-6d4d-4c3c-adc3-c7e4ce20a00e",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320247",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-17",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 86,
+        "discount_amount": 4.3,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0.3,
+        "other_amount": 0,
+        "net_amount": 82,
+        "payment_mode": "cash",
+        "paid_amount": 82,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "8b2d7ca2-7b36-4401-ae8a-fe8655035ff9",
+            "item": {
+              "name": "GLISTER TOOTHPASTE",
+              "company": "SARVOTHAM CARE LTD.",
+              "pack": "100G",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 86
+            },
+            "batch_no": "MRP-86",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 86,
+            "sale_rate": 86,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 81.7,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 81.7
+          }
+        ]
+      },
+      "created_at": "2026-12-18 16:51:38"
+    }
+  ]
+}
