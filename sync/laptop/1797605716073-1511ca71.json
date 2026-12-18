@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797605716073-1511ca71",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T14:55:16.073Z",
+  "changes": [
+    {
+      "sync_uuid": "8b8cd8f7-e318-4f71-a9bd-bb5d2f309138",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320217",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-17",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 1358.86,
+        "discount_amount": 271.77,
+        "cgst": 25.88,
+        "sgst": 25.88,
+        "igst": 0,
+        "round_off": -0.09,
+        "other_amount": 0,
+        "net_amount": 1087,
+        "payment_mode": "cash",
+        "paid_amount": 1087,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "eeb48167-b56d-451d-a0ac-5cecd40f6acf",
+            "item": {
+              "name": "CARRYL MP 60 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 122.81
+            },
+            "batch_no": "4C18405",
+            "expiry": "2027-06",
+            "qty_packs": 6,
+            "units_sold": 6,
+            "mrp": 122.81,
+            "sale_rate": 116.96,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 561.42,
+            "cgst": 14.04,
+            "sgst": 14.04,
+            "igst": 0,
+            "total_amount": 589.49
+          },
+          {
+            "item_sync_uuid": "b43298a0-c835-445b-b0c1-b2087906af7a",
+            "item": {
+              "name": "CTD-T 12.5/40 TAB",
+              "company": "IPCA LAB.LTD.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 311
+            },
+            "batch_no": "FOW0525011AS",
+            "expiry": "2028-09",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 311,
+            "sale_rate": 296.19,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 473.9,
+            "cgst": 11.85,
+            "sgst": 11.85,
+            "igst": 0,
+            "total_amount": 497.6
+          }
+        ]
+      },
+      "created_at": "2026-12-18 14:55:13"
+    }
+  ]
+}
