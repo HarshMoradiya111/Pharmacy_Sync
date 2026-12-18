@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797612664771-5d51ea1d",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T16:51:04.771Z",
+  "changes": [
+    {
+      "sync_uuid": "31214a6b-050f-4694-aa91-71e62a4d6cbe",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320246",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-17",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 120,
+        "discount_amount": 21.6,
+        "cgst": 2.34,
+        "sgst": 2.34,
+        "igst": 0,
+        "round_off": -0.4,
+        "other_amount": 0,
+        "net_amount": 98,
+        "payment_mode": "cash",
+        "paid_amount": 98,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "3bfc2fcd-f5df-4be6-897f-b6c50024b75d",
+            "item": {
+              "name": "MEDIREST DX SYP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 120
+            },
+            "batch_no": "MPL23007",
+            "expiry": "2028-04",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 120,
+            "sale_rate": 114.29,
+            "discount_percent": 18,
+            "gst_percent": 5,
+            "taxable_amount": 93.71,
+            "cgst": 2.34,
+            "sgst": 2.34,
+            "igst": 0,
+            "total_amount": 98.4
+          }
+        ]
+      },
+      "created_at": "2026-12-18 16:51:02"
+    }
+  ]
+}
