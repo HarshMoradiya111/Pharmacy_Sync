@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797597224850-58147850",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T12:33:44.850Z",
+  "changes": [
+    {
+      "sync_uuid": "8358fe06-0ed8-4628-bf87-9128c0b30838",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320179",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2024-08-12",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 98,
+        "discount_amount": 4.9,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": -0.1,
+        "other_amount": 0,
+        "net_amount": 93,
+        "payment_mode": "cash",
+        "paid_amount": 93,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "663640db-69c8-4ed7-8fde-096feefc5741",
+            "item": {
+              "name": "GILLETE GUARD BLADE 1PC",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 98
+            },
+            "batch_no": "MRP-98",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 98,
+            "sale_rate": 98,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 93.1,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 93.1
+          }
+        ]
+      },
+      "created_at": "2026-12-18 12:33:42"
+    }
+  ]
+}
