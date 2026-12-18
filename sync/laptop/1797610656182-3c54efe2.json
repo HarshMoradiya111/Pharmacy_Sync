@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797610656182-3c54efe2",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T16:17:36.182Z",
+  "changes": [
+    {
+      "sync_uuid": "b0653eb1-1020-4afb-98a8-f96d79771bc6",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320239",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-17",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 780,
+        "discount_amount": 78,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 702,
+        "payment_mode": "cash",
+        "paid_amount": 702,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "17ddae35-c0f1-48af-a5d2-67aa657b246e",
+            "item": {
+              "name": "MATRIX SHAMPOO",
+              "company": "A ROY & CO.",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 385
+            },
+            "batch_no": "MRP-425",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 425,
+            "sale_rate": 425,
+            "discount_percent": 10,
+            "gst_percent": 0,
+            "taxable_amount": 382.5,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 382.5
+          },
+          {
+            "item_sync_uuid": "1cab4adf-e058-4b20-a115-06126d77b8ac",
+            "item": {
+              "name": "MATRIX CONDITIONAR",
+              "company": "A ROY & CO.",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 650
+            },
+            "batch_no": "123 (355)",
+            "expiry": "2029-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 355,
+            "sale_rate": 355,
+            "discount_percent": 10,
+            "gst_percent": 0,
+            "taxable_amount": 319.5,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 319.5
+          }
+        ]
+      },
+      "created_at": "2026-12-18 16:17:33"
+    }
+  ]
+}
