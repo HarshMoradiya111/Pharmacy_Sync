@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797599794740-1063af7b",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T13:16:34.740Z",
+  "changes": [
+    {
+      "sync_uuid": "cd54eaae-82c7-47dc-a000-d57ac344afb0",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320189",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-18",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 269,
+        "discount_amount": 13.45,
+        "cgst": 19.49,
+        "sgst": 19.49,
+        "igst": 0,
+        "round_off": 0.45,
+        "other_amount": 0,
+        "net_amount": 256,
+        "payment_mode": "cash",
+        "paid_amount": 256,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "b488b216-e98c-4579-8329-fa6ed577c2e7",
+            "item": {
+              "name": "LOREAL CASTING-400",
+              "company": "LOREAL IND PVT.LTD.",
+              "pack": "1PC",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 269
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 269,
+            "sale_rate": 227.97,
+            "discount_percent": 5,
+            "gst_percent": 18,
+            "taxable_amount": 216.57,
+            "cgst": 19.49,
+            "sgst": 19.49,
+            "igst": 0,
+            "total_amount": 255.55
+          }
+        ]
+      },
+      "created_at": "2026-12-18 13:16:32"
+    }
+  ]
+}
