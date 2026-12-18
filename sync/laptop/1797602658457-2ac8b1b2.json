@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797602658457-2ac8b1b2",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T14:04:18.457Z",
+  "changes": [
+    {
+      "sync_uuid": "fcb98685-d2d0-441e-b30b-9e259bc42470",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320199",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-17",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 299,
+        "discount_amount": 14.95,
+        "cgst": 21.66,
+        "sgst": 21.66,
+        "igst": 0,
+        "round_off": -0.05,
+        "other_amount": 0,
+        "net_amount": 284,
+        "payment_mode": "cash",
+        "paid_amount": 284,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "634539b8-d09b-4470-99a6-a88cc7b1e1f5",
+            "item": {
+              "name": "KESHMA AMLA HAIR OIL 180ML",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 299
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 299,
+            "sale_rate": 253.39,
+            "discount_percent": 5,
+            "gst_percent": 18,
+            "taxable_amount": 240.72,
+            "cgst": 21.66,
+            "sgst": 21.66,
+            "igst": 0,
+            "total_amount": 284.05
+          }
+        ]
+      },
+      "created_at": "2026-12-18 14:04:15"
+    }
+  ]
+}
