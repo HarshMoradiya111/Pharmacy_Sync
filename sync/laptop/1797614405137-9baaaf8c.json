@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797614405137-9baaaf8c",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T17:20:05.137Z",
+  "changes": [
+    {
+      "sync_uuid": "9598caf8-3626-4c5c-97ef-da531d1a0ca4",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320253",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-17",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 30,
+        "discount_amount": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 30,
+        "payment_mode": "cash",
+        "paid_amount": 30,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "1ab82eb2-ffd7-4e89-b2e4-29918c0b21a5",
+            "item": {
+              "name": "MANFORCE CONDOM 3PC",
+              "company": "MANKIND PHARMACEUTICALS",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 30
+            },
+            "batch_no": "5445",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 30,
+            "sale_rate": 30,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 30,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 30
+          }
+        ]
+      },
+      "created_at": "2026-12-18 17:20:02"
+    }
+  ]
+}
