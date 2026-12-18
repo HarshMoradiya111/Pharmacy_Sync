@@ -1,0 +1,33 @@
+{
+  "batch_id": "1797611933819-b6b202c5",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T16:38:53.820Z",
+  "changes": [
+    {
+      "sync_uuid": "616b6dbf-233e-4bf0-a3a6-f1b9ecd34905",
+      "entity_type": "item",
+      "action": "upsert",
+      "payload": {
+        "id": 359124,
+        "name": "moxirol 500 cap",
+        "company": "",
+        "pack": "",
+        "composition": "",
+        "hsn": "30041030",
+        "gst_percent": 5,
+        "mrp": 79.19,
+        "schedule": "",
+        "rack": "",
+        "barcode": null,
+        "min_stock": 0,
+        "active": 1,
+        "created_at": "2026-12-18 16:38:51",
+        "units_per_pack": 1,
+        "purchase_rate": 27,
+        "sale_rate": 0,
+        "discount_percent": 0
+      },
+      "created_at": "2026-12-18 16:38:51"
+    }
+  ]
+}
