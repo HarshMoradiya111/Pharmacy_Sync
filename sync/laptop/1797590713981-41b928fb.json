@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797590713981-41b928fb",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T10:45:13.981Z",
+  "changes": [
+    {
+      "sync_uuid": "e5bb7e09-2de7-4011-90fe-25c769050ec4",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320148",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-18",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 281.37,
+        "discount_amount": 56.27,
+        "cgst": 5.36,
+        "sgst": 5.36,
+        "igst": 0,
+        "round_off": -0.1,
+        "other_amount": 0,
+        "net_amount": 225,
+        "payment_mode": "cash",
+        "paid_amount": 225,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "3662b9cb-e875-49f0-8a18-9e3abd01fe8e",
+            "item": {
+              "name": "OMNIGEL 75 GM SPREY",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "75 GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 113.91
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 281.37,
+            "sale_rate": 267.97,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 214.38,
+            "cgst": 5.36,
+            "sgst": 5.36,
+            "igst": 0,
+            "total_amount": 225.1
+          }
+        ]
+      },
+      "created_at": "2026-12-18 10:45:11"
+    }
+  ]
+}
