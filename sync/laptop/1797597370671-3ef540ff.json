@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797597370671-3ef540ff",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T12:36:10.671Z",
+  "changes": [
+    {
+      "sync_uuid": "38d62e1f-27f9-4d30-9132-8093601d953a",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320181",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2024-08-12",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 1115,
+        "discount_amount": 223,
+        "cgst": 21.24,
+        "sgst": 21.24,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 892,
+        "payment_mode": "cash",
+        "paid_amount": 892,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "f5521e11-f041-4bc8-a47c-132718c61b75",
+            "item": {
+              "name": "ESICARE PLUS TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 138
+            },
+            "batch_no": "OPENING",
+            "expiry": "2029-03",
+            "qty_packs": 5,
+            "units_sold": 5,
+            "mrp": 138,
+            "sale_rate": 131.43,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 525.71,
+            "cgst": 13.14,
+            "sgst": 13.14,
+            "igst": 0,
+            "total_amount": 552
+          },
+          {
+            "item_sync_uuid": "115213aa-45ff-41e1-b9b0-dd1a458a9110",
+            "item": {
+              "name": "PLUTHOX M TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 85
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-03",
+            "qty_packs": 5,
+            "units_sold": 5,
+            "mrp": 85,
+            "sale_rate": 80.95,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 323.81,
+            "cgst": 8.1,
+            "sgst": 8.1,
+            "igst": 0,
+            "total_amount": 340
+          }
+        ]
+      },
+      "created_at": "2026-12-18 12:36:09"
+    }
+  ]
+}
