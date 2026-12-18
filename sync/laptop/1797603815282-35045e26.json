@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797603815282-35045e26",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T14:23:35.282Z",
+  "changes": [
+    {
+      "sync_uuid": "4040e826-1cf9-4671-b14e-ce668ec0868d",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320205",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-17",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 1198.1,
+        "discount_amount": 239.62,
+        "cgst": 22.82,
+        "sgst": 22.82,
+        "igst": 0,
+        "round_off": -0.48,
+        "other_amount": 0,
+        "net_amount": 958,
+        "payment_mode": "cash",
+        "paid_amount": 958,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "292d89f6-6051-4e15-a854-31b744c63aab",
+            "item": {
+              "name": "GLUCOBAY-50MG TAB",
+              "company": "BAYER INDIA LTD.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 180
+            },
+            "batch_no": "PB22131",
+            "expiry": "2029-03",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 180,
+            "sale_rate": 171.43,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 411.43,
+            "cgst": 10.29,
+            "sgst": 10.29,
+            "igst": 0,
+            "total_amount": 432
+          },
+          {
+            "item_sync_uuid": "a375faf7-b66c-4019-950a-7a5099b4de3c",
+            "item": {
+              "name": "GLUFORMIN-G2 FORTE TAB",
+              "company": "NICHOLAS PIRAMAL INDIA LIMITED",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 329.05
+            },
+            "batch_no": "AYK0135",
+            "expiry": "2028-07",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 329.05,
+            "sale_rate": 313.38,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 501.41,
+            "cgst": 12.54,
+            "sgst": 12.54,
+            "igst": 0,
+            "total_amount": 526.48
+          }
+        ]
+      },
+      "created_at": "2026-12-18 14:23:33"
+    }
+  ]
+}
