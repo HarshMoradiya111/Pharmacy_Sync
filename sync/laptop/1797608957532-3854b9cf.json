@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797608957532-3854b9cf",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T15:49:17.532Z",
+  "changes": [
+    {
+      "sync_uuid": "ba95892e-7128-4496-a3cc-f5e7d0eb6ab2",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320229",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-17",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 505.5,
+        "discount_amount": 101.1,
+        "cgst": 9.63,
+        "sgst": 9.63,
+        "igst": 0,
+        "round_off": -0.4,
+        "other_amount": 0,
+        "net_amount": 404,
+        "payment_mode": "cash",
+        "paid_amount": 404,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "38481bd6-47b5-4314-9260-1a188cbf1f27",
+            "item": {
+              "name": "CTD-T 6.25/40 TAB",
+              "company": "IPCA LAB.LTD.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 252.75
+            },
+            "batch_no": "FOU054002AS",
+            "expiry": "2027-11",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 252.75,
+            "sale_rate": 240.71,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 385.14,
+            "cgst": 9.63,
+            "sgst": 9.63,
+            "igst": 0,
+            "total_amount": 404.4
+          }
+        ]
+      },
+      "created_at": "2026-12-18 15:49:16"
+    }
+  ]
+}
