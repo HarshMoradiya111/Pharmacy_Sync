@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797602829389-45a6112a",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T14:07:09.389Z",
+  "changes": [
+    {
+      "sync_uuid": "40b4af4a-47b8-4342-8b15-f7119e373175",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320200",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-17",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 110,
+        "discount_amount": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 110,
+        "payment_mode": "cash",
+        "paid_amount": 110,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "1f355f85-8dbe-46e5-980a-3b566c01fdac",
+            "item": {
+              "name": "VINAL250 ML",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 115
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 110,
+            "sale_rate": 110,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 110,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 110
+          }
+        ]
+      },
+      "created_at": "2026-12-18 14:07:07"
+    }
+  ]
+}
