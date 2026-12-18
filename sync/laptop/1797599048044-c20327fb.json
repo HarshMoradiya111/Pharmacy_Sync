@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797599048044-c20327fb",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T13:04:08.044Z",
+  "changes": [
+    {
+      "sync_uuid": "22832c4e-81f6-4c57-8aa0-fd053502f51a",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320186",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-18",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 75.02,
+        "discount_amount": 10.78,
+        "cgst": 1.53,
+        "sgst": 1.53,
+        "igst": 0,
+        "round_off": -0.24,
+        "other_amount": 0,
+        "net_amount": 64,
+        "payment_mode": "cash",
+        "paid_amount": 64,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "7b4bf10a-878b-4bff-a134-bf011db6849a",
+            "item": {
+              "name": "ONDAFRESH MD TAB",
+              "company": "SMART LABORATORIES",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 53.92
+            },
+            "batch_no": "OPENING",
+            "expiry": "2026-12",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 53.92,
+            "sale_rate": 51.35,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 41.08,
+            "cgst": 1.03,
+            "sgst": 1.03,
+            "igst": 0,
+            "total_amount": 43.14
+          },
+          {
+            "item_sync_uuid": "18c4b90c-de6a-44a0-9628-4c694534be22",
+            "item": {
+              "name": "DOLO 650MG TAB",
+              "company": "MICRO PHARMA LTD.",
+              "pack": "15TAB",
+              "gst_percent": 5,
+              "units_per_pack": 15,
+              "mrp": 32.28
+            },
+            "batch_no": "DOBS3307",
+            "expiry": "2027-06",
+            "qty_packs": 0,
+            "units_sold": 10,
+            "mrp": 31.65,
+            "sale_rate": 30.14,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 20.1,
+            "cgst": 0.5,
+            "sgst": 0.5,
+            "igst": 0,
+            "total_amount": 21.1
+          }
+        ]
+      },
+      "created_at": "2026-12-18 13:04:05"
+    }
+  ]
+}
