@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797595268153-e48553aa",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T12:01:08.153Z",
+  "changes": [
+    {
+      "sync_uuid": "b8cf4c94-3141-486f-afb9-b7dc55add6ca",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320173",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-18",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 20,
+        "discount_amount": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 20,
+        "payment_mode": "cash",
+        "paid_amount": 20,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "edad162b-3877-4d1a-858d-2354c80b4aa6",
+            "item": {
+              "name": "COLGATE STRO.TEETH 54 GM",
+              "company": "COLGATE PALMOLIVE (INDIA) LTD.",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 20
+            },
+            "batch_no": "123",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 20,
+            "sale_rate": 20,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 20,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 20
+          }
+        ]
+      },
+      "created_at": "2026-12-18 12:01:06"
+    }
+  ]
+}
