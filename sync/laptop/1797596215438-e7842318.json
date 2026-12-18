@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797596215438-e7842318",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T12:16:55.438Z",
+  "changes": [
+    {
+      "sync_uuid": "5a7b4884-0b8d-4200-b312-1927c508ad40",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "FY24-INV-3-15082",
+        "customer": null,
+        "customer_name": "KANSHAN BEN VASOYA SILVER CREST",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2024-08-12",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 520,
+        "discount_amount": 26,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 494,
+        "payment_mode": "cash",
+        "paid_amount": 494,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "ba0bb281-a087-47da-a4a8-36682bc17007",
+            "item": {
+              "name": "ALOVERA GEL SHAMPOO",
+              "company": "DHENUKA",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 100
+            },
+            "batch_no": "MRP-400",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 400,
+            "sale_rate": 400,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 380,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 380
+          },
+          {
+            "item_sync_uuid": "20753541-31b7-4890-8052-8e834e923bb3",
+            "item": {
+              "name": "GLYCERIN I.P. 400GM",
+              "company": "GUJARAT PHARMA.",
+              "pack": "400GM",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 120
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 120,
+            "sale_rate": 120,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 114,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 114
+          }
+        ]
+      },
+      "created_at": "2026-12-18 12:16:53"
+    }
+  ]
+}
