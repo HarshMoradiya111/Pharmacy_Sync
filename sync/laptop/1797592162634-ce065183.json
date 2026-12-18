@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797592162634-ce065183",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T11:09:22.634Z",
+  "changes": [
+    {
+      "sync_uuid": "f7931bcb-0ba4-4f0c-94d1-0a67745298bc",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320167",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-18",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 1679.4,
+        "discount_amount": 302.29,
+        "cgst": 32.79,
+        "sgst": 32.79,
+        "igst": 0,
+        "round_off": -0.11,
+        "other_amount": 0,
+        "net_amount": 1377,
+        "payment_mode": "cash",
+        "paid_amount": 1377,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "105f7562-646c-4a3d-b550-4bbf614b8548",
+            "item": {
+              "name": "Y VITA L TAB",
+              "company": "ACME",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 279.9
+            },
+            "batch_no": "564",
+            "expiry": "2028-02",
+            "qty_packs": 6,
+            "units_sold": 6,
+            "mrp": 279.9,
+            "sale_rate": 266.57,
+            "discount_percent": 18,
+            "gst_percent": 5,
+            "taxable_amount": 1311.53,
+            "cgst": 32.79,
+            "sgst": 32.79,
+            "igst": 0,
+            "total_amount": 1377.11
+          }
+        ]
+      },
+      "created_at": "2026-12-18 11:09:20"
+    }
+  ]
+}
