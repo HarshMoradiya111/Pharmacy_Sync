@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797598982728-9ae5df60",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T13:03:02.728Z",
+  "changes": [
+    {
+      "sync_uuid": "a61f3eef-f83f-4b48-95b5-34937472df22",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320185",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-18",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 149,
+        "discount_amount": 7.45,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0.45,
+        "other_amount": 0,
+        "net_amount": 142,
+        "payment_mode": "cash",
+        "paid_amount": 142,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "10209605-cfa7-42a6-9baa-538225bfa231",
+            "item": {
+              "name": "DOVE COMBO",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 149
+            },
+            "batch_no": "MRP-149",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 149,
+            "sale_rate": 149,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 141.55,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 141.55
+          }
+        ]
+      },
+      "created_at": "2026-12-18 13:03:00"
+    }
+  ]
+}
