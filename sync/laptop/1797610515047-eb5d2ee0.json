@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797610515047-eb5d2ee0",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T16:15:15.047Z",
+  "changes": [
+    {
+      "sync_uuid": "ded3d2d8-7008-4d09-9506-d819375ee4a7",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320238",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-17",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 77.79,
+        "discount_amount": 15.56,
+        "cgst": 1.48,
+        "sgst": 1.48,
+        "igst": 0,
+        "round_off": -0.23,
+        "other_amount": 0,
+        "net_amount": 62,
+        "payment_mode": "cash",
+        "paid_amount": 62,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "0089ec95-d4df-4e7b-8b74-ebfa05cfd844",
+            "item": {
+              "name": "TORVASON-10MG TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 26.09
+            },
+            "batch_no": "230830108",
+            "expiry": "2028-06",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 25.93,
+            "sale_rate": 24.7,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 59.27,
+            "cgst": 1.48,
+            "sgst": 1.48,
+            "igst": 0,
+            "total_amount": 62.23
+          }
+        ]
+      },
+      "created_at": "2026-12-18 16:15:12"
+    }
+  ]
+}
