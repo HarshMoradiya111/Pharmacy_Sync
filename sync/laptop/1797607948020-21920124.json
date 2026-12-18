@@ -1,0 +1,109 @@
+{
+  "batch_id": "1797607948020-21920124",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T15:32:28.020Z",
+  "changes": [
+    {
+      "sync_uuid": "3027d776-cef4-45cd-922d-610e07c021d2",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320224",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-17",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 485,
+        "discount_amount": 8.75,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": -0.25,
+        "other_amount": 0,
+        "net_amount": 476,
+        "payment_mode": "cash",
+        "paid_amount": 476,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "29ac83e7-bd70-48ee-b6aa-0ac53eade773",
+            "item": {
+              "name": "PARACHUTE 500 ML",
+              "company": "MARICO INDUSTRIES LTD.",
+              "pack": "500 ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 250
+            },
+            "batch_no": "MRP-250",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 250,
+            "sale_rate": 250,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 250,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 250
+          },
+          {
+            "item_sync_uuid": "a96a95a5-f01f-4a0c-9449-10c3c4407c80",
+            "item": {
+              "name": "SESA HAIR OIL 200ML",
+              "company": "BAN LABS PVT.LTD.",
+              "pack": "200 ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 175
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 175,
+            "sale_rate": 175,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 166.25,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 166.25
+          },
+          {
+            "item_sync_uuid": "323bad18-208d-4752-a809-e6dac4b439a7",
+            "item": {
+              "name": "CASTOR OIL 100ML",
+              "company": "JAYANT CHEMICAL WORKS",
+              "pack": "100 ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 60
+            },
+            "batch_no": "123 (60)",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 60,
+            "sale_rate": 60,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 60,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 60
+          }
+        ]
+      },
+      "created_at": "2026-12-18 15:32:25"
+    }
+  ]
+}
