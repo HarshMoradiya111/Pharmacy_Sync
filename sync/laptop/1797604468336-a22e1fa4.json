@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797604468336-a22e1fa4",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T14:34:28.336Z",
+  "changes": [
+    {
+      "sync_uuid": "165fb838-0e97-4bf4-a85e-84d343d88a60",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320210",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-17",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 102,
+        "discount_amount": 5.1,
+        "cgst": 2.31,
+        "sgst": 2.31,
+        "igst": 0,
+        "round_off": 0.1,
+        "other_amount": 0,
+        "net_amount": 97,
+        "payment_mode": "cash",
+        "paid_amount": 97,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "1a986835-bec9-4d70-b7c7-f8032c8595ce",
+            "item": {
+              "name": "MONISHA PAIN BALM 40 GM",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 102
+            },
+            "batch_no": "MRP-102",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 102,
+            "sale_rate": 97.14,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 92.29,
+            "cgst": 2.31,
+            "sgst": 2.31,
+            "igst": 0,
+            "total_amount": 96.9
+          }
+        ]
+      },
+      "created_at": "2026-12-18 14:34:26"
+    }
+  ]
+}
