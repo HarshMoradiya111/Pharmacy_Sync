@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797596330636-b55c9bfb",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T12:18:50.636Z",
+  "changes": [
+    {
+      "sync_uuid": "5c77c90c-c684-4d70-819d-ecd5fc5c4e72",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320175",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2024-08-12",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 120,
+        "discount_amount": 24,
+        "cgst": 5.14,
+        "sgst": 5.14,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 96,
+        "payment_mode": "cash",
+        "paid_amount": 96,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "13921dc7-ae12-49b1-b10d-9bebfe659e43",
+            "item": {
+              "name": "GEEKOF LS 100ML",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 120
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-08",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 120,
+            "sale_rate": 107.14,
+            "discount_percent": 20,
+            "gst_percent": 12,
+            "taxable_amount": 85.71,
+            "cgst": 5.14,
+            "sgst": 5.14,
+            "igst": 0,
+            "total_amount": 96
+          }
+        ]
+      },
+      "created_at": "2026-12-18 12:18:48"
+    }
+  ]
+}
