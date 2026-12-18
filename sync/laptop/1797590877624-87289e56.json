@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797590877624-87289e56",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T10:47:57.624Z",
+  "changes": [
+    {
+      "sync_uuid": "e8e5c6f4-d047-492e-8573-7784053b8b17",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320158",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-18",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 95.25,
+        "discount_amount": 19.05,
+        "cgst": 1.81,
+        "sgst": 1.81,
+        "igst": 0,
+        "round_off": -0.2,
+        "other_amount": 0,
+        "net_amount": 76,
+        "payment_mode": "cash",
+        "paid_amount": 76,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "65bf41a5-e03a-4892-81bd-622594bf37b2",
+            "item": {
+              "name": "ZOCON EYE DROPS",
+              "company": "FDC LTD.",
+              "pack": "5 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 95.25
+            },
+            "batch_no": "085C023",
+            "expiry": "2028-05",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 95.25,
+            "sale_rate": 90.71,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 72.57,
+            "cgst": 1.81,
+            "sgst": 1.81,
+            "igst": 0,
+            "total_amount": 76.2
+          }
+        ]
+      },
+      "created_at": "2026-12-18 10:47:55"
+    }
+  ]
+}
