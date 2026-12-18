@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797603615533-d870e6f0",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T14:20:15.533Z",
+  "changes": [
+    {
+      "sync_uuid": "f7f23b33-bfd9-44b3-94d6-a9a5ca87fd4d",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320204",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-17",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 160,
+        "discount_amount": 32,
+        "cgst": 9.76,
+        "sgst": 9.76,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 128,
+        "payment_mode": "cash",
+        "paid_amount": 128,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "9a95eeb5-854d-4510-aeb1-252b498f26a7",
+            "item": {
+              "name": "CLINSELFIE  FASH WASH",
+              "company": "NIVEA INDIA PVT. LTD.",
+              "pack": "1",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 150
+            },
+            "batch_no": "MRP-160",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 160,
+            "sale_rate": 135.59,
+            "discount_percent": 20,
+            "gst_percent": 18,
+            "taxable_amount": 108.47,
+            "cgst": 9.76,
+            "sgst": 9.76,
+            "igst": 0,
+            "total_amount": 128
+          }
+        ]
+      },
+      "created_at": "2026-12-18 14:20:14"
+    }
+  ]
+}
