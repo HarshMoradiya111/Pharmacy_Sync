@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797605445025-9cff6fa7",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T14:50:45.025Z",
+  "changes": [
+    {
+      "sync_uuid": "0ade8e50-57cb-4f34-be53-c58513fd5911",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320214",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-17",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 240,
+        "discount_amount": 12,
+        "cgst": 17.39,
+        "sgst": 17.39,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 228,
+        "payment_mode": "cash",
+        "paid_amount": 228,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "5133d651-3ce6-4149-82e4-58a556aab770",
+            "item": {
+              "name": "NEEM SOAP",
+              "company": "A ROY & CO.",
+              "pack": "1",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 240
+            },
+            "batch_no": "123",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 240,
+            "sale_rate": 203.39,
+            "discount_percent": 5,
+            "gst_percent": 18,
+            "taxable_amount": 193.22,
+            "cgst": 17.39,
+            "sgst": 17.39,
+            "igst": 0,
+            "total_amount": 228
+          }
+        ]
+      },
+      "created_at": "2026-12-18 14:50:42"
+    }
+  ]
+}
