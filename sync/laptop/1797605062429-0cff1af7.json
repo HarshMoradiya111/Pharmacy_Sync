@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797605062429-0cff1af7",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T14:44:22.430Z",
+  "changes": [
+    {
+      "sync_uuid": "d4796656-7c43-4b17-a02c-69417d706ae7",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320212",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-17",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 384,
+        "discount_amount": 19.2,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0.2,
+        "other_amount": 0,
+        "net_amount": 365,
+        "payment_mode": "cash",
+        "paid_amount": 365,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "e579a29b-f61a-49cf-a4ad-6accc9d52dac",
+            "item": {
+              "name": "SANTOOR HW 750ML",
+              "company": "HINDUSTAN UNILEVER LTD.",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 109
+            },
+            "batch_no": "001",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 109,
+            "sale_rate": 109,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 103.55,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 103.55
+          },
+          {
+            "item_sync_uuid": "c2119fab-2f70-4994-a81d-d8509a58dcc2",
+            "item": {
+              "name": "BAJAJ ALMOND DROP 300ML",
+              "company": "BAJAJ SEVASHRAM LTD",
+              "pack": "1*300ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 265
+            },
+            "batch_no": "MRP-275",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 275,
+            "sale_rate": 275,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 261.25,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 261.25
+          }
+        ]
+      },
+      "created_at": "2026-12-18 14:44:19"
+    }
+  ]
+}
