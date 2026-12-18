@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797608070592-7be011a2",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T15:34:30.592Z",
+  "changes": [
+    {
+      "sync_uuid": "b1f98e07-71a9-4ad3-8365-a93e612b28d6",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320226",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-17",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 575,
+        "discount_amount": 134.96,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": -0.04,
+        "other_amount": 0,
+        "net_amount": 440,
+        "payment_mode": "cash",
+        "paid_amount": 440,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "4be842da-d3b7-44a5-bab4-935d572054e2",
+            "item": {
+              "name": "CAR FRESHNAR",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 399
+            },
+            "batch_no": "MRP-425",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 425,
+            "sale_rate": 425,
+            "discount_percent": 29.99,
+            "gst_percent": 0,
+            "taxable_amount": 297.54,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 297.54
+          },
+          {
+            "item_sync_uuid": "cd49edc9-0782-4c5c-8b0e-401c95878aba",
+            "item": {
+              "name": "MEDIMIX 125GM",
+              "company": "CHOLAYIL PVT. LTD.",
+              "pack": "125GM",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 155
+            },
+            "batch_no": "MRP-150",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 150,
+            "sale_rate": 150,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 142.5,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 142.5
+          }
+        ]
+      },
+      "created_at": "2026-12-18 15:34:27"
+    }
+  ]
+}
