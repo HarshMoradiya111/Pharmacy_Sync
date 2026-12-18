@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797613906257-66df82d7",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T17:11:46.258Z",
+  "changes": [
+    {
+      "sync_uuid": "fb41095a-c088-413e-987e-c873dbfa6e29",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320250",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-17",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 118.03,
+        "discount_amount": 23.61,
+        "cgst": 2.25,
+        "sgst": 2.25,
+        "igst": 0,
+        "round_off": -0.42,
+        "other_amount": 0,
+        "net_amount": 94,
+        "payment_mode": "cash",
+        "paid_amount": 94,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "37501c8b-cb8c-4000-bd2c-e44beb3d82be",
+            "item": {
+              "name": "OMNIGEL CREAM",
+              "company": "OMEGA PHARMACEUTICALS",
+              "pack": "20 GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 118.03
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-03",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 118.03,
+            "sale_rate": 112.41,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 89.93,
+            "cgst": 2.25,
+            "sgst": 2.25,
+            "igst": 0,
+            "total_amount": 94.42
+          }
+        ]
+      },
+      "created_at": "2026-12-18 17:11:44"
+    }
+  ]
+}
