@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797609616236-9ef7114c",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T16:00:16.236Z",
+  "changes": [
+    {
+      "sync_uuid": "4db7ac31-c57b-4c6b-96a0-8ce3507fec60",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320230",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-17",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 19.69,
+        "discount_amount": 3.94,
+        "cgst": 0.38,
+        "sgst": 0.38,
+        "igst": 0,
+        "round_off": 0.25,
+        "other_amount": 0,
+        "net_amount": 16,
+        "payment_mode": "cash",
+        "paid_amount": 16,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "785509b8-0375-412b-be1d-0e1f01126025",
+            "item": {
+              "name": "DIGON TAB",
+              "company": "TASMED(INDIA) PVT. LTD.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 19.69
+            },
+            "batch_no": "ART640",
+            "expiry": "2027-11",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 19.69,
+            "sale_rate": 18.75,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 15,
+            "cgst": 0.38,
+            "sgst": 0.38,
+            "igst": 0,
+            "total_amount": 15.75
+          }
+        ]
+      },
+      "created_at": "2026-12-18 16:00:13"
+    }
+  ]
+}
