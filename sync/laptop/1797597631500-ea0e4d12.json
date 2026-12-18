@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797597631500-ea0e4d12",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T12:40:31.500Z",
+  "changes": [
+    {
+      "sync_uuid": "dab14109-b6c4-466f-b6c4-fad4d9a9793e",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320182",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2024-08-12",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 395,
+        "discount_amount": 19.75,
+        "cgst": 28.62,
+        "sgst": 28.62,
+        "igst": 0,
+        "round_off": -0.25,
+        "other_amount": 0,
+        "net_amount": 375,
+        "payment_mode": "cash",
+        "paid_amount": 375,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "f629d6e6-5ea6-4601-980b-5b3724daf886",
+            "item": {
+              "name": "LAKME SUN EXPERT LOTION 120ML",
+              "company": "LAKME LEVER",
+              "pack": "120ML",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 395
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 395,
+            "sale_rate": 334.75,
+            "discount_percent": 5,
+            "gst_percent": 18,
+            "taxable_amount": 318.01,
+            "cgst": 28.62,
+            "sgst": 28.62,
+            "igst": 0,
+            "total_amount": 375.25
+          }
+        ]
+      },
+      "created_at": "2026-12-18 12:40:29"
+    }
+  ]
+}
