@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797604093945-827703f8",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T14:28:13.945Z",
+  "changes": [
+    {
+      "sync_uuid": "b1c59f0c-0851-4128-84d6-386e38b6b7e2",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320208",
+        "customer": null,
+        "customer_name": "arjan bhai kyada",
+        "customer_phone": "9924876355",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-17",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 218.5,
+        "discount_amount": 43.7,
+        "cgst": 4.16,
+        "sgst": 4.16,
+        "igst": 0,
+        "round_off": 0.2,
+        "other_amount": 0,
+        "net_amount": 175,
+        "payment_mode": "cash",
+        "paid_amount": 175,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "864eb2d4-bc6e-43f5-b542-9f3dcfa17ae8",
+            "item": {
+              "name": "METFINE XL TRIO 25 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 101
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-05",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 101,
+            "sale_rate": 96.19,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 76.95,
+            "cgst": 1.92,
+            "sgst": 1.92,
+            "igst": 0,
+            "total_amount": 80.8
+          },
+          {
+            "item_sync_uuid": "62e4ad5e-a8ac-4205-8e0b-59ac0ab5d4ad",
+            "item": {
+              "name": "CILOZAR TRIO 6.25 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 117.5
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-05",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 117.5,
+            "sale_rate": 111.9,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 89.52,
+            "cgst": 2.24,
+            "sgst": 2.24,
+            "igst": 0,
+            "total_amount": 94
+          }
+        ]
+      },
+      "created_at": "2026-12-18 14:28:11"
+    }
+  ]
+}
