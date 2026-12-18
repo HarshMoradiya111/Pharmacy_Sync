@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797590725473-4e5a4fd1",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T10:45:25.473Z",
+  "changes": [
+    {
+      "sync_uuid": "da256d56-9b9f-41df-8666-4f3290c764ce",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320149",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-18",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 153.62,
+        "discount_amount": 30.72,
+        "cgst": 9.37,
+        "sgst": 9.37,
+        "igst": 0,
+        "round_off": 0.1,
+        "other_amount": 0,
+        "net_amount": 123,
+        "payment_mode": "cash",
+        "paid_amount": 123,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "12b10563-ad81-464f-b24e-de4e9e1629ca",
+            "item": {
+              "name": "NICOTEX-2MG TAB",
+              "company": "CIPLA LTD",
+              "pack": "",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 153.62
+            },
+            "batch_no": "MRP-153.62",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 153.62,
+            "sale_rate": 130.19,
+            "discount_percent": 20,
+            "gst_percent": 18,
+            "taxable_amount": 104.15,
+            "cgst": 9.37,
+            "sgst": 9.37,
+            "igst": 0,
+            "total_amount": 122.9
+          }
+        ]
+      },
+      "created_at": "2026-12-18 10:45:23"
+    }
+  ]
+}
