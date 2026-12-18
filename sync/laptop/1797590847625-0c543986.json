@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797590847625-0c543986",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T10:47:27.625Z",
+  "changes": [
+    {
+      "sync_uuid": "19b330c4-f9d2-4b78-89a6-be5f271d6329",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320156",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-18",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 180,
+        "discount_amount": 9,
+        "cgst": 4.07,
+        "sgst": 4.07,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 171,
+        "payment_mode": "cash",
+        "paid_amount": 171,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "ddc35d3f-e273-4bde-a60b-bd43a16cb07e",
+            "item": {
+              "name": "KESHAMBAR HAIR OIL 100ML",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 180
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 180,
+            "sale_rate": 171.43,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 162.86,
+            "cgst": 4.07,
+            "sgst": 4.07,
+            "igst": 0,
+            "total_amount": 171
+          }
+        ]
+      },
+      "created_at": "2026-12-18 10:47:26"
+    }
+  ]
+}
