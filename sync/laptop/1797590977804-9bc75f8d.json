@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797590977804-9bc75f8d",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T10:49:37.804Z",
+  "changes": [
+    {
+      "sync_uuid": "8f5f6eab-0f9f-40cf-8d61-a37686f786fc",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320164",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-18",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 31.74,
+        "discount_amount": 0,
+        "cgst": 0.76,
+        "sgst": 0.76,
+        "igst": 0,
+        "round_off": 0.26,
+        "other_amount": 0,
+        "net_amount": 32,
+        "payment_mode": "cash",
+        "paid_amount": 32,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "1d81670b-1c77-48ee-8d24-a8aa9b39b2e8",
+            "item": {
+              "name": "ECOSPRIN-75MG TAB",
+              "company": "USV LTD.",
+              "pack": "14 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 5.29
+            },
+            "batch_no": "04011889",
+            "expiry": "2028-01",
+            "qty_packs": 6,
+            "units_sold": 6,
+            "mrp": 5.29,
+            "sale_rate": 5.04,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 30.23,
+            "cgst": 0.76,
+            "sgst": 0.76,
+            "igst": 0,
+            "total_amount": 31.74
+          }
+        ]
+      },
+      "created_at": "2026-12-18 10:49:35"
+    }
+  ]
+}
