@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797605171361-34c1c9bd",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T14:46:11.361Z",
+  "changes": [
+    {
+      "sync_uuid": "5b853be4-4c8b-427e-a375-2d2261ac9b13",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320213",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-17",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 194.92,
+        "discount_amount": 9.75,
+        "cgst": 14.12,
+        "sgst": 14.12,
+        "igst": 0,
+        "round_off": -0.17,
+        "other_amount": 0,
+        "net_amount": 185,
+        "payment_mode": "cash",
+        "paid_amount": 219,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "7ca7cfe4-c860-422d-bd30-3d655112e093",
+            "item": {
+              "name": "POND'S LOTION 300ML",
+              "company": "HINDUSTAN UNILEVER LTD.",
+              "pack": "300ML",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 230
+            },
+            "batch_no": "STORE",
+            "expiry": "2029-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 194.92,
+            "sale_rate": 194.92,
+            "discount_percent": 5,
+            "gst_percent": 18,
+            "taxable_amount": 156.93,
+            "cgst": 14.12,
+            "sgst": 14.12,
+            "igst": 0,
+            "total_amount": 185.17
+          }
+        ]
+      },
+      "created_at": "2026-12-18 14:46:08"
+    }
+  ]
+}
