@@ -1,0 +1,109 @@
+{
+  "batch_id": "1797596677222-3063a76d",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T12:24:37.223Z",
+  "changes": [
+    {
+      "sync_uuid": "917dea97-14b7-480b-9c07-7772410a5ef0",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320177",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2024-08-12",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 532.54,
+        "discount_amount": 106.51,
+        "cgst": 10.14,
+        "sgst": 10.14,
+        "igst": 0,
+        "round_off": -0.03,
+        "other_amount": 0,
+        "net_amount": 426,
+        "payment_mode": "cash",
+        "paid_amount": 426,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "a8ba44af-c307-4187-9c72-1ce64ce643f7",
+            "item": {
+              "name": "LTK-50MG TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 34.88
+            },
+            "batch_no": "240830111",
+            "expiry": "2028-04",
+            "qty_packs": 6,
+            "units_sold": 6,
+            "mrp": 34.88,
+            "sale_rate": 33.22,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 159.45,
+            "cgst": 3.99,
+            "sgst": 3.99,
+            "igst": 0,
+            "total_amount": 167.42
+          },
+          {
+            "item_sync_uuid": "cfab3430-7dfd-4c94-9f2b-4a2a64574365",
+            "item": {
+              "name": "GLYNASE-MF TAB",
+              "company": "USV LTD.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 20.81
+            },
+            "batch_no": "04009560",
+            "expiry": "2027-10",
+            "qty_packs": 6,
+            "units_sold": 60,
+            "mrp": 20.81,
+            "sale_rate": 19.82,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 95.13,
+            "cgst": 2.38,
+            "sgst": 2.38,
+            "igst": 0,
+            "total_amount": 99.89
+          },
+          {
+            "item_sync_uuid": "fce48406-6ce7-4e29-8fe0-a10abc9c6fda",
+            "item": {
+              "name": "MPROL-AM TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 49.6
+            },
+            "batch_no": "230310164",
+            "expiry": "2029-08",
+            "qty_packs": 4,
+            "units_sold": 4,
+            "mrp": 49.6,
+            "sale_rate": 47.24,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 151.16,
+            "cgst": 3.78,
+            "sgst": 3.78,
+            "igst": 0,
+            "total_amount": 158.72
+          }
+        ]
+      },
+      "created_at": "2026-12-18 12:24:34"
+    }
+  ]
+}
