@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797611088031-c8d95b3f",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T16:24:48.031Z",
+  "changes": [
+    {
+      "sync_uuid": "6774ab52-732b-4bd2-95e2-5584d088e22f",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320241",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-17",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 100,
+        "discount_amount": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 100,
+        "payment_mode": "cash",
+        "paid_amount": 100,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "bc88b957-74cd-4aad-874b-891d9839b5c7",
+            "item": {
+              "name": "CELL HYPER  PANASOINC",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 50
+            },
+            "batch_no": "MRP-50",
+            "expiry": "2027-01",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 50,
+            "sale_rate": 50,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 100,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 100
+          }
+        ]
+      },
+      "created_at": "2026-12-18 16:24:47"
+    }
+  ]
+}
