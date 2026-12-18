@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797591018278-d9971d69",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T10:50:18.278Z",
+  "changes": [
+    {
+      "sync_uuid": "05403456-b653-4e5b-80d4-d1bef1e88588",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320166",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-18",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 80.01,
+        "discount_amount": 16,
+        "cgst": 1.52,
+        "sgst": 1.52,
+        "igst": 0,
+        "round_off": -0.01,
+        "other_amount": 0,
+        "net_amount": 64,
+        "payment_mode": "cash",
+        "paid_amount": 64,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "2740beda-9513-4e83-9699-b951d4db50a4",
+            "item": {
+              "name": "AMLOPIN-5MG TAB",
+              "company": "USV LTD.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 26.67
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-09",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 26.67,
+            "sale_rate": 25.4,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 60.96,
+            "cgst": 1.52,
+            "sgst": 1.52,
+            "igst": 0,
+            "total_amount": 64.01
+          }
+        ]
+      },
+      "created_at": "2026-12-18 10:50:15"
+    }
+  ]
+}
