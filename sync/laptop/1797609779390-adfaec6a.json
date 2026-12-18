@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797609779390-adfaec6a",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T16:02:59.390Z",
+  "changes": [
+    {
+      "sync_uuid": "18afb7f7-9011-4971-accd-2474eedcd98c",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320232",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-17",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 48,
+        "discount_amount": 9.6,
+        "cgst": 0.91,
+        "sgst": 0.91,
+        "igst": 0,
+        "round_off": -0.4,
+        "other_amount": 0,
+        "net_amount": 38,
+        "payment_mode": "cash",
+        "paid_amount": 38,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "22f20f0a-6260-456c-881c-c4d0d70092ce",
+            "item": {
+              "name": "3-D PLUS CREAM",
+              "company": "DERMOCARE COMON",
+              "pack": "10 GM.",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 48
+            },
+            "batch_no": "05",
+            "expiry": "2027-10",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 48,
+            "sale_rate": 45.71,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 36.57,
+            "cgst": 0.91,
+            "sgst": 0.91,
+            "igst": 0,
+            "total_amount": 38.4
+          }
+        ]
+      },
+      "created_at": "2026-12-18 16:02:56"
+    }
+  ]
+}
