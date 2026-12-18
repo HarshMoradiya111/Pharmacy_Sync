@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797601067150-de1a72e9",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T13:37:47.150Z",
+  "changes": [
+    {
+      "sync_uuid": "3c913047-99cb-4a88-aa69-10a23abedc2b",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320194",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-17",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 513.5,
+        "discount_amount": 102.7,
+        "cgst": 9.78,
+        "sgst": 9.78,
+        "igst": 0,
+        "round_off": 0.2,
+        "other_amount": 0,
+        "net_amount": 411,
+        "payment_mode": "cash",
+        "paid_amount": 411,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "bc2ca937-b033-4ccc-846e-1b4ef8019386",
+            "item": {
+              "name": "LEVOCETRIZEN SYP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 41
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 41,
+            "sale_rate": 39.05,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 31.24,
+            "cgst": 0.78,
+            "sgst": 0.78,
+            "igst": 0,
+            "total_amount": 32.8
+          },
+          {
+            "item_sync_uuid": "68e18312-b20b-423c-879e-33f8f239b168",
+            "item": {
+              "name": "ITRATEK-200 CAP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 236.25
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-05",
+            "qty_packs": 2,
+            "units_sold": 20,
+            "mrp": 236.25,
+            "sale_rate": 225,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 360,
+            "cgst": 9,
+            "sgst": 9,
+            "igst": 0,
+            "total_amount": 378
+          }
+        ]
+      },
+      "created_at": "2026-12-18 13:37:45"
+    }
+  ]
+}
