@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797597271793-1e122d5c",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T12:34:31.793Z",
+  "changes": [
+    {
+      "sync_uuid": "88ec6070-977c-4736-8401-1951c73e2b71",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320180",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2024-08-12",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 199,
+        "discount_amount": 9.95,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": -0.05,
+        "other_amount": 0,
+        "net_amount": 189,
+        "payment_mode": "cash",
+        "paid_amount": 189,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "79d03dd2-e9a7-4aa1-a35a-784e316e2ccd",
+            "item": {
+              "name": "VICKS VAPORUB 50GM",
+              "company": "PROCTER & GEMBLE LTD.",
+              "pack": "50 GM",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 199
+            },
+            "batch_no": "123",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 199,
+            "sale_rate": 199,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 189.05,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 189.05
+          }
+        ]
+      },
+      "created_at": "2026-12-18 12:34:29"
+    }
+  ]
+}
