@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797601118309-3e29f5e3",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T13:38:38.309Z",
+  "changes": [
+    {
+      "sync_uuid": "63d49b06-b588-42e4-962a-b2b545dce04f",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320195",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-17",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 368.44,
+        "discount_amount": 73.69,
+        "cgst": 7.02,
+        "sgst": 7.02,
+        "igst": 0,
+        "round_off": 0.25,
+        "other_amount": 0,
+        "net_amount": 295,
+        "payment_mode": "cash",
+        "paid_amount": 295,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "0da9bb22-57dc-4925-9118-dfd402399fb2",
+            "item": {
+              "name": "MONTEK-LC TAB",
+              "company": "SUN PHARMA",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 15,
+              "mrp": 368.44
+            },
+            "batch_no": "GTG2935A",
+            "expiry": "2028-02",
+            "qty_packs": 1,
+            "units_sold": 15,
+            "mrp": 368.44,
+            "sale_rate": 350.9,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 280.72,
+            "cgst": 7.02,
+            "sgst": 7.02,
+            "igst": 0,
+            "total_amount": 294.75
+          }
+        ]
+      },
+      "created_at": "2026-12-18 13:38:36"
+    }
+  ]
+}
