@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797599120047-a2bccd8f",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T13:05:20.047Z",
+  "changes": [
+    {
+      "sync_uuid": "22bd3e56-7893-4152-8c46-cd1f3ec16001",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320187",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-18",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 22,
+        "discount_amount": 0,
+        "cgst": 0.52,
+        "sgst": 0.52,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 22,
+        "payment_mode": "cash",
+        "paid_amount": 22,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "a61a00ad-efda-4f41-8445-b6f19e19d5d0",
+            "item": {
+              "name": "DIOMINIC-DCA TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 44
+            },
+            "batch_no": "241010875",
+            "expiry": "2027-12",
+            "qty_packs": 0,
+            "units_sold": 5,
+            "mrp": 44,
+            "sale_rate": 41.9,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 20.95,
+            "cgst": 0.52,
+            "sgst": 0.52,
+            "igst": 0,
+            "total_amount": 22
+          }
+        ]
+      },
+      "created_at": "2026-12-18 13:05:17"
+    }
+  ]
+}
