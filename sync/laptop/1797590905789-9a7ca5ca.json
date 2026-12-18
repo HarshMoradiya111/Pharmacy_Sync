@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797590905789-9a7ca5ca",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T10:48:25.789Z",
+  "changes": [
+    {
+      "sync_uuid": "533d94ad-6061-4d05-9738-03f799b9b7d8",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320159",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-18",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 353.3,
+        "discount_amount": 41.43,
+        "cgst": 17.14,
+        "sgst": 17.14,
+        "igst": 0,
+        "round_off": 0.13,
+        "other_amount": 0,
+        "net_amount": 312,
+        "payment_mode": "cash",
+        "paid_amount": 312,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "6fd34b3f-6fa1-4358-9b46-4da2c541e9ce",
+            "item": {
+              "name": "DENTE91 TOOTH PAST",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 194.87
+            },
+            "batch_no": "EASM2501",
+            "expiry": "2028-03",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 194.87,
+            "sale_rate": 165.14,
+            "discount_percent": 5,
+            "gst_percent": 18,
+            "taxable_amount": 156.89,
+            "cgst": 14.12,
+            "sgst": 14.12,
+            "igst": 0,
+            "total_amount": 185.13
+          },
+          {
+            "item_sync_uuid": "baf6f8e8-8a02-4275-9f09-2526390bc727",
+            "item": {
+              "name": "ASCORIL-D SYRUP",
+              "company": "GLENMARK PHARMA.LTD.",
+              "pack": "100 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 158.43
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-03",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 158.43,
+            "sale_rate": 150.89,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 120.71,
+            "cgst": 3.02,
+            "sgst": 3.02,
+            "igst": 0,
+            "total_amount": 126.74
+          }
+        ]
+      },
+      "created_at": "2026-12-18 10:48:23"
+    }
+  ]
+}
