@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797613900716-eecd1b46",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T17:11:40.716Z",
+  "changes": [
+    {
+      "sync_uuid": "e600dddc-fc94-4732-9da2-1eb11530c152",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320249",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-17",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 210,
+        "discount_amount": 10.5,
+        "cgst": 8.33,
+        "sgst": 8.33,
+        "igst": 0,
+        "round_off": 0.5,
+        "other_amount": 0,
+        "net_amount": 200,
+        "payment_mode": "cash",
+        "paid_amount": 200,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "cc8c4fdb-80f7-4205-bc1d-47a87252a48f",
+            "item": {
+              "name": "GOOD KNIGHT MACHINE",
+              "company": "GODREJ SARA LEE LTD.",
+              "pack": "1PCS",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 105
+            },
+            "batch_no": "MRP-95",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 95,
+            "sale_rate": 95,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 90.25,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 90.25
+          },
+          {
+            "item_sync_uuid": "bcc3f69c-0b92-43ea-956f-f66aa5923d46",
+            "item": {
+              "name": "ALL OUT MACHINE",
+              "company": "ALL-OUT LTD",
+              "pack": "1*1PCS",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 115
+            },
+            "batch_no": "MRP-115",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 115,
+            "sale_rate": 97.46,
+            "discount_percent": 5,
+            "gst_percent": 18,
+            "taxable_amount": 92.58,
+            "cgst": 8.33,
+            "sgst": 8.33,
+            "igst": 0,
+            "total_amount": 109.25
+          }
+        ]
+      },
+      "created_at": "2026-12-18 17:11:37"
+    }
+  ]
+}
