@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797590763698-9e5918c2",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T10:46:03.698Z",
+  "changes": [
+    {
+      "sync_uuid": "5c33ad9f-c5dd-44dd-ba78-55c640faf64d",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320151",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-18",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 35.94,
+        "discount_amount": 0,
+        "cgst": 0.86,
+        "sgst": 0.86,
+        "igst": 0,
+        "round_off": 0.06,
+        "other_amount": 0,
+        "net_amount": 36,
+        "payment_mode": "cash",
+        "paid_amount": 36,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "e455d65c-679e-4dd8-b38b-4ce5291b606c",
+            "item": {
+              "name": "ACILOC-150 MG TAB",
+              "company": "CADILA PHARMACEUTICALS",
+              "pack": "15 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 30,
+              "mrp": 50.44
+            },
+            "batch_no": "LD24353",
+            "expiry": "2027-01",
+            "qty_packs": 0,
+            "units_sold": 3,
+            "mrp": 50.44,
+            "sale_rate": 48.04,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 4.8,
+            "cgst": 0.12,
+            "sgst": 0.12,
+            "igst": 0,
+            "total_amount": 5.04
+          },
+          {
+            "item_sync_uuid": "0a1c7c1b-364c-4133-adbb-cab6bc77ba29",
+            "item": {
+              "name": "RABICOR  DSR CAP",
+              "company": "A.S. ATTARWALA & SONS",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 113
+            },
+            "batch_no": "123",
+            "expiry": "2027-01",
+            "qty_packs": 0,
+            "units_sold": 3,
+            "mrp": 103,
+            "sale_rate": 98.1,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 29.43,
+            "cgst": 0.74,
+            "sgst": 0.74,
+            "igst": 0,
+            "total_amount": 30.9
+          }
+        ]
+      },
+      "created_at": "2026-12-18 10:46:01"
+    }
+  ]
+}
