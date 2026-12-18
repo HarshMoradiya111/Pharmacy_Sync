@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797614488504-f6e4355a",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T17:21:28.504Z",
+  "changes": [
+    {
+      "sync_uuid": "1b23f485-f88e-468b-8f6e-216170a0eb0d",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320254",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-17",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 120,
+        "discount_amount": 6,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 114,
+        "payment_mode": "cash",
+        "paid_amount": 114,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "6ee002ee-7df7-41cc-b980-e93d6f766b46",
+            "item": {
+              "name": "PONDS BODY LOTION",
+              "company": "HINDUSTAN ANTIBIOTICS LTD.",
+              "pack": "300 ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 120
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 120,
+            "sale_rate": 120,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 114,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 114
+          }
+        ]
+      },
+      "created_at": "2026-12-18 17:21:26"
+    }
+  ]
+}
