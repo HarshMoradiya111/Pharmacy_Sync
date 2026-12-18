@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797614441103-25974aad",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T17:20:41.103Z",
+  "changes": [
+    {
+      "sync_uuid": "9598caf8-3626-4c5c-97ef-da531d1a0ca4",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320253",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-17",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 80,
+        "discount_amount": 8,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 72,
+        "payment_mode": "cash",
+        "paid_amount": 72,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "3752c53c-9bef-4f13-9241-811153458fa8",
+            "item": {
+              "name": "MANFORCE CONDOM 10 PC 80",
+              "company": "A ROY & CO.",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 80
+            },
+            "batch_no": "122 (80)",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 80,
+            "sale_rate": 80,
+            "discount_percent": 10,
+            "gst_percent": 0,
+            "taxable_amount": 72,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 72
+          }
+        ]
+      },
+      "created_at": "2026-12-18 17:20:38"
+    }
+  ]
+}
