@@ -1,0 +1,157 @@
+{
+  "batch_id": "1797612116444-06975d1f",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T16:41:56.444Z",
+  "changes": [
+    {
+      "sync_uuid": "c07a2808-cae8-46b1-9af8-06c438254a67",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320243",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-17",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 1304,
+        "discount_amount": 127.25,
+        "cgst": 19.98,
+        "sgst": 19.98,
+        "igst": 0,
+        "round_off": 0.25,
+        "other_amount": 0,
+        "net_amount": 1177,
+        "payment_mode": "cash",
+        "paid_amount": 1177,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "8fb4c216-b898-417f-80dd-23479a54170f",
+            "item": {
+              "name": "BE BODY WISE SALICYLIC FASH WASH",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 299
+            },
+            "batch_no": "MRP-299",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 299,
+            "sale_rate": 299,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 284.05,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 284.05
+          },
+          {
+            "item_sync_uuid": "0c71e3aa-c0de-4c81-a8fc-eb99e5faa2d1",
+            "item": {
+              "name": "OZETOL ROAEMRY OILL",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 399
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 399,
+            "sale_rate": 380,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 380,
+            "cgst": 9.5,
+            "sgst": 9.5,
+            "igst": 0,
+            "total_amount": 399
+          },
+          {
+            "item_sync_uuid": "e926f41b-1e84-42cf-9b54-ccde5663d240",
+            "item": {
+              "name": "MEGLOW SPF 50 SUNCREAM LOTION",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 550
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-03",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 550,
+            "sale_rate": 523.81,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 419.05,
+            "cgst": 10.48,
+            "sgst": 10.48,
+            "igst": 0,
+            "total_amount": 440
+          },
+          {
+            "item_sync_uuid": "20541f9b-3442-4644-a7ad-93ae344710a2",
+            "item": {
+              "name": "HARPIC FRESH FLORAL",
+              "company": "RECKITT BENCKISER (INDIA) LTD.",
+              "pack": "500ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 46
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 46,
+            "sale_rate": 46,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 43.7,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 43.7
+          },
+          {
+            "item_sync_uuid": "1a620253-1644-4813-9cea-cab6c6eeca92",
+            "item": {
+              "name": "ARIALE POWDER",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 10
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 10,
+            "sale_rate": 10,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 10,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 10
+          }
+        ]
+      },
+      "created_at": "2026-12-18 16:41:54"
+    }
+  ]
+}
