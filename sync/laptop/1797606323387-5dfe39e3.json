@@ -1,0 +1,222 @@
+{
+  "batch_id": "1797606323387-5dfe39e3",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T15:05:23.387Z",
+  "changes": [
+    {
+      "sync_uuid": "67401fb1-c633-48f2-b2d5-6b61b864d661",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47518",
+        "supplier": {
+          "name": "SAI PHARMA",
+          "type": "supplier",
+          "phone": "9825143900",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "8241",
+        "bill_date": "2026-12-16",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 1182.79,
+        "discount_amount": 0,
+        "cgst": 29.57,
+        "sgst": 29.57,
+        "igst": 0,
+        "round_off": 0.07,
+        "net_amount": 1242,
+        "items": [
+          {
+            "item_sync_uuid": "518714cd-2ac5-4c2e-a7f2-6e4662ed3f2c",
+            "item": {
+              "name": "BALA AUSHADH",
+              "company": "GAYATRI AYURVEDIC PHARMACY",
+              "pack": "100 ML.",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "473",
+            "expiry": "2031-10",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 80,
+            "purchase_rate": 60.95,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 121.9,
+            "cgst": 3.05,
+            "sgst": 3.05,
+            "igst": 0,
+            "total_amount": 128
+          },
+          {
+            "item_sync_uuid": "5d52cb59-42c4-4c3b-b253-136abeb67854",
+            "item": {
+              "name": "BALSATHI CAPILLARY",
+              "company": "VAIDYA JAGNNATH DWIVEDI",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "626",
+            "expiry": "2029-05",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 60,
+            "purchase_rate": 46.66,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 139.98,
+            "cgst": 3.5,
+            "sgst": 3.5,
+            "igst": 0,
+            "total_amount": 146.98
+          },
+          {
+            "item_sync_uuid": "39e01619-3122-4e9c-9def-d167067eee9c",
+            "item": {
+              "name": "DIGEST FAST TAB",
+              "company": "TRIVEDI AYURVEDIC",
+              "pack": "30 GM",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "04",
+            "expiry": "2029-06",
+            "qty": 6,
+            "free_qty": 0,
+            "mrp": 25,
+            "purchase_rate": 17.7,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 106.2,
+            "cgst": 2.65,
+            "sgst": 2.65,
+            "igst": 0,
+            "total_amount": 111.51
+          },
+          {
+            "item_sync_uuid": "df5afb24-b204-46b1-ac4e-d7c1bcf4982e",
+            "item": {
+              "name": "HETAL DILL WATER",
+              "company": "B.BHARATKUMAR N BROS",
+              "pack": "100ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "223",
+            "expiry": "2029-10",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 60,
+            "purchase_rate": 33.9,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 67.8,
+            "cgst": 1.7,
+            "sgst": 1.7,
+            "igst": 0,
+            "total_amount": 71.19
+          },
+          {
+            "item_sync_uuid": "6047e1b0-6639-48fb-8d28-c792cd37f3fb",
+            "item": {
+              "name": "MAHASUDARSHAN CHURNA",
+              "company": "BAPS SWAMINARAYAN HERBAL CARE",
+              "pack": "75 GM",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "109",
+            "expiry": "2028-10",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 100,
+            "purchase_rate": 59.53,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 178.59,
+            "cgst": 4.46,
+            "sgst": 4.46,
+            "igst": 0,
+            "total_amount": 187.52
+          },
+          {
+            "item_sync_uuid": "968599d7-b8e0-4810-a4aa-3c202b2d19ff",
+            "item": {
+              "name": "ROSALIN 40ML",
+              "company": "CARDI CARE MICRO LAB LTD.",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "670",
+            "expiry": "2029-09",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 100,
+            "purchase_rate": 79.4,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 158.8,
+            "cgst": 3.97,
+            "sgst": 3.97,
+            "igst": 0,
+            "total_amount": 166.74
+          },
+          {
+            "item_sync_uuid": "fa5bdd7e-d39a-4539-ae3f-a75ce44fdf83",
+            "item": {
+              "name": "ROSALIN LINIMENT",
+              "company": "BHAVSAR PHARMA.WORKS",
+              "pack": "100 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "170",
+            "expiry": "2029-09",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 170,
+            "purchase_rate": 134.92,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 269.84,
+            "cgst": 6.75,
+            "sgst": 6.75,
+            "igst": 0,
+            "total_amount": 283.33
+          },
+          {
+            "item_sync_uuid": "04bc1f5c-abb7-4fa0-8b0f-f0300db4b5ec",
+            "item": {
+              "name": "SAPAT LOTION",
+              "company": "SAPAT & CO.",
+              "pack": "15 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "083",
+            "expiry": "2029-09",
+            "qty": 4,
+            "free_qty": 0,
+            "mrp": 44,
+            "purchase_rate": 34.92,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 139.68,
+            "cgst": 3.49,
+            "sgst": 3.49,
+            "igst": 0,
+            "total_amount": 146.66
+          }
+        ]
+      },
+      "created_at": "2026-12-18 15:05:21"
+    }
+  ]
+}
