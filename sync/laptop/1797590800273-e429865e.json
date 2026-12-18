@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797590800273-e429865e",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T10:46:40.273Z",
+  "changes": [
+    {
+      "sync_uuid": "a9ba2582-8cab-441d-a73e-764605621c27",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320153",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-18",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 721,
+        "discount_amount": 72.1,
+        "cgst": 15.45,
+        "sgst": 15.45,
+        "igst": 0,
+        "round_off": 0.1,
+        "other_amount": 0,
+        "net_amount": 649,
+        "payment_mode": "cash",
+        "paid_amount": 649,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "ed22eeea-daeb-4c8f-8c8c-ec200ad16054",
+            "item": {
+              "name": "NEVLON ANTI ITCH CREAM",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 360.5
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-01",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 360.5,
+            "sale_rate": 343.33,
+            "discount_percent": 10,
+            "gst_percent": 5,
+            "taxable_amount": 618,
+            "cgst": 15.45,
+            "sgst": 15.45,
+            "igst": 0,
+            "total_amount": 648.9
+          }
+        ]
+      },
+      "created_at": "2026-12-18 10:46:37"
+    }
+  ]
+}
