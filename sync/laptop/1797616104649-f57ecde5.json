@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797616104649-f57ecde5",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T17:48:24.649Z",
+  "changes": [
+    {
+      "sync_uuid": "c240f74b-15d1-40f3-a08d-0f40f218ff7c",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320260",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-18",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 114.5,
+        "discount_amount": 22.9,
+        "cgst": 2.18,
+        "sgst": 2.18,
+        "igst": 0,
+        "round_off": 0.4,
+        "other_amount": 0,
+        "net_amount": 92,
+        "payment_mode": "cash",
+        "paid_amount": 92,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "b488867c-da49-419c-8f07-082507fcc60c",
+            "item": {
+              "name": "MAGNAKOF DX SYP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 114.5
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-05",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 114.5,
+            "sale_rate": 109.05,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 87.24,
+            "cgst": 2.18,
+            "sgst": 2.18,
+            "igst": 0,
+            "total_amount": 91.6
+          }
+        ]
+      },
+      "created_at": "2026-12-18 17:48:21"
+    }
+  ]
+}
