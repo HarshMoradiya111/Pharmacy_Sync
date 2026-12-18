@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797614635059-965dac28",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T17:23:55.059Z",
+  "changes": [
+    {
+      "sync_uuid": "351778e8-e2f5-4c8e-bf88-e1ba1415e30d",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320255",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-17",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 181,
+        "discount_amount": 9.05,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0.05,
+        "other_amount": 0,
+        "net_amount": 172,
+        "payment_mode": "cash",
+        "paid_amount": 172,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "bafe0448-7e4f-478b-8cdb-9ef5985d7152",
+            "item": {
+              "name": "SUNSTOP 19 LOTION",
+              "company": "AJANTA PHARMA PVT.LTD",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 181
+            },
+            "batch_no": "STORE",
+            "expiry": "2029-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 181,
+            "sale_rate": 181,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 171.95,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 171.95
+          }
+        ]
+      },
+      "created_at": "2026-12-18 17:23:52"
+    }
+  ]
+}
