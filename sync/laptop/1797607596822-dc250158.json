@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797607596822-dc250158",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T15:26:36.822Z",
+  "changes": [
+    {
+      "sync_uuid": "d8673ad4-ae2b-43ee-a69d-cf8433151e56",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320223",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-17",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 104.77,
+        "discount_amount": 20.95,
+        "cgst": 2,
+        "sgst": 2,
+        "igst": 0,
+        "round_off": 0.18,
+        "other_amount": 0,
+        "net_amount": 84,
+        "payment_mode": "cash",
+        "paid_amount": 84,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "024a967a-016f-449c-9c44-d59e2fefc9fc",
+            "item": {
+              "name": "NASELIN NASAL SPREY",
+              "company": "CIPLA GENERIC",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 104.77
+            },
+            "batch_no": "NSC23001",
+            "expiry": "2029-04",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 104.77,
+            "sale_rate": 99.78,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 79.82,
+            "cgst": 2,
+            "sgst": 2,
+            "igst": 0,
+            "total_amount": 83.82
+          }
+        ]
+      },
+      "created_at": "2026-12-18 15:26:34"
+    }
+  ]
+}
