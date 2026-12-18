@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797605725906-bfb6fc7c",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T14:55:25.906Z",
+  "changes": [
+    {
+      "sync_uuid": "dcf3f64c-bb37-457d-87e1-376467340529",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320218",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-17",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 208,
+        "discount_amount": 10.4,
+        "cgst": 4.7,
+        "sgst": 4.7,
+        "igst": 0,
+        "round_off": 0.4,
+        "other_amount": 0,
+        "net_amount": 198,
+        "payment_mode": "cash",
+        "paid_amount": 198,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "0a820cb6-2710-4269-8522-ba52da8df939",
+            "item": {
+              "name": "COLGATE PASTE ( 300 GM )",
+              "company": "COLGATE PALMOLIVE (INDIA) LTD.",
+              "pack": "300 GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 208
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 208,
+            "sale_rate": 198.1,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 188.19,
+            "cgst": 4.7,
+            "sgst": 4.7,
+            "igst": 0,
+            "total_amount": 197.6
+          }
+        ]
+      },
+      "created_at": "2026-12-18 14:55:23"
+    }
+  ]
+}
