@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797590779838-8cef0d30",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T10:46:19.838Z",
+  "changes": [
+    {
+      "sync_uuid": "5bc17f53-cafc-4198-883a-03c71b1a0d11",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320152",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-18",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 159.07,
+        "discount_amount": 0,
+        "cgst": 3.79,
+        "sgst": 3.79,
+        "igst": 0,
+        "round_off": -0.07,
+        "other_amount": 0,
+        "net_amount": 159,
+        "payment_mode": "cash",
+        "paid_amount": 159,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "47b04667-cd01-45f1-afd6-497c8ecb1f14",
+            "item": {
+              "name": "STUGERON-FORTE TAB",
+              "company": "J&J PHARMACEUTICALS",
+              "pack": "20 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 20,
+              "mrp": 636.28
+            },
+            "batch_no": "J22053",
+            "expiry": "2029-06",
+            "qty_packs": 0,
+            "units_sold": 5,
+            "mrp": 636.28,
+            "sale_rate": 605.98,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 151.5,
+            "cgst": 3.79,
+            "sgst": 3.79,
+            "igst": 0,
+            "total_amount": 159.07
+          }
+        ]
+      },
+      "created_at": "2026-12-18 10:46:17"
+    }
+  ]
+}
