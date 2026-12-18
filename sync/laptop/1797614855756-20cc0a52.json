@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797614855756-20cc0a52",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T17:27:35.756Z",
+  "changes": [
+    {
+      "sync_uuid": "69dc6708-c236-49ba-b807-eb7bd0a6afd8",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320256",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-17",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 110,
+        "discount_amount": 11,
+        "cgst": 2.36,
+        "sgst": 2.36,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 99,
+        "payment_mode": "cash",
+        "paid_amount": 99,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "531c35cb-1c85-4549-8096-445098564c40",
+            "item": {
+              "name": "CASTOR OIL 100ML",
+              "company": "D & K PHARMACY",
+              "pack": "100 ML.",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 55
+            },
+            "batch_no": "MRP-110",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 110,
+            "sale_rate": 104.76,
+            "discount_percent": 10,
+            "gst_percent": 5,
+            "taxable_amount": 94.29,
+            "cgst": 2.36,
+            "sgst": 2.36,
+            "igst": 0,
+            "total_amount": 99
+          }
+        ]
+      },
+      "created_at": "2026-12-18 17:27:33"
+    }
+  ]
+}
