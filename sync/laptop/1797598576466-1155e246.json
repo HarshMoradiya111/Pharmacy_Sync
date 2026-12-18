@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797598576466-1155e246",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T12:56:16.466Z",
+  "changes": [
+    {
+      "sync_uuid": "c0329981-e757-4b6c-b008-31b1783ef789",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320183",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-18",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 68,
+        "discount_amount": 3.4,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0.4,
+        "other_amount": 0,
+        "net_amount": 65,
+        "payment_mode": "cash",
+        "paid_amount": 65,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "7368794f-d1e1-4bb4-a5ba-ac9d0e98a2fd",
+            "item": {
+              "name": "PARACHUTE 6 ML",
+              "company": "MARICO INDUSTRIES LTD.",
+              "pack": "6 ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 65
+            },
+            "batch_no": "MRP-68",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 68,
+            "sale_rate": 68,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 64.6,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 64.6
+          }
+        ]
+      },
+      "created_at": "2026-12-18 12:56:14"
+    }
+  ]
+}
