@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797590940865-43ac680b",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T10:49:00.865Z",
+  "changes": [
+    {
+      "sync_uuid": "56c8d77f-e85e-42c9-8f6b-6d8360d42de5",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320162",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-18",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 106.97,
+        "discount_amount": 21.39,
+        "cgst": 2.04,
+        "sgst": 2.04,
+        "igst": 0,
+        "round_off": 0.42,
+        "other_amount": 0,
+        "net_amount": 86,
+        "payment_mode": "cash",
+        "paid_amount": 86,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "e30769bb-5554-4135-a653-8f876fd03ed5",
+            "item": {
+              "name": "RESPICURE LS JR. SYP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 106.97
+            },
+            "batch_no": "L0893008",
+            "expiry": "2027-10",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 106.97,
+            "sale_rate": 101.88,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 81.5,
+            "cgst": 2.04,
+            "sgst": 2.04,
+            "igst": 0,
+            "total_amount": 85.58
+          }
+        ]
+      },
+      "created_at": "2026-12-18 10:48:58"
+    }
+  ]
+}
