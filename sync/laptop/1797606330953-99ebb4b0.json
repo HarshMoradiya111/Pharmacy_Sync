@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797606330953-99ebb4b0",
+  "device_id": "laptop",
+  "created_at": "2026-12-18T15:05:30.954Z",
+  "changes": [
+    {
+      "sync_uuid": "5e0575df-b8a6-4323-a7b9-46c754d6cff4",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320220",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-17",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 35,
+        "discount_amount": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 35,
+        "payment_mode": "cash",
+        "paid_amount": 35,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "165e0e0a-7c5e-4513-b1eb-5a83e74c606f",
+            "item": {
+              "name": "GARNIER COLOR NATURAL",
+              "company": "GARNIER LAB.",
+              "pack": "1PC",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 35
+            },
+            "batch_no": "125",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 35,
+            "sale_rate": 35,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 35,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 35
+          }
+        ]
+      },
+      "created_at": "2026-12-18 15:05:28"
+    }
+  ]
+}
