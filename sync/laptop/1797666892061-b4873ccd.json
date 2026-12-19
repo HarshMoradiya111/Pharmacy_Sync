@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797666892061-b4873ccd",
+  "device_id": "laptop",
+  "created_at": "2026-12-19T07:54:52.061Z",
+  "changes": [
+    {
+      "sync_uuid": "8cae14e3-67ac-4670-a27d-bdb6ea5de3af",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320269",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 28.81,
+        "discount_amount": 5.76,
+        "cgst": 0.55,
+        "sgst": 0.55,
+        "igst": 0,
+        "round_off": -0.05,
+        "other_amount": 0,
+        "net_amount": 23,
+        "payment_mode": "cash",
+        "paid_amount": 23,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "38b3c25e-1f10-4014-b178-c0936edbc595",
+            "item": {
+              "name": "WIKORYL TAB",
+              "company": "ALEMBIC LIMITED",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 15,
+              "mrp": 86.44
+            },
+            "batch_no": "2408000666",
+            "expiry": "2027-09",
+            "qty_packs": 0,
+            "units_sold": 5,
+            "mrp": 86.44,
+            "sale_rate": 82.32,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 21.95,
+            "cgst": 0.55,
+            "sgst": 0.55,
+            "igst": 0,
+            "total_amount": 23.05
+          }
+        ]
+      },
+      "created_at": "2026-12-19 07:54:49"
+    }
+  ]
+}
