@@ -1,0 +1,176 @@
+{
+  "batch_id": "1797675479496-12e4661e",
+  "device_id": "laptop",
+  "created_at": "2026-12-19T10:17:59.496Z",
+  "changes": [
+    {
+      "sync_uuid": "40e146f6-d2db-4bed-bb6a-5cc59662d8d1",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47510",
+        "supplier": {
+          "name": "HAREKRISHNA MEDICAL",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "94359",
+        "bill_date": "2026-12-18",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 971.82,
+        "discount_amount": 47.59,
+        "cgst": 23.11,
+        "sgst": 23.11,
+        "igst": 0,
+        "round_off": -0.44,
+        "net_amount": 970,
+        "items": [
+          {
+            "item_sync_uuid": "861f7814-a7c4-4869-8e34-cc6f88b19a50",
+            "item": {
+              "name": "ISRYL M2 TAB",
+              "company": "SYST",
+              "pack": "15",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "MT0826137",
+            "expiry": "2028-07",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 69,
+            "purchase_rate": 52.57,
+            "discount_percent": 6,
+            "gst_percent": 5,
+            "taxable_amount": 98.83,
+            "cgst": 2.47,
+            "sgst": 2.47,
+            "igst": 0,
+            "total_amount": 103.77
+          },
+          {
+            "item_sync_uuid": "3d213abf-25e4-4e7a-80a6-4bed41669ed8",
+            "item": {
+              "name": "LACTODEX 1 POW 200GM TIN",
+              "company": "RAP",
+              "pack": "200GM",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "55261806",
+            "expiry": "2028-02",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 275,
+            "purchase_rate": 238.1,
+            "discount_percent": 2,
+            "gst_percent": 5,
+            "taxable_amount": 233.34,
+            "cgst": 5.83,
+            "sgst": 5.83,
+            "igst": 0,
+            "total_amount": 245
+          },
+          {
+            "item_sync_uuid": "d6fb9a8e-1e93-4b16-80eb-6e9ea5c09633",
+            "item": {
+              "name": "L DIO 1 M TAB",
+              "company": "UNISO",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "260610741",
+            "expiry": "2028-05",
+            "qty": 10,
+            "free_qty": 0,
+            "mrp": 49.1,
+            "purchase_rate": 37.41,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 355.39,
+            "cgst": 8.88,
+            "sgst": 8.88,
+            "igst": 0,
+            "total_amount": 373.16
+          },
+          {
+            "item_sync_uuid": "fc710373-294d-4de9-949e-2c8fe2d22a4e",
+            "item": {
+              "name": "KLINODERM DPR OINT 25GM",
+              "company": "TUT",
+              "pack": "25GM",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "P6019",
+            "expiry": "2028-06",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 102,
+            "purchase_rate": 77.71,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 72.27,
+            "cgst": 1.81,
+            "sgst": 1.81,
+            "igst": 0,
+            "total_amount": 75.88
+          },
+          {
+            "item_sync_uuid": "d9f9d57f-e006-413e-8909-98c77d76f567",
+            "item": {
+              "name": "ALBRIM T EYE DROP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "GC6787007",
+            "expiry": "2028-07",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 183,
+            "purchase_rate": 139.43,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 129.67,
+            "cgst": 3.24,
+            "sgst": 3.24,
+            "igst": 0,
+            "total_amount": 136.15
+          },
+          {
+            "item_sync_uuid": "646c1f13-f98c-465b-9b38-f1691fd95250",
+            "item": {
+              "name": "DAXIGA 10 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "DPZ1T6003",
+            "expiry": "2028-02",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 49,
+            "purchase_rate": 37.34,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 34.73,
+            "cgst": 0.87,
+            "sgst": 0.87,
+            "igst": 0,
+            "total_amount": 36.46
+          }
+        ]
+      },
+      "created_at": "2026-12-19 10:17:58"
+    }
+  ]
+}
