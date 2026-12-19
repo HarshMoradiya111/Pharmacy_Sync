@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797681602314-93e1af1b",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T12:00:02.314Z",
+  "changes": [
+    {
+      "sync_uuid": "6f1cab18-745c-4d69-b249-01a6ad8c2e35",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320305",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 350,
+        "discount_amount": 17.5,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0.5,
+        "other_amount": 0,
+        "net_amount": 333,
+        "payment_mode": "cash",
+        "paid_amount": 333,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "a9238905-bc27-4880-9543-dcf49dde5cb7",
+            "item": {
+              "name": "CLINIC PLUS AYUR 400ML",
+              "company": "HINDUSTAN UNILEVER LTD.",
+              "pack": "400ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 350
+            },
+            "batch_no": "MRP-350",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 350,
+            "sale_rate": 350,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 332.5,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 332.5
+          }
+        ]
+      },
+      "created_at": "2026-12-19 11:59:59"
+    }
+  ]
+}
