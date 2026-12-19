@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797694285743-6d664a78",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T15:31:25.743Z",
+  "changes": [
+    {
+      "sync_uuid": "830150d0-0b6b-4b5c-88de-502b358db021",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320352",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 85,
+        "discount_amount": 4.25,
+        "cgst": 6.16,
+        "sgst": 6.16,
+        "igst": 0,
+        "round_off": 0.25,
+        "other_amount": 0,
+        "net_amount": 81,
+        "payment_mode": "cash",
+        "paid_amount": 81,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "e6df931f-e0ee-4b12-9d02-0a47ad0f2b7b",
+            "item": {
+              "name": "MAXO MACHINE LIQUID",
+              "company": "MAX INDIA",
+              "pack": "1",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 85
+            },
+            "batch_no": "565 (85)",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 85,
+            "sale_rate": 72.03,
+            "discount_percent": 5,
+            "gst_percent": 18,
+            "taxable_amount": 68.43,
+            "cgst": 6.16,
+            "sgst": 6.16,
+            "igst": 0,
+            "total_amount": 80.75
+          }
+        ]
+      },
+      "created_at": "2026-12-19 15:31:24"
+    }
+  ]
+}
