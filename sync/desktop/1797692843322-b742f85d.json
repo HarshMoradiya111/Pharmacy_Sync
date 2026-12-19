@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797692843322-b742f85d",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T15:07:23.322Z",
+  "changes": [
+    {
+      "sync_uuid": "0af74817-edda-4d3d-8dc1-c99e8df9f26b",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320348",
+        "customer": null,
+        "customer_name": "DHIRUBHAI",
+        "customer_phone": "9724211457",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 20.81,
+        "discount_amount": 4.16,
+        "cgst": 0.4,
+        "sgst": 0.4,
+        "igst": 0,
+        "round_off": 0.35,
+        "other_amount": 0,
+        "net_amount": 17,
+        "payment_mode": "cash",
+        "paid_amount": 17,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "cfab3430-7dfd-4c94-9f2b-4a2a64574365",
+            "item": {
+              "name": "GLYNASE-MF TAB",
+              "company": "USV LTD.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 20.81
+            },
+            "batch_no": "04009560",
+            "expiry": "2027-10",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 20.81,
+            "sale_rate": 19.82,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 15.86,
+            "cgst": 0.4,
+            "sgst": 0.4,
+            "igst": 0,
+            "total_amount": 16.65
+          }
+        ]
+      },
+      "created_at": "2026-12-19 15:07:20"
+    }
+  ]
+}
