@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797684371472-9f3a910b",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T12:46:11.473Z",
+  "changes": [
+    {
+      "sync_uuid": "8ebbc5dc-621f-4c31-be94-dda5dae4dd49",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320314",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 84,
+        "discount_amount": 4.2,
+        "cgst": 1.9,
+        "sgst": 1.9,
+        "igst": 0,
+        "round_off": 0.2,
+        "other_amount": 0,
+        "net_amount": 80,
+        "payment_mode": "cash",
+        "paid_amount": 80,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "e1e16b63-03de-4dd8-ad54-283902a5b446",
+            "item": {
+              "name": "SITOPLADI CHURNA 180GM",
+              "company": "UNISON PHARMA.",
+              "pack": "180 GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 84
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-03",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 84,
+            "sale_rate": 80,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 76,
+            "cgst": 1.9,
+            "sgst": 1.9,
+            "igst": 0,
+            "total_amount": 79.8
+          }
+        ]
+      },
+      "created_at": "2026-12-19 12:46:08"
+    }
+  ]
+}
