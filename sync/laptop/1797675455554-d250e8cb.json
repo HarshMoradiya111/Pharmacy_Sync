@@ -1,0 +1,199 @@
+{
+  "batch_id": "1797675455554-d250e8cb",
+  "device_id": "laptop",
+  "created_at": "2026-12-19T10:17:35.554Z",
+  "changes": [
+    {
+      "sync_uuid": "eaa60100-9437-4f75-b82a-fb38aa4b19df",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47508",
+        "supplier": {
+          "name": "HANUMANT SALES",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "1244",
+        "bill_date": "2026-12-18",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 2650,
+        "discount_amount": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "net_amount": 2650,
+        "items": [
+          {
+            "item_sync_uuid": "d061df81-4fd4-49f6-863c-e5987f5dcbb9",
+            "item": {
+              "name": "SEBAMED BABY LOTION 100ML (599)",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 0,
+            "purchase_rate": 480,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 960,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 960
+          },
+          {
+            "item_sync_uuid": "643e5c96-5f09-4fd0-9cca-b2636ba90450",
+            "item": {
+              "name": "SEBAMED BABY SHAMPOO 150ML(499)",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 0,
+            "purchase_rate": 405,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 810,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 810
+          },
+          {
+            "item_sync_uuid": "b86d02be-15a2-4809-8cd6-35d46863ac0b",
+            "item": {
+              "name": "GHAR SOAP PACK OF 3 300GM (470)",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 0,
+            "purchase_rate": 390,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 780,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 780
+          },
+          {
+            "item_sync_uuid": "82aaacd2-15d5-41bb-bedd-f50c0dc6ab71",
+            "item": {
+              "name": "DR RASHAL ALOVERA SHEET MASK",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 0,
+            "purchase_rate": 25,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 25,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 25
+          },
+          {
+            "item_sync_uuid": "99504b80-8062-4290-8f5e-fbddda110620",
+            "item": {
+              "name": "DR RASHAL WHITENING SHEET MASK",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 0,
+            "purchase_rate": 25,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 25,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 25
+          },
+          {
+            "item_sync_uuid": "ef0a884f-eed0-4dcd-8dde-2fbe73f1b7e3",
+            "item": {
+              "name": "DR RASHAL CHARCOL SHEET MASK (75)",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 0,
+            "purchase_rate": 25,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 25,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 25
+          },
+          {
+            "item_sync_uuid": "69aaef76-0a67-4c8c-a8ea-3526af8ddb02",
+            "item": {
+              "name": "DR RASHAL VITAMIN C SHEET MASK (75)",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 0,
+            "purchase_rate": 25,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 25,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 25
+          }
+        ]
+      },
+      "created_at": "2026-12-19 10:17:32"
+    }
+  ]
+}
