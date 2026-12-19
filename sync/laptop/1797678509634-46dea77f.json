@@ -1,0 +1,84 @@
+{
+  "batch_id": "1797678509634-46dea77f",
+  "device_id": "laptop",
+  "created_at": "2026-12-19T11:08:29.634Z",
+  "changes": [
+    {
+      "sync_uuid": "824ea682-5d47-436c-be90-c392d05c6133",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47520",
+        "supplier": {
+          "name": "ALL INDIA MEDICAL HUB",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "DB-T/308344",
+        "bill_date": "2026-12-19",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 1649.68,
+        "discount_amount": 115.48,
+        "cgst": 38.36,
+        "sgst": 38.36,
+        "igst": 0,
+        "round_off": 0.09,
+        "net_amount": 1611,
+        "items": [
+          {
+            "item_sync_uuid": "ba7de81b-1008-4b34-82c8-1698bcbcbaa7",
+            "item": {
+              "name": "GEMITROL KIT",
+              "company": "TOR",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "ST73N002",
+            "expiry": "2028-03",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 270.65,
+            "purchase_rate": 206.21,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 383.55,
+            "cgst": 9.59,
+            "sgst": 9.59,
+            "igst": 0,
+            "total_amount": 402.73
+          },
+          {
+            "item_sync_uuid": "ba7de81b-1008-4b34-82c8-1698bcbcbaa7",
+            "item": {
+              "name": "GEMITROL KIT",
+              "company": "TOR",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "AET73A001",
+            "expiry": "2028-06",
+            "qty": 6,
+            "free_qty": 0,
+            "mrp": 270.65,
+            "purchase_rate": 206.21,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 1150.65,
+            "cgst": 28.77,
+            "sgst": 28.77,
+            "igst": 0,
+            "total_amount": 1208.18
+          }
+        ]
+      },
+      "created_at": "2026-12-19 11:08:27"
+    }
+  ]
+}
