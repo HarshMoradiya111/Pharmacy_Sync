@@ -1,0 +1,109 @@
+{
+  "batch_id": "1797689362812-98d43b67",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T14:09:22.812Z",
+  "changes": [
+    {
+      "sync_uuid": "d8c68623-2e53-4621-87b3-0b3571761aef",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320331",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 797.25,
+        "discount_amount": 159.45,
+        "cgst": 15.19,
+        "sgst": 15.19,
+        "igst": 0,
+        "round_off": 0.2,
+        "other_amount": 0,
+        "net_amount": 638,
+        "payment_mode": "cash",
+        "paid_amount": 638,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "44158d12-4b32-49db-8cfc-bbbdd28e79f8",
+            "item": {
+              "name": "FOLITRAX 15",
+              "company": "IPCA",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 311.7
+            },
+            "batch_no": "GN2176032",
+            "expiry": "2028-01",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 311.7,
+            "sale_rate": 296.86,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 474.97,
+            "cgst": 11.87,
+            "sgst": 11.87,
+            "igst": 0,
+            "total_amount": 498.72
+          },
+          {
+            "item_sync_uuid": "0d06dbea-4a69-4769-ac86-0735f27f1ecd",
+            "item": {
+              "name": "FOLVITE-TAB",
+              "company": "WYETH LIMITED",
+              "pack": "45 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 45,
+              "mrp": 73.05
+            },
+            "batch_no": "LY0835",
+            "expiry": "2027-02",
+            "qty_packs": 1,
+            "units_sold": 45,
+            "mrp": 73.05,
+            "sale_rate": 69.57,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 55.66,
+            "cgst": 1.39,
+            "sgst": 1.39,
+            "igst": 0,
+            "total_amount": 58.44
+          },
+          {
+            "item_sync_uuid": "5f7f0be1-1d5a-433f-a72b-49c187a6a51c",
+            "item": {
+              "name": "SAAZ TAB",
+              "company": "IPCA LAB.LTD.",
+              "pack": "1O TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 50.4
+            },
+            "batch_no": "OPENING",
+            "expiry": "2029-02",
+            "qty_packs": 2,
+            "units_sold": 20,
+            "mrp": 50.4,
+            "sale_rate": 48,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 76.8,
+            "cgst": 1.92,
+            "sgst": 1.92,
+            "igst": 0,
+            "total_amount": 80.64
+          }
+        ]
+      },
+      "created_at": "2026-12-19 14:09:19"
+    }
+  ]
+}
