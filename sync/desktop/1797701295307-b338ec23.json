@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797701295307-b338ec23",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T17:28:15.307Z",
+  "changes": [
+    {
+      "sync_uuid": "0d908cf4-11c9-4ace-8e28-15518d41e925",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320376",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 140,
+        "discount_amount": 6,
+        "cgst": 10.22,
+        "sgst": 10.22,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 134,
+        "payment_mode": "cash",
+        "paid_amount": 134,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "e476ce52-b829-4afb-8ac5-019ba9da8484",
+            "item": {
+              "name": "WINTER GOLD ALOVERA LOTION 300 ML",
+              "company": "ARIT",
+              "pack": "300 ML",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 120
+            },
+            "batch_no": "MRP-120",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 120,
+            "sale_rate": 101.69,
+            "discount_percent": 5,
+            "gst_percent": 18,
+            "taxable_amount": 96.61,
+            "cgst": 8.69,
+            "sgst": 8.69,
+            "igst": 0,
+            "total_amount": 114
+          },
+          {
+            "item_sync_uuid": "0db3f2e6-a15f-4742-8d26-8090d1befe6b",
+            "item": {
+              "name": "HIMALAYA LIP BALM",
+              "company": "HIMALAYA GENERAL",
+              "pack": "10 GM",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 140
+            },
+            "batch_no": "012525",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 20,
+            "sale_rate": 16.95,
+            "discount_percent": 0,
+            "gst_percent": 18,
+            "taxable_amount": 16.95,
+            "cgst": 1.53,
+            "sgst": 1.53,
+            "igst": 0,
+            "total_amount": 20
+          }
+        ]
+      },
+      "created_at": "2026-12-19 17:28:12"
+    }
+  ]
+}
