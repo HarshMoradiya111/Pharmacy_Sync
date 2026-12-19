@@ -1,0 +1,84 @@
+{
+  "batch_id": "1797675293025-5d1aa062",
+  "device_id": "laptop",
+  "created_at": "2026-12-19T10:14:53.025Z",
+  "changes": [
+    {
+      "sync_uuid": "92043202-176d-4e14-9e89-971b5944374f",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47503",
+        "supplier": {
+          "name": "BHARAT MEDICAL AGENCY",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "T-120476",
+        "bill_date": "2026-12-18",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 401.02,
+        "discount_amount": 20.05,
+        "cgst": 9.52,
+        "sgst": 9.52,
+        "igst": 0,
+        "round_off": -0.02,
+        "net_amount": 400,
+        "items": [
+          {
+            "item_sync_uuid": "ea2373a2-f095-4c40-9947-6c0c14ce132f",
+            "item": {
+              "name": "APENTA D CAP",
+              "company": "START",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "GC600076A",
+            "expiry": "2028-06",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 93.66,
+            "purchase_rate": 71.36,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 135.58,
+            "cgst": 3.39,
+            "sgst": 3.39,
+            "igst": 0,
+            "total_amount": 142.36
+          },
+          {
+            "item_sync_uuid": "efdbd7e3-343a-40c7-acfd-44bdede7cd72",
+            "item": {
+              "name": "AKILOS P TAB",
+              "company": "UNISO",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "260910995",
+            "expiry": "2028-08",
+            "qty": 10,
+            "free_qty": 0,
+            "mrp": 33.9,
+            "purchase_rate": 25.83,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 245.38,
+            "cgst": 6.13,
+            "sgst": 6.13,
+            "igst": 0,
+            "total_amount": 257.65
+          }
+        ]
+      },
+      "created_at": "2026-12-19 10:14:50"
+    }
+  ]
+}
