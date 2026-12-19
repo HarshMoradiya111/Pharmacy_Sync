@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797686362594-e978f5ad",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T13:19:22.594Z",
+  "changes": [
+    {
+      "sync_uuid": "53d4c2bd-d17e-4bb6-8633-fe3856838195",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320319",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 60,
+        "discount_amount": 12,
+        "cgst": 2.57,
+        "sgst": 2.57,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 48,
+        "payment_mode": "cash",
+        "paid_amount": 48,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "161e1bc3-4784-40e9-a758-a55a0625259c",
+            "item": {
+              "name": "MUCHMOIST AC 20GM",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 60
+            },
+            "batch_no": "C 1134",
+            "expiry": "2028-02",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 60,
+            "sale_rate": 53.57,
+            "discount_percent": 20,
+            "gst_percent": 12,
+            "taxable_amount": 42.86,
+            "cgst": 2.57,
+            "sgst": 2.57,
+            "igst": 0,
+            "total_amount": 48
+          }
+        ]
+      },
+      "created_at": "2026-12-19 13:19:22"
+    }
+  ]
+}
