@@ -1,0 +1,181 @@
+{
+  "batch_id": "1797666594139-a7b2c87c",
+  "device_id": "laptop",
+  "created_at": "2026-12-19T07:49:54.139Z",
+  "changes": [
+    {
+      "sync_uuid": "88d13b53-402b-45ec-a18e-c6309a14f2c2",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320263",
+        "customer": null,
+        "customer_name": "sandariya baa",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 1108.42,
+        "discount_amount": 221.68,
+        "cgst": 21.11,
+        "sgst": 21.11,
+        "igst": 0,
+        "round_off": 0.26,
+        "other_amount": 0,
+        "net_amount": 887,
+        "payment_mode": "cash",
+        "paid_amount": 887,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "611a47a0-afe0-4f69-9d34-84518826ce0c",
+            "item": {
+              "name": "DEPLATT-CV 20 CAP",
+              "company": "TORRENT PHARMACEUTICALS LTD",
+              "pack": "10CAP",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 220.83
+            },
+            "batch_no": "TOR22HO43",
+            "expiry": "2028-03",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 220.83,
+            "sale_rate": 210.31,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 336.5,
+            "cgst": 8.41,
+            "sgst": 8.41,
+            "igst": 0,
+            "total_amount": 353.33
+          },
+          {
+            "item_sync_uuid": "f970f7a2-6076-4ff9-b301-9283bfce1968",
+            "item": {
+              "name": "DGSON 10 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 50
+            },
+            "batch_no": "240910743",
+            "expiry": "2028-12",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 50,
+            "sale_rate": 47.62,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 114.29,
+            "cgst": 2.86,
+            "sgst": 2.86,
+            "igst": 0,
+            "total_amount": 120
+          },
+          {
+            "item_sync_uuid": "e00ac201-667c-4cc4-9cd7-22b151a051fc",
+            "item": {
+              "name": "C-UDP 20 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 53.3
+            },
+            "batch_no": "250710743",
+            "expiry": "2028-06",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 53.3,
+            "sale_rate": 50.76,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 121.83,
+            "cgst": 3.05,
+            "sgst": 3.05,
+            "igst": 0,
+            "total_amount": 127.92
+          },
+          {
+            "item_sync_uuid": "6fa16668-e369-4dca-a67c-f83a01832568",
+            "item": {
+              "name": "GLIMISON-M1 TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "15TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 40.32
+            },
+            "batch_no": "241110954",
+            "expiry": "2028-01",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 40.32,
+            "sale_rate": 38.4,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 61.44,
+            "cgst": 1.54,
+            "sgst": 1.54,
+            "igst": 0,
+            "total_amount": 64.51
+          },
+          {
+            "item_sync_uuid": "fa73a20d-ebd6-46cf-8eb9-68c939ca8e79",
+            "item": {
+              "name": "METOLERA R 50TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 103.13
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-01",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 103.13,
+            "sale_rate": 98.22,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 157.15,
+            "cgst": 3.93,
+            "sgst": 3.93,
+            "igst": 0,
+            "total_amount": 165.01
+          },
+          {
+            "item_sync_uuid": "45b4aa9b-c5f9-4705-9c93-368514e4401b",
+            "item": {
+              "name": "ALDACTONE-50MG TAB",
+              "company": "RPG LIFE SCIEENCES LTD.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 69.96
+            },
+            "batch_no": "37A24018",
+            "expiry": "2027-11",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 69.96,
+            "sale_rate": 66.63,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 53.3,
+            "cgst": 1.33,
+            "sgst": 1.33,
+            "igst": 0,
+            "total_amount": 55.97
+          }
+        ]
+      },
+      "created_at": "2026-12-19 07:49:51"
+    }
+  ]
+}
