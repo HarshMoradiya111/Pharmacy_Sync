@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797690880765-adc0024e",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T14:34:40.765Z",
+  "changes": [
+    {
+      "sync_uuid": "00e12a57-6240-42e6-8a4a-ac1f3cbee62f",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320338",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 101.6,
+        "discount_amount": 20.32,
+        "cgst": 1.94,
+        "sgst": 1.94,
+        "igst": 0,
+        "round_off": -0.28,
+        "other_amount": 0,
+        "net_amount": 81,
+        "payment_mode": "cash",
+        "paid_amount": 81,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "e7ba8cbd-97cf-46b3-8f97-0a53ee72efb7",
+            "item": {
+              "name": "CANDICHAMP B CREAM",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 101.6
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-07",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 101.6,
+            "sale_rate": 96.76,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 77.41,
+            "cgst": 1.94,
+            "sgst": 1.94,
+            "igst": 0,
+            "total_amount": 81.28
+          }
+        ]
+      },
+      "created_at": "2026-12-19 14:34:37"
+    }
+  ]
+}
