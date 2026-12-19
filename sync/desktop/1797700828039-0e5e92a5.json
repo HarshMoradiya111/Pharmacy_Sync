@@ -1,0 +1,109 @@
+{
+  "batch_id": "1797700828039-0e5e92a5",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T17:20:28.039Z",
+  "changes": [
+    {
+      "sync_uuid": "7cd2c704-e0c0-48ba-b3f5-cc1635c5ae58",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320375",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 111.4,
+        "discount_amount": 21.05,
+        "cgst": 1.2,
+        "sgst": 1.2,
+        "igst": 0,
+        "round_off": -0.35,
+        "other_amount": 0,
+        "net_amount": 90,
+        "payment_mode": "cash",
+        "paid_amount": 90,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "c7f027fe-a99a-4457-9bbb-1293c83a1043",
+            "item": {
+              "name": "DAN P TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 30.84
+            },
+            "batch_no": "221130369",
+            "expiry": "2028-10",
+            "qty_packs": 0,
+            "units_sold": 2,
+            "mrp": 30.84,
+            "sale_rate": 29.37,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 5.87,
+            "cgst": 0.15,
+            "sgst": 0.15,
+            "igst": 0,
+            "total_amount": 6.17
+          },
+          {
+            "item_sync_uuid": "09fb7809-bb27-4f35-9513-08f8294431bc",
+            "item": {
+              "name": "EMESET 4MG TAB",
+              "company": "CIPLA LTD",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 55.23
+            },
+            "batch_no": "SN21918",
+            "expiry": "2029-03",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 55.23,
+            "sale_rate": 52.6,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 42.08,
+            "cgst": 1.05,
+            "sgst": 1.05,
+            "igst": 0,
+            "total_amount": 44.18
+          },
+          {
+            "item_sync_uuid": "1b5d5874-822b-4297-aacf-e2924f05a00b",
+            "item": {
+              "name": "GUMDA PATTI",
+              "company": "AYURVEDA INCOPORATION",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 25
+            },
+            "batch_no": "123",
+            "expiry": "2027-01",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 25,
+            "sale_rate": 25,
+            "discount_percent": 20,
+            "gst_percent": 0,
+            "taxable_amount": 40,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 40
+          }
+        ]
+      },
+      "created_at": "2026-12-19 17:20:26"
+    }
+  ]
+}
