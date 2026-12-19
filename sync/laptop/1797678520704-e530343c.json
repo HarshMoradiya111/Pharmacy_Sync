@@ -1,0 +1,107 @@
+{
+  "batch_id": "1797678520704-e530343c",
+  "device_id": "laptop",
+  "created_at": "2026-12-19T11:08:40.704Z",
+  "changes": [
+    {
+      "sync_uuid": "a9469acd-3c48-47d5-9c6f-228846580bc6",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47521",
+        "supplier": {
+          "name": "HAREKRISHNA MEDICAL",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "94761",
+        "bill_date": "2026-12-19",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 339.08,
+        "discount_amount": 20.25,
+        "cgst": 7.97,
+        "sgst": 7.97,
+        "igst": 0,
+        "round_off": 0.22,
+        "net_amount": 335,
+        "items": [
+          {
+            "item_sync_uuid": "861f7814-a7c4-4869-8e34-cc6f88b19a50",
+            "item": {
+              "name": "ISRYL M2 TAB",
+              "company": "SYST",
+              "pack": "15",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "MT0826137",
+            "expiry": "2028-07",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 69,
+            "purchase_rate": 52.57,
+            "discount_percent": 6,
+            "gst_percent": 5,
+            "taxable_amount": 98.83,
+            "cgst": 2.47,
+            "sgst": 2.47,
+            "igst": 0,
+            "total_amount": 103.77
+          },
+          {
+            "item_sync_uuid": "66f8bae9-4a0e-4718-8501-dc34639b1743",
+            "item": {
+              "name": "PRO KF PASTE 125GM",
+              "company": "DOL",
+              "pack": "125GM",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "T066",
+            "expiry": "2028-07",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 160,
+            "purchase_rate": 121.92,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 115.82,
+            "cgst": 2.9,
+            "sgst": 2.9,
+            "igst": 0,
+            "total_amount": 121.62
+          },
+          {
+            "item_sync_uuid": "646c1f13-f98c-465b-9b38-f1691fd95250",
+            "item": {
+              "name": "DAXIGA 10 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "DPZ1T6003",
+            "expiry": "2028-02",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 49,
+            "purchase_rate": 37.34,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 104.18,
+            "cgst": 2.6,
+            "sgst": 2.6,
+            "igst": 0,
+            "total_amount": 109.39
+          }
+        ]
+      },
+      "created_at": "2026-12-19 11:08:38"
+    }
+  ]
+}
