@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797698408878-9eaf5a4c",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T16:40:08.878Z",
+  "changes": [
+    {
+      "sync_uuid": "7fe46958-2269-47e7-b8e4-b7a585c96125",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320363",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 135.46,
+        "discount_amount": 27.09,
+        "cgst": 2.58,
+        "sgst": 2.58,
+        "igst": 0,
+        "round_off": -0.37,
+        "other_amount": 0,
+        "net_amount": 108,
+        "payment_mode": "cash",
+        "paid_amount": 108,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "db1acd7e-2e55-4630-b424-789d4801c97f",
+            "item": {
+              "name": "SITASPEC M 100/500 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 135.46
+            },
+            "batch_no": "CMT242441",
+            "expiry": "2028-08",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 135.46,
+            "sale_rate": 129.01,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 103.21,
+            "cgst": 2.58,
+            "sgst": 2.58,
+            "igst": 0,
+            "total_amount": 108.37
+          }
+        ]
+      },
+      "created_at": "2026-12-19 16:40:06"
+    }
+  ]
+}
