@@ -1,0 +1,109 @@
+{
+  "batch_id": "1797693399364-338c39d9",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T15:16:39.364Z",
+  "changes": [
+    {
+      "sync_uuid": "032b0341-c87f-413a-982a-d62fa2ba6973",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320349",
+        "customer": null,
+        "customer_name": "KARSHANBHAI",
+        "customer_phone": "9924294744",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 408.58,
+        "discount_amount": 125.22,
+        "cgst": 8.9,
+        "sgst": 8.9,
+        "igst": 0,
+        "round_off": -0.36,
+        "other_amount": 0,
+        "net_amount": 283,
+        "payment_mode": "cash",
+        "paid_amount": 283,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "a7310aa6-40d6-4d58-9194-5faae52ae951",
+            "item": {
+              "name": "SITGLYPTA M XR 100/500 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 114
+            },
+            "batch_no": "SLMR4002",
+            "expiry": "2027-05",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 114,
+            "sale_rate": 108.57,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 86.86,
+            "cgst": 2.17,
+            "sgst": 2.17,
+            "igst": 0,
+            "total_amount": 91.2
+          },
+          {
+            "item_sync_uuid": "4e146635-3186-4cb2-82f8-21a20585ef9a",
+            "item": {
+              "name": "CTD-12.50MG TAB",
+              "company": "IPCA LAB.LTD.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 145.1
+            },
+            "batch_no": "DWL10408AS",
+            "expiry": "2028-11",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 149.58,
+            "sale_rate": 142.46,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 113.97,
+            "cgst": 2.85,
+            "sgst": 2.85,
+            "igst": 0,
+            "total_amount": 119.66
+          },
+          {
+            "item_sync_uuid": "d8b626d0-0b52-4fbf-a13d-211eebd1ae40",
+            "item": {
+              "name": "PANTOLYX DSR CAP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 12,
+              "units_per_pack": 10,
+              "mrp": 145
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-09",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 145,
+            "sale_rate": 129.46,
+            "discount_percent": 50,
+            "gst_percent": 12,
+            "taxable_amount": 64.73,
+            "cgst": 3.88,
+            "sgst": 3.88,
+            "igst": 0,
+            "total_amount": 72.5
+          }
+        ]
+      },
+      "created_at": "2026-12-19 15:16:37"
+    }
+  ]
+}
