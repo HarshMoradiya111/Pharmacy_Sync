@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797686915778-d445f25b",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T13:28:35.778Z",
+  "changes": [
+    {
+      "sync_uuid": "7ba12d23-144b-49a2-ac22-6bcf01488725",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320321",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 114,
+        "discount_amount": 22.8,
+        "cgst": 2.17,
+        "sgst": 2.17,
+        "igst": 0,
+        "round_off": -0.2,
+        "other_amount": 0,
+        "net_amount": 91,
+        "payment_mode": "cash",
+        "paid_amount": 91,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "5fe3c8b3-962c-426f-b62e-e752917bbc29",
+            "item": {
+              "name": "DIAPRIDE M 0.5 TAB",
+              "company": "MICR",
+              "pack": "1*15",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 57
+            },
+            "batch_no": "DISS0001",
+            "expiry": "2028-08",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 57,
+            "sale_rate": 54.29,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 86.86,
+            "cgst": 2.17,
+            "sgst": 2.17,
+            "igst": 0,
+            "total_amount": 91.2
+          }
+        ]
+      },
+      "created_at": "2026-12-19 13:28:33"
+    }
+  ]
+}
