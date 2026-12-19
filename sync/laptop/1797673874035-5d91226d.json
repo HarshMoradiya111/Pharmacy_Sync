@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797673874035-5d91226d",
+  "device_id": "laptop",
+  "created_at": "2026-12-19T09:51:14.035Z",
+  "changes": [
+    {
+      "sync_uuid": "0f93a292-b763-47c7-911e-af79d17d3e31",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320280",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 189,
+        "discount_amount": 28.9,
+        "cgst": 8.01,
+        "sgst": 8.01,
+        "igst": 0,
+        "round_off": -0.1,
+        "other_amount": 0,
+        "net_amount": 160,
+        "payment_mode": "cash",
+        "paid_amount": 160,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "c7f89b8c-8897-45ad-a66d-d5e6186514fb",
+            "item": {
+              "name": "SENSOPILL GEL 100GM",
+              "company": "SENSE HEALTHCARE",
+              "pack": "",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 146.85
+            },
+            "batch_no": "MRP-89",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 89,
+            "sale_rate": 89,
+            "discount_percent": 10,
+            "gst_percent": 18,
+            "taxable_amount": 67.88,
+            "cgst": 6.11,
+            "sgst": 6.11,
+            "igst": 0,
+            "total_amount": 80.1
+          },
+          {
+            "item_sync_uuid": "05c7f8b4-8f99-4abc-9549-e6bf55e1cd1e",
+            "item": {
+              "name": "KETOSCORE 6 CREAM",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 100
+            },
+            "batch_no": "000",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 100,
+            "sale_rate": 100,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 76.19,
+            "cgst": 1.9,
+            "sgst": 1.9,
+            "igst": 0,
+            "total_amount": 80
+          }
+        ]
+      },
+      "created_at": "2026-12-19 09:51:11"
+    }
+  ]
+}
