@@ -1,0 +1,33 @@
+{
+  "batch_id": "1797667240079-d3514632",
+  "device_id": "laptop",
+  "created_at": "2026-12-19T08:00:40.080Z",
+  "changes": [
+    {
+      "sync_uuid": "58e9ca8e-dfeb-4ce0-95f4-6ad547a2a560",
+      "entity_type": "item",
+      "action": "upsert",
+      "payload": {
+        "id": 359125,
+        "name": "cadcaljoint rose tab",
+        "company": "cadila",
+        "pack": "10",
+        "composition": "",
+        "hsn": "21069099",
+        "gst_percent": 5,
+        "mrp": 321.1,
+        "schedule": "",
+        "rack": "",
+        "barcode": null,
+        "min_stock": 0,
+        "active": 1,
+        "created_at": "2026-12-19 08:00:37",
+        "units_per_pack": 1,
+        "purchase_rate": 48,
+        "sale_rate": 0,
+        "discount_percent": 0
+      },
+      "created_at": "2026-12-19 08:00:37"
+    }
+  ]
+}
