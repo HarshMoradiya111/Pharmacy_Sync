@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797686445889-1032111f",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T13:20:45.889Z",
+  "changes": [
+    {
+      "sync_uuid": "e4cf0d2b-e9f3-4bcb-90ee-447085952080",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320320",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 139,
+        "discount_amount": 27.8,
+        "cgst": 5.96,
+        "sgst": 5.96,
+        "igst": 0,
+        "round_off": -0.2,
+        "other_amount": 0,
+        "net_amount": 111,
+        "payment_mode": "cash",
+        "paid_amount": 111,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "f69b09b3-9fe6-4433-8b44-b00545c6712d",
+            "item": {
+              "name": "MULTI NLYX TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 139
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-02",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 139,
+            "sale_rate": 124.11,
+            "discount_percent": 20,
+            "gst_percent": 12,
+            "taxable_amount": 99.29,
+            "cgst": 5.96,
+            "sgst": 5.96,
+            "igst": 0,
+            "total_amount": 111.2
+          }
+        ]
+      },
+      "created_at": "2026-12-19 13:20:43"
+    }
+  ]
+}
