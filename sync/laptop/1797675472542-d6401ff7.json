@@ -1,0 +1,84 @@
+{
+  "batch_id": "1797675472542-d6401ff7",
+  "device_id": "laptop",
+  "created_at": "2026-12-19T10:17:52.542Z",
+  "changes": [
+    {
+      "sync_uuid": "fda0a39d-6d32-497c-850b-e9afc4a1765e",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47509",
+        "supplier": {
+          "name": "RAVI DISTRIBUTOR'S",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "HD48031",
+        "bill_date": "2026-12-18",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 229.5,
+        "discount_amount": 3.44,
+        "cgst": 5.65,
+        "sgst": 5.65,
+        "igst": 0,
+        "round_off": -0.36,
+        "net_amount": 237,
+        "items": [
+          {
+            "item_sync_uuid": "991f0f98-3b8b-425f-bd71-ef9a89c50d20",
+            "item": {
+              "name": "PANTOSEC-40 TAB.[1X15](NEW)",
+              "company": "CIP",
+              "pack": "1X15T",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "PST260718",
+            "expiry": "2028-06",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 244.25,
+            "purchase_rate": 37,
+            "discount_percent": 1.5,
+            "gst_percent": 5,
+            "taxable_amount": 109.33,
+            "cgst": 2.73,
+            "sgst": 2.73,
+            "igst": 0,
+            "total_amount": 114.8
+          },
+          {
+            "item_sync_uuid": "b52bfe9d-140a-41f6-8605-59ddecee5aa4",
+            "item": {
+              "name": "CREMOPEN PLUS SYRUP.170ML",
+              "company": "MOR",
+              "pack": "1X170",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "B6I0754",
+            "expiry": "2028-08",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 190,
+            "purchase_rate": 39.5,
+            "discount_percent": 1.5,
+            "gst_percent": 5,
+            "taxable_amount": 116.72,
+            "cgst": 2.92,
+            "sgst": 2.92,
+            "igst": 0,
+            "total_amount": 122.56
+          }
+        ]
+      },
+      "created_at": "2026-12-19 10:17:48"
+    }
+  ]
+}
