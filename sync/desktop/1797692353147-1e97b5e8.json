@@ -1,0 +1,109 @@
+{
+  "batch_id": "1797692353147-1e97b5e8",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T14:59:13.147Z",
+  "changes": [
+    {
+      "sync_uuid": "989cee84-5c23-4c69-834f-54106681574a",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320344",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "9724871512",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 712.23,
+        "discount_amount": 138.45,
+        "cgst": 13.66,
+        "sgst": 13.66,
+        "igst": 0,
+        "round_off": 0.22,
+        "other_amount": 0,
+        "net_amount": 574,
+        "payment_mode": "cash",
+        "paid_amount": 574,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "2fefd0e8-e54f-47ae-9ca4-5fbdbe46a032",
+            "item": {
+              "name": "BILACIP TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 185.29
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-04",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 185.29,
+            "sale_rate": 176.47,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 141.17,
+            "cgst": 3.53,
+            "sgst": 3.53,
+            "igst": 0,
+            "total_amount": 148.23
+          },
+          {
+            "item_sync_uuid": "4de96f2e-8db3-445f-add4-e7670cc2feba",
+            "item": {
+              "name": "GLYCINORM-80MG TAB",
+              "company": "IPCA LAB.LTD.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 168.98
+            },
+            "batch_no": "OPENING",
+            "expiry": "2029-01",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 168.98,
+            "sale_rate": 160.93,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 386.24,
+            "cgst": 9.66,
+            "sgst": 9.66,
+            "igst": 0,
+            "total_amount": 405.55
+          },
+          {
+            "item_sync_uuid": "1a1e6d62-3957-4ffa-bf71-1c0a530be1f9",
+            "item": {
+              "name": "CTZ TAB",
+              "company": "SYNCOM HEALTHCARE LIMITED",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 20,
+              "mrp": 39.3
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-12",
+            "qty_packs": 1,
+            "units_sold": 20,
+            "mrp": 20,
+            "sale_rate": 19.05,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 19.05,
+            "cgst": 0.48,
+            "sgst": 0.48,
+            "igst": 0,
+            "total_amount": 20
+          }
+        ]
+      },
+      "created_at": "2026-12-19 14:59:10"
+    }
+  ]
+}
