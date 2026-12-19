@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797687271725-ee3695c1",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T13:34:31.725Z",
+  "changes": [
+    {
+      "sync_uuid": "2b40c709-f408-42cc-9007-64398d5c709a",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320323",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 36,
+        "discount_amount": 0,
+        "cgst": 0.86,
+        "sgst": 0.86,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 36,
+        "payment_mode": "cash",
+        "paid_amount": 36,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "6ae74a97-0c9d-40b0-99c0-023a77e50d70",
+            "item": {
+              "name": "B FOLCIN PLUS TAB",
+              "company": "WEST-COST PHARMA.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 90
+            },
+            "batch_no": "OPENING",
+            "expiry": "2026-12",
+            "qty_packs": 0,
+            "units_sold": 4,
+            "mrp": 90,
+            "sale_rate": 85.71,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 34.29,
+            "cgst": 0.86,
+            "sgst": 0.86,
+            "igst": 0,
+            "total_amount": 36
+          }
+        ]
+      },
+      "created_at": "2026-12-19 13:34:28"
+    }
+  ]
+}
