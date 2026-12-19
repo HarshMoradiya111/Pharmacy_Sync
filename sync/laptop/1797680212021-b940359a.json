@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797680212021-b940359a",
+  "device_id": "laptop",
+  "created_at": "2026-12-19T11:36:52.022Z",
+  "changes": [
+    {
+      "sync_uuid": "240513a7-ee04-4032-ba8a-f2de055a1715",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320296",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 99,
+        "discount_amount": 39.6,
+        "cgst": 1.41,
+        "sgst": 1.41,
+        "igst": 0,
+        "round_off": -0.4,
+        "other_amount": 0,
+        "net_amount": 59,
+        "payment_mode": "cash",
+        "paid_amount": 59,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "453aa24e-5436-4b71-9d6c-69243ebb907b",
+            "item": {
+              "name": "CASTOR-NF CREAM",
+              "company": "LEEFORD H.CARE",
+              "pack": "15GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 115
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 99,
+            "sale_rate": 109.52,
+            "discount_percent": 40,
+            "gst_percent": 5,
+            "taxable_amount": 56.57,
+            "cgst": 1.41,
+            "sgst": 1.41,
+            "igst": 0,
+            "total_amount": 59.4
+          }
+        ]
+      },
+      "created_at": "2026-12-19 11:36:49"
+    }
+  ]
+}
