@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797684747474-c9c61842",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T12:52:27.474Z",
+  "changes": [
+    {
+      "sync_uuid": "e5b624bd-058b-4f74-a67b-deb16584e714",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320316",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 80,
+        "discount_amount": 16,
+        "cgst": 3.43,
+        "sgst": 3.43,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 64,
+        "payment_mode": "cash",
+        "paid_amount": 64,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "307271f7-cf06-4d5a-85c8-697d7abfdf4c",
+            "item": {
+              "name": "GSOS PC TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 12,
+              "units_per_pack": 10,
+              "mrp": 80
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-06",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 80,
+            "sale_rate": 71.43,
+            "discount_percent": 20,
+            "gst_percent": 12,
+            "taxable_amount": 57.14,
+            "cgst": 3.43,
+            "sgst": 3.43,
+            "igst": 0,
+            "total_amount": 64
+          }
+        ]
+      },
+      "created_at": "2026-12-19 12:52:25"
+    }
+  ]
+}
