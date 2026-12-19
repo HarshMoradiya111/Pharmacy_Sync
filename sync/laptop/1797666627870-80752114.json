@@ -1,0 +1,109 @@
+{
+  "batch_id": "1797666627870-80752114",
+  "device_id": "laptop",
+  "created_at": "2026-12-19T07:50:27.870Z",
+  "changes": [
+    {
+      "sync_uuid": "2b50f46e-6fc1-4c45-a794-5ef010127d17",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320264",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 112.04,
+        "discount_amount": 5.01,
+        "cgst": 2.07,
+        "sgst": 2.07,
+        "igst": 0,
+        "round_off": -0.03,
+        "other_amount": 0,
+        "net_amount": 107,
+        "payment_mode": "cash",
+        "paid_amount": 107,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "c6d0aeef-a0d9-458d-a5bc-0a5943037506",
+            "item": {
+              "name": "TELMIRIDE-40MG TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 25.04
+            },
+            "batch_no": "250510446",
+            "expiry": "2028-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 25.04,
+            "sale_rate": 23.85,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 19.08,
+            "cgst": 0.48,
+            "sgst": 0.48,
+            "igst": 0,
+            "total_amount": 20.03
+          },
+          {
+            "item_sync_uuid": "bef82518-d985-4f21-9c72-a5961bdf7c43",
+            "item": {
+              "name": "CLOSE UP PASTE RED 40GM",
+              "company": "HINDUSTAN UNILEVER LTD.",
+              "pack": "40 GM",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 20
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 20,
+            "sale_rate": 20,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 20,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 20
+          },
+          {
+            "item_sync_uuid": "f2144389-e5a8-41bb-a89d-aa5e331ed50d",
+            "item": {
+              "name": "ZANDU BALM 25GM",
+              "company": "ZANDU PHARMA.WORKS LTD.",
+              "pack": "25 GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 67
+            },
+            "batch_no": "MRP-67",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 67,
+            "sale_rate": 63.81,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 63.81,
+            "cgst": 1.6,
+            "sgst": 1.6,
+            "igst": 0,
+            "total_amount": 67
+          }
+        ]
+      },
+      "created_at": "2026-12-19 07:50:25"
+    }
+  ]
+}
