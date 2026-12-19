@@ -1,0 +1,222 @@
+{
+  "batch_id": "1797675137902-e45c0aad",
+  "device_id": "laptop",
+  "created_at": "2026-12-19T10:12:17.902Z",
+  "changes": [
+    {
+      "sync_uuid": "18857aa1-0377-4bfa-b8d9-7dc18dd9e4a1",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47501",
+        "supplier": {
+          "name": "MARUTI PHARMA DISTRIBUTORS",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "DB-T/27148",
+        "bill_date": "2026-12-18",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 1789.22,
+        "discount_amount": 111.34,
+        "cgst": 41.95,
+        "sgst": 41.95,
+        "igst": 0,
+        "round_off": 0.23,
+        "net_amount": 1762,
+        "items": [
+          {
+            "item_sync_uuid": "daa53ad7-4b7e-4621-b641-74afbdffe2ca",
+            "item": {
+              "name": "THYRONORM 75",
+              "company": "ABB",
+              "pack": "1*10",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "TMF26132",
+            "expiry": "2028-06",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 185.16,
+            "purchase_rate": 141.07,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 131.2,
+            "cgst": 3.28,
+            "sgst": 3.28,
+            "igst": 0,
+            "total_amount": 137.75
+          },
+          {
+            "item_sync_uuid": "dcab0aa7-6fb9-4376-a32d-d9225c8e229f",
+            "item": {
+              "name": "VANTEJ PASTE 100GM",
+              "company": "DR.R",
+              "pack": "100G",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "BBV26132",
+            "expiry": "2028-05",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 387,
+            "purchase_rate": 294.91,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 274.27,
+            "cgst": 6.86,
+            "sgst": 6.86,
+            "igst": 0,
+            "total_amount": 287.98
+          },
+          {
+            "item_sync_uuid": "30404a01-f683-4295-a179-0a9e22c594c4",
+            "item": {
+              "name": "OZOMET PG 2",
+              "company": "OZO",
+              "pack": "1*10",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "B2F005060",
+            "expiry": "2028-06",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 60.27,
+            "purchase_rate": 45.92,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 85.41,
+            "cgst": 2.14,
+            "sgst": 2.14,
+            "igst": 0,
+            "total_amount": 89.68
+          },
+          {
+            "item_sync_uuid": "81be319b-0ec5-4b44-b64c-8e3403356299",
+            "item": {
+              "name": "CARCA 3.125",
+              "company": "INTA",
+              "pack": "1*10",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "N2600600",
+            "expiry": "2029-01",
+            "qty": 4,
+            "free_qty": 0,
+            "mrp": 103.4,
+            "purchase_rate": 78.78,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 293.06,
+            "cgst": 7.33,
+            "sgst": 7.33,
+            "igst": 0,
+            "total_amount": 307.71
+          },
+          {
+            "item_sync_uuid": "2aee0d49-f02d-472c-a659-8d5307193c97",
+            "item": {
+              "name": "AMBRODIL S SYP",
+              "company": "ARIS",
+              "pack": "100",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "SB201B086",
+            "expiry": "2028-12",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 40,
+            "purchase_rate": 30.48,
+            "discount_percent": 8,
+            "gst_percent": 5,
+            "taxable_amount": 84.12,
+            "cgst": 2.1,
+            "sgst": 2.1,
+            "igst": 0,
+            "total_amount": 88.33
+          },
+          {
+            "item_sync_uuid": "4ee8f654-3316-41dc-bfd1-8b1c30d45594",
+            "item": {
+              "name": "GLIMISON MP1",
+              "company": "UNIS",
+              "pack": "1*15",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "260310283",
+            "expiry": "2028-02",
+            "qty": 5,
+            "free_qty": 0,
+            "mrp": 68.55,
+            "purchase_rate": 52.24,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 248.14,
+            "cgst": 6.2,
+            "sgst": 6.2,
+            "igst": 0,
+            "total_amount": 260.55
+          },
+          {
+            "item_sync_uuid": "e43bceaa-2899-446b-a9cf-5a7bb159015d",
+            "item": {
+              "name": "ROSUSON 20",
+              "company": "UNIS",
+              "pack": "1*10",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "260610686",
+            "expiry": "2029-05",
+            "qty": 6,
+            "free_qty": 0,
+            "mrp": 80,
+            "purchase_rate": 60.95,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 347.42,
+            "cgst": 8.69,
+            "sgst": 8.69,
+            "igst": 0,
+            "total_amount": 364.79
+          },
+          {
+            "item_sync_uuid": "a493dac7-79cc-4207-98b2-6834609152d6",
+            "item": {
+              "name": "DYNAGLIPT M",
+              "company": "MAN",
+              "pack": "1*10",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "GOHPZ001",
+            "expiry": "2027-12",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 149.58,
+            "purchase_rate": 113.97,
+            "discount_percent": 6,
+            "gst_percent": 5,
+            "taxable_amount": 214.26,
+            "cgst": 5.36,
+            "sgst": 5.36,
+            "igst": 0,
+            "total_amount": 224.98
+          }
+        ]
+      },
+      "created_at": "2026-12-19 10:12:15"
+    }
+  ]
+}
