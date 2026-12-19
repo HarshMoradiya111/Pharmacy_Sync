@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797698854762-29c77631",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T16:47:34.762Z",
+  "changes": [
+    {
+      "sync_uuid": "f67c3d21-2fb0-4503-8ad4-ab1edef2fdb2",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320366",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 33.75,
+        "discount_amount": 6.75,
+        "cgst": 0.64,
+        "sgst": 0.64,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 27,
+        "payment_mode": "cash",
+        "paid_amount": 27,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "2f5942a9-a643-4f2c-9d15-cda144c9dfb3",
+            "item": {
+              "name": "TORAIN 10 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 33.75
+            },
+            "batch_no": "ST23+3498",
+            "expiry": "2028-03",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 33.75,
+            "sale_rate": 32.14,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 25.71,
+            "cgst": 0.64,
+            "sgst": 0.64,
+            "igst": 0,
+            "total_amount": 27
+          }
+        ]
+      },
+      "created_at": "2026-12-19 16:47:31"
+    }
+  ]
+}
