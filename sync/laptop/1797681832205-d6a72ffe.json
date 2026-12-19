@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797681832205-d6a72ffe",
+  "device_id": "laptop",
+  "created_at": "2026-12-19T12:03:52.205Z",
+  "changes": [
+    {
+      "sync_uuid": "0b8a3a8d-29f1-4350-8bf9-48f8d863df17",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320077",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 534.82,
+        "discount_amount": 53.48,
+        "cgst": 25.79,
+        "sgst": 25.79,
+        "igst": 0,
+        "round_off": -0.34,
+        "other_amount": 0,
+        "net_amount": 481,
+        "payment_mode": "cash",
+        "paid_amount": 539,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "27a47c42-707d-45e0-923b-d291d04599de",
+            "item": {
+              "name": "SEBAMED BODY LOTION",
+              "company": "USV LTD.",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 2,
+              "mrp": 599
+            },
+            "batch_no": "STORE",
+            "expiry": "2029-12",
+            "qty_packs": 1,
+            "units_sold": 2,
+            "mrp": 534.82,
+            "sale_rate": 534.82,
+            "discount_percent": 10,
+            "gst_percent": 12,
+            "taxable_amount": 429.77,
+            "cgst": 25.79,
+            "sgst": 25.79,
+            "igst": 0,
+            "total_amount": 481.34
+          }
+        ]
+      },
+      "created_at": "2026-12-19 12:03:49"
+    }
+  ]
+}
