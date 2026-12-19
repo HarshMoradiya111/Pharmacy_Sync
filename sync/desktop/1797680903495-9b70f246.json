@@ -1,0 +1,109 @@
+{
+  "batch_id": "1797680903495-9b70f246",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T11:48:23.495Z",
+  "changes": [
+    {
+      "sync_uuid": "135ee8ee-adf3-4b64-b434-3272d56d5bae",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320299",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 224.14,
+        "discount_amount": 12.36,
+        "cgst": 5.04,
+        "sgst": 5.04,
+        "igst": 0,
+        "round_off": 0.22,
+        "other_amount": 0,
+        "net_amount": 212,
+        "payment_mode": "cash",
+        "paid_amount": 212,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "c56eb68c-89de-46e6-9454-0fabcbffd882",
+            "item": {
+              "name": "AUGMENTIN-375MG TAB",
+              "company": "GLAXO SMITHKLINE PHARMA",
+              "pack": "6 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 285
+            },
+            "batch_no": "826C001",
+            "expiry": "2027-06",
+            "qty_packs": 0,
+            "units_sold": 6,
+            "mrp": 259.64,
+            "sale_rate": 247.28,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 148.37,
+            "cgst": 3.71,
+            "sgst": 3.71,
+            "igst": 0,
+            "total_amount": 155.78
+          },
+          {
+            "item_sync_uuid": "0a1c7c1b-364c-4133-adbb-cab6bc77ba29",
+            "item": {
+              "name": "RABICOR  DSR CAP",
+              "company": "A.S. ATTARWALA & SONS",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 113
+            },
+            "batch_no": "123",
+            "expiry": "2027-01",
+            "qty_packs": 0,
+            "units_sold": 6,
+            "mrp": 103,
+            "sale_rate": 98.1,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 47.09,
+            "cgst": 1.18,
+            "sgst": 1.18,
+            "igst": 0,
+            "total_amount": 49.44
+          },
+          {
+            "item_sync_uuid": "d491c31e-9013-463d-8080-a4eafc6162f0",
+            "item": {
+              "name": "METROGYL 400MG TAB",
+              "company": "UNIQUE PHARMA.LAB.LTD.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 30,
+              "mrp": 32.76
+            },
+            "batch_no": "021520",
+            "expiry": "2027-01",
+            "qty_packs": 0,
+            "units_sold": 6,
+            "mrp": 32.76,
+            "sale_rate": 31.2,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 6.24,
+            "cgst": 0.16,
+            "sgst": 0.16,
+            "igst": 0,
+            "total_amount": 6.55
+          }
+        ]
+      },
+      "created_at": "2026-12-19 11:48:21"
+    }
+  ]
+}
