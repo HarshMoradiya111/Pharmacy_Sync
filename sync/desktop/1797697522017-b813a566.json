@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797697522017-b813a566",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T16:25:22.017Z",
+  "changes": [
+    {
+      "sync_uuid": "ba2f9f95-40b8-4187-a3b0-7e6bbff12f36",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320361",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 64,
+        "discount_amount": 3.2,
+        "cgst": 1.45,
+        "sgst": 1.45,
+        "igst": 0,
+        "round_off": 0.2,
+        "other_amount": 0,
+        "net_amount": 61,
+        "payment_mode": "cash",
+        "paid_amount": 61,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "d1baff94-f683-46cb-957a-af9ebe6bd272",
+            "item": {
+              "name": "LIPSY LIPGRURD",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 64
+            },
+            "batch_no": "OPENING",
+            "expiry": "2029-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 64,
+            "sale_rate": 60.95,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 57.9,
+            "cgst": 1.45,
+            "sgst": 1.45,
+            "igst": 0,
+            "total_amount": 60.8
+          }
+        ]
+      },
+      "created_at": "2026-12-19 16:25:19"
+    }
+  ]
+}
