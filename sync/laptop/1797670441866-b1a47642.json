@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797670441866-b1a47642",
+  "device_id": "laptop",
+  "created_at": "2026-12-19T08:54:01.866Z",
+  "changes": [
+    {
+      "sync_uuid": "bd4dab28-34d8-415a-8b70-7d15d6a403c7",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320276",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 132,
+        "discount_amount": 26.4,
+        "cgst": 2.51,
+        "sgst": 2.51,
+        "igst": 0,
+        "round_off": 0.4,
+        "other_amount": 0,
+        "net_amount": 106,
+        "payment_mode": "cash",
+        "paid_amount": 106,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "3863d447-3a48-48f3-a738-e7ecb4416005",
+            "item": {
+              "name": "CYPROFRESH SYRUP 200ML",
+              "company": "SMART LABORATORIES",
+              "pack": "200ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 180
+            },
+            "batch_no": "MRP-132",
+            "expiry": "2028-08",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 132,
+            "sale_rate": 125.71,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 100.57,
+            "cgst": 2.51,
+            "sgst": 2.51,
+            "igst": 0,
+            "total_amount": 105.6
+          }
+        ]
+      },
+      "created_at": "2026-12-19 08:54:01"
+    }
+  ]
+}
