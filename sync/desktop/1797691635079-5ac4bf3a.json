@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797691635079-5ac4bf3a",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T14:47:15.079Z",
+  "changes": [
+    {
+      "sync_uuid": "6edf16e5-5605-490e-b288-be18d3d18722",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320340",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 187.32,
+        "discount_amount": 37.46,
+        "cgst": 3.57,
+        "sgst": 3.57,
+        "igst": 0,
+        "round_off": 0.14,
+        "other_amount": 0,
+        "net_amount": 150,
+        "payment_mode": "cash",
+        "paid_amount": 150,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "ea2373a2-f095-4c40-9947-6c0c14ce132f",
+            "item": {
+              "name": "APENTA D CAP",
+              "company": "START",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 93.66
+            },
+            "batch_no": "GC600076A",
+            "expiry": "2028-06",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 93.66,
+            "sale_rate": 89.2,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 142.72,
+            "cgst": 3.57,
+            "sgst": 3.57,
+            "igst": 0,
+            "total_amount": 149.86
+          }
+        ]
+      },
+      "created_at": "2026-12-19 14:47:12"
+    }
+  ]
+}
