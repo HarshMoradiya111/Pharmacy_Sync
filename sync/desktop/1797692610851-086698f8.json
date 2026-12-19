@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797692610851-086698f8",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T15:03:30.851Z",
+  "changes": [
+    {
+      "sync_uuid": "cbe83a4d-0582-4089-91af-422b77552744",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320346",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 132.87,
+        "discount_amount": 26.57,
+        "cgst": 2.53,
+        "sgst": 2.53,
+        "igst": 0,
+        "round_off": -0.3,
+        "other_amount": 0,
+        "net_amount": 106,
+        "payment_mode": "cash",
+        "paid_amount": 106,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "324ef5b1-85b0-47d1-88c4-3404f002ad82",
+            "item": {
+              "name": "THYRONORM 50MG TAB",
+              "company": "ABBOTT LABORATORIES",
+              "pack": "100 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 132.88
+            },
+            "batch_no": "TMD25011",
+            "expiry": "2028-05",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 132.87,
+            "sale_rate": 126.54,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 101.23,
+            "cgst": 2.53,
+            "sgst": 2.53,
+            "igst": 0,
+            "total_amount": 106.3
+          }
+        ]
+      },
+      "created_at": "2026-12-19 15:03:27"
+    }
+  ]
+}
