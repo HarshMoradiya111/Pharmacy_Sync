@@ -1,0 +1,153 @@
+{
+  "batch_id": "1797675388196-8403dbe4",
+  "device_id": "laptop",
+  "created_at": "2026-12-19T10:16:28.196Z",
+  "changes": [
+    {
+      "sync_uuid": "5296895b-813a-4f19-8887-7493008569cb",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47506",
+        "supplier": {
+          "name": "BHARAT MEDICAL AGENCY",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "T-120853",
+        "bill_date": "2026-12-18",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 1074.13,
+        "discount_amount": 53.71,
+        "cgst": 45.61,
+        "sgst": 45.61,
+        "igst": 0,
+        "round_off": 0.37,
+        "net_amount": 1112,
+        "items": [
+          {
+            "item_sync_uuid": "ca10378a-c69d-4bc8-b649-1206ba3c14ed",
+            "item": {
+              "name": "COTO 10A PLUS CAP",
+              "company": "BHARDA PHARMA CARE PVT. LTD",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "CQO-2603",
+            "expiry": "2028-07",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 59,
+            "purchase_rate": 44.95,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 128.11,
+            "cgst": 3.2,
+            "sgst": 3.2,
+            "igst": 0,
+            "total_amount": 134.51
+          },
+          {
+            "item_sync_uuid": "4a22a22c-fe63-47aa-96df-b10dd3f8b8dd",
+            "item": {
+              "name": "SITASON M 50/500 TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "260810962",
+            "expiry": "2028-07",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 56.4,
+            "purchase_rate": 42.97,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 122.46,
+            "cgst": 3.06,
+            "sgst": 3.06,
+            "igst": 0,
+            "total_amount": 128.59
+          },
+          {
+            "item_sync_uuid": "ea08973a-9d1a-4652-8b37-22118a982bf0",
+            "item": {
+              "name": "EVERA CREAM 50 GM",
+              "company": "DERM",
+              "pack": "1*50",
+              "gst_percent": 18,
+              "units_per_pack": 1
+            },
+            "batch_no": "AL26A027",
+            "expiry": "2028-10",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 240,
+            "purchase_rate": 162.71,
+            "discount_percent": 5,
+            "gst_percent": 18,
+            "taxable_amount": 309.15,
+            "cgst": 27.82,
+            "sgst": 27.82,
+            "igst": 0,
+            "total_amount": 364.8
+          },
+          {
+            "item_sync_uuid": "d6fb9a8e-1e93-4b16-80eb-6e9ea5c09633",
+            "item": {
+              "name": "L DIO 1 M TAB",
+              "company": "UNISO",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "261011120",
+            "expiry": "2028-09",
+            "qty": 10,
+            "free_qty": 0,
+            "mrp": 49.1,
+            "purchase_rate": 37.41,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 355.39,
+            "cgst": 8.88,
+            "sgst": 8.88,
+            "igst": 0,
+            "total_amount": 373.16
+          },
+          {
+            "item_sync_uuid": "46675e46-aa8c-4fe0-becd-b8eb572ad04c",
+            "item": {
+              "name": "TELMIRIDE CH 12.5 TAB",
+              "company": "UNISO",
+              "pack": "1*5",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "260911042",
+            "expiry": "2028-08",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 48.5,
+            "purchase_rate": 36.95,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 105.31,
+            "cgst": 2.63,
+            "sgst": 2.63,
+            "igst": 0,
+            "total_amount": 110.57
+          }
+        ]
+      },
+      "created_at": "2026-12-19 10:16:25"
+    }
+  ]
+}
