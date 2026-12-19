@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797680588815-5dbe74dc",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T11:43:08.815Z",
+  "changes": [
+    {
+      "sync_uuid": "a6dd028e-0f20-4991-8bd1-aeed0a201812",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320298",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 18.59,
+        "discount_amount": 3.72,
+        "cgst": 0.35,
+        "sgst": 0.35,
+        "igst": 0,
+        "round_off": 0.13,
+        "other_amount": 0,
+        "net_amount": 15,
+        "payment_mode": "cash",
+        "paid_amount": 15,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "4e21e805-c7cd-418a-b139-5aa4d94b6628",
+            "item": {
+              "name": "DULCOFLEX-TAB",
+              "company": "GERMAN REMEDIES LTD.",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 15,
+              "mrp": 18.59
+            },
+            "batch_no": "DUA24034",
+            "expiry": "2027-04",
+            "qty_packs": 1,
+            "units_sold": 15,
+            "mrp": 18.59,
+            "sale_rate": 17.7,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 14.16,
+            "cgst": 0.35,
+            "sgst": 0.35,
+            "igst": 0,
+            "total_amount": 14.87
+          }
+        ]
+      },
+      "created_at": "2026-12-19 11:43:05"
+    }
+  ]
+}
