@@ -1,0 +1,268 @@
+{
+  "batch_id": "1797677767129-4d4c8a30",
+  "device_id": "laptop",
+  "created_at": "2026-12-19T10:56:07.130Z",
+  "changes": [
+    {
+      "sync_uuid": "63743b4d-ce7f-4ecd-8d9c-ac86e62e607f",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "CHL-PUR-47517",
+        "supplier": {
+          "name": "BALAJI ENTEAR PRISE",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "non_gst",
+        "supplier_bill_no": "I/4845",
+        "bill_date": "2026-12-16",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 2266,
+        "discount_amount": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "net_amount": 2266,
+        "items": [
+          {
+            "item_sync_uuid": "f4adddc2-b63b-4fe1-b829-7461fdbce47c",
+            "item": {
+              "name": "HER AFRESH KASMIRI CAWA",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 812,
+            "purchase_rate": 812,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 812,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 812
+          },
+          {
+            "item_sync_uuid": "a045631f-b637-479f-8b4c-20794cedae3c",
+            "item": {
+              "name": "TB LOTUS 8PCS BLACK JAR",
+              "company": "",
+              "pack": "1",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 240,
+            "purchase_rate": 130,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 260,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 260
+          },
+          {
+            "item_sync_uuid": "0f322f71-bb38-489b-96e8-a3cebc9ee8c4",
+            "item": {
+              "name": "BR DIAMOND SHINER SMALL(30)",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 6,
+            "free_qty": 0,
+            "mrp": 30,
+            "purchase_rate": 20,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 120,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 120
+          },
+          {
+            "item_sync_uuid": "d114fb9d-aa6a-4336-8c12-cac5ed90315f",
+            "item": {
+              "name": "B BUDS",
+              "company": "",
+              "pack": "1",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 360,
+            "purchase_rate": 120,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 120,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 120
+          },
+          {
+            "item_sync_uuid": "2d184d88-547c-4b3f-bc68-c8b2ad473478",
+            "item": {
+              "name": "MOCCO WET WIPES 1*25",
+              "company": "",
+              "pack": "1*25",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 12,
+            "free_qty": 0,
+            "mrp": 99,
+            "purchase_rate": 22,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 264,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 264
+          },
+          {
+            "item_sync_uuid": "40ad9874-bc30-4a71-bcd3-b8e7a9bebf58",
+            "item": {
+              "name": "METRON ROOM SPRAY NEW",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 230,
+            "purchase_rate": 115,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 115,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 115
+          },
+          {
+            "item_sync_uuid": "14938254-e6d2-4751-964d-9e97ac28adcb",
+            "item": {
+              "name": "TULIPS BABY WIPES(149)",
+              "company": "",
+              "pack": "0",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 149,
+            "purchase_rate": 70,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 140,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 140
+          },
+          {
+            "item_sync_uuid": "8e2188d6-d68d-475c-b7a2-7ff868efe98f",
+            "item": {
+              "name": "FATAKADI NANI",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 6,
+            "free_qty": 0,
+            "mrp": 30,
+            "purchase_rate": 15,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 90,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 90
+          },
+          {
+            "item_sync_uuid": "956dc2d3-76f5-4445-8abf-15088e1f05f0",
+            "item": {
+              "name": "TB PIGEON BARSH",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 264,
+            "purchase_rate": 120,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 120,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 120
+          },
+          {
+            "item_sync_uuid": "f0d34922-1a99-435d-95d5-06952d3ef418",
+            "item": {
+              "name": "BE HAIR WAX 50GM(BLUE)",
+              "company": "",
+              "pack": "0",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 225,
+            "purchase_rate": 225,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 225,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 225
+          }
+        ]
+      },
+      "created_at": "2026-12-19 10:56:03"
+    }
+  ]
+}
