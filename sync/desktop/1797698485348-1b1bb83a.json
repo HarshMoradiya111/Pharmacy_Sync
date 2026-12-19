@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797698485348-1b1bb83a",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T16:41:25.348Z",
+  "changes": [
+    {
+      "sync_uuid": "c656c9f4-ad65-4067-a900-98a630cdae9b",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320364",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 107.34,
+        "discount_amount": 21.47,
+        "cgst": 2.04,
+        "sgst": 2.04,
+        "igst": 0,
+        "round_off": 0.13,
+        "other_amount": 0,
+        "net_amount": 86,
+        "payment_mode": "cash",
+        "paid_amount": 86,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "43c3a092-e306-400f-bfb9-7ed6b9fe38e4",
+            "item": {
+              "name": "ASCORIL-FLU SYP",
+              "company": "GLENMARK PHARMA.LTD.",
+              "pack": "60ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 107.34
+            },
+            "batch_no": "05251176A",
+            "expiry": "2027-11",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 107.34,
+            "sale_rate": 102.23,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 81.78,
+            "cgst": 2.04,
+            "sgst": 2.04,
+            "igst": 0,
+            "total_amount": 85.87
+          }
+        ]
+      },
+      "created_at": "2026-12-19 16:41:22"
+    }
+  ]
+}
