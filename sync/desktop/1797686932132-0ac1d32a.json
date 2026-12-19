@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797686932132-0ac1d32a",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T13:28:52.132Z",
+  "changes": [
+    {
+      "sync_uuid": "2a4f7e86-965e-421d-90a0-7ffdf2fde487",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320322",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 183,
+        "discount_amount": 36.6,
+        "cgst": 3.49,
+        "sgst": 3.49,
+        "igst": 0,
+        "round_off": -0.4,
+        "other_amount": 0,
+        "net_amount": 146,
+        "payment_mode": "cash",
+        "paid_amount": 146,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "2471fd61-a509-432e-af81-50026ca38760",
+            "item": {
+              "name": "TELSART 40 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 91.5
+            },
+            "batch_no": "TLS4002",
+            "expiry": "2028-03",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 91.5,
+            "sale_rate": 87.14,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 139.43,
+            "cgst": 3.49,
+            "sgst": 3.49,
+            "igst": 0,
+            "total_amount": 146.4
+          }
+        ]
+      },
+      "created_at": "2026-12-19 13:28:50"
+    }
+  ]
+}
