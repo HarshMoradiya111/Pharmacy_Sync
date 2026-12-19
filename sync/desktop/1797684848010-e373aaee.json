@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797684848010-e373aaee",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T12:54:08.010Z",
+  "changes": [
+    {
+      "sync_uuid": "5c2df1ac-9c39-4770-bdbc-ff8e1aaa3043",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320317",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 1062,
+        "discount_amount": 212.4,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0.4,
+        "other_amount": 0,
+        "net_amount": 850,
+        "payment_mode": "cash",
+        "paid_amount": 850,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "7912a103-58bd-4275-8b7f-d2785626d2b0",
+            "item": {
+              "name": "SUNSILK BLACK SHAMP.340ML",
+              "company": "HINDUSTAN UNILEVER LTD.",
+              "pack": "340ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 890
+            },
+            "batch_no": "MRP-890",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 890,
+            "sale_rate": 890,
+            "discount_percent": 20,
+            "gst_percent": 0,
+            "taxable_amount": 712,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 712
+          },
+          {
+            "item_sync_uuid": "669ed590-ae88-413e-b94f-e5e12822166f",
+            "item": {
+              "name": "TRESEMME SHAMPOO 100ML",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 172
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 172,
+            "sale_rate": 172,
+            "discount_percent": 20,
+            "gst_percent": 0,
+            "taxable_amount": 137.6,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 137.6
+          }
+        ]
+      },
+      "created_at": "2026-12-19 12:54:04"
+    }
+  ]
+}
