@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797690862052-03dd5e09",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T14:34:22.052Z",
+  "changes": [
+    {
+      "sync_uuid": "1743b028-9255-442b-abc4-e93917e1e720",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "OLD-INV-26791",
+        "customer": null,
+        "customer_name": "KANUBHAI KAKADIYA",
+        "customer_phone": "9904962108",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-13",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 498.2,
+        "discount_amount": 99.64,
+        "cgst": 9.49,
+        "sgst": 9.49,
+        "igst": 0,
+        "round_off": 0.44,
+        "other_amount": 0,
+        "net_amount": 399,
+        "payment_mode": "cash",
+        "paid_amount": 399,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "79272f5a-a358-4c8e-8372-7187f61cc4ec",
+            "item": {
+              "name": "SITACIP M 50/500 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 136
+            },
+            "batch_no": "EMV252755",
+            "expiry": "2028-04",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 136,
+            "sale_rate": 136,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 207.24,
+            "cgst": 5.18,
+            "sgst": 5.18,
+            "igst": 0,
+            "total_amount": 217.6
+          },
+          {
+            "item_sync_uuid": "40173be5-7240-4e87-882a-07c0fef555df",
+            "item": {
+              "name": "CLOPITAB-CV GOLD 20MG CAP",
+              "company": "LUPIN LTD.",
+              "pack": "10CAP",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 113.1
+            },
+            "batch_no": "S25135406I",
+            "expiry": "2028-06",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 113.1,
+            "sale_rate": 113.1,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 172.34,
+            "cgst": 4.31,
+            "sgst": 4.31,
+            "igst": 0,
+            "total_amount": 180.96
+          }
+        ]
+      },
+      "created_at": "2026-12-19 14:34:19"
+    }
+  ]
+}
