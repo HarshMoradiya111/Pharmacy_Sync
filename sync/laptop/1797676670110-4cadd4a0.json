@@ -1,0 +1,245 @@
+{
+  "batch_id": "1797676670110-4cadd4a0",
+  "device_id": "laptop",
+  "created_at": "2026-12-19T10:37:50.110Z",
+  "changes": [
+    {
+      "sync_uuid": "c38b67c8-1e9b-4744-ae66-ad185e7cca1f",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47511",
+        "supplier": {
+          "name": "MEDIMART PHARMA SOLUTION",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "6678",
+        "bill_date": "2026-12-11",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 2902.68,
+        "discount_amount": 77.02,
+        "cgst": 70.64,
+        "sgst": 70.64,
+        "igst": 0,
+        "round_off": 0.06,
+        "net_amount": 2967,
+        "items": [
+          {
+            "item_sync_uuid": "ed67f350-8a3d-45d6-8b2f-140a6f62fa26",
+            "item": {
+              "name": "OTRIVIN ADULT (FAST RELIFE)",
+              "company": "GLA",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "PX26152",
+            "expiry": "2029-09",
+            "qty": 6,
+            "free_qty": 0,
+            "mrp": 132.86,
+            "purchase_rate": 126.53,
+            "discount_percent": 6,
+            "gst_percent": 5,
+            "taxable_amount": 713.63,
+            "cgst": 17.84,
+            "sgst": 17.84,
+            "igst": 0,
+            "total_amount": 749.31
+          },
+          {
+            "item_sync_uuid": "cd9a879e-c77d-479a-8bbd-4c1439e985d7",
+            "item": {
+              "name": "OTRIVIN PD OXY NASAL DROP 10ML",
+              "company": "GLA",
+              "pack": "10ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "PJ26042",
+            "expiry": "2028-09",
+            "qty": 6,
+            "free_qty": 0,
+            "mrp": 91.78,
+            "purchase_rate": 87.41,
+            "discount_percent": 6,
+            "gst_percent": 5,
+            "taxable_amount": 492.99,
+            "cgst": 12.32,
+            "sgst": 12.32,
+            "igst": 0,
+            "total_amount": 517.64
+          },
+          {
+            "item_sync_uuid": "7f53085e-3f0e-4bb5-b7db-e5efb4b74313",
+            "item": {
+              "name": "SEN COMPLETE PROTECT PASTE",
+              "company": "GLA",
+              "pack": "70GM",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "BGQ260017",
+            "expiry": "2029-07",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 210,
+            "purchase_rate": 200,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 200,
+            "cgst": 5,
+            "sgst": 5,
+            "igst": 0,
+            "total_amount": 210
+          },
+          {
+            "item_sync_uuid": "69b5ac52-88df-4956-a68c-7d22388739e2",
+            "item": {
+              "name": "SEN ECONOMY BRUSH HANGER 10+2",
+              "company": "GLA",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "26EA352684",
+            "expiry": "2029-09",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 350,
+            "purchase_rate": 333.33,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 333.33,
+            "cgst": 8.33,
+            "sgst": 8.33,
+            "igst": 0,
+            "total_amount": 350
+          },
+          {
+            "item_sync_uuid": "e585ecc3-bdc3-4ba0-81a7-3cd0a65c171b",
+            "item": {
+              "name": "SEN FRESH GEL 75GM",
+              "company": "GLA",
+              "pack": "75 GM",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "BSG261053",
+            "expiry": "2028-09",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 135,
+            "purchase_rate": 128.57,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 257.14,
+            "cgst": 6.43,
+            "sgst": 6.43,
+            "igst": 0,
+            "total_amount": 270
+          },
+          {
+            "item_sync_uuid": "b5592ab5-685a-440f-a659-058bfa02fc4d",
+            "item": {
+              "name": "SEN FRESH GEL 150GM",
+              "company": "GLA",
+              "pack": "150 G",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "BSG26668",
+            "expiry": "2028-09",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 245,
+            "purchase_rate": 233.33,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 233.33,
+            "cgst": 5.83,
+            "sgst": 5.83,
+            "igst": 0,
+            "total_amount": 245
+          },
+          {
+            "item_sync_uuid": "30489953-e29b-498e-8343-a839298305ba",
+            "item": {
+              "name": "SEN REPAIR & PROTECT 70GM",
+              "company": "GLA",
+              "pack": "70GM",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "BGE260433",
+            "expiry": "2028-08",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 215,
+            "purchase_rate": 204.76,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 204.76,
+            "cgst": 5.12,
+            "sgst": 5.12,
+            "igst": 0,
+            "total_amount": 215
+          },
+          {
+            "item_sync_uuid": "085a65c0-4784-46a3-99a1-3d278d322598",
+            "item": {
+              "name": "SEN REPAIR & PROTECT 100GM",
+              "company": "GLA",
+              "pack": "100 G",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "BGE260423",
+            "expiry": "2028-08",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 255,
+            "purchase_rate": 242.86,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 242.86,
+            "cgst": 6.07,
+            "sgst": 6.07,
+            "igst": 0,
+            "total_amount": 255
+          },
+          {
+            "item_sync_uuid": "3a5507b6-ca6d-46be-b2f9-d07c752b0821",
+            "item": {
+              "name": "SEN WHITENING 70GM",
+              "company": "GLA",
+              "pack": "70GM",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "BGW260149",
+            "expiry": "2029-08",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 155,
+            "purchase_rate": 147.62,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 147.62,
+            "cgst": 3.69,
+            "sgst": 3.69,
+            "igst": 0,
+            "total_amount": 155
+          }
+        ]
+      },
+      "created_at": "2026-12-19 10:37:47"
+    }
+  ]
+}
