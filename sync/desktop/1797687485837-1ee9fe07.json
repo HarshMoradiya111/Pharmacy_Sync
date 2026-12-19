@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797687485837-1ee9fe07",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T13:38:05.837Z",
+  "changes": [
+    {
+      "sync_uuid": "fdc47ce3-7444-469b-a621-2173df79ff83",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320326",
+        "customer": null,
+        "customer_name": "MEHUL BHAI",
+        "customer_phone": "8758605959",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 219.24,
+        "discount_amount": 43.85,
+        "cgst": 4.18,
+        "sgst": 4.18,
+        "igst": 0,
+        "round_off": -0.39,
+        "other_amount": 0,
+        "net_amount": 175,
+        "payment_mode": "cash",
+        "paid_amount": 175,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "e5c1d0bc-7825-46a5-a272-f1cf5314372f",
+            "item": {
+              "name": "THYRONORM-150MCG TAB",
+              "company": "ABBOTT LABORATORIES",
+              "pack": "100TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 219.24
+            },
+            "batch_no": "TML25012",
+            "expiry": "2028-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 219.24,
+            "sale_rate": 208.8,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 167.04,
+            "cgst": 4.18,
+            "sgst": 4.18,
+            "igst": 0,
+            "total_amount": 175.39
+          }
+        ]
+      },
+      "created_at": "2026-12-19 13:38:03"
+    }
+  ]
+}
