@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797669862454-2c305b04",
+  "device_id": "laptop",
+  "created_at": "2026-12-19T08:44:22.455Z",
+  "changes": [
+    {
+      "sync_uuid": "b3396314-0369-4ac8-b881-d8a0aba75454",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320275",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 290,
+        "discount_amount": 145,
+        "cgst": 7.77,
+        "sgst": 7.77,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 145,
+        "payment_mode": "cash",
+        "paid_amount": 145,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "d8b626d0-0b52-4fbf-a13d-211eebd1ae40",
+            "item": {
+              "name": "PANTOLYX DSR CAP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 12,
+              "units_per_pack": 10,
+              "mrp": 145
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-09",
+            "qty_packs": 2,
+            "units_sold": 20,
+            "mrp": 145,
+            "sale_rate": 129.46,
+            "discount_percent": 50,
+            "gst_percent": 12,
+            "taxable_amount": 129.46,
+            "cgst": 7.77,
+            "sgst": 7.77,
+            "igst": 0,
+            "total_amount": 145
+          }
+        ]
+      },
+      "created_at": "2026-12-19 08:44:20"
+    }
+  ]
+}
