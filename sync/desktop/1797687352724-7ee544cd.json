@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797687352724-7ee544cd",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T13:35:52.725Z",
+  "changes": [
+    {
+      "sync_uuid": "7d6c1c53-d131-427b-b9d8-3a3a85782f25",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320325",
+        "customer": null,
+        "customer_name": "AKSHY PATEL",
+        "customer_phone": "9723203796",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 41.5,
+        "discount_amount": 8.3,
+        "cgst": 0.79,
+        "sgst": 0.79,
+        "igst": 0,
+        "round_off": -0.2,
+        "other_amount": 0,
+        "net_amount": 33,
+        "payment_mode": "cash",
+        "paid_amount": 33,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "6519894c-3ece-4fbb-a933-66eb2141af39",
+            "item": {
+              "name": "ROSUSON-10MG TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 41.5
+            },
+            "batch_no": "240610483",
+            "expiry": "2027-09",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 41.5,
+            "sale_rate": 39.52,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 31.62,
+            "cgst": 0.79,
+            "sgst": 0.79,
+            "igst": 0,
+            "total_amount": 33.2
+          }
+        ]
+      },
+      "created_at": "2026-12-19 13:35:51"
+    }
+  ]
+}
