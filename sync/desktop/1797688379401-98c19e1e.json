@@ -1,0 +1,109 @@
+{
+  "batch_id": "1797688379401-98c19e1e",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T13:52:59.401Z",
+  "changes": [
+    {
+      "sync_uuid": "bd6a7719-5791-47a3-9373-668ae08607ff",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320328",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "9723797822",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 284.36,
+        "discount_amount": 56.87,
+        "cgst": 7.83,
+        "sgst": 7.83,
+        "igst": 0,
+        "round_off": -0.49,
+        "other_amount": 0,
+        "net_amount": 227,
+        "payment_mode": "cash",
+        "paid_amount": 227,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "72309457-caf4-4389-8499-b1adbd870e15",
+            "item": {
+              "name": "GEENOXI CV 625MG",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 195.51
+            },
+            "batch_no": "BT0226",
+            "expiry": "2027-08",
+            "qty_packs": 0,
+            "units_sold": 7,
+            "mrp": 195.51,
+            "sale_rate": 186.2,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 104.27,
+            "cgst": 2.61,
+            "sgst": 2.61,
+            "igst": 0,
+            "total_amount": 109.49
+          },
+          {
+            "item_sync_uuid": "d8b626d0-0b52-4fbf-a13d-211eebd1ae40",
+            "item": {
+              "name": "PANTOLYX DSR CAP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 12,
+              "units_per_pack": 10,
+              "mrp": 145
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-09",
+            "qty_packs": 0,
+            "units_sold": 7,
+            "mrp": 145,
+            "sale_rate": 129.46,
+            "discount_percent": 20,
+            "gst_percent": 12,
+            "taxable_amount": 72.5,
+            "cgst": 4.35,
+            "sgst": 4.35,
+            "igst": 0,
+            "total_amount": 81.2
+          },
+          {
+            "item_sync_uuid": "a0a63164-3d66-4f00-8e12-77ce68f2a3c8",
+            "item": {
+              "name": "DOLOFRESH-TAB",
+              "company": "SMART LABORATORIES",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 46
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 46,
+            "sale_rate": 43.81,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 35.05,
+            "cgst": 0.88,
+            "sgst": 0.88,
+            "igst": 0,
+            "total_amount": 36.8
+          }
+        ]
+      },
+      "created_at": "2026-12-19 13:52:57"
+    }
+  ]
+}
