@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797685306780-ad1ca911",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T13:01:46.780Z",
+  "changes": [
+    {
+      "sync_uuid": "f86ca514-49b7-4d0d-a4af-cb1f4ca959ec",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320318",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 98.44,
+        "discount_amount": 19.69,
+        "cgst": 1.88,
+        "sgst": 1.88,
+        "igst": 0,
+        "round_off": 0.25,
+        "other_amount": 0,
+        "net_amount": 79,
+        "payment_mode": "cash",
+        "paid_amount": 79,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "929c16df-5f2b-498e-91ab-f4c5d0157388",
+            "item": {
+              "name": "D SOURCE DROPS 30ML",
+              "company": "UNIPE",
+              "pack": "30 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 98.44
+            },
+            "batch_no": "A26260",
+            "expiry": "2028-03",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 98.44,
+            "sale_rate": 93.75,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 75,
+            "cgst": 1.88,
+            "sgst": 1.88,
+            "igst": 0,
+            "total_amount": 78.75
+          }
+        ]
+      },
+      "created_at": "2026-12-19 13:01:43"
+    }
+  ]
+}
