@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797675337231-d97ff3bb",
+  "device_id": "laptop",
+  "created_at": "2026-12-19T10:15:37.231Z",
+  "changes": [
+    {
+      "sync_uuid": "3ca58933-730f-4894-8061-d1b1344b047b",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47505",
+        "supplier": {
+          "name": "MARUTI PHARMA DISTRIBUTORS",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "DB-T/27107",
+        "bill_date": "2026-12-18",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 446.4,
+        "discount_amount": 22.32,
+        "cgst": 10.6,
+        "sgst": 10.6,
+        "igst": 0,
+        "round_off": -0.28,
+        "net_amount": 445,
+        "items": [
+          {
+            "item_sync_uuid": "b5aadbbd-be68-4bb6-b624-afd164bd598b",
+            "item": {
+              "name": "ECOSPRIN GOLD 10 CD",
+              "company": "USV",
+              "pack": "1*15",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "EGSC26025",
+            "expiry": "2027-10",
+            "qty": 4,
+            "free_qty": 0,
+            "mrp": 139.5,
+            "purchase_rate": 111.6,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 424.08,
+            "cgst": 10.6,
+            "sgst": 10.6,
+            "igst": 0,
+            "total_amount": 445.28
+          }
+        ]
+      },
+      "created_at": "2026-12-19 10:15:34"
+    }
+  ]
+}
