@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797680990226-bd2ccd3f",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T11:49:50.226Z",
+  "changes": [
+    {
+      "sync_uuid": "8907dc3a-1b1f-4d18-8ffa-fd3ff35de4da",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320300",
+        "customer": null,
+        "customer_name": "HIRABHAI",
+        "customer_phone": "9924483817",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 569.65,
+        "discount_amount": 113.93,
+        "cgst": 10.85,
+        "sgst": 10.85,
+        "igst": 0,
+        "round_off": 0.28,
+        "other_amount": 0,
+        "net_amount": 456,
+        "payment_mode": "cash",
+        "paid_amount": 456,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "736e100d-1aa2-474c-a5bc-e6bf44f775b0",
+            "item": {
+              "name": "BUDETROL-400 ROTACAPS",
+              "company": "MACLEODS PHARMA.PVT.LTD.",
+              "pack": "30CAP",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 226.3
+            },
+            "batch_no": "17250814A (226.3)",
+            "expiry": "2028-07",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 226.3,
+            "sale_rate": 215.52,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 172.42,
+            "cgst": 4.31,
+            "sgst": 4.31,
+            "igst": 0,
+            "total_amount": 181.04
+          },
+          {
+            "item_sync_uuid": "0e5630c2-62ac-4283-b0c0-8f8c8a20b656",
+            "item": {
+              "name": "TIOVA ROTACAPS",
+              "company": "CIPLA LTD",
+              "pack": "15 CAPS",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 343.35
+            },
+            "batch_no": "5BA1550",
+            "expiry": "2027-04",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 343.35,
+            "sale_rate": 327,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 261.6,
+            "cgst": 6.54,
+            "sgst": 6.54,
+            "igst": 0,
+            "total_amount": 274.68
+          }
+        ]
+      },
+      "created_at": "2026-12-19 11:49:50"
+    }
+  ]
+}
