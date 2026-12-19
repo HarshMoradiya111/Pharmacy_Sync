@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797676000879-82136ec2",
+  "device_id": "laptop",
+  "created_at": "2026-12-19T10:26:40.879Z",
+  "changes": [
+    {
+      "sync_uuid": "1e8ef4ef-7b66-4c9a-937d-a294abec20aa",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320282",
+        "customer": null,
+        "customer_name": "rakesh bhai",
+        "customer_phone": "9277904063",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 617.1,
+        "discount_amount": 123.42,
+        "cgst": 11.75,
+        "sgst": 11.75,
+        "igst": 0,
+        "round_off": 0.32,
+        "other_amount": 0,
+        "net_amount": 494,
+        "payment_mode": "cash",
+        "paid_amount": 494,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "3249cad1-d963-4967-ac1c-ac711ce8e584",
+            "item": {
+              "name": "OXETOL 300MG TAB",
+              "company": "SUN PHARMA",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 166
+            },
+            "batch_no": "OPENING",
+            "expiry": "2029-07",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 166,
+            "sale_rate": 158.1,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 379.43,
+            "cgst": 9.49,
+            "sgst": 9.49,
+            "igst": 0,
+            "total_amount": 398.4
+          },
+          {
+            "item_sync_uuid": "78d5e344-8928-4d86-90ea-3b5f30ed649a",
+            "item": {
+              "name": "TELMIRIDE-H TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 39.7
+            },
+            "batch_no": "260310272",
+            "expiry": "2028-05",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 39.7,
+            "sale_rate": 37.81,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 90.74,
+            "cgst": 2.27,
+            "sgst": 2.27,
+            "igst": 0,
+            "total_amount": 95.28
+          }
+        ]
+      },
+      "created_at": "2026-12-19 10:26:38"
+    }
+  ]
+}
