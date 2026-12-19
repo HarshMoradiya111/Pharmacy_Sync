@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797684651350-cbea5cc6",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T12:50:51.350Z",
+  "changes": [
+    {
+      "sync_uuid": "6204d4df-95b4-4889-b458-b8dd944b97ec",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320315",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 88,
+        "discount_amount": 17.6,
+        "cgst": 1.68,
+        "sgst": 1.68,
+        "igst": 0,
+        "round_off": -0.4,
+        "other_amount": 0,
+        "net_amount": 70,
+        "payment_mode": "cash",
+        "paid_amount": 70,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "e4ff3d39-8242-4961-ae8d-aff583bb5b15",
+            "item": {
+              "name": "SOLVIN COLD SYP-60ML",
+              "company": "IPCA LAB.LTD.",
+              "pack": "60ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 88
+            },
+            "batch_no": "HWV032039",
+            "expiry": "2027-10",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 88,
+            "sale_rate": 83.81,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 67.05,
+            "cgst": 1.68,
+            "sgst": 1.68,
+            "igst": 0,
+            "total_amount": 70.4
+          }
+        ]
+      },
+      "created_at": "2026-12-19 12:50:50"
+    }
+  ]
+}
