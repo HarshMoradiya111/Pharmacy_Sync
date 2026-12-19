@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797678065043-7ee86c29",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T11:01:05.043Z",
+  "changes": [
+    {
+      "sync_uuid": "d7afebb0-e027-42b1-8ec6-2280df20e27d",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320292",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 48.8,
+        "discount_amount": 9.76,
+        "cgst": 0.93,
+        "sgst": 0.93,
+        "igst": 0,
+        "round_off": -0.04,
+        "other_amount": 0,
+        "net_amount": 39,
+        "payment_mode": "cash",
+        "paid_amount": 39,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "3f508cbf-4b9f-4699-b7ec-f5f7eb44aede",
+            "item": {
+              "name": "CLOP G CREAM",
+              "company": "CAMLIN LTD",
+              "pack": "10 GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 48.8
+            },
+            "batch_no": "I40272",
+            "expiry": "2028-03",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 48.8,
+            "sale_rate": 46.48,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 37.18,
+            "cgst": 0.93,
+            "sgst": 0.93,
+            "igst": 0,
+            "total_amount": 39.04
+          }
+        ]
+      },
+      "created_at": "2026-12-19 11:01:02"
+    }
+  ]
+}
