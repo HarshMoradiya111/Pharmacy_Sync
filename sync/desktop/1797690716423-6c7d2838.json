@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797690716423-6c7d2838",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T14:31:56.423Z",
+  "changes": [
+    {
+      "sync_uuid": "5abc5a44-fe78-44db-b680-12ccb87f7e5c",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320336",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 204.8,
+        "discount_amount": 40.96,
+        "cgst": 3.9,
+        "sgst": 3.9,
+        "igst": 0,
+        "round_off": 0.16,
+        "other_amount": 0,
+        "net_amount": 164,
+        "payment_mode": "cash",
+        "paid_amount": 164,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "83b6db42-3161-43ea-b95d-232a6be1ad2f",
+            "item": {
+              "name": "TRIGLYNASE-2 TAB",
+              "company": "USV LTD.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 102.4
+            },
+            "batch_no": "4176",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 102.4,
+            "sale_rate": 97.52,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 78.02,
+            "cgst": 1.95,
+            "sgst": 1.95,
+            "igst": 0,
+            "total_amount": 81.92
+          },
+          {
+            "item_sync_uuid": "83b6db42-3161-43ea-b95d-232a6be1ad2f",
+            "item": {
+              "name": "TRIGLYNASE-2 TAB",
+              "company": "USV LTD.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 102.4
+            },
+            "batch_no": "4176",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 102.4,
+            "sale_rate": 97.52,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 78.02,
+            "cgst": 1.95,
+            "sgst": 1.95,
+            "igst": 0,
+            "total_amount": 81.92
+          }
+        ]
+      },
+      "created_at": "2026-12-19 14:31:54"
+    }
+  ]
+}
