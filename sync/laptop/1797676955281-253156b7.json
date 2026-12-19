@@ -1,0 +1,176 @@
+{
+  "batch_id": "1797676955281-253156b7",
+  "device_id": "laptop",
+  "created_at": "2026-12-19T10:42:35.281Z",
+  "changes": [
+    {
+      "sync_uuid": "f2008b51-1689-428c-859a-92d3f966e33b",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47515",
+        "supplier": {
+          "name": "BALAJI SALES",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "A/7992",
+        "bill_date": "2026-12-17",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 2138.76,
+        "discount_amount": 0,
+        "cgst": 84.67,
+        "sgst": 84.67,
+        "igst": 0,
+        "round_off": -0.1,
+        "net_amount": 2308,
+        "items": [
+          {
+            "item_sync_uuid": "a7f70e10-f46a-4ede-8879-291f761cbe2c",
+            "item": {
+              "name": "TULIPS PANTS 2PCS (X",
+              "company": "49",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "135",
+            "expiry": "2000-01",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 135,
+            "purchase_rate": 62,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 186,
+            "cgst": 4.65,
+            "sgst": 4.65,
+            "igst": 0,
+            "total_amount": 195.3
+          },
+          {
+            "item_sync_uuid": "65a354f5-c61b-456f-8c06-269f95a4b18c",
+            "item": {
+              "name": "KN.KNEE CAP SUP-XL",
+              "company": "35",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "3432",
+            "expiry": "2000-01",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 432,
+            "purchase_rate": 165,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 330,
+            "cgst": 8.25,
+            "sgst": 8.25,
+            "igst": 0,
+            "total_amount": 346.5
+          },
+          {
+            "item_sync_uuid": "ab1730c4-09d6-4c60-a088-311284ef18ce",
+            "item": {
+              "name": "TULIPS PANTS 2PCS (L",
+              "company": "49",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "125",
+            "expiry": "2000-01",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 125,
+            "purchase_rate": 60.92,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 182.76,
+            "cgst": 4.57,
+            "sgst": 4.57,
+            "igst": 0,
+            "total_amount": 191.9
+          },
+          {
+            "item_sync_uuid": "3c7004df-746a-443d-a9d8-64878ac21837",
+            "item": {
+              "name": "KN.WRIST BRACE-UNI",
+              "company": "35",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "UNI",
+            "expiry": "2000-01",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 231,
+            "purchase_rate": 75,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 150,
+            "cgst": 3.75,
+            "sgst": 3.75,
+            "igst": 0,
+            "total_amount": 157.5
+          },
+          {
+            "item_sync_uuid": "f7ea6d00-85cc-4c8c-ac3a-3da86ba5b685",
+            "item": {
+              "name": "PH NECTAR FRENCH FLO",
+              "company": "49",
+              "pack": "1",
+              "gst_percent": 18,
+              "units_per_pack": 1
+            },
+            "batch_no": "70",
+            "expiry": "2000-01",
+            "qty": 12,
+            "free_qty": 0,
+            "mrp": 70,
+            "purchase_rate": 40,
+            "discount_percent": 0,
+            "gst_percent": 18,
+            "taxable_amount": 480,
+            "cgst": 43.2,
+            "sgst": 43.2,
+            "igst": 0,
+            "total_amount": 566.4
+          },
+          {
+            "item_sync_uuid": "dbffcbde-947f-4619-8941-61898b2cd69e",
+            "item": {
+              "name": "TOUCHCARE HEATING PA",
+              "company": "49",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "1700",
+            "expiry": "2000-01",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 1700,
+            "purchase_rate": 810,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 810,
+            "cgst": 20.25,
+            "sgst": 20.25,
+            "igst": 0,
+            "total_amount": 850.5
+          }
+        ]
+      },
+      "created_at": "2026-12-19 10:42:32"
+    }
+  ]
+}
