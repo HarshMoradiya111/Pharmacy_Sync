@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797690108190-2f6618c9",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T14:21:48.190Z",
+  "changes": [
+    {
+      "sync_uuid": "a496b7f8-c347-4d2a-8f4b-09954fc533e5",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320335",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 64.88,
+        "discount_amount": 0,
+        "cgst": 0.93,
+        "sgst": 0.93,
+        "igst": 0,
+        "round_off": 0.12,
+        "other_amount": 0,
+        "net_amount": 65,
+        "payment_mode": "cash",
+        "paid_amount": 65,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "9fbf543a-cb49-4582-93c7-2abaca35b40e",
+            "item": {
+              "name": "ZERODOL-SP TAB",
+              "company": "IPCA LAB.LTD.",
+              "pack": "10TAB",
+              "gst_percent": 0,
+              "units_per_pack": 10,
+              "mrp": 139.69
+            },
+            "batch_no": "FND074007BS",
+            "expiry": "2026-12",
+            "qty_packs": 0,
+            "units_sold": 2,
+            "mrp": 130.1,
+            "sale_rate": 130.1,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 26.02,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 26.02
+          },
+          {
+            "item_sync_uuid": "0c43a91e-991b-4cb8-b7da-d401b3525918",
+            "item": {
+              "name": "OCID DSR",
+              "company": "ZYDUS CADILA",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 15,
+              "mrp": 291.44
+            },
+            "batch_no": "IA00214A",
+            "expiry": "2027-04",
+            "qty_packs": 0,
+            "units_sold": 2,
+            "mrp": 291.44,
+            "sale_rate": 277.56,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 37.01,
+            "cgst": 0.93,
+            "sgst": 0.93,
+            "igst": 0,
+            "total_amount": 38.86
+          }
+        ]
+      },
+      "created_at": "2026-12-19 14:21:45"
+    }
+  ]
+}
