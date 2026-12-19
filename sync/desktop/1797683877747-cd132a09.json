@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797683877747-cd132a09",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T12:37:57.747Z",
+  "changes": [
+    {
+      "sync_uuid": "e46484e2-791a-4262-b995-9c1251cf18b0",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320312",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 260.31,
+        "discount_amount": 52.06,
+        "cgst": 4.96,
+        "sgst": 4.96,
+        "igst": 0,
+        "round_off": -0.25,
+        "other_amount": 0,
+        "net_amount": 208,
+        "payment_mode": "cash",
+        "paid_amount": 208,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "b52bfe9d-140a-41f6-8605-59ddecee5aa4",
+            "item": {
+              "name": "CREMOPEN PLUS SYRUP.170ML",
+              "company": "MOR",
+              "pack": "1X170",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 190
+            },
+            "batch_no": "B6I0754",
+            "expiry": "2028-08",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 190,
+            "sale_rate": 180.95,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 144.76,
+            "cgst": 3.62,
+            "sgst": 3.62,
+            "igst": 0,
+            "total_amount": 152
+          },
+          {
+            "item_sync_uuid": "b175802c-5fda-46bb-96ca-99d7cf4a6a37",
+            "item": {
+              "name": "CHLORMIST DROPS",
+              "company": "SMART LABORATORIES",
+              "pack": "10ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 70.45
+            },
+            "batch_no": "123",
+            "expiry": "2026-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 70.31,
+            "sale_rate": 66.96,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 53.57,
+            "cgst": 1.34,
+            "sgst": 1.34,
+            "igst": 0,
+            "total_amount": 56.25
+          }
+        ]
+      },
+      "created_at": "2026-12-19 12:37:55"
+    }
+  ]
+}
