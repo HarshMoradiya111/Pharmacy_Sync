@@ -1,0 +1,84 @@
+{
+  "batch_id": "1797678475554-c8a6a6ab",
+  "device_id": "laptop",
+  "created_at": "2026-12-19T11:07:55.554Z",
+  "changes": [
+    {
+      "sync_uuid": "57271a61-cd73-4443-a096-1dcab0bcdf4a",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47518",
+        "supplier": {
+          "name": "AAYUSH PHARMA",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "DB-T/112369",
+        "bill_date": "2026-12-19",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 1132.52,
+        "discount_amount": 82.75,
+        "cgst": 26.24,
+        "sgst": 26.24,
+        "igst": 0,
+        "round_off": -0.26,
+        "net_amount": 1102,
+        "items": [
+          {
+            "item_sync_uuid": "5fe3c8b3-962c-426f-b62e-e752917bbc29",
+            "item": {
+              "name": "DIAPRIDE M 0.5 TAB",
+              "company": "MICR",
+              "pack": "1*15",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "DISS0001",
+            "expiry": "2028-08",
+            "qty": 4,
+            "free_qty": 0,
+            "mrp": 57,
+            "purchase_rate": 43.43,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 158.09,
+            "cgst": 3.95,
+            "sgst": 3.95,
+            "igst": 0,
+            "total_amount": 165.99
+          },
+          {
+            "item_sync_uuid": "3e989ab0-debb-4898-865f-0be099a8af45",
+            "item": {
+              "name": "ECOSPRIN GOLD 20 CAP",
+              "company": "USV",
+              "pack": "1*15",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "EGTC26058",
+            "expiry": "2028-01",
+            "qty": 6,
+            "free_qty": 0,
+            "mrp": 199.75,
+            "purchase_rate": 159.8,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 891.68,
+            "cgst": 22.29,
+            "sgst": 22.29,
+            "igst": 0,
+            "total_amount": 936.27
+          }
+        ]
+      },
+      "created_at": "2026-12-19 11:07:53"
+    }
+  ]
+}
