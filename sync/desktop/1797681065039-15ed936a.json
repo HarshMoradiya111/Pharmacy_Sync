@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797681065039-15ed936a",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T11:51:05.039Z",
+  "changes": [
+    {
+      "sync_uuid": "aa5bc956-4ca6-4d3e-a026-cf1d4529f552",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320301",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 219.45,
+        "discount_amount": 21.95,
+        "cgst": 15.06,
+        "sgst": 15.06,
+        "igst": 0,
+        "round_off": 0.5,
+        "other_amount": 0,
+        "net_amount": 198,
+        "payment_mode": "cash",
+        "paid_amount": 198,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "7dc2f9e8-b266-4ec6-a61e-b0c962439027",
+            "item": {
+              "name": "TEDIBAR-SOAP",
+              "company": "CURATIO HEALTHCARE PVT.LTD",
+              "pack": "75GM",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 219.45
+            },
+            "batch_no": "TD240101",
+            "expiry": "2028-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 219.45,
+            "sale_rate": 185.97,
+            "discount_percent": 10,
+            "gst_percent": 18,
+            "taxable_amount": 167.38,
+            "cgst": 15.06,
+            "sgst": 15.06,
+            "igst": 0,
+            "total_amount": 197.5
+          }
+        ]
+      },
+      "created_at": "2026-12-19 11:51:02"
+    }
+  ]
+}
