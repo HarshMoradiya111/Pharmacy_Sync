@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797666969587-5c62fd4c",
+  "device_id": "laptop",
+  "created_at": "2026-12-19T07:56:09.587Z",
+  "changes": [
+    {
+      "sync_uuid": "2632b184-e709-4568-b8c5-461dbf28bb5b",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320271",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 133.7,
+        "discount_amount": 17.84,
+        "cgst": 2.76,
+        "sgst": 2.76,
+        "igst": 0,
+        "round_off": 0.14,
+        "other_amount": 0,
+        "net_amount": 116,
+        "payment_mode": "cash",
+        "paid_amount": 116,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "0138dbc8-708b-4a2c-8224-5fe6e88014bb",
+            "item": {
+              "name": "SWASTIK ISABGOL 50GM",
+              "company": "GUJRAT SAT ISABGOL FACTORY",
+              "pack": "50GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 89
+            },
+            "batch_no": "123",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 89,
+            "sale_rate": 84.76,
+            "discount_percent": 10,
+            "gst_percent": 5,
+            "taxable_amount": 76.29,
+            "cgst": 1.91,
+            "sgst": 1.91,
+            "igst": 0,
+            "total_amount": 80.1
+          },
+          {
+            "item_sync_uuid": "8aa6029d-952f-442b-8db8-301dfb30130e",
+            "item": {
+              "name": "RBSON-D CAP",
+              "company": "UNISON PHARMA.",
+              "pack": "10CAP",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 44.7
+            },
+            "batch_no": "240330029",
+            "expiry": "2027-11",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 44.7,
+            "sale_rate": 42.57,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 34.06,
+            "cgst": 0.85,
+            "sgst": 0.85,
+            "igst": 0,
+            "total_amount": 35.76
+          }
+        ]
+      },
+      "created_at": "2026-12-19 07:56:07"
+    }
+  ]
+}
