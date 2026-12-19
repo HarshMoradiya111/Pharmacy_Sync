@@ -1,0 +1,130 @@
+{
+  "batch_id": "1797678531588-4af41eab",
+  "device_id": "laptop",
+  "created_at": "2026-12-19T11:08:51.588Z",
+  "changes": [
+    {
+      "sync_uuid": "03e0609a-2ac7-438f-bcb0-fe5183877ba9",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47522",
+        "supplier": {
+          "name": "RAVI DISTRIBUTOR'S",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "HD48263",
+        "bill_date": "2026-12-19",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 414.5,
+        "discount_amount": 6.22,
+        "cgst": 10.21,
+        "sgst": 10.21,
+        "igst": 0,
+        "round_off": 0.3,
+        "net_amount": 429,
+        "items": [
+          {
+            "item_sync_uuid": "ab27a24a-c9d1-45c1-ae2e-6a13dddaf1e4",
+            "item": {
+              "name": "QUALDRIDERM. 15GM (ALIVE)",
+              "company": "ALI",
+              "pack": "1*15G",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "IB26411",
+            "expiry": "2028-06",
+            "qty": 5,
+            "free_qty": 0,
+            "mrp": 99,
+            "purchase_rate": 16.5,
+            "discount_percent": 1.5,
+            "gst_percent": 5,
+            "taxable_amount": 81.26,
+            "cgst": 2.03,
+            "sgst": 2.03,
+            "igst": 0,
+            "total_amount": 85.33
+          },
+          {
+            "item_sync_uuid": "749996b5-b4a4-41d4-b333-912161aa1eeb",
+            "item": {
+              "name": "COBAFAST 2500 INJ.1ML",
+              "company": "LEE",
+              "pack": "1ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "LFP26121",
+            "expiry": "2028-07",
+            "qty": 8,
+            "free_qty": 2,
+            "mrp": 95,
+            "purchase_rate": 22.5,
+            "discount_percent": 1.5,
+            "gst_percent": 5,
+            "taxable_amount": 177.3,
+            "cgst": 4.43,
+            "sgst": 4.43,
+            "igst": 0,
+            "total_amount": 186.17
+          },
+          {
+            "item_sync_uuid": "a21c0c73-5d03-4d59-9da7-753e0b70bd48",
+            "item": {
+              "name": "CHLORMIST COOL EYE DROP 10ML",
+              "company": "SMA",
+              "pack": "1X10M",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "CME092603",
+            "expiry": "2028-08",
+            "qty": 5,
+            "free_qty": 1,
+            "mrp": 70.45,
+            "purchase_rate": 22,
+            "discount_percent": 1.5,
+            "gst_percent": 5,
+            "taxable_amount": 108.35,
+            "cgst": 2.71,
+            "sgst": 2.71,
+            "igst": 0,
+            "total_amount": 113.77
+          },
+          {
+            "item_sync_uuid": "9b133a32-1563-4bf2-8eb4-d8fc0317dd6a",
+            "item": {
+              "name": "CHLORMIST [EYE-APLICAP]",
+              "company": "SMA",
+              "pack": "100CA",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "EDA-26083",
+            "expiry": "2028-09",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 150,
+            "purchase_rate": 42,
+            "discount_percent": 1.5,
+            "gst_percent": 5,
+            "taxable_amount": 41.37,
+            "cgst": 1.03,
+            "sgst": 1.03,
+            "igst": 0,
+            "total_amount": 43.44
+          }
+        ]
+      },
+      "created_at": "2026-12-19 11:08:49"
+    }
+  ]
+}
