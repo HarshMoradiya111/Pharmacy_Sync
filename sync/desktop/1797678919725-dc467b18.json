@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797678919725-dc467b18",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T11:15:19.726Z",
+  "changes": [
+    {
+      "sync_uuid": "7896c403-5542-4654-b708-fa81e0d5180a",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320293",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "9979792829",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 335.26,
+        "discount_amount": 67.05,
+        "cgst": 6.39,
+        "sgst": 6.39,
+        "igst": 0,
+        "round_off": -0.21,
+        "other_amount": 0,
+        "net_amount": 268,
+        "payment_mode": "cash",
+        "paid_amount": 268,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "a437e325-c86d-480c-8d7f-0c2ca3b4674d",
+            "item": {
+              "name": "TRAMACAD-P TAB. (1X15)",
+              "company": "",
+              "pack": "1X15T",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 167.63
+            },
+            "batch_no": "JKLB26002",
+            "expiry": "2028-06",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 167.63,
+            "sale_rate": 159.65,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 255.44,
+            "cgst": 6.39,
+            "sgst": 6.39,
+            "igst": 0,
+            "total_amount": 268.21
+          }
+        ]
+      },
+      "created_at": "2026-12-19 11:15:16"
+    }
+  ]
+}
