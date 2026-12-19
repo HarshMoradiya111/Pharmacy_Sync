@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797702460754-ad72f40a",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T17:47:40.755Z",
+  "changes": [
+    {
+      "sync_uuid": "106b0c3d-98ae-41f0-8766-776c84701b46",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320378",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 180,
+        "discount_amount": 9,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 171,
+        "payment_mode": "cash",
+        "paid_amount": 171,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "1b8b06aa-13f2-4990-827d-63db86d38c6b",
+            "item": {
+              "name": "MANFORCE CONDOM 20PC",
+              "company": "MANKIND PHARMACEUTICALS",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 180
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 180,
+            "sale_rate": 180,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 171,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 171
+          }
+        ]
+      },
+      "created_at": "2026-12-19 17:47:37"
+    }
+  ]
+}
