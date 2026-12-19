@@ -1,0 +1,245 @@
+{
+  "batch_id": "1797676743523-733543b7",
+  "device_id": "laptop",
+  "created_at": "2026-12-19T10:39:03.524Z",
+  "changes": [
+    {
+      "sync_uuid": "027dd733-5816-484d-b7e2-53213df6cf75",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47512",
+        "supplier": {
+          "name": "DHRUVA ENTERPRISE",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "TAX82974",
+        "bill_date": "2026-12-14",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 1196.73,
+        "discount_amount": 0,
+        "cgst": 29.92,
+        "sgst": 29.92,
+        "igst": 0,
+        "round_off": 0.43,
+        "net_amount": 1257,
+        "items": [
+          {
+            "item_sync_uuid": "e44153fd-1e7a-4061-9a70-a71d9ff60cc6",
+            "item": {
+              "name": "CLINIC PLUS STRONG&SHINE SHMP 6 ML",
+              "company": "",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 16,
+            "free_qty": 0,
+            "mrp": 1,
+            "purchase_rate": 0.77,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 12.32,
+            "cgst": 0.31,
+            "sgst": 0.31,
+            "igst": 0,
+            "total_amount": 12.94
+          },
+          {
+            "item_sync_uuid": "fc93b07b-a412-462a-a093-4db17dd31d57",
+            "item": {
+              "name": "CLP S&L SHMP 6 ML WITH 50% EXTRA",
+              "company": "",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 16,
+            "free_qty": 0,
+            "mrp": 1,
+            "purchase_rate": 0.77,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 12.32,
+            "cgst": 0.31,
+            "sgst": 0.31,
+            "igst": 0,
+            "total_amount": 12.94
+          },
+          {
+            "item_sync_uuid": "149e6666-53cb-4056-b2ee-fe8c4023086a",
+            "item": {
+              "name": "CP OCN S&S SHMP 175ML",
+              "company": "",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 169,
+            "purchase_rate": 146.32,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 146.32,
+            "cgst": 3.66,
+            "sgst": 3.66,
+            "igst": 0,
+            "total_amount": 153.64
+          },
+          {
+            "item_sync_uuid": "a99be744-42ed-4b77-9680-b06a2a7abf6a",
+            "item": {
+              "name": "CP OCN S&S SHMP 355ML",
+              "company": "",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 385,
+            "purchase_rate": 333.33,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 333.33,
+            "cgst": 8.33,
+            "sgst": 8.33,
+            "igst": 0,
+            "total_amount": 350
+          },
+          {
+            "item_sync_uuid": "700750d6-85ec-4b4a-b622-d353a5363b5a",
+            "item": {
+              "name": "DOVE MEN+ CARE AD 2IN1 SHMP+COND LCS",
+              "company": "",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 192,
+            "free_qty": 0,
+            "mrp": 2,
+            "purchase_rate": 1.46,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 280.32,
+            "cgst": 7.01,
+            "sgst": 7.01,
+            "igst": 0,
+            "total_amount": 294.34
+          },
+          {
+            "item_sync_uuid": "012437af-403d-4dbe-a3f6-90d801d9a29a",
+            "item": {
+              "name": "DOVE MEN+ CARE T&S 2IN1 SHMP+COND LCS",
+              "company": "",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 192,
+            "free_qty": 0,
+            "mrp": 2,
+            "purchase_rate": 1.46,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 280.32,
+            "cgst": 7.01,
+            "sgst": 7.01,
+            "igst": 0,
+            "total_amount": 294.34
+          },
+          {
+            "item_sync_uuid": "e7ebea9d-0b0d-4ef1-ba96-03523b1c79fb",
+            "item": {
+              "name": "SUNSILK THICK&LONG+SH-KERA-PRO FOR 5.5ML",
+              "company": "",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 16,
+            "free_qty": 0,
+            "mrp": 1,
+            "purchase_rate": 0.77,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 12.32,
+            "cgst": 0.31,
+            "sgst": 0.31,
+            "igst": 0,
+            "total_amount": 12.94
+          },
+          {
+            "item_sync_uuid": "b88a3dda-fab8-4b78-b606-de7c7cbd8cc5",
+            "item": {
+              "name": "TRESEMME KERATIN SMOOTH+ SH 60X85ML",
+              "company": "",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 69,
+            "purchase_rate": 59.74,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 119.48,
+            "cgst": 2.99,
+            "sgst": 2.99,
+            "igst": 0,
+            "total_amount": 125.45
+          },
+          {
+            "item_sync_uuid": "44e1c406-2536-4b00-878b-5ed204360875",
+            "item": {
+              "name": "ADJUSTMENT: BTPR-EDLP Dove AD + Clean & Fresh LCS 1% Assortment BTPR North+West-GT+RD+RU MOC 12 45110665",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 0,
+            "purchase_rate": 0,
+            "discount_percent": 0,
+            "gst_percent": 12,
+            "taxable_amount": 0,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 0
+          }
+        ]
+      },
+      "created_at": "2026-12-19 10:39:01"
+    }
+  ]
+}
