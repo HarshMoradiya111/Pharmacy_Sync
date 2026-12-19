@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797680462667-cbee0615",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T11:41:02.667Z",
+  "changes": [
+    {
+      "sync_uuid": "6c023391-372a-4698-a4f2-e4a67b8d9d42",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320297",
+        "customer": null,
+        "customer_name": "HARSH",
+        "customer_phone": "8160730726",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 399,
+        "discount_amount": 79.8,
+        "cgst": 7.6,
+        "sgst": 7.6,
+        "igst": 0,
+        "round_off": -0.2,
+        "other_amount": 0,
+        "net_amount": 319,
+        "payment_mode": "cash",
+        "paid_amount": 319,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "7315a59b-5bd7-4046-bf4e-d4bf2fab0c7b",
+            "item": {
+              "name": "SANFE TAM REMOVAL",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 399
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 399,
+            "sale_rate": 380,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 304,
+            "cgst": 7.6,
+            "sgst": 7.6,
+            "igst": 0,
+            "total_amount": 319.2
+          }
+        ]
+      },
+      "created_at": "2026-12-19 11:41:00"
+    }
+  ]
+}
