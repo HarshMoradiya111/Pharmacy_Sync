@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797682198926-e9ddc6d4",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T12:09:58.926Z",
+  "changes": [
+    {
+      "sync_uuid": "a19c1647-baee-4bec-96de-1dd379cad973",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320309",
+        "customer": null,
+        "customer_name": "JEEL",
+        "customer_phone": "9327728267",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 167.88,
+        "discount_amount": 33.58,
+        "cgst": 3.2,
+        "sgst": 3.2,
+        "igst": 0,
+        "round_off": -0.3,
+        "other_amount": 0,
+        "net_amount": 134,
+        "payment_mode": "cash",
+        "paid_amount": 134,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "6a39fb74-ffef-43eb-93e4-c033f955f1ed",
+            "item": {
+              "name": "RAMIPRES 2.5 CAP",
+              "company": "CARMINO COSMETICS",
+              "pack": "10 CAP",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 55.96
+            },
+            "batch_no": "5BA1253",
+            "expiry": "2028-04",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 55.96,
+            "sale_rate": 53.3,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 127.91,
+            "cgst": 3.2,
+            "sgst": 3.2,
+            "igst": 0,
+            "total_amount": 134.3
+          }
+        ]
+      },
+      "created_at": "2026-12-19 12:09:56"
+    }
+  ]
+}
