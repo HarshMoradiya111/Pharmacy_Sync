@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797692616420-26ff75a4",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T15:03:36.420Z",
+  "changes": [
+    {
+      "sync_uuid": "8837ca67-7b20-4f04-a835-b30214173f1d",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320347",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 260,
+        "discount_amount": 13,
+        "cgst": 13.23,
+        "sgst": 13.23,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 247,
+        "payment_mode": "cash",
+        "paid_amount": 247,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "2048d8ca-37ac-49a3-a04c-d619afe93d58",
+            "item": {
+              "name": "KESHROOT SHAMPOO",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 260
+            },
+            "batch_no": "OPENING",
+            "expiry": "2029-09",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 260,
+            "sale_rate": 232.14,
+            "discount_percent": 5,
+            "gst_percent": 12,
+            "taxable_amount": 220.54,
+            "cgst": 13.23,
+            "sgst": 13.23,
+            "igst": 0,
+            "total_amount": 247
+          }
+        ]
+      },
+      "created_at": "2026-12-19 15:03:33"
+    }
+  ]
+}
