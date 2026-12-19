@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797696310794-69a7812f",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T16:05:10.795Z",
+  "changes": [
+    {
+      "sync_uuid": "b604fd0a-91aa-49ee-a775-2b749a94a58c",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320358",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 1300,
+        "discount_amount": 0,
+        "cgst": 30.95,
+        "sgst": 30.95,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 1300,
+        "payment_mode": "cash",
+        "paid_amount": 1300,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "f6627386-e0f6-4fbe-9525-c7f4f1de08b4",
+            "item": {
+              "name": "COMMOD",
+              "company": "SURGICAL COS",
+              "pack": "1*1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 1300
+            },
+            "batch_no": "MRP-1300",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 1300,
+            "sale_rate": 1238.1,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 1238.1,
+            "cgst": 30.95,
+            "sgst": 30.95,
+            "igst": 0,
+            "total_amount": 1300
+          }
+        ]
+      },
+      "created_at": "2026-12-19 16:05:07"
+    }
+  ]
+}
