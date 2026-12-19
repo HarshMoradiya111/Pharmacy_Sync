@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797673630684-49ee0f0a",
+  "device_id": "laptop",
+  "created_at": "2026-12-19T09:47:10.685Z",
+  "changes": [
+    {
+      "sync_uuid": "c44a57f6-c5e8-4c48-8e3e-260651a02efd",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47523",
+        "supplier": {
+          "name": "RAVI DISTRIBUTORS",
+          "type": "supplier",
+          "phone": "2560735",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "HD48122",
+        "bill_date": "2026-12-19",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 210,
+        "discount_amount": 3.15,
+        "cgst": 5.17,
+        "sgst": 5.17,
+        "igst": 0,
+        "round_off": -0.19,
+        "net_amount": 217,
+        "items": [
+          {
+            "item_sync_uuid": "a437e325-c86d-480c-8d7f-0c2ca3b4674d",
+            "item": {
+              "name": "TRAMACAD-P TAB. (1X15)",
+              "company": "",
+              "pack": "1X15T",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "JKLB26002",
+            "expiry": "2028-06",
+            "qty": 6,
+            "free_qty": 0,
+            "mrp": 167.63,
+            "purchase_rate": 35,
+            "discount_percent": 1.5,
+            "gst_percent": 5,
+            "taxable_amount": 206.85,
+            "cgst": 5.17,
+            "sgst": 5.17,
+            "igst": 0,
+            "total_amount": 217.19
+          }
+        ]
+      },
+      "created_at": "2026-12-19 09:47:09"
+    }
+  ]
+}
