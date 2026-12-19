@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797676467689-9e45e660",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T10:34:27.689Z",
+  "changes": [
+    {
+      "sync_uuid": "170a5fea-7d52-4cbd-8f1c-e23113973686",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320291",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "8799481632",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 70,
+        "discount_amount": 7,
+        "cgst": 1.5,
+        "sgst": 1.5,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 63,
+        "payment_mode": "cash",
+        "paid_amount": 63,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "5ae55e39-d073-49cf-a0a4-c59458e79a5b",
+            "item": {
+              "name": "CAR TISSUE",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 70
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 70,
+            "sale_rate": 66.67,
+            "discount_percent": 10,
+            "gst_percent": 5,
+            "taxable_amount": 60,
+            "cgst": 1.5,
+            "sgst": 1.5,
+            "igst": 0,
+            "total_amount": 63
+          }
+        ]
+      },
+      "created_at": "2026-12-19 10:34:25"
+    }
+  ]
+}
