@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797670719081-52e9fba2",
+  "device_id": "laptop",
+  "created_at": "2026-12-19T08:58:39.081Z",
+  "changes": [
+    {
+      "sync_uuid": "5353f63d-8a9a-45d1-82dc-ae81097b1836",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320277",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 110,
+        "discount_amount": 5.5,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0.5,
+        "other_amount": 0,
+        "net_amount": 105,
+        "payment_mode": "cash",
+        "paid_amount": 105,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "ba03cc7f-c592-49ef-9d08-a32faf967f80",
+            "item": {
+              "name": "HARPIC FRESH LEMON",
+              "company": "RECKITT BENCKISER (INDIA) LTD.",
+              "pack": "500ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 110
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 110,
+            "sale_rate": 110,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 104.5,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 104.5
+          }
+        ]
+      },
+      "created_at": "2026-12-19 08:58:36"
+    }
+  ]
+}
