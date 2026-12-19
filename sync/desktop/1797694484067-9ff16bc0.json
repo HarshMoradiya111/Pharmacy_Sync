@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797694484067-9ff16bc0",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T15:34:44.067Z",
+  "changes": [
+    {
+      "sync_uuid": "6d34083c-fa05-4417-b1c1-003e39b0745e",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320354",
+        "customer": null,
+        "customer_name": "HIREN BHAI",
+        "customer_phone": "8347717900",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 184.57,
+        "discount_amount": 36.91,
+        "cgst": 3.52,
+        "sgst": 3.52,
+        "igst": 0,
+        "round_off": 0.34,
+        "other_amount": 0,
+        "net_amount": 148,
+        "payment_mode": "cash",
+        "paid_amount": 148,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "739d1015-c3ca-4442-ad33-9efc5378fb35",
+            "item": {
+              "name": "FORACORT 200 ROTACAP",
+              "company": "CIPLA LTD",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 369.16
+            },
+            "batch_no": "SA32561",
+            "expiry": "2028-03",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 184.57,
+            "sale_rate": 175.78,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 140.62,
+            "cgst": 3.52,
+            "sgst": 3.52,
+            "igst": 0,
+            "total_amount": 147.66
+          }
+        ]
+      },
+      "created_at": "2026-12-19 15:34:41"
+    }
+  ]
+}
