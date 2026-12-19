@@ -1,0 +1,107 @@
+{
+  "batch_id": "1797682177924-78d719fb",
+  "device_id": "laptop",
+  "created_at": "2026-12-19T12:09:37.924Z",
+  "changes": [
+    {
+      "sync_uuid": "9ade3780-fa95-4986-9286-856538d82f66",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47526",
+        "supplier": {
+          "name": "BHARAT MEDICAL AGENCY",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "T-121366",
+        "bill_date": "2026-12-19",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 960.98,
+        "discount_amount": 19.22,
+        "cgst": 23.54,
+        "sgst": 23.54,
+        "igst": 0,
+        "round_off": 0.16,
+        "net_amount": 989,
+        "items": [
+          {
+            "item_sync_uuid": "929c16df-5f2b-498e-91ab-f4c5d0157388",
+            "item": {
+              "name": "D SOURCE DROPS 30ML",
+              "company": "UNIPE",
+              "pack": "30 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "A26260",
+            "expiry": "2028-03",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 98.44,
+            "purchase_rate": 75,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 213.75,
+            "cgst": 5.34,
+            "sgst": 5.34,
+            "igst": 0,
+            "total_amount": 224.44
+          },
+          {
+            "item_sync_uuid": "7c7391f4-78c1-4af7-9aba-8be4bb1e7c7c",
+            "item": {
+              "name": "ACPAL SOAP (NO EXPIRY)",
+              "company": "ABC H",
+              "pack": "75GM",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "2605",
+            "expiry": "2029-08",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 100,
+            "purchase_rate": 76.19,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 144.76,
+            "cgst": 3.62,
+            "sgst": 3.62,
+            "igst": 0,
+            "total_amount": 152
+          },
+          {
+            "item_sync_uuid": "9add7391-fae0-45b8-a235-b12fbf328644",
+            "item": {
+              "name": "LTK 50 TAB",
+              "company": "UNISO",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "260810924",
+            "expiry": "2028-07",
+            "qty": 20,
+            "free_qty": 0,
+            "mrp": 38.3,
+            "purchase_rate": 29.18,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 554.42,
+            "cgst": 13.86,
+            "sgst": 13.86,
+            "igst": 0,
+            "total_amount": 582.14
+          }
+        ]
+      },
+      "created_at": "2026-12-19 12:09:35"
+    }
+  ]
+}
