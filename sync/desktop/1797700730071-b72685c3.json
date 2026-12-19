@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797700730071-b72685c3",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T17:18:50.072Z",
+  "changes": [
+    {
+      "sync_uuid": "d135d3e4-609f-4792-a07c-74fc78aef472",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320374",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 59,
+        "discount_amount": 0,
+        "cgst": 1.4,
+        "sgst": 1.4,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 59,
+        "payment_mode": "cash",
+        "paid_amount": 59,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "18e70e92-a925-42ec-95cf-44c1949f9ce3",
+            "item": {
+              "name": "VICKS BABY RUB 25ML",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 59
+            },
+            "batch_no": "MRP-59",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 59,
+            "sale_rate": 56.19,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 56.19,
+            "cgst": 1.4,
+            "sgst": 1.4,
+            "igst": 0,
+            "total_amount": 59
+          }
+        ]
+      },
+      "created_at": "2026-12-19 17:18:47"
+    }
+  ]
+}
