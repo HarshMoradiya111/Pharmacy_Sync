@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797679520899-eec7d8dc",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T11:25:20.899Z",
+  "changes": [
+    {
+      "sync_uuid": "74201941-2722-4277-a79e-63dc40ae7781",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320295",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 157,
+        "discount_amount": 6.25,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0.25,
+        "other_amount": 0,
+        "net_amount": 151,
+        "payment_mode": "cash",
+        "paid_amount": 151,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "b7814286-7627-4306-93cf-8dbdf9480533",
+            "item": {
+              "name": "LASER ULTRA",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 125
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 125,
+            "sale_rate": 125,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 118.75,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 118.75
+          },
+          {
+            "item_sync_uuid": "b9c0d809-d2cb-40b8-b0bf-48a47554676e",
+            "item": {
+              "name": "FELICE EAR STIK",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 32
+            },
+            "batch_no": "MRP-32",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 32,
+            "sale_rate": 32,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 32,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 32
+          }
+        ]
+      },
+      "created_at": "2026-12-19 11:25:17"
+    }
+  ]
+}
