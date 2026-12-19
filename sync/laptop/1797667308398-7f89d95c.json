@@ -1,0 +1,84 @@
+{
+  "batch_id": "1797667308398-7f89d95c",
+  "device_id": "laptop",
+  "created_at": "2026-12-19T08:01:48.398Z",
+  "changes": [
+    {
+      "sync_uuid": "df11372b-578d-4c4d-9919-b10ee7f9b392",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47521",
+        "supplier": {
+          "name": "KIRAN MEDICINE",
+          "type": "supplier",
+          "phone": "9825196265",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "87151",
+        "bill_date": "2026-12-19",
+        "payment_mode": "cash",
+        "paid_amount": 449,
+        "notes": "",
+        "subtotal": 428,
+        "discount_amount": 0,
+        "cgst": 10.7,
+        "sgst": 10.7,
+        "igst": 0,
+        "round_off": -0.4,
+        "net_amount": 449,
+        "items": [
+          {
+            "item_sync_uuid": "58e9ca8e-dfeb-4ce0-95f4-6ad547a2a560",
+            "item": {
+              "name": "cadcaljoint rose tab",
+              "company": "cadila",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "169",
+            "expiry": "2027-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 321.1,
+            "purchase_rate": 48,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 48,
+            "cgst": 1.2,
+            "sgst": 1.2,
+            "igst": 0,
+            "total_amount": 50.4
+          },
+          {
+            "item_sync_uuid": "58e9ca8e-dfeb-4ce0-95f4-6ad547a2a560",
+            "item": {
+              "name": "cadcaljoint rose tab",
+              "company": "cadila",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "192",
+            "expiry": "2028-02",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 3210,
+            "purchase_rate": 380,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 380,
+            "cgst": 9.5,
+            "sgst": 9.5,
+            "igst": 0,
+            "total_amount": 399
+          }
+        ]
+      },
+      "created_at": "2026-12-19 08:01:46"
+    }
+  ]
+}
