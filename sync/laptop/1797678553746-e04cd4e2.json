@@ -1,0 +1,107 @@
+{
+  "batch_id": "1797678553746-e04cd4e2",
+  "device_id": "laptop",
+  "created_at": "2026-12-19T11:09:13.746Z",
+  "changes": [
+    {
+      "sync_uuid": "020466ce-6d7c-4564-92b0-490735385df5",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47524",
+        "supplier": {
+          "name": "RAVI DISTRIBUTOR'S",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "HD48269",
+        "bill_date": "2026-12-19",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 480.75,
+        "discount_amount": 7.21,
+        "cgst": 11.84,
+        "sgst": 11.84,
+        "igst": 0,
+        "round_off": -0.22,
+        "net_amount": 497,
+        "items": [
+          {
+            "item_sync_uuid": "234372c0-23ea-46a3-8515-e190986f5573",
+            "item": {
+              "name": "CIPLADINE OINTMENT. 20GM",
+              "company": "CIP",
+              "pack": "20GM",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "CHO60115",
+            "expiry": "2028-04",
+            "qty": 5,
+            "free_qty": 0,
+            "mrp": 67.17,
+            "purchase_rate": 41.25,
+            "discount_percent": 1.5,
+            "gst_percent": 5,
+            "taxable_amount": 203.16,
+            "cgst": 5.08,
+            "sgst": 5.08,
+            "igst": 0,
+            "total_amount": 213.31
+          },
+          {
+            "item_sync_uuid": "7065f28e-db5d-4886-bbcc-480e5fb8bdee",
+            "item": {
+              "name": "CIPLADINE OINTMENT. 10GM",
+              "company": "CIP",
+              "pack": "10GM",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "N0260192",
+            "expiry": "2028-03",
+            "qty": 5,
+            "free_qty": 0,
+            "mrp": 36.22,
+            "purchase_rate": 26,
+            "discount_percent": 1.5,
+            "gst_percent": 5,
+            "taxable_amount": 128.05,
+            "cgst": 3.2,
+            "sgst": 3.2,
+            "igst": 0,
+            "total_amount": 134.45
+          },
+          {
+            "item_sync_uuid": "4d04164d-e908-44bc-a2dd-5b8d268af5c0",
+            "item": {
+              "name": "CIPLADINE OINTMENT. 15GM",
+              "company": "CIP",
+              "pack": "15GM",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "N0260432",
+            "expiry": "2028-05",
+            "qty": 5,
+            "free_qty": 0,
+            "mrp": 54.35,
+            "purchase_rate": 28.9,
+            "discount_percent": 1.5,
+            "gst_percent": 5,
+            "taxable_amount": 142.33,
+            "cgst": 3.56,
+            "sgst": 3.56,
+            "igst": 0,
+            "total_amount": 149.45
+          }
+        ]
+      },
+      "created_at": "2026-12-19 11:09:11"
+    }
+  ]
+}
