@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797689757895-bff5e643",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T14:15:57.895Z",
+  "changes": [
+    {
+      "sync_uuid": "923b9f82-6ca5-4425-9f90-aa7656c3e2fd",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320334",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 179,
+        "discount_amount": 6.45,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0.45,
+        "other_amount": 0,
+        "net_amount": 173,
+        "payment_mode": "cash",
+        "paid_amount": 173,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "7fb437f8-a879-492f-883e-f4966a80a846",
+            "item": {
+              "name": "CLOSE UP LMN 150G",
+              "company": "HINDUSTAN UNILEVER LTD.",
+              "pack": "150GM",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 129
+            },
+            "batch_no": "MRP-129",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 129,
+            "sale_rate": 129,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 122.55,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 122.55
+          },
+          {
+            "item_sync_uuid": "501225f2-13f4-49c9-89fc-3959cb05f6dc",
+            "item": {
+              "name": "ULIYA",
+              "company": "GENARAL PRODUCT",
+              "pack": "1 PC.",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 60
+            },
+            "batch_no": "123 (50)",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 50,
+            "sale_rate": 50,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 50,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 50
+          }
+        ]
+      },
+      "created_at": "2026-12-19 14:15:55"
+    }
+  ]
+}
