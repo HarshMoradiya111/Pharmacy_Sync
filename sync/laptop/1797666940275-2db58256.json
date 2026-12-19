@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797666940275-2db58256",
+  "device_id": "laptop",
+  "created_at": "2026-12-19T07:55:40.275Z",
+  "changes": [
+    {
+      "sync_uuid": "b8fa4857-46f0-44af-88d4-acbb1efe505b",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320270",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 220,
+        "discount_amount": 11,
+        "cgst": 10.14,
+        "sgst": 10.14,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 209,
+        "payment_mode": "cash",
+        "paid_amount": 209,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "de882915-8e53-452c-976a-926aea6140bb",
+            "item": {
+              "name": "HIMALAYA BABY LOTION",
+              "company": "HIMALAYA DRUG CO.",
+              "pack": "100G",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 140
+            },
+            "batch_no": "MRP-140",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 140,
+            "sale_rate": 118.64,
+            "discount_percent": 5,
+            "gst_percent": 18,
+            "taxable_amount": 112.71,
+            "cgst": 10.14,
+            "sgst": 10.14,
+            "igst": 0,
+            "total_amount": 133
+          },
+          {
+            "item_sync_uuid": "6d36afec-9a4f-493d-bba0-1a4123440aa2",
+            "item": {
+              "name": "HIMALAYA HAIR OIL 120",
+              "company": "HIMALAYA DRUG CO.",
+              "pack": "120 ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 75
+            },
+            "batch_no": "MRP-80",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 80,
+            "sale_rate": 80,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 76,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 76
+          }
+        ]
+      },
+      "created_at": "2026-12-19 07:55:37"
+    }
+  ]
+}
