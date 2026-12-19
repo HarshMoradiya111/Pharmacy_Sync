@@ -1,0 +1,133 @@
+{
+  "batch_id": "1797683270926-f0b26abe",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T12:27:50.926Z",
+  "changes": [
+    {
+      "sync_uuid": "22f753a9-ed3d-479c-b62c-40f6632a2c5c",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320311",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 122.96,
+        "discount_amount": 0,
+        "cgst": 2.93,
+        "sgst": 2.93,
+        "igst": 0,
+        "round_off": 0.04,
+        "other_amount": 0,
+        "net_amount": 123,
+        "payment_mode": "cash",
+        "paid_amount": 123,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "9c2af26e-36b2-48bc-a4d9-faa924de6fd6",
+            "item": {
+              "name": "NIMESON-P TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 46.69
+            },
+            "batch_no": "240410362",
+            "expiry": "2027-03",
+            "qty_packs": 0,
+            "units_sold": 2,
+            "mrp": 46.69,
+            "sale_rate": 44.47,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 8.89,
+            "cgst": 0.22,
+            "sgst": 0.22,
+            "igst": 0,
+            "total_amount": 9.34
+          },
+          {
+            "item_sync_uuid": "8aa6029d-952f-442b-8db8-301dfb30130e",
+            "item": {
+              "name": "RBSON-D CAP",
+              "company": "UNISON PHARMA.",
+              "pack": "10CAP",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 44.7
+            },
+            "batch_no": "240330029",
+            "expiry": "2027-11",
+            "qty_packs": 0,
+            "units_sold": 2,
+            "mrp": 44.7,
+            "sale_rate": 42.57,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 8.51,
+            "cgst": 0.21,
+            "sgst": 0.21,
+            "igst": 0,
+            "total_amount": 8.94
+          },
+          {
+            "item_sync_uuid": "0af8752c-cfa0-49b3-8efe-1cd202258039",
+            "item": {
+              "name": "AZEE-500MG TAB",
+              "company": "PROTEC (CIPLA)",
+              "pack": "3 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 5,
+              "mrp": 125.88
+            },
+            "batch_no": "5SN2016",
+            "expiry": "2029-08",
+            "qty_packs": 0,
+            "units_sold": 2,
+            "mrp": 126.71,
+            "sale_rate": 120.68,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 48.27,
+            "cgst": 1.21,
+            "sgst": 1.21,
+            "igst": 0,
+            "total_amount": 50.68
+          },
+          {
+            "item_sync_uuid": "dc406e30-18e9-4947-acc1-680b77c6e63a",
+            "item": {
+              "name": "TUSQ-D LOZENGES TAB",
+              "company": "BLUE CROSS LAB.LTD.",
+              "pack": "6 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 55.5
+            },
+            "batch_no": "ZKF2403",
+            "expiry": "2027-03",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 54,
+            "sale_rate": 51.43,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 51.43,
+            "cgst": 1.29,
+            "sgst": 1.29,
+            "igst": 0,
+            "total_amount": 54
+          }
+        ]
+      },
+      "created_at": "2026-12-19 12:27:50"
+    }
+  ]
+}
