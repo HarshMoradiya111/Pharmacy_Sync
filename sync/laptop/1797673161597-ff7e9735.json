@@ -1,0 +1,176 @@
+{
+  "batch_id": "1797673161597-ff7e9735",
+  "device_id": "laptop",
+  "created_at": "2026-12-19T09:39:21.598Z",
+  "changes": [
+    {
+      "sync_uuid": "c8ce1153-869a-4079-9bfa-3237887ddb5e",
+      "entity_type": "purchase",
+      "action": "update",
+      "payload": {
+        "bill_no": "PUR-47522",
+        "supplier": {
+          "name": "SAI PHARMA",
+          "type": "supplier",
+          "phone": "9825143900",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "PH8951",
+        "bill_date": "2026-12-16",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 1264.97,
+        "discount_amount": 0,
+        "cgst": 40.82,
+        "sgst": 40.82,
+        "igst": 0,
+        "round_off": 0.39,
+        "net_amount": 1347,
+        "items": [
+          {
+            "item_sync_uuid": "9d16c26b-1fab-4138-b273-d94f750c056b",
+            "item": {
+              "name": "OMNIGEL SPRAY 20GM 1*20GM*6",
+              "company": "",
+              "pack": "1*20G",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "OMG26033",
+            "expiry": "2028-04",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 113.91,
+            "purchase_rate": 72,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 216,
+            "cgst": 5.4,
+            "sgst": 5.4,
+            "igst": 0,
+            "total_amount": 226.8
+          },
+          {
+            "item_sync_uuid": "cc97a32a-aa4e-4fdf-865d-6966763a961d",
+            "item": {
+              "name": "GLYCERIN 200GM(AFFORD) 1*200GM",
+              "company": "",
+              "pack": "1*200C",
+              "gst_percent": 18,
+              "units_per_pack": 1
+            },
+            "batch_no": "AG048",
+            "expiry": "2027-08",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 130,
+            "purchase_rate": 57.5,
+            "discount_percent": 0,
+            "gst_percent": 18,
+            "taxable_amount": 115,
+            "cgst": 10.35,
+            "sgst": 10.35,
+            "igst": 0,
+            "total_amount": 135.7
+          },
+          {
+            "item_sync_uuid": "c5abf5ab-e6e7-4d82-8ae9-d8efd4f1926c",
+            "item": {
+              "name": "VIGOROMEN BULETT TAB 1*4T*12",
+              "company": "",
+              "pack": "1*4T*1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "VH607003",
+            "expiry": "2029-06",
+            "qty": 0,
+            "free_qty": 1,
+            "mrp": 1800,
+            "purchase_rate": 51.06,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 0,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 0
+          },
+          {
+            "item_sync_uuid": "bbd3e222-b79c-4d00-afd3-f756e7701b76",
+            "item": {
+              "name": "ROSE WATER 50ML(G M) 1*50ML*24",
+              "company": "",
+              "pack": "1*50M",
+              "gst_percent": 18,
+              "units_per_pack": 1
+            },
+            "batch_no": "021",
+            "expiry": "2028-02",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 30,
+            "purchase_rate": 13.25,
+            "discount_percent": 0,
+            "gst_percent": 18,
+            "taxable_amount": 26.5,
+            "cgst": 2.38,
+            "sgst": 2.38,
+            "igst": 0,
+            "total_amount": 31.27
+          },
+          {
+            "item_sync_uuid": "49e6bd18-17f6-49b2-9f9e-4bf6e87e80a4",
+            "item": {
+              "name": "CTZ TAB. 1*20*75",
+              "company": "",
+              "pack": "1*20*7",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "VH607014",
+            "expiry": "2029-07",
+            "qty": 75,
+            "free_qty": 0,
+            "mrp": 40.2,
+            "purchase_rate": 7.45,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 558.75,
+            "cgst": 13.97,
+            "sgst": 13.97,
+            "igst": 0,
+            "total_amount": 586.69
+          },
+          {
+            "item_sync_uuid": "605f47d1-836d-40bf-8597-67ce8f43ba69",
+            "item": {
+              "name": "GM MISERY PAIN BALM 15ML 1*15ML*12",
+              "company": "",
+              "pack": "1*15M",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "11",
+            "expiry": "2029-09",
+            "qty": 6,
+            "free_qty": 0,
+            "mrp": 100,
+            "purchase_rate": 58.12,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 348.72,
+            "cgst": 8.72,
+            "sgst": 8.72,
+            "igst": 0,
+            "total_amount": 366.16
+          }
+        ]
+      },
+      "created_at": "2026-12-19 09:39:19"
+    }
+  ]
+}
