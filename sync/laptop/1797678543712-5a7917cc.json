@@ -1,0 +1,176 @@
+{
+  "batch_id": "1797678543712-5a7917cc",
+  "device_id": "laptop",
+  "created_at": "2026-12-19T11:09:03.712Z",
+  "changes": [
+    {
+      "sync_uuid": "c760fd02-add3-48ad-982d-0c9d31ecc3d9",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47523",
+        "supplier": {
+          "name": "MARUTI PHARMA DISTRIBUTORS",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "DB-T/27268",
+        "bill_date": "2026-12-19",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 1567.18,
+        "discount_amount": 90.9,
+        "cgst": 36.91,
+        "sgst": 36.91,
+        "igst": 0,
+        "round_off": -0.09,
+        "net_amount": 1550,
+        "items": [
+          {
+            "item_sync_uuid": "42d3480d-de5c-43b9-8580-7b43806d20d6",
+            "item": {
+              "name": "BETADINE GARGLE 50",
+              "company": "WIN",
+              "pack": "50M",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "GC06826",
+            "expiry": "2027-08",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 200,
+            "purchase_rate": 152.38,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 144.76,
+            "cgst": 3.62,
+            "sgst": 3.62,
+            "igst": 0,
+            "total_amount": 152
+          },
+          {
+            "item_sync_uuid": "30404a01-f683-4295-a179-0a9e22c594c4",
+            "item": {
+              "name": "OZOMET PG 2",
+              "company": "OZO",
+              "pack": "1*10",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "B2F005060",
+            "expiry": "2028-06",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 60.27,
+            "purchase_rate": 45.92,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 85.41,
+            "cgst": 2.14,
+            "sgst": 2.14,
+            "igst": 0,
+            "total_amount": 89.68
+          },
+          {
+            "item_sync_uuid": "856945d1-5ebb-48fd-a035-778f13b00e91",
+            "item": {
+              "name": "ROSEDAY 5 CD6%",
+              "company": "USV",
+              "pack": "1*15",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "48021042",
+            "expiry": "2028-06",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 123.94,
+            "purchase_rate": 94.43,
+            "discount_percent": 6,
+            "gst_percent": 5,
+            "taxable_amount": 266.29,
+            "cgst": 6.66,
+            "sgst": 6.66,
+            "igst": 0,
+            "total_amount": 279.61
+          },
+          {
+            "item_sync_uuid": "44158d12-4b32-49db-8cfc-bbbdd28e79f8",
+            "item": {
+              "name": "FOLITRAX 15",
+              "company": "IPCA",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "GN2176032",
+            "expiry": "2028-01",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 311.7,
+            "purchase_rate": 237.49,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 451.23,
+            "cgst": 11.28,
+            "sgst": 11.28,
+            "igst": 0,
+            "total_amount": 473.79
+          },
+          {
+            "item_sync_uuid": "67dff288-43c2-4149-a98e-cd81ab90f024",
+            "item": {
+              "name": "GRILINCTUS SYRUP",
+              "company": "FRANCO-INDIA LTD.",
+              "pack": "100 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "GN2176032",
+            "expiry": "2028-01",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 146.2,
+            "purchase_rate": 111.39,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 207.19,
+            "cgst": 5.18,
+            "sgst": 5.18,
+            "igst": 0,
+            "total_amount": 217.54
+          },
+          {
+            "item_sync_uuid": "a493dac7-79cc-4207-98b2-6834609152d6",
+            "item": {
+              "name": "DYNAGLIPT M",
+              "company": "MAN",
+              "pack": "1*10",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "GOHPZ001",
+            "expiry": "2028-04",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 149.58,
+            "purchase_rate": 113.97,
+            "discount_percent": 6,
+            "gst_percent": 5,
+            "taxable_amount": 321.4,
+            "cgst": 8.03,
+            "sgst": 8.03,
+            "igst": 0,
+            "total_amount": 337.47
+          }
+        ]
+      },
+      "created_at": "2026-12-19 11:09:01"
+    }
+  ]
+}
