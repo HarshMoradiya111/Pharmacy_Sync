@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797674060752-2d262cb0",
+  "device_id": "laptop",
+  "created_at": "2026-12-19T09:54:20.752Z",
+  "changes": [
+    {
+      "sync_uuid": "6e14ed95-664a-40f9-8ed2-9bacfb3c8370",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47525",
+        "supplier": {
+          "name": "RUDRI DISTRIBUTORS",
+          "type": "supplier",
+          "phone": "98251 55330",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "RCS44781",
+        "bill_date": "2026-12-18",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 328.56,
+        "discount_amount": 6.57,
+        "cgst": 8.05,
+        "sgst": 8.05,
+        "igst": 0,
+        "round_off": -0.09,
+        "net_amount": 338,
+        "items": [
+          {
+            "item_sync_uuid": "b84971d3-aa93-4376-b169-3ea8c68d6c9c",
+            "item": {
+              "name": "TELMIGIC 40",
+              "company": "",
+              "pack": "15 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "DT4565D",
+            "expiry": "2027-05",
+            "qty": 4,
+            "free_qty": 0,
+            "mrp": 107.81,
+            "purchase_rate": 82.14,
+            "discount_percent": 2,
+            "gst_percent": 5,
+            "taxable_amount": 321.99,
+            "cgst": 8.05,
+            "sgst": 8.05,
+            "igst": 0,
+            "total_amount": 338.09
+          }
+        ]
+      },
+      "created_at": "2026-12-19 09:54:18"
+    }
+  ]
+}
