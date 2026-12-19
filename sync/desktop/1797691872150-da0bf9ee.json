@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797691872150-da0bf9ee",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T14:51:12.150Z",
+  "changes": [
+    {
+      "sync_uuid": "6afbfc5b-3cd3-4960-8f32-854456ed6670",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320341",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 95,
+        "discount_amount": 3.25,
+        "cgst": 0.71,
+        "sgst": 0.71,
+        "igst": 0,
+        "round_off": 0.25,
+        "other_amount": 0,
+        "net_amount": 92,
+        "payment_mode": "cash",
+        "paid_amount": 92,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "b22d192d-0aed-4f62-901d-03e0f2296769",
+            "item": {
+              "name": "ROSE WATER 200 ML",
+              "company": "SHREE INDIA",
+              "pack": "200 ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 65
+            },
+            "batch_no": "MRP-65",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 65,
+            "sale_rate": 65,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 61.75,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 61.75
+          },
+          {
+            "item_sync_uuid": "12201e43-8020-425a-97d8-24265dd1d546",
+            "item": {
+              "name": "MULTANI MITTI",
+              "company": "AYURVEDIC COS.",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 30
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 30,
+            "sale_rate": 28.57,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 28.57,
+            "cgst": 0.71,
+            "sgst": 0.71,
+            "igst": 0,
+            "total_amount": 30
+          }
+        ]
+      },
+      "created_at": "2026-12-19 14:51:09"
+    }
+  ]
+}
