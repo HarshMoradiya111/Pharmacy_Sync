@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797666756425-d3e33dd1",
+  "device_id": "laptop",
+  "created_at": "2026-12-19T07:52:36.426Z",
+  "changes": [
+    {
+      "sync_uuid": "784adf7c-396f-4f6c-b77b-9b395228aaa2",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320267",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 133,
+        "discount_amount": 26.6,
+        "cgst": 8.12,
+        "sgst": 8.12,
+        "igst": 0,
+        "round_off": -0.4,
+        "other_amount": 0,
+        "net_amount": 106,
+        "payment_mode": "cash",
+        "paid_amount": 106,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "c7f89b8c-8897-45ad-a66d-d5e6186514fb",
+            "item": {
+              "name": "SENSOPILL GEL 100GM",
+              "company": "SENSE HEALTHCARE",
+              "pack": "",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 146.85
+            },
+            "batch_no": "MRP-133",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 133,
+            "sale_rate": 112.71,
+            "discount_percent": 20,
+            "gst_percent": 18,
+            "taxable_amount": 90.17,
+            "cgst": 8.12,
+            "sgst": 8.12,
+            "igst": 0,
+            "total_amount": 106.4
+          }
+        ]
+      },
+      "created_at": "2026-12-19 07:52:34"
+    }
+  ]
+}
