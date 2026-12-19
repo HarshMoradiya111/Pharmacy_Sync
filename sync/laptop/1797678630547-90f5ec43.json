@@ -1,0 +1,222 @@
+{
+  "batch_id": "1797678630547-90f5ec43",
+  "device_id": "laptop",
+  "created_at": "2026-12-19T11:10:30.547Z",
+  "changes": [
+    {
+      "sync_uuid": "5b542952-5682-4eaa-bf5d-0735bc545020",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "CHL-PUR-47525",
+        "supplier": {
+          "name": "SHREE HARI DISTRIBUTOR",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "non_gst",
+        "supplier_bill_no": "CWTIG02626",
+        "bill_date": "2026-12-18",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 1239.78,
+        "discount_amount": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0.22,
+        "net_amount": 1240,
+        "items": [
+          {
+            "item_sync_uuid": "9c309c65-e256-4b90-bb79-7b6ba02b3a2f",
+            "item": {
+              "name": "DOVEBABE SOAP*52*",
+              "company": "",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 55,
+            "purchase_rate": 50.9,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 101.8,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 101.8
+          },
+          {
+            "item_sync_uuid": "4e0f7432-5f33-49b6-9313-bd6cc9e26bd4",
+            "item": {
+              "name": "PFp-PONDSF/WASH-WB-M",
+              "company": "",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 115,
+            "purchase_rate": 102.45,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 204.9,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 204.9
+          },
+          {
+            "item_sync_uuid": "72f04800-231e-4541-ba3a-d24927c219d1",
+            "item": {
+              "name": "COLGATE-TOTAL-100GM",
+              "company": "",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 80,
+            "purchase_rate": 72.72,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 145.44,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 145.44
+          },
+          {
+            "item_sync_uuid": "ddf8d24e-82dd-46fa-b326-83242df00b7a",
+            "item": {
+              "name": "SHW-SANTOOR-HWASH-750ML MIX",
+              "company": "",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 99,
+            "purchase_rate": 91,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 182,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 182
+          },
+          {
+            "item_sync_uuid": "ea44f319-5672-4683-978b-24e9b6c9c55e",
+            "item": {
+              "name": "DW-DETTOL-HWASH-750ML BLUE",
+              "company": "",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 109,
+            "purchase_rate": 99.19,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 99.19,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 99.19
+          },
+          {
+            "item_sync_uuid": "0b555595-96b3-4b97-9f02-93431a5293ee",
+            "item": {
+              "name": "HAJMOLA GOLI-JAR",
+              "company": "",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 170,
+            "purchase_rate": 152.66,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 152.66,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 152.66
+          },
+          {
+            "item_sync_uuid": "4f1fca36-2a40-4995-90bf-d3c0c90b1f68",
+            "item": {
+              "name": "AER-AUTOPLUG-REFIL",
+              "company": "",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 199,
+            "purchase_rate": 180.9,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 180.9,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 180.9
+          },
+          {
+            "item_sync_uuid": "2cd33043-195c-4b32-bc1f-746f44a4197d",
+            "item": {
+              "name": "FOGG DEO-225* RED",
+              "company": "",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 225,
+            "purchase_rate": 172.89,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 172.89,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 172.89
+          }
+        ]
+      },
+      "created_at": "2026-12-19 11:10:26"
+    }
+  ]
+}
