@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797693532474-3756cafd",
+  "device_id": "desktop",
+  "created_at": "2026-12-19T15:18:52.474Z",
+  "changes": [
+    {
+      "sync_uuid": "3e3bdb82-03a8-4816-92fc-0899d876a784",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320350",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-19",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 99,
+        "discount_amount": 19.8,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": -0.2,
+        "other_amount": 0,
+        "net_amount": 79,
+        "payment_mode": "cash",
+        "paid_amount": 79,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "f9111cd7-dccb-4816-aa20-9841d17e7617",
+            "item": {
+              "name": "COCKROCH KILL GEL",
+              "company": "GENARAL PRODUCT",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 99
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 99,
+            "sale_rate": 99,
+            "discount_percent": 20,
+            "gst_percent": 0,
+            "taxable_amount": 79.2,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 79.2
+          }
+        ]
+      },
+      "created_at": "2026-12-19 15:18:50"
+    }
+  ]
+}
