@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797771623001-7cf444d6",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T13:00:23.001Z",
+  "changes": [
+    {
+      "sync_uuid": "b38460e9-d154-4085-b2a2-2ebcebb31776",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320452",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 110,
+        "discount_amount": 22,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 88,
+        "payment_mode": "cash",
+        "paid_amount": 88,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "89e95a3c-b533-4bc5-bfb0-17b1da69845b",
+            "item": {
+              "name": "FLODART TAB",
+              "company": "OTSIRA GENETICA",
+              "pack": "10TAB",
+              "gst_percent": 0,
+              "units_per_pack": 10,
+              "mrp": 110
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-02",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 110,
+            "sale_rate": 110,
+            "discount_percent": 20,
+            "gst_percent": 0,
+            "taxable_amount": 88,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 88
+          }
+        ]
+      },
+      "created_at": "2026-12-20 13:00:20"
+    }
+  ]
+}
