@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797782313765-5ea619ed",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T15:58:33.765Z",
+  "changes": [
+    {
+      "sync_uuid": "587ba208-1ce2-4a7a-af37-5ce836315c97",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320508",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 1619.05,
+        "discount_amount": 485.71,
+        "cgst": 26.98,
+        "sgst": 26.98,
+        "igst": 0,
+        "round_off": -0.34,
+        "other_amount": 0,
+        "net_amount": 1133,
+        "payment_mode": "cash",
+        "paid_amount": 1190,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "dbffcbde-947f-4619-8941-61898b2cd69e",
+            "item": {
+              "name": "TOUCHCARE HEATING PA",
+              "company": "49",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 1700
+            },
+            "batch_no": "STORE",
+            "expiry": "2029-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 1619.05,
+            "sale_rate": 1619.05,
+            "discount_percent": 30,
+            "gst_percent": 5,
+            "taxable_amount": 1079.37,
+            "cgst": 26.98,
+            "sgst": 26.98,
+            "igst": 0,
+            "total_amount": 1133.34
+          }
+        ]
+      },
+      "created_at": "2026-12-20 15:58:31"
+    }
+  ]
+}
