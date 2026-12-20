@@ -1,0 +1,109 @@
+{
+  "batch_id": "1797758915429-176c1434",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T09:28:35.429Z",
+  "changes": [
+    {
+      "sync_uuid": "cdbb99de-eed3-4cb7-8c89-bfc3788e0ec8",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320413",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 686.77,
+        "discount_amount": 118.35,
+        "cgst": 11.27,
+        "sgst": 11.27,
+        "igst": 0,
+        "round_off": -0.42,
+        "other_amount": 0,
+        "net_amount": 568,
+        "payment_mode": "cash",
+        "paid_amount": 568,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "3d638a6c-5d0f-4459-970d-ae85888c5b2f",
+            "item": {
+              "name": "SEROFLO 250 ROTACAP",
+              "company": "CIPLA LTD",
+              "pack": "30 CAP.",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 591.77
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 591.77,
+            "sale_rate": 563.59,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 450.87,
+            "cgst": 11.27,
+            "sgst": 11.27,
+            "igst": 0,
+            "total_amount": 473.42
+          },
+          {
+            "item_sync_uuid": "165e0e0a-7c5e-4513-b1eb-5a83e74c606f",
+            "item": {
+              "name": "GARNIER COLOR NATURAL",
+              "company": "GARNIER LAB.",
+              "pack": "1PC",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 35
+            },
+            "batch_no": "125 (45)",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 45,
+            "sale_rate": 45,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 45,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 45
+          },
+          {
+            "item_sync_uuid": "b8402340-3cc1-4281-ba74-f7a1a8a7bbda",
+            "item": {
+              "name": "ENO COOL COMBO SAC 5G",
+              "company": "GLAXO SMITHKLINE PHARMA",
+              "pack": "5GM",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 10
+            },
+            "batch_no": "MRP-10",
+            "expiry": "1000-01",
+            "qty_packs": 5,
+            "units_sold": 5,
+            "mrp": 10,
+            "sale_rate": 10,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 50,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 50
+          }
+        ]
+      },
+      "created_at": "2026-12-20 09:28:32"
+    }
+  ]
+}
