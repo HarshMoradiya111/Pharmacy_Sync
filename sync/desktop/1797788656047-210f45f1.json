@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797788656047-210f45f1",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T17:44:16.047Z",
+  "changes": [
+    {
+      "sync_uuid": "c7740905-2337-4952-845b-8be62e331581",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320526",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 140,
+        "discount_amount": 7,
+        "cgst": 10.14,
+        "sgst": 10.14,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 133,
+        "payment_mode": "cash",
+        "paid_amount": 133,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "48a6286c-9730-4fe9-a11c-96b09956c96b",
+            "item": {
+              "name": "CLINLOOK FASH WASH",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 140
+            },
+            "batch_no": "000",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 140,
+            "sale_rate": 118.64,
+            "discount_percent": 5,
+            "gst_percent": 18,
+            "taxable_amount": 112.71,
+            "cgst": 10.14,
+            "sgst": 10.14,
+            "igst": 0,
+            "total_amount": 133
+          }
+        ]
+      },
+      "created_at": "2026-12-20 17:44:13"
+    }
+  ]
+}
