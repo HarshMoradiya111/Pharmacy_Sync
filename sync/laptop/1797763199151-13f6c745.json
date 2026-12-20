@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797763199151-13f6c745",
+  "device_id": "laptop",
+  "created_at": "2026-12-20T10:39:59.151Z",
+  "changes": [
+    {
+      "sync_uuid": "8182c7c7-6768-442d-a9f6-57f12bc187d2",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47531",
+        "supplier": {
+          "name": "RUDRI DISTRIBUTORS",
+          "type": "supplier",
+          "phone": "98251 55330",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "RCS45044",
+        "bill_date": "2026-12-19",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 176.53,
+        "discount_amount": 3.53,
+        "cgst": 4.32,
+        "sgst": 4.32,
+        "igst": 0,
+        "round_off": 0.35,
+        "net_amount": 182,
+        "items": [
+          {
+            "item_sync_uuid": "69e0595c-95be-4560-8fc8-fa398a05654a",
+            "item": {
+              "name": "SPENZO DEPOT 20 (1ML INJ)",
+              "company": "INTAS P",
+              "pack": "1X1ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "L6726017",
+            "expiry": "2028-05",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 231.7,
+            "purchase_rate": 176.53,
+            "discount_percent": 2,
+            "gst_percent": 5,
+            "taxable_amount": 173,
+            "cgst": 4.32,
+            "sgst": 4.32,
+            "igst": 0,
+            "total_amount": 181.65
+          }
+        ]
+      },
+      "created_at": "2026-12-20 10:39:56"
+    }
+  ]
+}
