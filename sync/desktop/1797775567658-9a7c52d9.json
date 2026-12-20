@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797775567658-9a7c52d9",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T14:06:07.658Z",
+  "changes": [
+    {
+      "sync_uuid": "2d035dcd-ad28-42b4-9846-2cb87c95f45e",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320476",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 66.3,
+        "discount_amount": 13.26,
+        "cgst": 1.26,
+        "sgst": 1.26,
+        "igst": 0,
+        "round_off": -0.04,
+        "other_amount": 0,
+        "net_amount": 53,
+        "payment_mode": "cash",
+        "paid_amount": 53,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "1d21d732-5ab8-45c6-9d27-b9227895a200",
+            "item": {
+              "name": "MOMIN-S CREAM",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 66.3
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 66.3,
+            "sale_rate": 63.14,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 50.51,
+            "cgst": 1.26,
+            "sgst": 1.26,
+            "igst": 0,
+            "total_amount": 53.04
+          }
+        ]
+      },
+      "created_at": "2026-12-20 14:06:05"
+    }
+  ]
+}
