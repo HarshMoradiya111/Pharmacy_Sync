@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797755984558-6d14bb36",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T08:39:44.558Z",
+  "changes": [
+    {
+      "sync_uuid": "1b1373d7-15a1-458b-ba26-a013b9410f6f",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320410",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 34.9,
+        "discount_amount": 6.98,
+        "cgst": 0.66,
+        "sgst": 0.66,
+        "igst": 0,
+        "round_off": 0.08,
+        "other_amount": 0,
+        "net_amount": 28,
+        "payment_mode": "cash",
+        "paid_amount": 28,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "2ed170c9-f6ae-473e-b433-8815a6df3a4b",
+            "item": {
+              "name": "MEFTAL-P SYRUP",
+              "company": "BLUE CROSS LAB.LTD.",
+              "pack": "60 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 34.9
+            },
+            "batch_no": "0100",
+            "expiry": "2028-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 34.9,
+            "sale_rate": 33.24,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 26.59,
+            "cgst": 0.66,
+            "sgst": 0.66,
+            "igst": 0,
+            "total_amount": 27.92
+          }
+        ]
+      },
+      "created_at": "2026-12-20 08:39:41"
+    }
+  ]
+}
