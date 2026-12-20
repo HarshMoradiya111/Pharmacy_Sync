@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797742103236-df0ad50a",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T04:48:23.237Z",
+  "changes": [
+    {
+      "sync_uuid": "2a148265-8cc9-43b7-9cb8-610dd863766d",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320386",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 327.58,
+        "discount_amount": 65.52,
+        "cgst": 6.24,
+        "sgst": 6.24,
+        "igst": 0,
+        "round_off": -0.06,
+        "other_amount": 0,
+        "net_amount": 262,
+        "payment_mode": "cash",
+        "paid_amount": 262,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "28ae7a8a-e9d0-4d48-99c3-55f65cc16d3b",
+            "item": {
+              "name": "CREMAFFIN PLUS SYRUP",
+              "company": "ABBOTT LABORATORIES",
+              "pack": "110ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 327.58
+            },
+            "batch_no": "67255D7",
+            "expiry": "2027-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 327.58,
+            "sale_rate": 311.98,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 249.58,
+            "cgst": 6.24,
+            "sgst": 6.24,
+            "igst": 0,
+            "total_amount": 262.06
+          }
+        ]
+      },
+      "created_at": "2026-12-20 04:48:19"
+    }
+  ]
+}
