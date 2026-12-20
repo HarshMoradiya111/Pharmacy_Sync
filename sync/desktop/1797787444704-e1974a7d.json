@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797787444704-e1974a7d",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T17:24:04.704Z",
+  "changes": [
+    {
+      "sync_uuid": "4f7517e5-8b03-453e-84bd-22263ab0aeac",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320522",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 80,
+        "discount_amount": 16,
+        "cgst": 1.52,
+        "sgst": 1.52,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 64,
+        "payment_mode": "cash",
+        "paid_amount": 64,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "c82f83bc-1355-492c-bff7-d71fef33cc6b",
+            "item": {
+              "name": "COUGHLYX DX SYP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 80
+            },
+            "batch_no": "RLI10342",
+            "expiry": "2027-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 80,
+            "sale_rate": 76.19,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 60.95,
+            "cgst": 1.52,
+            "sgst": 1.52,
+            "igst": 0,
+            "total_amount": 64
+          }
+        ]
+      },
+      "created_at": "2026-12-20 17:24:02"
+    }
+  ]
+}
