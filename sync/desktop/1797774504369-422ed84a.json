@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797774504369-422ed84a",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T13:48:24.369Z",
+  "changes": [
+    {
+      "sync_uuid": "bf6eea40-d225-4059-9dd9-3629dcc8214f",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320472",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 47.18,
+        "discount_amount": 0,
+        "cgst": 1.12,
+        "sgst": 1.12,
+        "igst": 0,
+        "round_off": -0.18,
+        "other_amount": 0,
+        "net_amount": 47,
+        "payment_mode": "cash",
+        "paid_amount": 47,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "ca1cb634-eefa-4d25-a412-1586cbe565db",
+            "item": {
+              "name": "MOXIHOP 500 CAP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 78.64
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-03",
+            "qty_packs": 0.6,
+            "units_sold": 0.6,
+            "mrp": 78.64,
+            "sale_rate": 74.9,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 44.94,
+            "cgst": 1.12,
+            "sgst": 1.12,
+            "igst": 0,
+            "total_amount": 47.18
+          }
+        ]
+      },
+      "created_at": "2026-12-20 13:48:21"
+    }
+  ]
+}
