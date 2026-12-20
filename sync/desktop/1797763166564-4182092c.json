@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797763166564-4182092c",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T10:39:26.564Z",
+  "changes": [
+    {
+      "sync_uuid": "315339cd-668b-409a-91a9-431e54626514",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320416",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 273.38,
+        "discount_amount": 54.68,
+        "cgst": 5.21,
+        "sgst": 5.21,
+        "igst": 0,
+        "round_off": 0.3,
+        "other_amount": 0,
+        "net_amount": 219,
+        "payment_mode": "cash",
+        "paid_amount": 219,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "f6224658-34e6-449b-9ab3-79ec79e5eab0",
+            "item": {
+              "name": "TELMIRIDE-AMH TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 44.4
+            },
+            "batch_no": "2252",
+            "expiry": "2028-09",
+            "qty_packs": 5,
+            "units_sold": 5,
+            "mrp": 44.4,
+            "sale_rate": 42.29,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 169.14,
+            "cgst": 4.23,
+            "sgst": 4.23,
+            "igst": 0,
+            "total_amount": 177.6
+          },
+          {
+            "item_sync_uuid": "9e2e3f2f-c79e-41df-826a-419a64b8ce2b",
+            "item": {
+              "name": "PYOSAN GUM PAINT",
+              "company": "ICPA HEALTH PRODUCTS PVT.LTD.",
+              "pack": "15 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 51.38
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-10",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 51.38,
+            "sale_rate": 48.93,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 39.15,
+            "cgst": 0.98,
+            "sgst": 0.98,
+            "igst": 0,
+            "total_amount": 41.1
+          }
+        ]
+      },
+      "created_at": "2026-12-20 10:39:23"
+    }
+  ]
+}
