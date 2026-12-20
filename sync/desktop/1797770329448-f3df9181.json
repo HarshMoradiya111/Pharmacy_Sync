@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797770329448-f3df9181",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T12:38:49.448Z",
+  "changes": [
+    {
+      "sync_uuid": "1d796b53-f4dd-4313-8cc9-97f56a45ea9f",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320444",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 13.56,
+        "discount_amount": 0,
+        "cgst": 0.32,
+        "sgst": 0.32,
+        "igst": 0,
+        "round_off": 0.44,
+        "other_amount": 0,
+        "net_amount": 14,
+        "payment_mode": "cash",
+        "paid_amount": 14,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "efdbd7e3-343a-40c7-acfd-44bdede7cd72",
+            "item": {
+              "name": "AKILOS P TAB",
+              "company": "UNISO",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 33.9
+            },
+            "batch_no": "260910995",
+            "expiry": "2028-08",
+            "qty_packs": 0.4,
+            "units_sold": 0.4,
+            "mrp": 33.9,
+            "sale_rate": 32.29,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 12.91,
+            "cgst": 0.32,
+            "sgst": 0.32,
+            "igst": 0,
+            "total_amount": 13.56
+          }
+        ]
+      },
+      "created_at": "2026-12-20 12:38:47"
+    }
+  ]
+}
