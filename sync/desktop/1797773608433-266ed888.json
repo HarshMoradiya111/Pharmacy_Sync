@@ -1,0 +1,133 @@
+{
+  "batch_id": "1797773608433-266ed888",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T13:33:28.433Z",
+  "changes": [
+    {
+      "sync_uuid": "51147683-6931-42bf-bf91-6c7f241f753a",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320466",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 334.44,
+        "discount_amount": 32.49,
+        "cgst": 7.19,
+        "sgst": 7.19,
+        "igst": 0,
+        "round_off": 0.04,
+        "other_amount": 0,
+        "net_amount": 302,
+        "payment_mode": "cash",
+        "paid_amount": 302,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "22769cc8-5ad7-41d1-8511-69ec3fd28605",
+            "item": {
+              "name": "BUSCOGAST-TAB",
+              "company": "GERMAN REMEDIES LTD.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 44.4
+            },
+            "batch_no": "HSA24006",
+            "expiry": "2027-05",
+            "qty_packs": 0.6,
+            "units_sold": 0.6,
+            "mrp": 41.62,
+            "sale_rate": 39.64,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 19.03,
+            "cgst": 0.48,
+            "sgst": 0.48,
+            "igst": 0,
+            "total_amount": 19.98
+          },
+          {
+            "item_sync_uuid": "70af3bb9-d3a9-4688-b909-4125e7e76c23",
+            "item": {
+              "name": "PAN-D CAP",
+              "company": "ALKEM LAB.LTD.",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 15,
+              "mrp": 261.9
+            },
+            "batch_no": "24443572",
+            "expiry": "2028-02",
+            "qty_packs": 0,
+            "units_sold": 6,
+            "mrp": 261.9,
+            "sale_rate": 249.43,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 99.77,
+            "cgst": 2.49,
+            "sgst": 2.49,
+            "igst": 0,
+            "total_amount": 104.76
+          },
+          {
+            "item_sync_uuid": "490464d8-2e94-46a2-ad01-19630f88a6dc",
+            "item": {
+              "name": "ZIFI-O 200TAB",
+              "company": "FDC LTD.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 229.1
+            },
+            "batch_no": "014E077",
+            "expiry": "2028-02",
+            "qty_packs": 0,
+            "units_sold": 6,
+            "mrp": 229.1,
+            "sale_rate": 218.19,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 104.73,
+            "cgst": 2.62,
+            "sgst": 2.62,
+            "igst": 0,
+            "total_amount": 109.97
+          },
+          {
+            "item_sync_uuid": "472f6e2d-cc0c-4968-a6ba-dd11ef0a11c4",
+            "item": {
+              "name": "SPORLAC-DS TAB",
+              "company": "UNI-SANKYO LTD.",
+              "pack": "20TAB",
+              "gst_percent": 5,
+              "units_per_pack": 20,
+              "mrp": 224.17
+            },
+            "batch_no": "MDS24009",
+            "expiry": "2027-01",
+            "qty_packs": 0,
+            "units_sold": 6,
+            "mrp": 224.17,
+            "sale_rate": 213.5,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 64.05,
+            "cgst": 1.6,
+            "sgst": 1.6,
+            "igst": 0,
+            "total_amount": 67.25
+          }
+        ]
+      },
+      "created_at": "2026-12-20 13:33:25"
+    }
+  ]
+}
