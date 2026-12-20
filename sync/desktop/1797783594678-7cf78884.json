@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797783594678-7cf78884",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T16:19:54.679Z",
+  "changes": [
+    {
+      "sync_uuid": "8f3aef7d-d05b-4fd3-99b7-804906ea9686",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320511",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 53,
+        "discount_amount": 2.65,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": -0.35,
+        "other_amount": 0,
+        "net_amount": 50,
+        "payment_mode": "cash",
+        "paid_amount": 50,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "3c56450f-afc3-4724-ae62-7fbfa14c5c7a",
+            "item": {
+              "name": "JASMIN HAIR OIL",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 53
+            },
+            "batch_no": "MRP-53",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 53,
+            "sale_rate": 53,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 50.35,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 50.35
+          }
+        ]
+      },
+      "created_at": "2026-12-20 16:19:51"
+    }
+  ]
+}
