@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797750618425-01c8d5fd",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T07:10:18.425Z",
+  "changes": [
+    {
+      "sync_uuid": "edbfef50-6609-46bc-8549-7f77e2da8d77",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320405",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 175,
+        "discount_amount": 5.75,
+        "cgst": 7.18,
+        "sgst": 7.18,
+        "igst": 0,
+        "round_off": -0.25,
+        "other_amount": 0,
+        "net_amount": 169,
+        "payment_mode": "cash",
+        "paid_amount": 169,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "bbfc233e-f1bc-44c8-bec9-1d14410abf95",
+            "item": {
+              "name": "PARACHUT HAIR OIL 250ML",
+              "company": "GENERAL",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 115
+            },
+            "batch_no": "MRP-115",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 115,
+            "sale_rate": 109.52,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 104.05,
+            "cgst": 2.6,
+            "sgst": 2.6,
+            "igst": 0,
+            "total_amount": 109.25
+          },
+          {
+            "item_sync_uuid": "9aedb7ce-40e9-46bc-a78f-5578bb3a7b4a",
+            "item": {
+              "name": "JARAN TEL",
+              "company": "A ROY & CO.",
+              "pack": "1",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 60
+            },
+            "batch_no": "MRP-60",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 60,
+            "sale_rate": 50.85,
+            "discount_percent": 0,
+            "gst_percent": 18,
+            "taxable_amount": 50.85,
+            "cgst": 4.58,
+            "sgst": 4.58,
+            "igst": 0,
+            "total_amount": 60
+          }
+        ]
+      },
+      "created_at": "2026-12-20 07:10:15"
+    }
+  ]
+}
