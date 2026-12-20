@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797764509387-9f568f12",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T11:01:49.388Z",
+  "changes": [
+    {
+      "sync_uuid": "3cb78082-7355-4ad0-8cb6-1d47f77b49a5",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320420",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 122.28,
+        "discount_amount": 24.46,
+        "cgst": 2.33,
+        "sgst": 2.33,
+        "igst": 0,
+        "round_off": 0.18,
+        "other_amount": 0,
+        "net_amount": 98,
+        "payment_mode": "cash",
+        "paid_amount": 98,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "fe988cbf-6364-4b22-8da6-75ce677f163c",
+            "item": {
+              "name": "GEEKOF TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 90
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-05",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 90,
+            "sale_rate": 85.71,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 68.57,
+            "cgst": 1.71,
+            "sgst": 1.71,
+            "igst": 0,
+            "total_amount": 72
+          },
+          {
+            "item_sync_uuid": "18c4b90c-de6a-44a0-9628-4c694534be22",
+            "item": {
+              "name": "DOLO 650MG TAB",
+              "company": "MICRO PHARMA LTD.",
+              "pack": "15TAB",
+              "gst_percent": 5,
+              "units_per_pack": 15,
+              "mrp": 32.28
+            },
+            "batch_no": "DPBS3638",
+            "expiry": "2028-04",
+            "qty_packs": 1,
+            "units_sold": 15,
+            "mrp": 32.28,
+            "sale_rate": 30.74,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 24.59,
+            "cgst": 0.61,
+            "sgst": 0.61,
+            "igst": 0,
+            "total_amount": 25.82
+          }
+        ]
+      },
+      "created_at": "2026-12-20 11:01:46"
+    }
+  ]
+}
