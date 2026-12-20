@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797745250939-b23df465",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T05:40:50.939Z",
+  "changes": [
+    {
+      "sync_uuid": "7c718cb6-0708-459e-99c5-581456157079",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320394",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 411.43,
+        "discount_amount": 82.29,
+        "cgst": 7.84,
+        "sgst": 7.84,
+        "igst": 0,
+        "round_off": -0.14,
+        "other_amount": 0,
+        "net_amount": 329,
+        "payment_mode": "cash",
+        "paid_amount": 346,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "65a354f5-c61b-456f-8c06-269f95a4b18c",
+            "item": {
+              "name": "KN.KNEE CAP SUP-XL",
+              "company": "35",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 432
+            },
+            "batch_no": "STORE",
+            "expiry": "2029-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 411.43,
+            "sale_rate": 411.43,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 313.47,
+            "cgst": 7.84,
+            "sgst": 7.84,
+            "igst": 0,
+            "total_amount": 329.14
+          }
+        ]
+      },
+      "created_at": "2026-12-20 05:40:48"
+    }
+  ]
+}
