@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797786744247-82353ce7",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T17:12:24.247Z",
+  "changes": [
+    {
+      "sync_uuid": "85bb5bfb-2215-4eb6-9d09-0075b8153ebf",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320502",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 183.33,
+        "discount_amount": 36.67,
+        "cgst": 3.49,
+        "sgst": 3.49,
+        "igst": 0,
+        "round_off": 0.34,
+        "other_amount": 0,
+        "net_amount": 147,
+        "payment_mode": "cash",
+        "paid_amount": 147,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "b0e68d71-89a0-4f2f-84ff-6ab93d91c107",
+            "item": {
+              "name": "QUIKHALE-FB 200 CAP",
+              "company": "INTAS PHRMACEUTICALS LTD",
+              "pack": "40CAP",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 183.33
+            },
+            "batch_no": "2403223",
+            "expiry": "2027-02",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 183.33,
+            "sale_rate": 174.6,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 139.68,
+            "cgst": 3.49,
+            "sgst": 3.49,
+            "igst": 0,
+            "total_amount": 146.66
+          }
+        ]
+      },
+      "created_at": "2026-12-20 17:12:21"
+    }
+  ]
+}
