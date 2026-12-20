@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797779946489-2f44a0ee",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T15:19:06.489Z",
+  "changes": [
+    {
+      "sync_uuid": "96020fc9-e11d-4c01-80da-193bbf847cab",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320494",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 218.38,
+        "discount_amount": 43.68,
+        "cgst": 4.16,
+        "sgst": 4.16,
+        "igst": 0,
+        "round_off": 0.3,
+        "other_amount": 0,
+        "net_amount": 175,
+        "payment_mode": "cash",
+        "paid_amount": 175,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "85b948fb-3a4c-49c4-9793-f292835ec737",
+            "item": {
+              "name": "RENALKA SYRUP",
+              "company": "HIMALAYA DRUG CO.",
+              "pack": "100 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 110
+            },
+            "batch_no": "111250048",
+            "expiry": "2027-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 110,
+            "sale_rate": 104.76,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 83.81,
+            "cgst": 2.1,
+            "sgst": 2.1,
+            "igst": 0,
+            "total_amount": 88
+          },
+          {
+            "item_sync_uuid": "84f1cd55-ba99-4cfa-872b-983179f5a4df",
+            "item": {
+              "name": "ZIFI-100 DT TAB",
+              "company": "FDC LTD.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 108.38
+            },
+            "batch_no": "013C106",
+            "expiry": "2027-08",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 108.38,
+            "sale_rate": 103.22,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 82.58,
+            "cgst": 2.06,
+            "sgst": 2.06,
+            "igst": 0,
+            "total_amount": 86.7
+          }
+        ]
+      },
+      "created_at": "2026-12-20 15:19:04"
+    }
+  ]
+}
