@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797783852468-25e6e090",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T16:24:12.468Z",
+  "changes": [
+    {
+      "sync_uuid": "2b051b78-dd1e-4bea-bf36-11f5fa499487",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320515",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 86.9,
+        "discount_amount": 17.38,
+        "cgst": 1.66,
+        "sgst": 1.66,
+        "igst": 0,
+        "round_off": 0.48,
+        "other_amount": 0,
+        "net_amount": 70,
+        "payment_mode": "cash",
+        "paid_amount": 70,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "d0e910ca-e44b-42a9-8c33-b81aa714fd45",
+            "item": {
+              "name": "ATOKREZ GOLD 20 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 86.9
+            },
+            "batch_no": "SIBP25088A",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 86.9,
+            "sale_rate": 82.76,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 66.21,
+            "cgst": 1.66,
+            "sgst": 1.66,
+            "igst": 0,
+            "total_amount": 69.52
+          }
+        ]
+      },
+      "created_at": "2026-12-20 16:24:10"
+    }
+  ]
+}
