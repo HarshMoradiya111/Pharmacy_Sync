@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797771647358-676827d5",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T13:00:47.358Z",
+  "changes": [
+    {
+      "sync_uuid": "e2bfc621-f442-4e4b-aaf2-a92aa84d3589",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320453",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 109,
+        "discount_amount": 5.45,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0.45,
+        "other_amount": 0,
+        "net_amount": 104,
+        "payment_mode": "cash",
+        "paid_amount": 104,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "c509698b-04cc-4999-b78a-ad4ee9eb4315",
+            "item": {
+              "name": "GARNIER LIGHT 23GM",
+              "company": "GARNIER LAB.",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 115
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 109,
+            "sale_rate": 109,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 103.55,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 103.55
+          }
+        ]
+      },
+      "created_at": "2026-12-20 13:00:45"
+    }
+  ]
+}
