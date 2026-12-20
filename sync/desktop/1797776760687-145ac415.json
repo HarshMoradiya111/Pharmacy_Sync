@@ -1,0 +1,109 @@
+{
+  "batch_id": "1797776760687-145ac415",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T14:26:00.687Z",
+  "changes": [
+    {
+      "sync_uuid": "51cacdcc-df58-4104-8e3f-336224e2a169",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320483",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 414.98,
+        "discount_amount": 43.55,
+        "cgst": 7.77,
+        "sgst": 7.77,
+        "igst": 0,
+        "round_off": -0.43,
+        "other_amount": 0,
+        "net_amount": 371,
+        "payment_mode": "cash",
+        "paid_amount": 371,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "a09315df-4fbb-41e0-857d-f85d42d385f0",
+            "item": {
+              "name": "MONISON'S BALM 200GM",
+              "company": "MONJI VISHRAM & SONS'S",
+              "pack": "200 GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 203
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 203,
+            "sale_rate": 193.33,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 183.67,
+            "cgst": 4.59,
+            "sgst": 4.59,
+            "igst": 0,
+            "total_amount": 192.85
+          },
+          {
+            "item_sync_uuid": "4c365a58-e953-4317-a6c6-aaa48d098ae4",
+            "item": {
+              "name": "DICLORAN GEL",
+              "company": "UNIQUE PHARMA.LAB.LTD.",
+              "pack": "30GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 156.53
+            },
+            "batch_no": "X0D124011",
+            "expiry": "2027-08",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 166.98,
+            "sale_rate": 159.03,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 127.22,
+            "cgst": 3.18,
+            "sgst": 3.18,
+            "igst": 0,
+            "total_amount": 133.58
+          },
+          {
+            "item_sync_uuid": "8819497b-8c57-472b-80ff-0157233b0239",
+            "item": {
+              "name": "BORO PLUS CREAM 45",
+              "company": "",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 45
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 45,
+            "sale_rate": 45,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 45,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 45
+          }
+        ]
+      },
+      "created_at": "2026-12-20 14:25:58"
+    }
+  ]
+}
