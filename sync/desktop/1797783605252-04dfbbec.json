@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797783605252-04dfbbec",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T16:20:05.252Z",
+  "changes": [
+    {
+      "sync_uuid": "7cfac31e-2822-4917-bf9d-1536531fb478",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320512",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 350,
+        "discount_amount": 17.5,
+        "cgst": 25.36,
+        "sgst": 25.36,
+        "igst": 0,
+        "round_off": 0.5,
+        "other_amount": 0,
+        "net_amount": 333,
+        "payment_mode": "cash",
+        "paid_amount": 333,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "44282e65-4a4f-4b46-b154-8d60a96d8e81",
+            "item": {
+              "name": "SEBAMED SOAP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 350
+            },
+            "batch_no": "MRP-350",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 350,
+            "sale_rate": 296.61,
+            "discount_percent": 5,
+            "gst_percent": 18,
+            "taxable_amount": 281.78,
+            "cgst": 25.36,
+            "sgst": 25.36,
+            "igst": 0,
+            "total_amount": 332.5
+          }
+        ]
+      },
+      "created_at": "2026-12-20 16:20:02"
+    }
+  ]
+}
