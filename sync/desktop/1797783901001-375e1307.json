@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797783901001-375e1307",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T16:25:01.001Z",
+  "changes": [
+    {
+      "sync_uuid": "91ade635-0c67-4fa4-92fb-7cbd82aa0909",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320516",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 180,
+        "discount_amount": 9,
+        "cgst": 4.07,
+        "sgst": 4.07,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 171,
+        "payment_mode": "cash",
+        "paid_amount": 171,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "357772f3-639d-4e95-add7-cf5f5a46fb3d",
+            "item": {
+              "name": "KAYAM CHURAN 200GM",
+              "company": "SHETH BROTHERS",
+              "pack": "200GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 180
+            },
+            "batch_no": "MRP-180",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 180,
+            "sale_rate": 171.43,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 162.86,
+            "cgst": 4.07,
+            "sgst": 4.07,
+            "igst": 0,
+            "total_amount": 171
+          }
+        ]
+      },
+      "created_at": "2026-12-20 16:24:57"
+    }
+  ]
+}
