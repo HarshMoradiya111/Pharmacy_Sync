@@ -1,0 +1,109 @@
+{
+  "batch_id": "1797781237162-d4e1a723",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T15:40:37.162Z",
+  "changes": [
+    {
+      "sync_uuid": "6320d1a5-b68d-4878-aa36-81bce27bbad1",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320500",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 287,
+        "discount_amount": 11.35,
+        "cgst": 5.13,
+        "sgst": 5.13,
+        "igst": 0,
+        "round_off": 0.35,
+        "other_amount": 0,
+        "net_amount": 276,
+        "payment_mode": "cash",
+        "paid_amount": 276,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "3dcdbf4f-3976-497f-9443-f1cb6c1cb46d",
+            "item": {
+              "name": "DENTABLIST TOOTHPASTE",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 130
+            },
+            "batch_no": "000",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 92,
+            "sale_rate": 87.62,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 83.24,
+            "cgst": 2.08,
+            "sgst": 2.08,
+            "igst": 0,
+            "total_amount": 87.4
+          },
+          {
+            "item_sync_uuid": "9d1f0bd3-4b9b-42f3-8467-24f3832dbb74",
+            "item": {
+              "name": "PATANJALI PAST",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 60
+            },
+            "batch_no": "123 (60)",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 60,
+            "sale_rate": 60,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 60,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 60
+          },
+          {
+            "item_sync_uuid": "e585ecc3-bdc3-4ba0-81a7-3cd0a65c171b",
+            "item": {
+              "name": "SEN FRESH GEL 75GM",
+              "company": "GLA",
+              "pack": "75 GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 135
+            },
+            "batch_no": "BSG261053",
+            "expiry": "2028-09",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 135,
+            "sale_rate": 128.57,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 122.14,
+            "cgst": 3.05,
+            "sgst": 3.05,
+            "igst": 0,
+            "total_amount": 128.25
+          }
+        ]
+      },
+      "created_at": "2026-12-20 15:40:34"
+    }
+  ]
+}
