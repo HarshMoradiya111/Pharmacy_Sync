@@ -1,0 +1,109 @@
+{
+  "batch_id": "1797741736701-a14366b6",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T04:42:16.701Z",
+  "changes": [
+    {
+      "sync_uuid": "044ce682-2a41-4702-a317-701488452690",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320384",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 111.51,
+        "discount_amount": 18.57,
+        "cgst": 2.21,
+        "sgst": 2.21,
+        "igst": 0,
+        "round_off": 0.06,
+        "other_amount": 0,
+        "net_amount": 93,
+        "payment_mode": "cash",
+        "paid_amount": 93,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "462be2db-a7b8-4acf-abdd-78bdd881d180",
+            "item": {
+              "name": "AZICIP-500MG TAB",
+              "company": "CIPLA LTD",
+              "pack": "3TAB",
+              "gst_percent": 5,
+              "units_per_pack": 3,
+              "mrp": 75.53
+            },
+            "batch_no": "01250",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 3,
+            "mrp": 80.57,
+            "sale_rate": 76.73,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 61.39,
+            "cgst": 1.53,
+            "sgst": 1.53,
+            "igst": 0,
+            "total_amount": 64.46
+          },
+          {
+            "item_sync_uuid": "7a1dab7d-919d-43ba-b5ce-8c9b57c4216c",
+            "item": {
+              "name": "OMEPRAZOLE CAP",
+              "company": "CADILA GENERIC",
+              "pack": "10 CAP",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 30.66
+            },
+            "batch_no": "123 (30.66)",
+            "expiry": "2027-08",
+            "qty_packs": 0,
+            "units_sold": 4,
+            "mrp": 30.66,
+            "sale_rate": 29.2,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 9.34,
+            "cgst": 0.23,
+            "sgst": 0.23,
+            "igst": 0,
+            "total_amount": 9.81
+          },
+          {
+            "item_sync_uuid": "9c2af26e-36b2-48bc-a4d9-faa924de6fd6",
+            "item": {
+              "name": "NIMESON-P TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 46.69
+            },
+            "batch_no": "240410362",
+            "expiry": "2027-03",
+            "qty_packs": 0,
+            "units_sold": 4,
+            "mrp": 46.69,
+            "sale_rate": 44.47,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 17.79,
+            "cgst": 0.44,
+            "sgst": 0.44,
+            "igst": 0,
+            "total_amount": 18.68
+          }
+        ]
+      },
+      "created_at": "2026-12-20 04:42:14"
+    }
+  ]
+}
