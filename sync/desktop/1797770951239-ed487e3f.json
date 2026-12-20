@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797770951239-ed487e3f",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T12:49:11.239Z",
+  "changes": [
+    {
+      "sync_uuid": "a2621536-9109-4a68-b719-03ee281de9dc",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320449",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 102,
+        "discount_amount": 4.6,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": -0.4,
+        "other_amount": 0,
+        "net_amount": 97,
+        "payment_mode": "cash",
+        "paid_amount": 97,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "86807416-ee63-44d2-8541-bf4f21cc7eee",
+            "item": {
+              "name": "BAJAJ ALMOND DROP 100ML",
+              "company": "BAJAJ SEVASHRAM LTD",
+              "pack": "1*100ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 92
+            },
+            "batch_no": "MRP-92",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 92,
+            "sale_rate": 92,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 87.4,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 87.4
+          },
+          {
+            "item_sync_uuid": "375bb144-0e46-4eb1-825c-0918f5a95ec0",
+            "item": {
+              "name": "NIHAR OIL",
+              "company": "GENARAL PRODUCT",
+              "pack": "1 BOT",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 20
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 10,
+            "sale_rate": 10,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 10,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 10
+          }
+        ]
+      },
+      "created_at": "2026-12-20 12:49:08"
+    }
+  ]
+}
