@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797766644241-1cbdf90c",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T11:37:24.241Z",
+  "changes": [
+    {
+      "sync_uuid": "4c7e6874-cad1-4324-8a81-37be0a916f1a",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320426",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 58.55,
+        "discount_amount": 11.71,
+        "cgst": 1.12,
+        "sgst": 1.12,
+        "igst": 0,
+        "round_off": 0.16,
+        "other_amount": 0,
+        "net_amount": 47,
+        "payment_mode": "cash",
+        "paid_amount": 47,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "6760137b-dce8-44b0-b519-16acdcd359d4",
+            "item": {
+              "name": "BEPLEX-FORTE TAB",
+              "company": "AFD LAB. PVT. LAB",
+              "pack": "20TAB",
+              "gst_percent": 5,
+              "units_per_pack": 20,
+              "mrp": 53.25
+            },
+            "batch_no": "AVB24066P",
+            "expiry": "2028-06",
+            "qty_packs": 1,
+            "units_sold": 20,
+            "mrp": 58.55,
+            "sale_rate": 55.76,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 44.61,
+            "cgst": 1.12,
+            "sgst": 1.12,
+            "igst": 0,
+            "total_amount": 46.84
+          }
+        ]
+      },
+      "created_at": "2026-12-20 11:37:21"
+    }
+  ]
+}
