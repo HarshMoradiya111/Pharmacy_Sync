@@ -1,0 +1,133 @@
+{
+  "batch_id": "1797784667848-656a3ad8",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T16:37:47.848Z",
+  "changes": [
+    {
+      "sync_uuid": "1958aa55-a6eb-45ba-83bd-71946110146e",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320518",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "9825553209",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 472.1,
+        "discount_amount": 50.17,
+        "cgst": 7.44,
+        "sgst": 7.44,
+        "igst": 0,
+        "round_off": 0.07,
+        "other_amount": 0,
+        "net_amount": 422,
+        "payment_mode": "cash",
+        "paid_amount": 422,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "e169683d-2980-4b42-a62d-d07dcc2a56fa",
+            "item": {
+              "name": "WHITE TONE POWDER 80 GM",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "80 GM",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 115
+            },
+            "batch_no": "123",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 115,
+            "sale_rate": 115,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 109.25,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 109.25
+          },
+          {
+            "item_sync_uuid": "30cf3089-423d-4770-8dc4-8b60cab5efb7",
+            "item": {
+              "name": "SARSAV TAIL 100ML",
+              "company": "LION BRAND",
+              "pack": "100 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 180
+            },
+            "batch_no": "MRP-180",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 180,
+            "sale_rate": 171.43,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 162.86,
+            "cgst": 4.07,
+            "sgst": 4.07,
+            "igst": 0,
+            "total_amount": 171
+          },
+          {
+            "item_sync_uuid": "d6fb9a8e-1e93-4b16-80eb-6e9ea5c09633",
+            "item": {
+              "name": "L DIO 1 M TAB",
+              "company": "UNISO",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 49.1
+            },
+            "batch_no": "260610741",
+            "expiry": "2028-05",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 49.1,
+            "sale_rate": 46.76,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 37.41,
+            "cgst": 0.94,
+            "sgst": 0.94,
+            "igst": 0,
+            "total_amount": 39.28
+          },
+          {
+            "item_sync_uuid": "807ee4b3-7c0d-4869-ba4b-a2a3cde5395d",
+            "item": {
+              "name": "ZOLE-F OINTMENT",
+              "company": "REXCEL PHARMACEUTICALS",
+              "pack": "15 GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 128
+            },
+            "batch_no": "SXE1405A",
+            "expiry": "2028-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 128,
+            "sale_rate": 121.9,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 97.52,
+            "cgst": 2.44,
+            "sgst": 2.44,
+            "igst": 0,
+            "total_amount": 102.4
+          }
+        ]
+      },
+      "created_at": "2026-12-20 16:37:44"
+    }
+  ]
+}
