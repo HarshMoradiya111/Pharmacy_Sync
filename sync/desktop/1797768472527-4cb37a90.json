@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797768472527-4cb37a90",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T12:07:52.528Z",
+  "changes": [
+    {
+      "sync_uuid": "ce4dacf2-f866-4af6-9db2-f3c22e73ca22",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320433",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 40,
+        "discount_amount": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 40,
+        "payment_mode": "cash",
+        "paid_amount": 40,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "71190714-eb61-4641-9bbd-72f887620d0a",
+            "item": {
+              "name": "GODREJ EXP.COLOUR-3",
+              "company": "GODREJ SARA LEE LTD.",
+              "pack": "1SAC",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 37
+            },
+            "batch_no": "123 (40)",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 40,
+            "sale_rate": 40,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 40,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 40
+          }
+        ]
+      },
+      "created_at": "2026-12-20 12:07:50"
+    }
+  ]
+}
