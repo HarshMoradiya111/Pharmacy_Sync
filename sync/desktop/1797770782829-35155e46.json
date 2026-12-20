@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797770782829-35155e46",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T12:46:22.830Z",
+  "changes": [
+    {
+      "sync_uuid": "9f8f6207-02a5-4bed-a897-ce812ebb263e",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320448",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 199,
+        "discount_amount": 9.95,
+        "cgst": 14.42,
+        "sgst": 14.42,
+        "igst": 0,
+        "round_off": -0.05,
+        "other_amount": 0,
+        "net_amount": 189,
+        "payment_mode": "cash",
+        "paid_amount": 189,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "f7f5a9ea-9b4c-49bb-be52-362ca612baf1",
+            "item": {
+              "name": "CLINSKIN GLOW FASH WASH",
+              "company": "SMART",
+              "pack": "1",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 199
+            },
+            "batch_no": "228",
+            "expiry": "2028-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 199,
+            "sale_rate": 168.64,
+            "discount_percent": 5,
+            "gst_percent": 18,
+            "taxable_amount": 160.21,
+            "cgst": 14.42,
+            "sgst": 14.42,
+            "igst": 0,
+            "total_amount": 189.05
+          }
+        ]
+      },
+      "created_at": "2026-12-20 12:46:19"
+    }
+  ]
+}
