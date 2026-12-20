@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797746627688-651cc85d",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T06:03:47.688Z",
+  "changes": [
+    {
+      "sync_uuid": "9fc1a254-2adf-45bb-864c-3e03b7eb7869",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320398",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 89.4,
+        "discount_amount": 17.88,
+        "cgst": 1.7,
+        "sgst": 1.7,
+        "igst": 0,
+        "round_off": 0.48,
+        "other_amount": 0,
+        "net_amount": 72,
+        "payment_mode": "cash",
+        "paid_amount": 72,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "e93c1799-8a69-4470-8568-ba86a16c91db",
+            "item": {
+              "name": "LTK-H TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 44.7
+            },
+            "batch_no": "240530063",
+            "expiry": "2029-05",
+            "qty_packs": 2,
+            "units_sold": 20,
+            "mrp": 44.7,
+            "sale_rate": 42.57,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 68.11,
+            "cgst": 1.7,
+            "sgst": 1.7,
+            "igst": 0,
+            "total_amount": 71.52
+          }
+        ]
+      },
+      "created_at": "2026-12-20 06:03:45"
+    }
+  ]
+}
