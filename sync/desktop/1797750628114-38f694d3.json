@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797750628114-38f694d3",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T07:10:28.114Z",
+  "changes": [
+    {
+      "sync_uuid": "87708ad9-1fca-4c53-917f-c6d9f391803d",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320406",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 60,
+        "discount_amount": 0,
+        "cgst": 4.58,
+        "sgst": 4.58,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 60,
+        "payment_mode": "cash",
+        "paid_amount": 60,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "529f5f1b-1f1a-4aea-91d2-68b1da6e1aa5",
+            "item": {
+              "name": "PANASONIC GOLD AAA",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 15
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 4,
+            "units_sold": 4,
+            "mrp": 15,
+            "sale_rate": 12.71,
+            "discount_percent": 0,
+            "gst_percent": 18,
+            "taxable_amount": 50.85,
+            "cgst": 4.58,
+            "sgst": 4.58,
+            "igst": 0,
+            "total_amount": 60
+          }
+        ]
+      },
+      "created_at": "2026-12-20 07:10:28"
+    }
+  ]
+}
