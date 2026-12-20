@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797773963981-58aee1b4",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T13:39:23.981Z",
+  "changes": [
+    {
+      "sync_uuid": "55d49768-297b-4173-a7da-007e09dffd32",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320468",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 182.66,
+        "discount_amount": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0.34,
+        "other_amount": 0,
+        "net_amount": 183,
+        "payment_mode": "cash",
+        "paid_amount": 183,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "6e70c609-9be2-4f35-8e86-a8e57ed6a0cf",
+            "item": {
+              "name": "DETTOL LIQUID 110ML",
+              "company": "RECKITT BENCKISER (INDIA) LTD.",
+              "pack": "110ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 91.33
+            },
+            "batch_no": "MRP-91.33",
+            "expiry": "1000-01",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 91.33,
+            "sale_rate": 91.33,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 182.66,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 182.66
+          }
+        ]
+      },
+      "created_at": "2026-12-20 13:39:20"
+    }
+  ]
+}
