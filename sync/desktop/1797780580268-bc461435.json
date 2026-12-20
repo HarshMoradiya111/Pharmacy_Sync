@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797780580268-bc461435",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T15:29:40.268Z",
+  "changes": [
+    {
+      "sync_uuid": "77e64596-8236-45ba-ac9e-f6beacec875c",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320497",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 54.4,
+        "discount_amount": 10.88,
+        "cgst": 1.04,
+        "sgst": 1.04,
+        "igst": 0,
+        "round_off": 0.48,
+        "other_amount": 0,
+        "net_amount": 44,
+        "payment_mode": "cash",
+        "paid_amount": 44,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "fb2bf65b-0a69-4cb6-9f61-81da6f5ff004",
+            "item": {
+              "name": "TORVATE-CHRONO 300MG TAB",
+              "company": "TORRENT PHARMACEUTICALS LTD",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 54.4
+            },
+            "batch_no": "OSN7M006",
+            "expiry": "2028-04",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 54.4,
+            "sale_rate": 51.81,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 41.45,
+            "cgst": 1.04,
+            "sgst": 1.04,
+            "igst": 0,
+            "total_amount": 43.52
+          }
+        ]
+      },
+      "created_at": "2026-12-20 15:29:37"
+    }
+  ]
+}
