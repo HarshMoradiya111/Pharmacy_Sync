@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797749986276-668b82ad",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T06:59:46.276Z",
+  "changes": [
+    {
+      "sync_uuid": "8b98234c-f38f-495f-bbd1-de3ac5cb6684",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320403",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 177,
+        "discount_amount": 35.4,
+        "cgst": 3.37,
+        "sgst": 3.37,
+        "igst": 0,
+        "round_off": 0.4,
+        "other_amount": 0,
+        "net_amount": 142,
+        "payment_mode": "cash",
+        "paid_amount": 142,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "5dcf3fd8-7090-4d57-bb97-5b52ca8b9bce",
+            "item": {
+              "name": "TENOVATE CREAM",
+              "company": "GLAXO SMITHKLINE PHARMA",
+              "pack": "30GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 177
+            },
+            "batch_no": "4HT67",
+            "expiry": "2027-11",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 177,
+            "sale_rate": 168.57,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 134.86,
+            "cgst": 3.37,
+            "sgst": 3.37,
+            "igst": 0,
+            "total_amount": 141.6
+          }
+        ]
+      },
+      "created_at": "2026-12-20 06:59:43"
+    }
+  ]
+}
