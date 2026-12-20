@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797769115329-f7976cd3",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T12:18:35.329Z",
+  "changes": [
+    {
+      "sync_uuid": "0678d8ea-0e91-48c8-af88-4de514c81edd",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320439",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 32,
+        "discount_amount": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 32,
+        "payment_mode": "cash",
+        "paid_amount": 32,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "b9c0d809-d2cb-40b8-b0bf-48a47554676e",
+            "item": {
+              "name": "FELICE EAR STIK",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 32
+            },
+            "batch_no": "MRP-32",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 32,
+            "sale_rate": 32,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 32,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 32
+          }
+        ]
+      },
+      "created_at": "2026-12-20 12:18:35"
+    }
+  ]
+}
