@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797761458153-64536526",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T10:10:58.153Z",
+  "changes": [
+    {
+      "sync_uuid": "ac1a5a70-a16c-4642-ad7d-b85acae8be18",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320414",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 62,
+        "discount_amount": 0,
+        "cgst": 0.6,
+        "sgst": 0.6,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 62,
+        "payment_mode": "cash",
+        "paid_amount": 62,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "0ceb1ea6-63e4-496b-8a11-2e989aa79c82",
+            "item": {
+              "name": "GODREJ HAIR DYE 1",
+              "company": "GODREJ SOAP LTD",
+              "pack": "20ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 37
+            },
+            "batch_no": "STORE",
+            "expiry": "2029-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 37,
+            "sale_rate": 37,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 37,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 37
+          },
+          {
+            "item_sync_uuid": "7aca114a-5c31-4858-863d-97c63d832552",
+            "item": {
+              "name": "NIDHI VATI",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 25
+            },
+            "batch_no": "123 (25)",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 25,
+            "sale_rate": 23.81,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 23.81,
+            "cgst": 0.6,
+            "sgst": 0.6,
+            "igst": 0,
+            "total_amount": 25
+          }
+        ]
+      },
+      "created_at": "2026-12-20 10:10:55"
+    }
+  ]
+}
