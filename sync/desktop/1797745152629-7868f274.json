@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797745152629-7868f274",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T05:39:12.629Z",
+  "changes": [
+    {
+      "sync_uuid": "539d6ae8-d9a4-455d-8276-cefebc0c0e03",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320393",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 678,
+        "discount_amount": 50.85,
+        "cgst": 47.83,
+        "sgst": 47.83,
+        "igst": 0,
+        "round_off": -0.15,
+        "other_amount": 0,
+        "net_amount": 627,
+        "payment_mode": "cash",
+        "paid_amount": 627,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "8aed89dd-0b60-4d94-8da5-6561c5eb125e",
+            "item": {
+              "name": "CHICCO BODY WASH",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 339
+            },
+            "batch_no": "000 (339)",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 339,
+            "sale_rate": 287.29,
+            "discount_percent": 10,
+            "gst_percent": 18,
+            "taxable_amount": 258.56,
+            "cgst": 23.27,
+            "sgst": 23.27,
+            "igst": 0,
+            "total_amount": 305.1
+          },
+          {
+            "item_sync_uuid": "265b5c4d-dc55-422e-bfe6-48355d89a1b2",
+            "item": {
+              "name": "CHICCO LOTION",
+              "company": "CHICCO",
+              "pack": "100ml",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 339
+            },
+            "batch_no": "MRP-339",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 339,
+            "sale_rate": 287.29,
+            "discount_percent": 5,
+            "gst_percent": 18,
+            "taxable_amount": 272.92,
+            "cgst": 24.56,
+            "sgst": 24.56,
+            "igst": 0,
+            "total_amount": 322.05
+          }
+        ]
+      },
+      "created_at": "2026-12-20 05:39:09"
+    }
+  ]
+}
