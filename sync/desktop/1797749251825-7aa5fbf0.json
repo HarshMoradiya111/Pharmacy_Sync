@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797749251825-7aa5fbf0",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T06:47:31.825Z",
+  "changes": [
+    {
+      "sync_uuid": "85786dc5-b246-4843-8954-e9facb163a47",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320402",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 73.33,
+        "discount_amount": 14.67,
+        "cgst": 1.4,
+        "sgst": 1.4,
+        "igst": 0,
+        "round_off": 0.33,
+        "other_amount": 0,
+        "net_amount": 59,
+        "payment_mode": "cash",
+        "paid_amount": 59,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "d68e9a7b-aac8-4d05-99ea-41a12f051350",
+            "item": {
+              "name": "NEXPRO-RD 20 CAP",
+              "company": "TORRENT PHARMACEUTICALS LTD",
+              "pack": "10CAP",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 146.67
+            },
+            "batch_no": "CF26M002",
+            "expiry": "2028-03",
+            "qty_packs": 0,
+            "units_sold": 5,
+            "mrp": 146.67,
+            "sale_rate": 139.69,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 55.87,
+            "cgst": 1.4,
+            "sgst": 1.4,
+            "igst": 0,
+            "total_amount": 58.67
+          }
+        ]
+      },
+      "created_at": "2026-12-20 06:47:28"
+    }
+  ]
+}
