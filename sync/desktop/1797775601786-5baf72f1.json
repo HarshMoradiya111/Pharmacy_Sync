@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797775601786-5baf72f1",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T14:06:41.786Z",
+  "changes": [
+    {
+      "sync_uuid": "5453b3b4-088b-47e8-aa18-1e165d66fff7",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320477",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 312.84,
+        "discount_amount": 62.57,
+        "cgst": 5.96,
+        "sgst": 5.96,
+        "igst": 0,
+        "round_off": -0.27,
+        "other_amount": 0,
+        "net_amount": 250,
+        "payment_mode": "cash",
+        "paid_amount": 250,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "aa048e13-7482-43d2-b724-38971bafc0b8",
+            "item": {
+              "name": "INSUGEN-30/70 REFIL",
+              "company": "BIOCON LTD",
+              "pack": "5X3ML",
+              "gst_percent": 5,
+              "units_per_pack": 5,
+              "mrp": 1564.2
+            },
+            "batch_no": "C24ITH4051",
+            "expiry": "2028-12",
+            "qty_packs": 0,
+            "units_sold": 1,
+            "mrp": 1564.2,
+            "sale_rate": 1489.71,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 238.35,
+            "cgst": 5.96,
+            "sgst": 5.96,
+            "igst": 0,
+            "total_amount": 250.27
+          }
+        ]
+      },
+      "created_at": "2026-12-20 14:06:38"
+    }
+  ]
+}
