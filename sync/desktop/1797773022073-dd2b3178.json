@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797773022073-dd2b3178",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T13:23:42.074Z",
+  "changes": [
+    {
+      "sync_uuid": "6e5efde3-b6c6-4e17-b46b-4c1806ffcf6f",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320464",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 70,
+        "discount_amount": 14,
+        "cgst": 1.33,
+        "sgst": 1.33,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 56,
+        "payment_mode": "cash",
+        "paid_amount": 56,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "677994e1-d072-4aa5-ac1d-a4a295d0f765",
+            "item": {
+              "name": "COFNEST DC JUNIOR SYP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 75
+            },
+            "batch_no": "L12225",
+            "expiry": "2027-09",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 70,
+            "sale_rate": 66.67,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 53.33,
+            "cgst": 1.33,
+            "sgst": 1.33,
+            "igst": 0,
+            "total_amount": 56
+          }
+        ]
+      },
+      "created_at": "2026-12-20 13:23:39"
+    }
+  ]
+}
