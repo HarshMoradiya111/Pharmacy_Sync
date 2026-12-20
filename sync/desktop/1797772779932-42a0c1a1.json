@@ -1,0 +1,109 @@
+{
+  "batch_id": "1797772779932-42a0c1a1",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T13:19:39.933Z",
+  "changes": [
+    {
+      "sync_uuid": "17da38f8-8884-43bc-acb1-d9a59edf6a5b",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320461",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 320,
+        "discount_amount": 52,
+        "cgst": 7.05,
+        "sgst": 7.05,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": -70,
+        "net_amount": 198,
+        "payment_mode": "cash",
+        "paid_amount": 198,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "518714cd-2ac5-4c2e-a7f2-6e4662ed3f2c",
+            "item": {
+              "name": "BALA AUSHADH",
+              "company": "GAYATRI AYURVEDIC PHARMACY",
+              "pack": "100 ML.",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 80
+            },
+            "batch_no": "123",
+            "expiry": "2031-08",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 80,
+            "sale_rate": 76.19,
+            "discount_percent": 10,
+            "gst_percent": 5,
+            "taxable_amount": 68.57,
+            "cgst": 1.71,
+            "sgst": 1.71,
+            "igst": 0,
+            "total_amount": 72
+          },
+          {
+            "item_sync_uuid": "813c2290-0c1d-4543-ab76-5400c1fa5203",
+            "item": {
+              "name": "CINTHOL DEO SOAP",
+              "company": "GODREJ SOAP LTD",
+              "pack": "125GM",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 140
+            },
+            "batch_no": "OPENING",
+            "expiry": "2029-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 140,
+            "sale_rate": 140,
+            "discount_percent": 10,
+            "gst_percent": 0,
+            "taxable_amount": 126,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 126
+          },
+          {
+            "item_sync_uuid": "de24d22f-a277-4bb2-bfc3-42035ae3e406",
+            "item": {
+              "name": "HIMALAYA SOAP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 100
+            },
+            "batch_no": "000",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 100,
+            "sale_rate": 84.75,
+            "discount_percent": 30,
+            "gst_percent": 18,
+            "taxable_amount": 59.32,
+            "cgst": 5.34,
+            "sgst": 5.34,
+            "igst": 0,
+            "total_amount": 70
+          }
+        ]
+      },
+      "created_at": "2026-12-20 13:19:37"
+    }
+  ]
+}
