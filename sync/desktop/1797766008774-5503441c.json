@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797766008774-5503441c",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T11:26:48.774Z",
+  "changes": [
+    {
+      "sync_uuid": "cbba6d0f-798a-42d8-8a13-dd17fac40d12",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320425",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 35,
+        "discount_amount": 0,
+        "cgst": 0.83,
+        "sgst": 0.83,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 35,
+        "payment_mode": "cash",
+        "paid_amount": 35,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "d45ad654-a075-43b4-a42c-6adc6dc860a3",
+            "item": {
+              "name": "JAKHME RUZ 10GM",
+              "company": "BHAWSHAR CHEMICALS PVT. LTD.",
+              "pack": "10 GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 70
+            },
+            "batch_no": "MRP-35",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 35,
+            "sale_rate": 33.33,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 33.33,
+            "cgst": 0.83,
+            "sgst": 0.83,
+            "igst": 0,
+            "total_amount": 35
+          }
+        ]
+      },
+      "created_at": "2026-12-20 11:26:46"
+    }
+  ]
+}
