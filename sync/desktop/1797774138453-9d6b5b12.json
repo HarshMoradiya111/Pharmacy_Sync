@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797774138453-9d6b5b12",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T13:42:18.453Z",
+  "changes": [
+    {
+      "sync_uuid": "9916d5a3-2538-4cd5-a912-2d9b3deecbc2",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320470",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 87,
+        "discount_amount": 17.4,
+        "cgst": 1.66,
+        "sgst": 1.66,
+        "igst": 0,
+        "round_off": 0.4,
+        "other_amount": 0,
+        "net_amount": 70,
+        "payment_mode": "cash",
+        "paid_amount": 70,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "91460396-dac9-4d52-b496-b469d47d61fe",
+            "item": {
+              "name": "MELAMET-CREAM",
+              "company": "UNIVERSAL PHARMA",
+              "pack": "15GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 87
+            },
+            "batch_no": "F-18207",
+            "expiry": "2028-04",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 87,
+            "sale_rate": 82.86,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 66.29,
+            "cgst": 1.66,
+            "sgst": 1.66,
+            "igst": 0,
+            "total_amount": 69.6
+          }
+        ]
+      },
+      "created_at": "2026-12-20 13:42:15"
+    }
+  ]
+}
