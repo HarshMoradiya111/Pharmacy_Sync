@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797763946364-ff5434c4",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T10:52:26.364Z",
+  "changes": [
+    {
+      "sync_uuid": "d521e34f-46a1-4dbe-87ab-ebf19185cc48",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320390",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 72.98,
+        "discount_amount": 14.6,
+        "cgst": 1.39,
+        "sgst": 1.39,
+        "igst": 0,
+        "round_off": -0.38,
+        "other_amount": 0,
+        "net_amount": 58,
+        "payment_mode": "cash",
+        "paid_amount": 58,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "ed740029-0194-444b-9962-5c919fc4766d",
+            "item": {
+              "name": "NASOCLEAR DROPS",
+              "company": "CAMLIN LTD",
+              "pack": "15 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 72.98
+            },
+            "batch_no": "TB0323A",
+            "expiry": "2029-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 72.98,
+            "sale_rate": 69.5,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 55.6,
+            "cgst": 1.39,
+            "sgst": 1.39,
+            "igst": 0,
+            "total_amount": 58.38
+          }
+        ]
+      },
+      "created_at": "2026-12-20 10:52:23"
+    }
+  ]
+}
