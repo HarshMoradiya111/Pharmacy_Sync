@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797784401683-049b0b5b",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T16:33:21.683Z",
+  "changes": [
+    {
+      "sync_uuid": "1958aa55-a6eb-45ba-83bd-71946110146e",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320518",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 295,
+        "discount_amount": 14.75,
+        "cgst": 4.07,
+        "sgst": 4.07,
+        "igst": 0,
+        "round_off": -0.25,
+        "other_amount": 0,
+        "net_amount": 280,
+        "payment_mode": "cash",
+        "paid_amount": 280,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "e169683d-2980-4b42-a62d-d07dcc2a56fa",
+            "item": {
+              "name": "WHITE TONE POWDER 80 GM",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "80 GM",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 115
+            },
+            "batch_no": "123",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 115,
+            "sale_rate": 115,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 109.25,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 109.25
+          },
+          {
+            "item_sync_uuid": "30cf3089-423d-4770-8dc4-8b60cab5efb7",
+            "item": {
+              "name": "SARSAV TAIL 100ML",
+              "company": "LION BRAND",
+              "pack": "100 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 180
+            },
+            "batch_no": "MRP-180",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 180,
+            "sale_rate": 171.43,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 162.86,
+            "cgst": 4.07,
+            "sgst": 4.07,
+            "igst": 0,
+            "total_amount": 171
+          }
+        ]
+      },
+      "created_at": "2026-12-20 16:33:19"
+    }
+  ]
+}
