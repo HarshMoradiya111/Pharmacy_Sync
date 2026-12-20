@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797740673330-1adc04dd",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T04:24:33.330Z",
+  "changes": [
+    {
+      "sync_uuid": "5287afc3-494a-4ccb-b854-d884e8d842e4",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320383",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 19.34,
+        "discount_amount": 3.87,
+        "cgst": 0.37,
+        "sgst": 0.37,
+        "igst": 0,
+        "round_off": -0.47,
+        "other_amount": 0,
+        "net_amount": 15,
+        "payment_mode": "cash",
+        "paid_amount": 15,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "7d55ac92-39cd-4376-86db-78a0ce667d3b",
+            "item": {
+              "name": "ASTHALIN SYRUP 100 ML",
+              "company": "CIPLA LTD",
+              "pack": "100 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 19.34
+            },
+            "batch_no": "6A60117",
+            "expiry": "2028-04",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 19.34,
+            "sale_rate": 18.42,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 14.74,
+            "cgst": 0.37,
+            "sgst": 0.37,
+            "igst": 0,
+            "total_amount": 15.47
+          }
+        ]
+      },
+      "created_at": "2026-12-20 04:24:30"
+    }
+  ]
+}
