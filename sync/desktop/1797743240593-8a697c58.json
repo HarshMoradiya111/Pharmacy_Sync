@@ -1,0 +1,109 @@
+{
+  "batch_id": "1797743240593-8a697c58",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T05:07:20.593Z",
+  "changes": [
+    {
+      "sync_uuid": "96171398-18f2-480a-be73-0c99a841fc67",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320388",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 382.28,
+        "discount_amount": 73.33,
+        "cgst": 7.36,
+        "sgst": 7.36,
+        "igst": 0,
+        "round_off": 0.05,
+        "other_amount": 0,
+        "net_amount": 309,
+        "payment_mode": "cash",
+        "paid_amount": 309,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "d6fb9a8e-1e93-4b16-80eb-6e9ea5c09633",
+            "item": {
+              "name": "L DIO 1 M TAB",
+              "company": "UNISO",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 49.1
+            },
+            "batch_no": "260610741",
+            "expiry": "2028-05",
+            "qty_packs": 0,
+            "units_sold": 6,
+            "mrp": 49.1,
+            "sale_rate": 46.76,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 224.46,
+            "cgst": 5.61,
+            "sgst": 5.61,
+            "igst": 0,
+            "total_amount": 235.68
+          },
+          {
+            "item_sync_uuid": "77e31a33-73e3-4f0e-8c47-28ab0c739fb9",
+            "item": {
+              "name": "DROXYL-500MG TAB",
+              "company": "TORRENT PHARMACEUTICALS LTD",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 72.06
+            },
+            "batch_no": "MRP8L013",
+            "expiry": "2028-03",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 72.06,
+            "sale_rate": 68.63,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 54.9,
+            "cgst": 1.37,
+            "sgst": 1.37,
+            "igst": 0,
+            "total_amount": 57.65
+          },
+          {
+            "item_sync_uuid": "c324a432-c355-4236-8fce-7ce591ffd7c1",
+            "item": {
+              "name": "MOX 250MG CAP",
+              "company": "REXCEL PHARMACEUTICALS",
+              "pack": "15 CAP",
+              "gst_percent": 5,
+              "units_per_pack": 15,
+              "mrp": 39.06
+            },
+            "batch_no": "DFE3344A",
+            "expiry": "2027-09",
+            "qty_packs": 0,
+            "units_sold": 6,
+            "mrp": 39.06,
+            "sale_rate": 37.2,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 14.88,
+            "cgst": 0.37,
+            "sgst": 0.37,
+            "igst": 0,
+            "total_amount": 15.62
+          }
+        ]
+      },
+      "created_at": "2026-12-20 05:07:18"
+    }
+  ]
+}
