@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797780180421-9a6c5c90",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T15:23:00.421Z",
+  "changes": [
+    {
+      "sync_uuid": "3c59bc18-31d1-414a-a34c-565fe105c3b2",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320495",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 419.07,
+        "discount_amount": 83.81,
+        "cgst": 7.98,
+        "sgst": 7.98,
+        "igst": 0,
+        "round_off": -0.26,
+        "other_amount": 0,
+        "net_amount": 335,
+        "payment_mode": "cash",
+        "paid_amount": 335,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "857229a2-9155-4633-be8b-e22589778650",
+            "item": {
+              "name": "TRINFY H TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 139.69
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-05",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 139.69,
+            "sale_rate": 133.04,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 319.29,
+            "cgst": 7.98,
+            "sgst": 7.98,
+            "igst": 0,
+            "total_amount": 335.26
+          }
+        ]
+      },
+      "created_at": "2026-12-20 15:22:57"
+    }
+  ]
+}
