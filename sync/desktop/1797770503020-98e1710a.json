@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797770503020-98e1710a",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T12:41:43.020Z",
+  "changes": [
+    {
+      "sync_uuid": "480326a1-61bb-4f01-ab87-d691a74ed24c",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320445",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 292,
+        "discount_amount": 14.6,
+        "cgst": 14.42,
+        "sgst": 14.42,
+        "igst": 0,
+        "round_off": -0.4,
+        "other_amount": 0,
+        "net_amount": 277,
+        "payment_mode": "cash",
+        "paid_amount": 277,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "0f9e1833-f0a8-4303-a315-beb091a8a9dc",
+            "item": {
+              "name": "WOWPER WIPES",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 199
+            },
+            "batch_no": "MRP-199",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 199,
+            "sale_rate": 168.64,
+            "discount_percent": 5,
+            "gst_percent": 18,
+            "taxable_amount": 160.21,
+            "cgst": 14.42,
+            "sgst": 14.42,
+            "igst": 0,
+            "total_amount": 189.05
+          },
+          {
+            "item_sync_uuid": "b8b6a27d-109f-4555-8d43-00524448cf27",
+            "item": {
+              "name": "MAMY POKO PANTS M(9P)",
+              "company": "A ROY & CO.",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 99
+            },
+            "batch_no": "MRP-93",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 93,
+            "sale_rate": 93,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 88.35,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 88.35
+          }
+        ]
+      },
+      "created_at": "2026-12-20 12:41:39"
+    }
+  ]
+}
