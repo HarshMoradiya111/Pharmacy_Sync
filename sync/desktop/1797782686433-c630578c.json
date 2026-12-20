@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797782686433-c630578c",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T16:04:46.433Z",
+  "changes": [
+    {
+      "sync_uuid": "d92a1a50-b5a5-4c5e-a5af-47442c64bb1f",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320509",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 465,
+        "discount_amount": 93,
+        "cgst": 8.86,
+        "sgst": 8.86,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 372,
+        "payment_mode": "cash",
+        "paid_amount": 372,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "ee260677-8f81-466a-bef3-2f068f65ff74",
+            "item": {
+              "name": "GLUCO CARE STRIP",
+              "company": "BAYER INDIA LTD.",
+              "pack": "25 STP",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 465
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-11",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 465,
+            "sale_rate": 442.86,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 354.29,
+            "cgst": 8.86,
+            "sgst": 8.86,
+            "igst": 0,
+            "total_amount": 372
+          }
+        ]
+      },
+      "created_at": "2026-12-20 16:04:43"
+    }
+  ]
+}
