@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797761486113-5e3cd698",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T10:11:26.113Z",
+  "changes": [
+    {
+      "sync_uuid": "6d7d698c-cf8c-4abe-951d-1a74b36a5fc9",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320415",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 320.42,
+        "discount_amount": 0,
+        "cgst": 7.63,
+        "sgst": 7.63,
+        "igst": 0,
+        "round_off": -0.42,
+        "other_amount": 0,
+        "net_amount": 320,
+        "payment_mode": "cash",
+        "paid_amount": 320,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "a1377e7f-1212-4528-bab2-eb1ffe52f9b1",
+            "item": {
+              "name": "LANTUS 100IU/ML 10ML",
+              "company": "AVENTIS PHARMA LTD.",
+              "pack": "10 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 640.83
+            },
+            "batch_no": "4F425A",
+            "expiry": "2027-06",
+            "qty_packs": 0,
+            "units_sold": 0.1,
+            "mrp": 3204.15,
+            "sale_rate": 3051.57,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 305.16,
+            "cgst": 7.63,
+            "sgst": 7.63,
+            "igst": 0,
+            "total_amount": 320.42
+          }
+        ]
+      },
+      "created_at": "2026-12-20 10:11:23"
+    }
+  ]
+}
