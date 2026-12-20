@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797765322391-1f1fe44c",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T11:15:22.391Z",
+  "changes": [
+    {
+      "sync_uuid": "077b44c9-2c76-4f9c-8ae8-d7248e0cfa35",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320423",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 609.68,
+        "discount_amount": 262.84,
+        "cgst": 8.26,
+        "sgst": 8.26,
+        "igst": 0,
+        "round_off": 0.16,
+        "other_amount": 0,
+        "net_amount": 347,
+        "payment_mode": "cash",
+        "paid_amount": 347,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "b802ef9a-56a2-4e1e-af7f-b0e27beb48a7",
+            "item": {
+              "name": "CLINSKIN CREAM 15GM",
+              "company": "SMART LABORATORIES",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 140
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 140,
+            "sale_rate": 133.33,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 106.67,
+            "cgst": 2.67,
+            "sgst": 2.67,
+            "igst": 0,
+            "total_amount": 112
+          },
+          {
+            "item_sync_uuid": "84ccd438-5852-496e-ad06-a23c7ecc5319",
+            "item": {
+              "name": "CALCITAS NANO 5ML",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 78.28
+            },
+            "batch_no": "OBIB2603",
+            "expiry": "2027-07",
+            "qty_packs": 6,
+            "units_sold": 6,
+            "mrp": 78.28,
+            "sale_rate": 74.55,
+            "discount_percent": 50,
+            "gst_percent": 5,
+            "taxable_amount": 223.66,
+            "cgst": 5.59,
+            "sgst": 5.59,
+            "igst": 0,
+            "total_amount": 234.84
+          }
+        ]
+      },
+      "created_at": "2026-12-20 11:15:16"
+    }
+  ]
+}
