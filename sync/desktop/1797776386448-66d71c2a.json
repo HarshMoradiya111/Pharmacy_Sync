@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797776386448-66d71c2a",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T14:19:46.448Z",
+  "changes": [
+    {
+      "sync_uuid": "4a3fdbbe-ede2-494d-b115-5518c40a99a8",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320481",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 49,
+        "discount_amount": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 49,
+        "payment_mode": "cash",
+        "paid_amount": 49,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "0c8a7381-e0df-4370-aa55-9f60b6b3a52d",
+            "item": {
+              "name": "VASELIN LIP CARE",
+              "company": "HINDUSTAN ANTIBIOTICS LTD.",
+              "pack": "10 G",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 49
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 49,
+            "sale_rate": 49,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 49,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 49
+          }
+        ]
+      },
+      "created_at": "2026-12-20 14:19:44"
+    }
+  ]
+}
