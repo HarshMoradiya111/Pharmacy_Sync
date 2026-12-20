@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797776300657-c5edb357",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T14:18:20.657Z",
+  "changes": [
+    {
+      "sync_uuid": "9599348a-03e0-42cf-917e-b8682702f800",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320480",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 360,
+        "discount_amount": 72,
+        "cgst": 6.86,
+        "sgst": 6.86,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": -8,
+        "net_amount": 280,
+        "payment_mode": "cash",
+        "paid_amount": 280,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "d2e3c99d-2252-4afe-8d0b-28386f6906e4",
+            "item": {
+              "name": "DERMILOCK CREAM 30 GM",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 180
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-01",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 180,
+            "sale_rate": 171.43,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 274.29,
+            "cgst": 6.86,
+            "sgst": 6.86,
+            "igst": 0,
+            "total_amount": 288
+          }
+        ]
+      },
+      "created_at": "2026-12-20 14:18:18"
+    }
+  ]
+}
