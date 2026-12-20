@@ -1,0 +1,109 @@
+{
+  "batch_id": "1797770152079-eb87f68d",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T12:35:52.079Z",
+  "changes": [
+    {
+      "sync_uuid": "d50c4f82-f034-4f54-8a7e-3633779feb9f",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320441",
+        "customer": null,
+        "customer_name": "sagna bhai rayani",
+        "customer_phone": "9898459075",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 211.82,
+        "discount_amount": 42.36,
+        "cgst": 4.03,
+        "sgst": 4.03,
+        "igst": 0,
+        "round_off": -0.46,
+        "other_amount": 0,
+        "net_amount": 169,
+        "payment_mode": "cash",
+        "paid_amount": 169,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "0275f99c-c671-47df-916b-c6c1745793aa",
+            "item": {
+              "name": "FLIPTEL H TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 72
+            },
+            "batch_no": "BYO2AJA",
+            "expiry": "2027-10",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 72,
+            "sale_rate": 68.57,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 54.86,
+            "cgst": 1.37,
+            "sgst": 1.37,
+            "igst": 0,
+            "total_amount": 57.6
+          },
+          {
+            "item_sync_uuid": "7f649e78-0177-4970-9da6-88230c31a6b3",
+            "item": {
+              "name": "TRIGLIMIGEM 2/15TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 99.5
+            },
+            "batch_no": "ST241440",
+            "expiry": "2028-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 99.5,
+            "sale_rate": 94.76,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 75.81,
+            "cgst": 1.9,
+            "sgst": 1.9,
+            "igst": 0,
+            "total_amount": 79.6
+          },
+          {
+            "item_sync_uuid": "6fa16668-e369-4dca-a67c-f83a01832568",
+            "item": {
+              "name": "GLIMISON-M1 TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "15TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 40.32
+            },
+            "batch_no": "241110954",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 40.32,
+            "sale_rate": 38.4,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 30.72,
+            "cgst": 0.77,
+            "sgst": 0.77,
+            "igst": 0,
+            "total_amount": 32.26
+          }
+        ]
+      },
+      "created_at": "2026-12-20 12:35:49"
+    }
+  ]
+}
