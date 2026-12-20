@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797771174512-44df8bea",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T12:52:54.512Z",
+  "changes": [
+    {
+      "sync_uuid": "da5c1c7f-5b44-4568-9473-e5f6c6e17d49",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320451",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 594.15,
+        "discount_amount": 118.83,
+        "cgst": 11.32,
+        "sgst": 11.32,
+        "igst": 0,
+        "round_off": -0.32,
+        "other_amount": 0,
+        "net_amount": 475,
+        "payment_mode": "cash",
+        "paid_amount": 475,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "25817776-796b-4fda-9a0f-1a38b4bf3ef3",
+            "item": {
+              "name": "CTD MT 12.5/50/40 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 198.05
+            },
+            "batch_no": "606",
+            "expiry": "2028-06",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 198.05,
+            "sale_rate": 188.62,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 452.69,
+            "cgst": 11.32,
+            "sgst": 11.32,
+            "igst": 0,
+            "total_amount": 475.32
+          }
+        ]
+      },
+      "created_at": "2026-12-20 12:52:51"
+    }
+  ]
+}
