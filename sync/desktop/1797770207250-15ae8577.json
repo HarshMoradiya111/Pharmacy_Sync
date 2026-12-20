@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797770207250-15ae8577",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T12:36:47.250Z",
+  "changes": [
+    {
+      "sync_uuid": "fef323c2-b728-4240-8181-b7725cd1fe53",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320443",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 102.3,
+        "discount_amount": 20.46,
+        "cgst": 1.95,
+        "sgst": 1.95,
+        "igst": 0,
+        "round_off": 0.16,
+        "other_amount": 0,
+        "net_amount": 82,
+        "payment_mode": "cash",
+        "paid_amount": 82,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "12761976-de1a-4d52-9099-04b4e39546cc",
+            "item": {
+              "name": "TELMIKIND H TAB",
+              "company": "MA",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 102.3
+            },
+            "batch_no": "B15Z037",
+            "expiry": "2028-05",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 102.3,
+            "sale_rate": 97.43,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 77.94,
+            "cgst": 1.95,
+            "sgst": 1.95,
+            "igst": 0,
+            "total_amount": 81.84
+          }
+        ]
+      },
+      "created_at": "2026-12-20 12:36:43"
+    }
+  ]
+}
