@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797783750692-0c7ef72e",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T16:22:30.693Z",
+  "changes": [
+    {
+      "sync_uuid": "ac66b47c-b0e4-4d11-a99d-38f54b9ffdb8",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320514",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "8866723668",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 425.14,
+        "discount_amount": 85.03,
+        "cgst": 8.1,
+        "sgst": 8.1,
+        "igst": 0,
+        "round_off": -0.11,
+        "other_amount": 0,
+        "net_amount": 340,
+        "payment_mode": "cash",
+        "paid_amount": 340,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "ee0cd7ff-3a76-4fa7-b49b-4aef9481199c",
+            "item": {
+              "name": "ACMEGLIM MV2 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 48
+            },
+            "batch_no": "VGM2T5001",
+            "expiry": "2028-06",
+            "qty_packs": 5,
+            "units_sold": 5,
+            "mrp": 48,
+            "sale_rate": 45.71,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 182.86,
+            "cgst": 4.57,
+            "sgst": 4.57,
+            "igst": 0,
+            "total_amount": 192
+          },
+          {
+            "item_sync_uuid": "94d8103d-871e-4716-a686-5f28ea0cad0c",
+            "item": {
+              "name": "GLIPTAGRAT M 500 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 92.57
+            },
+            "batch_no": "O0FZY051",
+            "expiry": "2028-07",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 92.57,
+            "sale_rate": 88.16,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 141.06,
+            "cgst": 3.53,
+            "sgst": 3.53,
+            "igst": 0,
+            "total_amount": 148.11
+          }
+        ]
+      },
+      "created_at": "2026-12-20 16:22:27"
+    }
+  ]
+}
