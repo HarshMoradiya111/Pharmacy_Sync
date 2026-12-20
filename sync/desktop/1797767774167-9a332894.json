@@ -1,0 +1,109 @@
+{
+  "batch_id": "1797767774167-9a332894",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T11:56:14.167Z",
+  "changes": [
+    {
+      "sync_uuid": "bd1d10c8-906e-4a94-8189-c1ba28678c0f",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320431",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 213,
+        "discount_amount": 7.45,
+        "cgst": 2.83,
+        "sgst": 2.83,
+        "igst": 0,
+        "round_off": 0.45,
+        "other_amount": 0,
+        "net_amount": 206,
+        "payment_mode": "cash",
+        "paid_amount": 206,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "2803b9c7-5e12-4251-9986-7f3679ec7f69",
+            "item": {
+              "name": "AGEEN SP TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 12,
+              "units_per_pack": 10,
+              "mrp": 110
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-06",
+            "qty_packs": 0,
+            "units_sold": 4,
+            "mrp": 110,
+            "sale_rate": 98.21,
+            "discount_percent": 0,
+            "gst_percent": 12,
+            "taxable_amount": 39.29,
+            "cgst": 2.36,
+            "sgst": 2.36,
+            "igst": 0,
+            "total_amount": 44
+          },
+          {
+            "item_sync_uuid": "ff25dab9-31a8-4d9a-874b-05a099ac393b",
+            "item": {
+              "name": "COFFEE PUCH",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 10
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 10,
+            "sale_rate": 9.52,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 19.05,
+            "cgst": 0.48,
+            "sgst": 0.48,
+            "igst": 0,
+            "total_amount": 20
+          },
+          {
+            "item_sync_uuid": "571fbf67-a717-4f08-b149-dd9f78214d30",
+            "item": {
+              "name": "VLCC GOLD FACIAL KIT",
+              "company": "VLCC",
+              "pack": "KIT",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 359
+            },
+            "batch_no": "MRP-149",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 149,
+            "sale_rate": 149,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 141.55,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 141.55
+          }
+        ]
+      },
+      "created_at": "2026-12-20 11:56:11"
+    }
+  ]
+}
