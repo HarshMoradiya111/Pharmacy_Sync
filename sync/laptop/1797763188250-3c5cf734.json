@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797763188250-3c5cf734",
+  "device_id": "laptop",
+  "created_at": "2026-12-20T10:39:48.250Z",
+  "changes": [
+    {
+      "sync_uuid": "00711db0-2cbf-4139-b9ab-c961469f7595",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47530",
+        "supplier": {
+          "name": "PHARMA DISTRIBUTORS",
+          "type": "supplier",
+          "phone": "9898063619,9879131689",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "123992",
+        "bill_date": "2026-12-19",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 470.4,
+        "discount_amount": 0,
+        "cgst": 11.76,
+        "sgst": 11.76,
+        "igst": 0,
+        "round_off": 0.08,
+        "net_amount": 494,
+        "items": [
+          {
+            "item_sync_uuid": "f207981c-ed67-4f84-a71e-a25f185d7bc9",
+            "item": {
+              "name": "CARRYL M 60 [ SR ]",
+              "company": "4CARE",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "4C17605",
+            "expiry": "2028-08",
+            "qty": 6,
+            "free_qty": 0,
+            "mrp": 105,
+            "purchase_rate": 78.4,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 470.4,
+            "cgst": 11.76,
+            "sgst": 11.76,
+            "igst": 0,
+            "total_amount": 493.92
+          }
+        ]
+      },
+      "created_at": "2026-12-20 10:39:45"
+    }
+  ]
+}
