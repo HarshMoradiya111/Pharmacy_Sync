@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797746472116-6e31570d",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T06:01:12.116Z",
+  "changes": [
+    {
+      "sync_uuid": "d9c9fa3d-40da-4850-906f-a5e6a8fe7d07",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320397",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 795,
+        "discount_amount": 79.5,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0.5,
+        "other_amount": 0,
+        "net_amount": 716,
+        "payment_mode": "cash",
+        "paid_amount": 716,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "cb57379a-b541-48a6-a9f9-cee8b82adaeb",
+            "item": {
+              "name": "LOREAL SERIEEXPERT",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "250 ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 795
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 795,
+            "sale_rate": 795,
+            "discount_percent": 10,
+            "gst_percent": 0,
+            "taxable_amount": 715.5,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 715.5
+          }
+        ]
+      },
+      "created_at": "2026-12-20 06:01:09"
+    }
+  ]
+}
