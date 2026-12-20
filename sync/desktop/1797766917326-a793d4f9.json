@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797766917326-a793d4f9",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T11:41:57.326Z",
+  "changes": [
+    {
+      "sync_uuid": "4bf6ca0a-26e4-42b3-bdc1-7e2f6b94e58c",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320427",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 110,
+        "discount_amount": 17,
+        "cgst": 7.09,
+        "sgst": 7.09,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 93,
+        "payment_mode": "cash",
+        "paid_amount": 93,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "bbfe0d5b-92aa-4db4-915f-45ccdca00ceb",
+            "item": {
+              "name": "LIMDA SOAP",
+              "company": "GENARAL PRODUCT",
+              "pack": "75GM",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 49
+            },
+            "batch_no": "555",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 50,
+            "sale_rate": 42.37,
+            "discount_percent": 10,
+            "gst_percent": 18,
+            "taxable_amount": 38.14,
+            "cgst": 3.43,
+            "sgst": 3.43,
+            "igst": 0,
+            "total_amount": 45
+          },
+          {
+            "item_sync_uuid": "5133d651-3ce6-4149-82e4-58a556aab770",
+            "item": {
+              "name": "NEEM SOAP",
+              "company": "A ROY & CO.",
+              "pack": "1",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 240
+            },
+            "batch_no": "123",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 60,
+            "sale_rate": 50.85,
+            "discount_percent": 20,
+            "gst_percent": 18,
+            "taxable_amount": 40.68,
+            "cgst": 3.66,
+            "sgst": 3.66,
+            "igst": 0,
+            "total_amount": 48
+          }
+        ]
+      },
+      "created_at": "2026-12-20 11:41:55"
+    }
+  ]
+}
