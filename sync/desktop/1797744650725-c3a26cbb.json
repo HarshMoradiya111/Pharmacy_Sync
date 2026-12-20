@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797744650725-c3a26cbb",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T05:30:50.725Z",
+  "changes": [
+    {
+      "sync_uuid": "6946978e-6a73-4c52-8ae7-d2d4320045ee",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320391",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 171.66,
+        "discount_amount": 81.73,
+        "cgst": 2.14,
+        "sgst": 2.14,
+        "igst": 0,
+        "round_off": 0.07,
+        "other_amount": 0,
+        "net_amount": 90,
+        "payment_mode": "cash",
+        "paid_amount": 90,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "3d5af4a1-3ba5-4d1e-99e0-1b2d3aa1ba86",
+            "item": {
+              "name": "AVIL-25MG TAB",
+              "company": "AVENTIS PHARMA LTD.",
+              "pack": "15TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 13.66
+            },
+            "batch_no": "4P0633A",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 13.66,
+            "sale_rate": 13.01,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 10.41,
+            "cgst": 0.26,
+            "sgst": 0.26,
+            "igst": 0,
+            "total_amount": 10.93
+          },
+          {
+            "item_sync_uuid": "ba34c704-d229-42e6-b65a-a7a997d138f8",
+            "item": {
+              "name": "VENPRES-H TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 79
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-12",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 79,
+            "sale_rate": 75.24,
+            "discount_percent": 50,
+            "gst_percent": 5,
+            "taxable_amount": 75.24,
+            "cgst": 1.88,
+            "sgst": 1.88,
+            "igst": 0,
+            "total_amount": 79
+          }
+        ]
+      },
+      "created_at": "2026-12-20 05:30:48"
+    }
+  ]
+}
