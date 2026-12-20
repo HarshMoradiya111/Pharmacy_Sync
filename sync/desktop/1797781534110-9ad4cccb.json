@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797781534110-9ad4cccb",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T15:45:34.111Z",
+  "changes": [
+    {
+      "sync_uuid": "4889a3b8-242a-4d29-93de-e7ffc41647fa",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320504",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 132,
+        "discount_amount": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 132,
+        "payment_mode": "cash",
+        "paid_amount": 132,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "be916174-b946-4ae6-a6bd-a2aeda1a451d",
+            "item": {
+              "name": "VASELIN 8 GM",
+              "company": "HINDUSTAN UNILEVER LTD.",
+              "pack": "8 GM",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 10
+            },
+            "batch_no": "MRP-10",
+            "expiry": "1000-01",
+            "qty_packs": 10,
+            "units_sold": 10,
+            "mrp": 10,
+            "sale_rate": 10,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 100,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 100
+          },
+          {
+            "item_sync_uuid": "4b11c91c-abd7-4826-ab37-1509c0f9e0f5",
+            "item": {
+              "name": "CLINIC PLUS POUCH",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 960,
+              "mrp": 16
+            },
+            "batch_no": "MRP-16",
+            "expiry": "1000-01",
+            "qty_packs": 2,
+            "units_sold": 1920,
+            "mrp": 16,
+            "sale_rate": 16,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 32,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 32
+          }
+        ]
+      },
+      "created_at": "2026-12-20 15:45:32"
+    }
+  ]
+}
