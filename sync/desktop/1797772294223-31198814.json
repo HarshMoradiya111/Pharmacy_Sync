@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797772294223-31198814",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T13:11:34.223Z",
+  "changes": [
+    {
+      "sync_uuid": "21b325cd-4e99-480d-ad7f-7c63c6698272",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320459",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 262.39,
+        "discount_amount": 27.48,
+        "cgst": 0.24,
+        "sgst": 0.24,
+        "igst": 0,
+        "round_off": 0.09,
+        "other_amount": 0,
+        "net_amount": 235,
+        "payment_mode": "cash",
+        "paid_amount": 235,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "9e740867-8a89-4d26-81be-2ec3028bbb18",
+            "item": {
+              "name": "METROGYL 200MG TAB",
+              "company": "UNIQUE PHARMA.LAB.LTD.",
+              "pack": "15TAB",
+              "gst_percent": 5,
+              "units_per_pack": 15,
+              "mrp": 18.59
+            },
+            "batch_no": "BM224009",
+            "expiry": "2028-01",
+            "qty_packs": 0,
+            "units_sold": 10,
+            "mrp": 18.59,
+            "sale_rate": 17.7,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 9.44,
+            "cgst": 0.24,
+            "sgst": 0.24,
+            "igst": 0,
+            "total_amount": 9.91
+          },
+          {
+            "item_sync_uuid": "72a96e02-9970-4f6c-bb38-320a93147685",
+            "item": {
+              "name": "DENVER DEO CALIBER",
+              "company": "VANESA CARE PVT LTD",
+              "pack": "250ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 250
+            },
+            "batch_no": "MRP-250",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 250,
+            "sale_rate": 250,
+            "discount_percent": 10,
+            "gst_percent": 0,
+            "taxable_amount": 225,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 225
+          }
+        ]
+      },
+      "created_at": "2026-12-20 13:11:31"
+    }
+  ]
+}
