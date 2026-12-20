@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797746018691-d0ab684d",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T05:53:38.691Z",
+  "changes": [
+    {
+      "sync_uuid": "d4a92c8c-5603-48a4-8610-87065c18c978",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320396",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 224.04,
+        "discount_amount": 44.81,
+        "cgst": 4.27,
+        "sgst": 4.27,
+        "igst": 0,
+        "round_off": -0.23,
+        "other_amount": 0,
+        "net_amount": 179,
+        "payment_mode": "cash",
+        "paid_amount": 179,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "8129b6a0-146a-4c7d-874f-6da2b3835881",
+            "item": {
+              "name": "UDP-AT-TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "14 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 33.18
+            },
+            "batch_no": "240410367",
+            "expiry": "2028-05",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 33.18,
+            "sale_rate": 31.6,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 75.84,
+            "cgst": 1.9,
+            "sgst": 1.9,
+            "igst": 0,
+            "total_amount": 79.63
+          },
+          {
+            "item_sync_uuid": "6519894c-3ece-4fbb-a933-66eb2141af39",
+            "item": {
+              "name": "ROSUSON-10MG TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 41.5
+            },
+            "batch_no": "240610483",
+            "expiry": "2027-09",
+            "qty_packs": 3,
+            "units_sold": 30,
+            "mrp": 41.5,
+            "sale_rate": 39.52,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 94.86,
+            "cgst": 2.37,
+            "sgst": 2.37,
+            "igst": 0,
+            "total_amount": 99.6
+          }
+        ]
+      },
+      "created_at": "2026-12-20 05:53:36"
+    }
+  ]
+}
