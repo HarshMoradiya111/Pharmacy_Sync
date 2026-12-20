@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797754757640-f80fc884",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T08:19:17.641Z",
+  "changes": [
+    {
+      "sync_uuid": "73d2af86-a999-4bdb-a1e5-53032a227f18",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320409",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 145,
+        "discount_amount": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 145,
+        "payment_mode": "cash",
+        "paid_amount": 145,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "5aed9ec7-2098-4108-99d4-9dfff4cf2741",
+            "item": {
+              "name": "NIVEA BLUE BODY LOTION 100ML",
+              "company": "NIVEA INDIA PVT. LTD.",
+              "pack": "100ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 145
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 145,
+            "sale_rate": 145,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 145,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 145
+          }
+        ]
+      },
+      "created_at": "2026-12-20 08:19:15"
+    }
+  ]
+}
