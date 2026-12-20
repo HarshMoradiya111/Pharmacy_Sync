@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797773150165-233f5df4",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T13:25:50.165Z",
+  "changes": [
+    {
+      "sync_uuid": "6e868e19-3891-47a1-a8ee-e9e9aa1f1229",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320465",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 120,
+        "discount_amount": 0,
+        "cgst": 9.15,
+        "sgst": 9.15,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 120,
+        "payment_mode": "cash",
+        "paid_amount": 120,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "a7d7c2cb-7a6f-49a5-b7f7-c912bd34a3c5",
+            "item": {
+              "name": "VASELINE BODY LOTION",
+              "company": "HINDUSTAN UNILEVER LTD.",
+              "pack": "25 ML",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 60
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 60,
+            "sale_rate": 50.85,
+            "discount_percent": 0,
+            "gst_percent": 18,
+            "taxable_amount": 101.69,
+            "cgst": 9.15,
+            "sgst": 9.15,
+            "igst": 0,
+            "total_amount": 120
+          }
+        ]
+      },
+      "created_at": "2026-12-20 13:25:47"
+    }
+  ]
+}
