@@ -1,0 +1,133 @@
+{
+  "batch_id": "1797777983490-5c32f58d",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T14:46:23.490Z",
+  "changes": [
+    {
+      "sync_uuid": "2d2d764f-9e09-4e42-9fb6-5149370f5c8d",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320485",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 533,
+        "discount_amount": 42.4,
+        "cgst": 6.51,
+        "sgst": 6.51,
+        "igst": 0,
+        "round_off": 0.4,
+        "other_amount": 0,
+        "net_amount": 491,
+        "payment_mode": "cash",
+        "paid_amount": 491,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "13921dc7-ae12-49b1-b10d-9bebfe659e43",
+            "item": {
+              "name": "GEEKOF LS 100ML",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 120
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-08",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 120,
+            "sale_rate": 107.14,
+            "discount_percent": 20,
+            "gst_percent": 12,
+            "taxable_amount": 85.71,
+            "cgst": 5.14,
+            "sgst": 5.14,
+            "igst": 0,
+            "total_amount": 96
+          },
+          {
+            "item_sync_uuid": "d1baff94-f683-46cb-957a-af9ebe6bd272",
+            "item": {
+              "name": "LIPSY LIPGRURD",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 64
+            },
+            "batch_no": "OPENING",
+            "expiry": "2029-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 64,
+            "sale_rate": 60.95,
+            "discount_percent": 10,
+            "gst_percent": 5,
+            "taxable_amount": 54.86,
+            "cgst": 1.37,
+            "sgst": 1.37,
+            "igst": 0,
+            "total_amount": 57.6
+          },
+          {
+            "item_sync_uuid": "8e084f91-894b-4789-9d77-173e804b8f66",
+            "item": {
+              "name": "VICKS BABYRUB 25ML",
+              "company": "PROCTER & GEMBLE LTD.",
+              "pack": "25ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 109
+            },
+            "batch_no": "123",
+            "expiry": "2029-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 109,
+            "sale_rate": 109,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 109,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 109
+          },
+          {
+            "item_sync_uuid": "6a13468c-3fe9-4f4b-a78d-a6febb1e0720",
+            "item": {
+              "name": "PONDS FACE WASH BLACK",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 230
+            },
+            "batch_no": "MRP-240",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 240,
+            "sale_rate": 240,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 228,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 228
+          }
+        ]
+      },
+      "created_at": "2026-12-20 14:46:21"
+    }
+  ]
+}
