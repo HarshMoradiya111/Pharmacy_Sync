@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797764023327-cf6e7681",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T10:53:43.327Z",
+  "changes": [
+    {
+      "sync_uuid": "ddbfc48b-1a86-47f8-83c1-46bcdbcb9bab",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320417",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 111.5,
+        "discount_amount": 15.8,
+        "cgst": 5.35,
+        "sgst": 5.35,
+        "igst": 0,
+        "round_off": 0.3,
+        "other_amount": 3,
+        "net_amount": 99,
+        "payment_mode": "cash",
+        "paid_amount": 99,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "d1689ecf-e02c-49f9-84bc-cf6a8f48a682",
+            "item": {
+              "name": "PARASQUARE 150 DROP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 46.5
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-11",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 46.5,
+            "sale_rate": 44.29,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 35.43,
+            "cgst": 0.89,
+            "sgst": 0.89,
+            "igst": 0,
+            "total_amount": 37.2
+          },
+          {
+            "item_sync_uuid": "de24d22f-a277-4bb2-bfc3-42035ae3e406",
+            "item": {
+              "name": "HIMALAYA SOAP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 100
+            },
+            "batch_no": "MRP-65",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 65,
+            "sale_rate": 55.08,
+            "discount_percent": 10,
+            "gst_percent": 18,
+            "taxable_amount": 49.58,
+            "cgst": 4.46,
+            "sgst": 4.46,
+            "igst": 0,
+            "total_amount": 58.5
+          }
+        ]
+      },
+      "created_at": "2026-12-20 10:53:40"
+    }
+  ]
+}
