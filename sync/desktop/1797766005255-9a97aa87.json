@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797766005255-9a97aa87",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T11:26:45.255Z",
+  "changes": [
+    {
+      "sync_uuid": "23142fe5-4af9-4b77-a36b-06dbd839ef0e",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320424",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 50,
+        "discount_amount": 5,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 45,
+        "payment_mode": "cash",
+        "paid_amount": 45,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "ef57d2b8-cd6f-4414-95d8-bfb99b4f5905",
+            "item": {
+              "name": "HEENA BRIDE MEHNDI",
+              "company": "GENERAL",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 55
+            },
+            "batch_no": "123",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 50,
+            "sale_rate": 50,
+            "discount_percent": 10,
+            "gst_percent": 0,
+            "taxable_amount": 45,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 45
+          }
+        ]
+      },
+      "created_at": "2026-12-20 11:26:43"
+    }
+  ]
+}
