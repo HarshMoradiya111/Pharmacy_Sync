@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797771163262-f8a5a234",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T12:52:43.263Z",
+  "changes": [
+    {
+      "sync_uuid": "7441a331-800a-4646-a022-d6215090be8a",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320450",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 131.25,
+        "discount_amount": 26.25,
+        "cgst": 5.63,
+        "sgst": 5.63,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 105,
+        "payment_mode": "cash",
+        "paid_amount": 105,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "92f8b9f1-808e-4f2a-a171-af7878e19f9c",
+            "item": {
+              "name": "HY-QUEEN ONIT 20GM",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 140
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-05",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 131.25,
+            "sale_rate": 117.19,
+            "discount_percent": 20,
+            "gst_percent": 12,
+            "taxable_amount": 93.75,
+            "cgst": 5.63,
+            "sgst": 5.63,
+            "igst": 0,
+            "total_amount": 105
+          }
+        ]
+      },
+      "created_at": "2026-12-20 12:52:40"
+    }
+  ]
+}
