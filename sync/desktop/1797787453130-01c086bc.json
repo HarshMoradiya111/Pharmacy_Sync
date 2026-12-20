@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797787453130-01c086bc",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T17:24:13.130Z",
+  "changes": [
+    {
+      "sync_uuid": "4f094eb7-b1ce-46ca-a5dd-9db176633865",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320523",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 61.87,
+        "discount_amount": 12.37,
+        "cgst": 1.18,
+        "sgst": 1.18,
+        "igst": 0,
+        "round_off": -0.5,
+        "other_amount": 0,
+        "net_amount": 49,
+        "payment_mode": "cash",
+        "paid_amount": 49,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "bde76279-30b4-40ff-a1ae-61e6f5b25df1",
+            "item": {
+              "name": "MEFTAGESIC-DS SYP",
+              "company": "BLUE CROSS LAB.LTD.",
+              "pack": "60ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 61.87
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 61.87,
+            "sale_rate": 58.92,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 47.14,
+            "cgst": 1.18,
+            "sgst": 1.18,
+            "igst": 0,
+            "total_amount": 49.5
+          }
+        ]
+      },
+      "created_at": "2026-12-20 17:24:10"
+    }
+  ]
+}
