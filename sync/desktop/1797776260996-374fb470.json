@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797776260996-374fb470",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T14:17:40.996Z",
+  "changes": [
+    {
+      "sync_uuid": "14e70034-3bb2-4c9e-a195-230faa6adec3",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320479",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 18.5,
+        "discount_amount": 3.7,
+        "cgst": 0.35,
+        "sgst": 0.35,
+        "igst": 0,
+        "round_off": 0.2,
+        "other_amount": 0,
+        "net_amount": 15,
+        "payment_mode": "cash",
+        "paid_amount": 15,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "90b61f48-5ee5-441e-b15b-228083a52939",
+            "item": {
+              "name": "D-FRESH TAB",
+              "company": "SMART LTD",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 20
+            },
+            "batch_no": "T121902",
+            "expiry": "2028-05",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 18.5,
+            "sale_rate": 17.62,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 14.1,
+            "cgst": 0.35,
+            "sgst": 0.35,
+            "igst": 0,
+            "total_amount": 14.8
+          }
+        ]
+      },
+      "created_at": "2026-12-20 14:17:38"
+    }
+  ]
+}
