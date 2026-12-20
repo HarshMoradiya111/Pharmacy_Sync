@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797742089828-e3c01c4d",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T04:48:09.828Z",
+  "changes": [
+    {
+      "sync_uuid": "5d5c72fe-5b3a-4b89-8716-93d042cff411",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320385",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 222.7,
+        "discount_amount": 44.54,
+        "cgst": 4.24,
+        "sgst": 4.24,
+        "igst": 0,
+        "round_off": -0.16,
+        "other_amount": 0,
+        "net_amount": 178,
+        "payment_mode": "cash",
+        "paid_amount": 178,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "7e91f67e-3c56-4578-baa8-2e6913886c23",
+            "item": {
+              "name": "FORACORT 400 ROTACAPS",
+              "company": "CIPLA LTD",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 224.27
+            },
+            "batch_no": "5SA1722",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 222.7,
+            "sale_rate": 212.1,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 169.68,
+            "cgst": 4.24,
+            "sgst": 4.24,
+            "igst": 0,
+            "total_amount": 178.16
+          }
+        ]
+      },
+      "created_at": "2026-12-20 04:48:07"
+    }
+  ]
+}
