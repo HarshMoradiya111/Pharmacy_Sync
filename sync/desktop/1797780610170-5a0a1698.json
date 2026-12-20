@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797780610170-5a0a1698",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T15:30:10.170Z",
+  "changes": [
+    {
+      "sync_uuid": "2305ee55-6bd8-4c47-a0b3-a6f6d91d9fad",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320498",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 310,
+        "discount_amount": 15.5,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0.5,
+        "other_amount": 0,
+        "net_amount": 295,
+        "payment_mode": "cash",
+        "paid_amount": 295,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "c769540e-268f-41c5-bfac-5cfb6f9ca5d6",
+            "item": {
+              "name": "GLISTER 190GM",
+              "company": "AMWAY",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 310
+            },
+            "batch_no": "MRP-310",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 310,
+            "sale_rate": 310,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 294.5,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 294.5
+          }
+        ]
+      },
+      "created_at": "2026-12-20 15:30:07"
+    }
+  ]
+}
