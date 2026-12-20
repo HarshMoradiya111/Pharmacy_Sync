@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797772857067-484fd02b",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T13:20:57.067Z",
+  "changes": [
+    {
+      "sync_uuid": "5c4b0fd3-76d0-4abb-a5ba-65dc80c5ecf5",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320462",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 112.5,
+        "discount_amount": 22.5,
+        "cgst": 2.14,
+        "sgst": 2.14,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 90,
+        "payment_mode": "cash",
+        "paid_amount": 90,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "6af72e9a-9db4-43e7-b958-66e20ab70b1b",
+            "item": {
+              "name": "KETOLYX CREAM",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 112.5
+            },
+            "batch_no": "001250",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 112.5,
+            "sale_rate": 107.14,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 85.71,
+            "cgst": 2.14,
+            "sgst": 2.14,
+            "igst": 0,
+            "total_amount": 90
+          }
+        ]
+      },
+      "created_at": "2026-12-20 13:20:54"
+    }
+  ]
+}
