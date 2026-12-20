@@ -1,0 +1,133 @@
+{
+  "batch_id": "1797786176058-c9b46fab",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T17:02:56.059Z",
+  "changes": [
+    {
+      "sync_uuid": "a84c281c-e04e-49bc-b6b1-e6e0af67ff4e",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320521",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 261.54,
+        "discount_amount": 46.2,
+        "cgst": 5.13,
+        "sgst": 5.13,
+        "igst": 0,
+        "round_off": -0.34,
+        "other_amount": 0,
+        "net_amount": 215,
+        "payment_mode": "upi",
+        "paid_amount": 215,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "71f74cdb-43bc-4386-8d0b-1c7323342f6f",
+            "item": {
+              "name": "IBUGESIC-PLUS TAB",
+              "company": "CIPLA LTD",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 20,
+              "mrp": 41.49
+            },
+            "batch_no": "AFB23N14",
+            "expiry": "2028-11",
+            "qty_packs": 0,
+            "units_sold": 2,
+            "mrp": 41.49,
+            "sale_rate": 39.51,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 3.95,
+            "cgst": 0.1,
+            "sgst": 0.1,
+            "igst": 0,
+            "total_amount": 4.15
+          },
+          {
+            "item_sync_uuid": "a61a00ad-efda-4f41-8445-b6f19e19d5d0",
+            "item": {
+              "name": "DIOMINIC-DCA TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 44
+            },
+            "batch_no": "241010875",
+            "expiry": "2027-12",
+            "qty_packs": 0,
+            "units_sold": 6,
+            "mrp": 44,
+            "sale_rate": 41.9,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 25.14,
+            "cgst": 0.63,
+            "sgst": 0.63,
+            "igst": 0,
+            "total_amount": 26.4
+          },
+          {
+            "item_sync_uuid": "ee0e2b76-2c36-4dc4-a38c-abae53d0b3e8",
+            "item": {
+              "name": "AUGMENTIN-625 DUO TAB",
+              "company": "GLAXO SMITHKLINE PHARMA",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 196.65
+            },
+            "batch_no": "824D101",
+            "expiry": "2027-10",
+            "qty_packs": 0,
+            "units_sold": 6,
+            "mrp": 196.65,
+            "sale_rate": 187.29,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 89.9,
+            "cgst": 2.25,
+            "sgst": 2.25,
+            "igst": 0,
+            "total_amount": 94.39
+          },
+          {
+            "item_sync_uuid": "175a5699-e77b-402e-af1d-e56f98d13838",
+            "item": {
+              "name": "TUSQ-X SYRUP 100ML",
+              "company": "BLUE CROSS LAB.LTD.",
+              "pack": "100ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 113
+            },
+            "batch_no": "ZXY1907",
+            "expiry": "2028-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 113,
+            "sale_rate": 107.62,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 86.1,
+            "cgst": 2.15,
+            "sgst": 2.15,
+            "igst": 0,
+            "total_amount": 90.4
+          }
+        ]
+      },
+      "created_at": "2026-12-20 17:02:53"
+    }
+  ]
+}
