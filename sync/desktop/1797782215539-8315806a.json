@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797782215539-8315806a",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T15:56:55.539Z",
+  "changes": [
+    {
+      "sync_uuid": "28d735c3-f5f1-4b9b-b0fa-c35b23b4baee",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320507",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 160,
+        "discount_amount": 8,
+        "cgst": 11.59,
+        "sgst": 11.59,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 152,
+        "payment_mode": "cash",
+        "paid_amount": 152,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "87fff5b6-13f9-4782-84f3-9c442708ae8e",
+            "item": {
+              "name": "MEDIMIX SOAP 125GM",
+              "company": "DORCAS MARKET MAKERS LTD",
+              "pack": "1*125GM",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 160
+            },
+            "batch_no": "123",
+            "expiry": "2027-11",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 160,
+            "sale_rate": 135.59,
+            "discount_percent": 5,
+            "gst_percent": 18,
+            "taxable_amount": 128.81,
+            "cgst": 11.59,
+            "sgst": 11.59,
+            "igst": 0,
+            "total_amount": 152
+          }
+        ]
+      },
+      "created_at": "2026-12-20 15:56:53"
+    }
+  ]
+}
