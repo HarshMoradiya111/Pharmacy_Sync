@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797778945822-277f51ad",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T15:02:25.822Z",
+  "changes": [
+    {
+      "sync_uuid": "6208e49b-0f3e-45ca-9c42-ede237dd83e0",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320488",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 125.9,
+        "discount_amount": 25.18,
+        "cgst": 2.4,
+        "sgst": 2.4,
+        "igst": 0,
+        "round_off": 0.28,
+        "other_amount": 0,
+        "net_amount": 101,
+        "payment_mode": "cash",
+        "paid_amount": 101,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "78d5e344-8928-4d86-90ea-3b5f30ed649a",
+            "item": {
+              "name": "TELMIRIDE-H TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 39.7
+            },
+            "batch_no": "260310272",
+            "expiry": "2028-05",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 39.7,
+            "sale_rate": 37.81,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 60.5,
+            "cgst": 1.51,
+            "sgst": 1.51,
+            "igst": 0,
+            "total_amount": 63.52
+          },
+          {
+            "item_sync_uuid": "60216e54-a40d-4a0d-8dab-a27690d49839",
+            "item": {
+              "name": "C-FRESH L SYP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 46.5
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-04",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 46.5,
+            "sale_rate": 44.29,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 35.43,
+            "cgst": 0.89,
+            "sgst": 0.89,
+            "igst": 0,
+            "total_amount": 37.2
+          }
+        ]
+      },
+      "created_at": "2026-12-20 15:02:23"
+    }
+  ]
+}
