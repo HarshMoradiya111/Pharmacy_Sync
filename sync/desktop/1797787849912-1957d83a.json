@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797787849912-1957d83a",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T17:30:49.912Z",
+  "changes": [
+    {
+      "sync_uuid": "88576c77-44e4-4642-87b6-28e86d782ba3",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320524",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 28,
+        "discount_amount": 0,
+        "cgst": 0.67,
+        "sgst": 0.67,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 28,
+        "payment_mode": "cash",
+        "paid_amount": 28,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "f7e298c4-5e08-4831-9efa-c540b4e0aeee",
+            "item": {
+              "name": "MAMY POKO PANTS  L1",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 14
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 14,
+            "sale_rate": 13.33,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 26.67,
+            "cgst": 0.67,
+            "sgst": 0.67,
+            "igst": 0,
+            "total_amount": 28
+          }
+        ]
+      },
+      "created_at": "2026-12-20 17:30:47"
+    }
+  ]
+}
