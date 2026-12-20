@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797779643236-302abc9c",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T15:14:03.236Z",
+  "changes": [
+    {
+      "sync_uuid": "e182671b-4aea-4146-91d8-82d13c1df5ad",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320492",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 345,
+        "discount_amount": 17.25,
+        "cgst": 7.8,
+        "sgst": 7.8,
+        "igst": 0,
+        "round_off": 0.25,
+        "other_amount": 0,
+        "net_amount": 328,
+        "payment_mode": "cash",
+        "paid_amount": 328,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "a4b22cc1-5b5c-4fea-b18f-f28241ebfecf",
+            "item": {
+              "name": "PILGRIM TEA SMAPOO",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 399
+            },
+            "batch_no": "MRP-345",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 345,
+            "sale_rate": 328.57,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 312.14,
+            "cgst": 7.8,
+            "sgst": 7.8,
+            "igst": 0,
+            "total_amount": 327.75
+          }
+        ]
+      },
+      "created_at": "2026-12-20 15:14:01"
+    }
+  ]
+}
