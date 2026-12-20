@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797764641737-155cc7b7",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T11:04:01.737Z",
+  "changes": [
+    {
+      "sync_uuid": "5df15afb-c74b-423e-8129-637b1f3ee776",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320421",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 159,
+        "discount_amount": 7.95,
+        "cgst": 3.6,
+        "sgst": 3.6,
+        "igst": 0,
+        "round_off": -0.05,
+        "other_amount": 0,
+        "net_amount": 151,
+        "payment_mode": "cash",
+        "paid_amount": 151,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "f4adc23c-6581-4742-969a-83d4cbe423a7",
+            "item": {
+              "name": "CHICCO NIPPLE 0M+(1P)",
+              "company": "CHICCO INDIA",
+              "pack": "1PC",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 159
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 159,
+            "sale_rate": 151.43,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 143.86,
+            "cgst": 3.6,
+            "sgst": 3.6,
+            "igst": 0,
+            "total_amount": 151.05
+          }
+        ]
+      },
+      "created_at": "2026-12-20 11:04:00"
+    }
+  ]
+}
