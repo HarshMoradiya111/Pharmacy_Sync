@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797771731688-287cb74b",
+  "device_id": "desktop",
+  "created_at": "2026-12-20T13:02:11.689Z",
+  "changes": [
+    {
+      "sync_uuid": "f14366e8-0111-4853-a14c-fa40b6a3f07f",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320455",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-20",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 50,
+        "discount_amount": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 50,
+        "payment_mode": "cash",
+        "paid_amount": 50,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "c0d6d9f8-bcfd-4d54-87cd-e78210b0c213",
+            "item": {
+              "name": "LASER RAZER WITH BLADE",
+              "company": "MALHOTRA BLADE LTD",
+              "pack": "1*1PACK",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 50
+            },
+            "batch_no": "MRP-50",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 50,
+            "sale_rate": 50,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 50,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 50
+          }
+        ]
+      },
+      "created_at": "2026-12-20 13:02:08"
+    }
+  ]
+}
