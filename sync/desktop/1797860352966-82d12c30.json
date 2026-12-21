@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797860352966-82d12c30",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T13:39:12.967Z",
+  "changes": [
+    {
+      "sync_uuid": "98ca3b00-ee4c-493b-a425-86e2df536202",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320592",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "9099950503",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 2165.2,
+        "discount_amount": 433.04,
+        "cgst": 41.24,
+        "sgst": 41.24,
+        "igst": 0,
+        "round_off": -0.16,
+        "other_amount": 0,
+        "net_amount": 1732,
+        "payment_mode": "cash",
+        "paid_amount": 1732,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "ba7de81b-1008-4b34-82c8-1698bcbcbaa7",
+            "item": {
+              "name": "GEMITROL KIT",
+              "company": "TOR",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 270.65
+            },
+            "batch_no": "ST73N002",
+            "expiry": "2028-03",
+            "qty_packs": 8,
+            "units_sold": 8,
+            "mrp": 270.65,
+            "sale_rate": 257.76,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 1649.68,
+            "cgst": 41.24,
+            "sgst": 41.24,
+            "igst": 0,
+            "total_amount": 1732.16
+          }
+        ]
+      },
+      "created_at": "2026-12-21 13:39:10"
+    }
+  ]
+}
