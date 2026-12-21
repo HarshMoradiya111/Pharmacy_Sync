@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797868594087-621d4185",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T15:56:34.087Z",
+  "changes": [
+    {
+      "sync_uuid": "1cc34bb4-b73f-4cdf-8551-e927a7774634",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320630",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 267.45,
+        "discount_amount": 53.49,
+        "cgst": 5.09,
+        "sgst": 5.09,
+        "igst": 0,
+        "round_off": 0.04,
+        "other_amount": 0,
+        "net_amount": 214,
+        "payment_mode": "cash",
+        "paid_amount": 214,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "73c17998-1419-4ef5-a120-ea12cacc8a80",
+            "item": {
+              "name": "ROVOR 15 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 267.45
+            },
+            "batch_no": "2LN7K002",
+            "expiry": "2027-10",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 267.45,
+            "sale_rate": 254.71,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 203.77,
+            "cgst": 5.09,
+            "sgst": 5.09,
+            "igst": 0,
+            "total_amount": 213.96
+          }
+        ]
+      },
+      "created_at": "2026-12-21 15:56:31"
+    }
+  ]
+}
