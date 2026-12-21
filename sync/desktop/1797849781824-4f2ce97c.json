@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797849781824-4f2ce97c",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T10:43:01.825Z",
+  "changes": [
+    {
+      "sync_uuid": "23875cd0-3072-49e6-9abe-79da44833568",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320558",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 488.5,
+        "discount_amount": 146.55,
+        "cgst": 8.14,
+        "sgst": 8.14,
+        "igst": 0,
+        "round_off": 0.05,
+        "other_amount": 0,
+        "net_amount": 342,
+        "payment_mode": "cash",
+        "paid_amount": 342,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "991f0f98-3b8b-425f-bd71-ef9a89c50d20",
+            "item": {
+              "name": "PANTOSEC-40 TAB.[1X15](NEW)",
+              "company": "CIP",
+              "pack": "1X15T",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 244.25
+            },
+            "batch_no": "PST260718",
+            "expiry": "2028-06",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 244.25,
+            "sale_rate": 232.62,
+            "discount_percent": 30,
+            "gst_percent": 5,
+            "taxable_amount": 325.67,
+            "cgst": 8.14,
+            "sgst": 8.14,
+            "igst": 0,
+            "total_amount": 341.95
+          }
+        ]
+      },
+      "created_at": "2026-12-21 10:42:59"
+    }
+  ]
+}
