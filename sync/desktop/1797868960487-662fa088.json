@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797868960487-662fa088",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T16:02:40.487Z",
+  "changes": [
+    {
+      "sync_uuid": "ecc56caf-0db1-44ba-8bb7-be0836037ed3",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320631",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 64,
+        "discount_amount": 3.2,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0.2,
+        "other_amount": 0,
+        "net_amount": 61,
+        "payment_mode": "cash",
+        "paid_amount": 61,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "b8170c8a-541a-485c-8a36-32cf6cbca62b",
+            "item": {
+              "name": "DABUR BABOOL PASTE",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 64
+            },
+            "batch_no": "MRP-64",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 64,
+            "sale_rate": 64,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 60.8,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 60.8
+          }
+        ]
+      },
+      "created_at": "2026-12-21 16:02:38"
+    }
+  ]
+}
