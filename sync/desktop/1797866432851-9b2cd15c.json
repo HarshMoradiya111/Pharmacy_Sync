@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797866432851-9b2cd15c",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T15:20:32.851Z",
+  "changes": [
+    {
+      "sync_uuid": "90ddc569-5923-4352-9228-b56ecbb83ea7",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320616",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 297.54,
+        "discount_amount": 59.51,
+        "cgst": 5.67,
+        "sgst": 5.67,
+        "igst": 0,
+        "round_off": -0.03,
+        "other_amount": 0,
+        "net_amount": 238,
+        "payment_mode": "cash",
+        "paid_amount": 238,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "492b93da-6fbd-4148-80c7-20c022497f1d",
+            "item": {
+              "name": "TELMIKAA AMH",
+              "company": "TROIKAA LABORATORIES.",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 99.18
+            },
+            "batch_no": "TA124001",
+            "expiry": "2028-01",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 99.18,
+            "sale_rate": 94.46,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 226.7,
+            "cgst": 5.67,
+            "sgst": 5.67,
+            "igst": 0,
+            "total_amount": 238.03
+          }
+        ]
+      },
+      "created_at": "2026-12-21 15:20:31"
+    }
+  ]
+}
