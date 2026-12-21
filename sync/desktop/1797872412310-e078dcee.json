@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797872412310-e078dcee",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T17:00:12.310Z",
+  "changes": [
+    {
+      "sync_uuid": "bfd4a8d3-bcdc-473b-9564-d4d298331bf0",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320649",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 9.2,
+        "discount_amount": 0,
+        "cgst": 0.22,
+        "sgst": 0.22,
+        "igst": 0,
+        "round_off": -0.2,
+        "other_amount": 0,
+        "net_amount": 9,
+        "payment_mode": "cash",
+        "paid_amount": 9,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "a0a63164-3d66-4f00-8e12-77ce68f2a3c8",
+            "item": {
+              "name": "DOLOFRESH-TAB",
+              "company": "SMART LABORATORIES",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 46
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-01",
+            "qty_packs": 0,
+            "units_sold": 2,
+            "mrp": 46,
+            "sale_rate": 43.81,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 8.76,
+            "cgst": 0.22,
+            "sgst": 0.22,
+            "igst": 0,
+            "total_amount": 9.2
+          }
+        ]
+      },
+      "created_at": "2026-12-21 17:00:09"
+    }
+  ]
+}
