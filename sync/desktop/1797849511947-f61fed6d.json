@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797849511947-f61fed6d",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T10:38:31.947Z",
+  "changes": [
+    {
+      "sync_uuid": "16e9c3b0-0dd0-4fac-8eea-6e34a38f1357",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320556",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 139.5,
+        "discount_amount": 27.9,
+        "cgst": 2.66,
+        "sgst": 2.66,
+        "igst": 0,
+        "round_off": 0.4,
+        "other_amount": 0,
+        "net_amount": 112,
+        "payment_mode": "cash",
+        "paid_amount": 112,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "b5aadbbd-be68-4bb6-b624-afd164bd598b",
+            "item": {
+              "name": "ECOSPRIN GOLD 10 CD",
+              "company": "USV",
+              "pack": "1*15",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 139.5
+            },
+            "batch_no": "EGSC26025",
+            "expiry": "2027-10",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 139.5,
+            "sale_rate": 132.86,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 106.29,
+            "cgst": 2.66,
+            "sgst": 2.66,
+            "igst": 0,
+            "total_amount": 111.6
+          }
+        ]
+      },
+      "created_at": "2026-12-21 10:38:29"
+    }
+  ]
+}
