@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797874839750-cd20cde1",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T17:40:39.750Z",
+  "changes": [
+    {
+      "sync_uuid": "538b7984-cf6c-4651-8af4-3539dcdb1f6d",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320662",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 30.94,
+        "discount_amount": 0,
+        "cgst": 0.74,
+        "sgst": 0.74,
+        "igst": 0,
+        "round_off": 0.06,
+        "other_amount": 0,
+        "net_amount": 31,
+        "payment_mode": "cash",
+        "paid_amount": 31,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "2f4029a1-2a2c-4bca-8f07-5e972450b8f0",
+            "item": {
+              "name": "MANFORCE-50MG TAB",
+              "company": "MANKIND PHARMACEUTICALS",
+              "pack": "9 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 9,
+              "mrp": 297
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-03",
+            "qty_packs": 0,
+            "units_sold": 1,
+            "mrp": 278.44,
+            "sale_rate": 265.18,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 29.46,
+            "cgst": 0.74,
+            "sgst": 0.74,
+            "igst": 0,
+            "total_amount": 30.94
+          }
+        ]
+      },
+      "created_at": "2026-12-21 17:40:37"
+    }
+  ]
+}
