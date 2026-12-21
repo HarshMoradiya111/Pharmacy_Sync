@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797855084380-14631269",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T12:11:24.380Z",
+  "changes": [
+    {
+      "sync_uuid": "20d5378a-4301-46e2-9d4a-67f3006912dd",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320572",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 99,
+        "discount_amount": 4.95,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": -0.05,
+        "other_amount": 0,
+        "net_amount": 94,
+        "payment_mode": "cash",
+        "paid_amount": 94,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "b8b6a27d-109f-4555-8d43-00524448cf27",
+            "item": {
+              "name": "MAMY POKO PANTS M(9P)",
+              "company": "A ROY & CO.",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 99
+            },
+            "batch_no": "MRP-99",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 99,
+            "sale_rate": 99,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 94.05,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 94.05
+          }
+        ]
+      },
+      "created_at": "2026-12-21 12:11:22"
+    }
+  ]
+}
