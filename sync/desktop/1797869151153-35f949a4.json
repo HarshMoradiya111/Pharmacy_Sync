@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797869151153-35f949a4",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T16:05:51.154Z",
+  "changes": [
+    {
+      "sync_uuid": "41e6d26a-dfb4-4194-b300-f305b9eaf81d",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320632",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 630,
+        "discount_amount": 126,
+        "cgst": 12,
+        "sgst": 12,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 504,
+        "payment_mode": "cash",
+        "paid_amount": 504,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "f207981c-ed67-4f84-a71e-a25f185d7bc9",
+            "item": {
+              "name": "CARRYL M 60 [ SR ]",
+              "company": "4CARE",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 105
+            },
+            "batch_no": "4C17605",
+            "expiry": "2028-08",
+            "qty_packs": 6,
+            "units_sold": 6,
+            "mrp": 105,
+            "sale_rate": 100,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 480,
+            "cgst": 12,
+            "sgst": 12,
+            "igst": 0,
+            "total_amount": 504
+          }
+        ]
+      },
+      "created_at": "2026-12-21 16:05:48"
+    }
+  ]
+}
