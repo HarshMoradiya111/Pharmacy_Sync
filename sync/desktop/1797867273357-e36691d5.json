@@ -1,0 +1,133 @@
+{
+  "batch_id": "1797867273357-e36691d5",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T15:34:33.357Z",
+  "changes": [
+    {
+      "sync_uuid": "43289dbf-4176-4254-a772-adf6ea359a28",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320619",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 164.07,
+        "discount_amount": 22.9,
+        "cgst": 3.36,
+        "sgst": 3.36,
+        "igst": 0,
+        "round_off": -0.17,
+        "other_amount": 0,
+        "net_amount": 141,
+        "payment_mode": "cash",
+        "paid_amount": 141,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "b488867c-da49-419c-8f07-082507fcc60c",
+            "item": {
+              "name": "MAGNAKOF DX SYP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 114.5
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-05",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 114.5,
+            "sale_rate": 109.05,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 87.24,
+            "cgst": 2.18,
+            "sgst": 2.18,
+            "igst": 0,
+            "total_amount": 91.6
+          },
+          {
+            "item_sync_uuid": "c7f027fe-a99a-4457-9bbb-1293c83a1043",
+            "item": {
+              "name": "DAN P TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 30.84
+            },
+            "batch_no": "221130369",
+            "expiry": "2028-10",
+            "qty_packs": 0,
+            "units_sold": 2,
+            "mrp": 30.84,
+            "sale_rate": 29.37,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 5.87,
+            "cgst": 0.15,
+            "sgst": 0.15,
+            "igst": 0,
+            "total_amount": 6.17
+          },
+          {
+            "item_sync_uuid": "a272f8b7-4bf8-4c34-9f14-2d79511428b5",
+            "item": {
+              "name": "CEFIX 200 DT TAB",
+              "company": "",
+              "pack": "4TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 109
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-08",
+            "qty_packs": 0,
+            "units_sold": 2,
+            "mrp": 104.46,
+            "sale_rate": 99.49,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 19.9,
+            "cgst": 0.5,
+            "sgst": 0.5,
+            "igst": 0,
+            "total_amount": 20.89
+          },
+          {
+            "item_sync_uuid": "20b6f785-91ef-48a4-8ac5-903bb20b9bf8",
+            "item": {
+              "name": "RABESEC-20MG TAB",
+              "company": "CIPLA LTD",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 112.54
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-01",
+            "qty_packs": 0,
+            "units_sold": 2,
+            "mrp": 112.54,
+            "sale_rate": 107.18,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 21.44,
+            "cgst": 0.54,
+            "sgst": 0.54,
+            "igst": 0,
+            "total_amount": 22.51
+          }
+        ]
+      },
+      "created_at": "2026-12-21 15:34:33"
+    }
+  ]
+}
