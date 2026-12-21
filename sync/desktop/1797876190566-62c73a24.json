@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797876190566-62c73a24",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T18:03:10.566Z",
+  "changes": [
+    {
+      "sync_uuid": "26504592-edac-4612-9770-f1b1204b3172",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320667",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 2018.52,
+        "discount_amount": 403.7,
+        "cgst": 38.45,
+        "sgst": 38.45,
+        "igst": 0,
+        "round_off": 0.18,
+        "other_amount": 0,
+        "net_amount": 1615,
+        "payment_mode": "cash",
+        "paid_amount": 1615,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "00486891-c7b7-4654-87ee-f905dbb792eb",
+            "item": {
+              "name": "GANATON-OD CAP",
+              "company": "ABBOTT LABORATORIES",
+              "pack": "10CAP",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 504.63
+            },
+            "batch_no": "IAL0014",
+            "expiry": "2027-02",
+            "qty_packs": 4,
+            "units_sold": 4,
+            "mrp": 504.63,
+            "sale_rate": 480.6,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 1537.92,
+            "cgst": 38.45,
+            "sgst": 38.45,
+            "igst": 0,
+            "total_amount": 1614.82
+          }
+        ]
+      },
+      "created_at": "2026-12-21 18:03:08"
+    }
+  ]
+}
