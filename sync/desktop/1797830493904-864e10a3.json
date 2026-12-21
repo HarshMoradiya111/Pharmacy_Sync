@@ -1,0 +1,181 @@
+{
+  "batch_id": "1797830493904-864e10a3",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T05:21:33.904Z",
+  "changes": [
+    {
+      "sync_uuid": "2b6e4cdb-16b9-4017-8091-8fb6b5afbc09",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320539",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 1248.99,
+        "discount_amount": 237.05,
+        "cgst": 28.33,
+        "sgst": 28.33,
+        "igst": 0,
+        "round_off": 0.06,
+        "other_amount": 0,
+        "net_amount": 1012,
+        "payment_mode": "cash",
+        "paid_amount": 1012,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "4b64c745-e1d1-41f5-8c30-41aa74bf4184",
+            "item": {
+              "name": "SILOCAP-D TAB",
+              "company": "OVERSEAS",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 696.09
+            },
+            "batch_no": "SCD 18",
+            "expiry": "2028-05",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 696.09,
+            "sale_rate": 662.94,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 530.35,
+            "cgst": 13.26,
+            "sgst": 13.26,
+            "igst": 0,
+            "total_amount": 556.87
+          },
+          {
+            "item_sync_uuid": "be98cc00-906d-44c2-b534-7de81c43d293",
+            "item": {
+              "name": "OMEE-20MG CAP",
+              "company": "ALKEM GENERIC",
+              "pack": "20CAP",
+              "gst_percent": 5,
+              "units_per_pack": 20,
+              "mrp": 61.32
+            },
+            "batch_no": "26860328",
+            "expiry": "2028-06",
+            "qty_packs": 1,
+            "units_sold": 20,
+            "mrp": 61.74,
+            "sale_rate": 58.8,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 47.04,
+            "cgst": 1.18,
+            "sgst": 1.18,
+            "igst": 0,
+            "total_amount": 49.39
+          },
+          {
+            "item_sync_uuid": "ab88dbf6-c612-46a3-9039-e1b88add6c3e",
+            "item": {
+              "name": "TENLISON 20 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 38.38
+            },
+            "batch_no": "00000",
+            "expiry": "2029-07",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 38.38,
+            "sale_rate": 36.55,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 58.48,
+            "cgst": 1.46,
+            "sgst": 1.46,
+            "igst": 0,
+            "total_amount": 61.41
+          },
+          {
+            "item_sync_uuid": "babf3dfd-d815-4673-9561-3e92fbb6e939",
+            "item": {
+              "name": "PREGASON TOTAL XR TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 120
+            },
+            "batch_no": "24L3GTA066",
+            "expiry": "2028-03",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 120,
+            "sale_rate": 114.29,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 182.86,
+            "cgst": 4.57,
+            "sgst": 4.57,
+            "igst": 0,
+            "total_amount": 192
+          },
+          {
+            "item_sync_uuid": "e93c1799-8a69-4470-8568-ba86a16c91db",
+            "item": {
+              "name": "LTK-H TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 44.7
+            },
+            "batch_no": "240530063",
+            "expiry": "2029-05",
+            "qty_packs": 2,
+            "units_sold": 20,
+            "mrp": 44.7,
+            "sale_rate": 42.57,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 68.11,
+            "cgst": 1.7,
+            "sgst": 1.7,
+            "igst": 0,
+            "total_amount": 71.52
+          },
+          {
+            "item_sync_uuid": "e6df931f-e0ee-4b12-9d02-0a47ad0f2b7b",
+            "item": {
+              "name": "MAXO MACHINE LIQUID",
+              "company": "MAX INDIA",
+              "pack": "1",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 85
+            },
+            "batch_no": "565 (85)",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 85,
+            "sale_rate": 72.03,
+            "discount_percent": 5,
+            "gst_percent": 18,
+            "taxable_amount": 68.43,
+            "cgst": 6.16,
+            "sgst": 6.16,
+            "igst": 0,
+            "total_amount": 80.75
+          }
+        ]
+      },
+      "created_at": "2026-12-21 05:21:31"
+    }
+  ]
+}
