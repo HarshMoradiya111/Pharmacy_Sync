@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797868338650-ec7e734e",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T15:52:18.650Z",
+  "changes": [
+    {
+      "sync_uuid": "fa522f14-96a3-49e3-a13f-030a9e766613",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320629",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 444.56,
+        "discount_amount": 88.91,
+        "cgst": 18.54,
+        "sgst": 18.54,
+        "igst": 0,
+        "round_off": 0.35,
+        "other_amount": 0,
+        "net_amount": 356,
+        "payment_mode": "cash",
+        "paid_amount": 356,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "ea08973a-9d1a-4652-8b37-22118a982bf0",
+            "item": {
+              "name": "EVERA CREAM 50 GM",
+              "company": "DERM",
+              "pack": "1*50",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 240
+            },
+            "batch_no": "AL26A027",
+            "expiry": "2028-10",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 240,
+            "sale_rate": 203.39,
+            "discount_percent": 20,
+            "gst_percent": 18,
+            "taxable_amount": 162.71,
+            "cgst": 14.64,
+            "sgst": 14.64,
+            "igst": 0,
+            "total_amount": 192
+          },
+          {
+            "item_sync_uuid": "7b1659f3-bc77-4fcd-a28d-6d37a736b7bf",
+            "item": {
+              "name": "CLOP S OINTMENT",
+              "company": "CAMLIN LTD",
+              "pack": "20 GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 204.56
+            },
+            "batch_no": "TREM9",
+            "expiry": "2028-10",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 204.56,
+            "sale_rate": 194.82,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 155.86,
+            "cgst": 3.9,
+            "sgst": 3.9,
+            "igst": 0,
+            "total_amount": 163.65
+          }
+        ]
+      },
+      "created_at": "2026-12-21 15:52:15"
+    }
+  ]
+}
