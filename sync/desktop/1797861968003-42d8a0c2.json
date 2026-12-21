@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797861968003-42d8a0c2",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T14:06:08.003Z",
+  "changes": [
+    {
+      "sync_uuid": "a2d9d583-d7c6-4253-8a0a-2943e7d7594d",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320595",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 74.67,
+        "discount_amount": 14.93,
+        "cgst": 1.42,
+        "sgst": 1.42,
+        "igst": 0,
+        "round_off": 0.26,
+        "other_amount": 0,
+        "net_amount": 60,
+        "payment_mode": "cash",
+        "paid_amount": 60,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "c6d0aeef-a0d9-458d-a5bc-0a5943037506",
+            "item": {
+              "name": "TELMIRIDE-40MG TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 25.04
+            },
+            "batch_no": "250510446 (24.89)",
+            "expiry": "2027-04",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 24.89,
+            "sale_rate": 23.7,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 56.89,
+            "cgst": 1.42,
+            "sgst": 1.42,
+            "igst": 0,
+            "total_amount": 59.74
+          }
+        ]
+      },
+      "created_at": "2026-12-21 14:06:05"
+    }
+  ]
+}
