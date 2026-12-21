@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797861388533-7973b7bb",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T13:56:28.533Z",
+  "changes": [
+    {
+      "sync_uuid": "d90e9d51-6e3c-4fcd-a841-82ca04c81e21",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320594",
+        "customer": null,
+        "customer_name": "JITUBHAI",
+        "customer_phone": "9925110711",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 601.6,
+        "discount_amount": 120.32,
+        "cgst": 11.46,
+        "sgst": 11.46,
+        "igst": 0,
+        "round_off": -0.28,
+        "other_amount": 0,
+        "net_amount": 481,
+        "payment_mode": "cash",
+        "paid_amount": 481,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "b40a389e-3e7d-4769-b31c-95855db4145a",
+            "item": {
+              "name": "THYRONORM 25MG TAB",
+              "company": "ABBOTT LABORATORIES",
+              "pack": "100 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 186.6
+            },
+            "batch_no": "AEJ3248",
+            "expiry": "2028-03",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 186.6,
+            "sale_rate": 177.71,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 142.17,
+            "cgst": 3.55,
+            "sgst": 3.55,
+            "igst": 0,
+            "total_amount": 149.28
+          },
+          {
+            "item_sync_uuid": "6519894c-3ece-4fbb-a933-66eb2141af39",
+            "item": {
+              "name": "ROSUSON-10MG TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 41.5
+            },
+            "batch_no": "240610483",
+            "expiry": "2029-04",
+            "qty_packs": 10,
+            "units_sold": 100,
+            "mrp": 41.5,
+            "sale_rate": 39.52,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 316.19,
+            "cgst": 7.9,
+            "sgst": 7.9,
+            "igst": 0,
+            "total_amount": 332
+          }
+        ]
+      },
+      "created_at": "2026-12-21 13:56:25"
+    }
+  ]
+}
