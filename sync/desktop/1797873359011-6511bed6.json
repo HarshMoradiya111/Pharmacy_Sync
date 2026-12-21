@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797873359011-6511bed6",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T17:15:59.011Z",
+  "changes": [
+    {
+      "sync_uuid": "4a415482-05d8-41e3-a0c5-650991bcb266",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320653",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 55.08,
+        "discount_amount": 2.75,
+        "cgst": 3.99,
+        "sgst": 3.99,
+        "igst": 0,
+        "round_off": -0.33,
+        "other_amount": 0,
+        "net_amount": 52,
+        "payment_mode": "cash",
+        "paid_amount": 62,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "1dcf95df-6a99-4818-81c4-bdb574acc617",
+            "item": {
+              "name": "HAIR & CARE SILK N SHINE.",
+              "company": "MARICO'S LTD.",
+              "pack": "50ML",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 65
+            },
+            "batch_no": "STORE",
+            "expiry": "2029-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 55.08,
+            "sale_rate": 55.08,
+            "discount_percent": 5,
+            "gst_percent": 18,
+            "taxable_amount": 44.34,
+            "cgst": 3.99,
+            "sgst": 3.99,
+            "igst": 0,
+            "total_amount": 52.33
+          }
+        ]
+      },
+      "created_at": "2026-12-21 17:15:56"
+    }
+  ]
+}
