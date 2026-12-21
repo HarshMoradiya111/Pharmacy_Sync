@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797868044748-16381181",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T15:47:24.748Z",
+  "changes": [
+    {
+      "sync_uuid": "2492b920-6057-4f2c-a0a8-494d2a411904",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320625",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 323.43,
+        "discount_amount": 64.69,
+        "cgst": 13.86,
+        "sgst": 13.86,
+        "igst": 0,
+        "round_off": 0.26,
+        "other_amount": 0,
+        "net_amount": 259,
+        "payment_mode": "cash",
+        "paid_amount": 259,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "73bb0869-715b-430a-9c0a-f8d082ea3600",
+            "item": {
+              "name": "EMPACREST L TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 118.55
+            },
+            "batch_no": "MT252466",
+            "expiry": "2027-06",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 107.81,
+            "sale_rate": 96.26,
+            "discount_percent": 20,
+            "gst_percent": 12,
+            "taxable_amount": 231.02,
+            "cgst": 13.86,
+            "sgst": 13.86,
+            "igst": 0,
+            "total_amount": 258.74
+          }
+        ]
+      },
+      "created_at": "2026-12-21 15:47:22"
+    }
+  ]
+}
