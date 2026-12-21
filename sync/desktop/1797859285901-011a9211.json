@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797859285901-011a9211",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T13:21:25.902Z",
+  "changes": [
+    {
+      "sync_uuid": "26d3be74-4300-4ab6-bfe6-a0ae911802dd",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320589",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 491.88,
+        "discount_amount": 98.38,
+        "cgst": 9.37,
+        "sgst": 9.37,
+        "igst": 0,
+        "round_off": 0.5,
+        "other_amount": 0,
+        "net_amount": 394,
+        "payment_mode": "cash",
+        "paid_amount": 394,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "9c453402-b4df-4277-8fd1-8db18d9caf0c",
+            "item": {
+              "name": "SEIZAMIDE 50 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 81.98
+            },
+            "batch_no": "OPENING",
+            "expiry": "2029-05",
+            "qty_packs": 6,
+            "units_sold": 6,
+            "mrp": 81.98,
+            "sale_rate": 78.08,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 374.77,
+            "cgst": 9.37,
+            "sgst": 9.37,
+            "igst": 0,
+            "total_amount": 393.5
+          }
+        ]
+      },
+      "created_at": "2026-12-21 13:21:21"
+    }
+  ]
+}
