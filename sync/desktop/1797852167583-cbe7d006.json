@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797852167583-cbe7d006",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T11:22:47.583Z",
+  "changes": [
+    {
+      "sync_uuid": "9388dc55-e542-4382-b27e-4d86027feaa1",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320562",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 46.88,
+        "discount_amount": 9.38,
+        "cgst": 0.89,
+        "sgst": 0.89,
+        "igst": 0,
+        "round_off": 0.5,
+        "other_amount": 0,
+        "net_amount": 38,
+        "payment_mode": "cash",
+        "paid_amount": 38,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "65c9b243-76f7-4c46-8a7c-e5c8a91b074e",
+            "item": {
+              "name": "MECOBLIST SL TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 46.88
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-09",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 46.88,
+            "sale_rate": 44.65,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 35.72,
+            "cgst": 0.89,
+            "sgst": 0.89,
+            "igst": 0,
+            "total_amount": 37.5
+          }
+        ]
+      },
+      "created_at": "2026-12-21 11:22:45"
+    }
+  ]
+}
