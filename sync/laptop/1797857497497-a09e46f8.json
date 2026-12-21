@@ -1,0 +1,84 @@
+{
+  "batch_id": "1797857497497-a09e46f8",
+  "device_id": "laptop",
+  "created_at": "2026-12-21T12:51:37.497Z",
+  "changes": [
+    {
+      "sync_uuid": "2b25e806-8be5-4eb5-88fc-149dc0d6b8c0",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47537",
+        "supplier": {
+          "name": "GLOBAL PHARMA AND SPECIALITY",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "1483",
+        "bill_date": "2026-12-19",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 494.5,
+        "discount_amount": 0,
+        "cgst": 12.36,
+        "sgst": 12.36,
+        "igst": 0,
+        "round_off": -0.23,
+        "net_amount": 519,
+        "items": [
+          {
+            "item_sync_uuid": "a335f68f-c349-4326-b400-f786bf064384",
+            "item": {
+              "name": "CTD T 6.25/40 TAB",
+              "company": "IPCA",
+              "pack": "15TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "FOU05260004AS",
+            "expiry": "2028-09",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 260.5,
+            "purchase_rate": 178.66,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 357.32,
+            "cgst": 8.93,
+            "sgst": 8.93,
+            "igst": 0,
+            "total_amount": 375.19
+          },
+          {
+            "item_sync_uuid": "49c3585a-4324-4dfa-8790-b5ac598db793",
+            "item": {
+              "name": "BETASALIC S LOTION",
+              "company": "ALIV",
+              "pack": "30ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "168",
+            "expiry": "2028-10",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 99,
+            "purchase_rate": 68.59,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 137.18,
+            "cgst": 3.43,
+            "sgst": 3.43,
+            "igst": 0,
+            "total_amount": 144.04
+          }
+        ]
+      },
+      "created_at": "2026-12-21 12:51:34"
+    }
+  ]
+}
