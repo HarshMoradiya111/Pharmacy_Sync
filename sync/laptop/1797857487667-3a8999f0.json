@@ -1,0 +1,107 @@
+{
+  "batch_id": "1797857487667-3a8999f0",
+  "device_id": "laptop",
+  "created_at": "2026-12-21T12:51:27.667Z",
+  "changes": [
+    {
+      "sync_uuid": "9b89cfe1-6d96-49e7-85a5-4355efff5918",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47536",
+        "supplier": {
+          "name": "MARUTI PHARMA DISTRIBUTORS",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "DB-T/27406",
+        "bill_date": "2026-12-21",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 2025.86,
+        "discount_amount": 94.92,
+        "cgst": 48.3,
+        "sgst": 48.3,
+        "igst": 0,
+        "round_off": 1.46,
+        "net_amount": 2029,
+        "items": [
+          {
+            "item_sync_uuid": "b7f1a844-b264-4310-b2c8-55199e2e893d",
+            "item": {
+              "name": "ROSEDAY EZ 10 CD6%",
+              "company": "USV",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "ROE25010",
+            "expiry": "2027-06",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 304,
+            "purchase_rate": 220.37,
+            "discount_percent": 6,
+            "gst_percent": 5,
+            "taxable_amount": 414.3,
+            "cgst": 10.36,
+            "sgst": 10.36,
+            "igst": 0,
+            "total_amount": 435.01
+          },
+          {
+            "item_sync_uuid": "18d4ac10-219d-44e3-b9bd-87197b42e761",
+            "item": {
+              "name": "TRI VOGLIZAR 0.2/2",
+              "company": "SPEC",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "ST26-2450",
+            "expiry": "2028-06",
+            "qty": 12,
+            "free_qty": 0,
+            "mrp": 123.2,
+            "purchase_rate": 95.11,
+            "discount_percent": 6,
+            "gst_percent": 5,
+            "taxable_amount": 1072.84,
+            "cgst": 26.82,
+            "sgst": 26.82,
+            "igst": 0,
+            "total_amount": 1126.48
+          },
+          {
+            "item_sync_uuid": "b09cdc62-30e1-4d0a-b94e-858825321d14",
+            "item": {
+              "name": "ROSEVAST 20",
+              "company": "FINE",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "GH10105",
+            "expiry": "2028-04",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 223.5,
+            "purchase_rate": 147.43,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 442.29,
+            "cgst": 11.06,
+            "sgst": 11.06,
+            "igst": 0,
+            "total_amount": 464.4
+          }
+        ]
+      },
+      "created_at": "2026-12-21 12:51:24"
+    }
+  ]
+}
