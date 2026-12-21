@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797862137743-b994b475",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T14:08:57.743Z",
+  "changes": [
+    {
+      "sync_uuid": "75ab4324-a0c9-4300-ad27-eb3bb179a5e2",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320596",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 250,
+        "discount_amount": 37.5,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0.5,
+        "other_amount": 0,
+        "net_amount": 213,
+        "payment_mode": "cash",
+        "paid_amount": 213,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "72a96e02-9970-4f6c-bb38-320a93147685",
+            "item": {
+              "name": "DENVER DEO CALIBER",
+              "company": "VANESA CARE PVT LTD",
+              "pack": "250ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 250
+            },
+            "batch_no": "MRP-250",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 250,
+            "sale_rate": 250,
+            "discount_percent": 15,
+            "gst_percent": 0,
+            "taxable_amount": 212.5,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 212.5
+          }
+        ]
+      },
+      "created_at": "2026-12-21 14:08:54"
+    }
+  ]
+}
