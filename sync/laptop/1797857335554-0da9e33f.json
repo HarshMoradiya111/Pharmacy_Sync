@@ -1,0 +1,107 @@
+{
+  "batch_id": "1797857335554-0da9e33f",
+  "device_id": "laptop",
+  "created_at": "2026-12-21T12:48:55.555Z",
+  "changes": [
+    {
+      "sync_uuid": "091daa00-ca88-48e6-ab13-ea0acece7117",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47533",
+        "supplier": {
+          "name": "RAVI DISTRIBUTOR'S",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "HD48378",
+        "bill_date": "2026-12-21",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 432,
+        "discount_amount": 6.48,
+        "cgst": 21.78,
+        "sgst": 21.78,
+        "igst": 0,
+        "round_off": -0.08,
+        "net_amount": 469,
+        "items": [
+          {
+            "item_sync_uuid": "64fda9e9-7e59-4280-8361-916e5e5423c1",
+            "item": {
+              "name": "THROMBOTAS CREAM.20GM",
+              "company": "INT",
+              "pack": "20GM",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "EH931",
+            "expiry": "2028-07",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 115.31,
+            "purchase_rate": 39,
+            "discount_percent": 1.5,
+            "gst_percent": 5,
+            "taxable_amount": 76.83,
+            "cgst": 1.92,
+            "sgst": 1.92,
+            "igst": 0,
+            "total_amount": 80.67
+          },
+          {
+            "item_sync_uuid": "165af084-7711-430a-b279-08d8d68b7c6a",
+            "item": {
+              "name": "SEASONS MOISTURIZING CREAM.75G",
+              "company": "KAR",
+              "pack": "1X75G",
+              "gst_percent": 18,
+              "units_per_pack": 1
+            },
+            "batch_no": "4288",
+            "expiry": "2028-03",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 150,
+            "purchase_rate": 58,
+            "discount_percent": 1.5,
+            "gst_percent": 18,
+            "taxable_amount": 171.39,
+            "cgst": 15.43,
+            "sgst": 15.43,
+            "igst": 0,
+            "total_amount": 202.24
+          },
+          {
+            "item_sync_uuid": "749996b5-b4a4-41d4-b333-912161aa1eeb",
+            "item": {
+              "name": "COBAFAST 2500 INJ.1ML",
+              "company": "LEE",
+              "pack": "1ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "LFP26121",
+            "expiry": "2028-07",
+            "qty": 8,
+            "free_qty": 2,
+            "mrp": 95,
+            "purchase_rate": 22.5,
+            "discount_percent": 1.5,
+            "gst_percent": 5,
+            "taxable_amount": 177.3,
+            "cgst": 4.43,
+            "sgst": 4.43,
+            "igst": 0,
+            "total_amount": 186.17
+          }
+        ]
+      },
+      "created_at": "2026-12-21 12:48:52"
+    }
+  ]
+}
