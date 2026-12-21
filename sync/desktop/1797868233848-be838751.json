@@ -1,0 +1,109 @@
+{
+  "batch_id": "1797868233848-be838751",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T15:50:33.849Z",
+  "changes": [
+    {
+      "sync_uuid": "ec474adc-1ed8-4b50-894f-bad3d9e5ef36",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320626",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 543,
+        "discount_amount": 27.15,
+        "cgst": 3.01,
+        "sgst": 3.01,
+        "igst": 0,
+        "round_off": 0.15,
+        "other_amount": 0,
+        "net_amount": 516,
+        "payment_mode": "cash",
+        "paid_amount": 516,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "c4d7ed72-0d0f-4a03-851b-f9ed6884e913",
+            "item": {
+              "name": "HIMALAYA BABY CREAM",
+              "company": "HIMALAYA DRUG CO.",
+              "pack": "50 ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 150
+            },
+            "batch_no": "MRP-200",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 200,
+            "sale_rate": 200,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 190,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 190
+          },
+          {
+            "item_sync_uuid": "7dde7e1c-26cd-4e6a-88b5-38110fc2a787",
+            "item": {
+              "name": "HIMALAYA KIDS PAST",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 133
+            },
+            "batch_no": "OPENING",
+            "expiry": "2029-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 133,
+            "sale_rate": 126.67,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 120.33,
+            "cgst": 3.01,
+            "sgst": 3.01,
+            "igst": 0,
+            "total_amount": 126.35
+          },
+          {
+            "item_sync_uuid": "e47fe8ea-0e67-4c03-8dd7-40f76e856e54",
+            "item": {
+              "name": "HIMALAYA BABY LOTION100 ML",
+              "company": "HIMALAYA DRUG CO.",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 250
+            },
+            "batch_no": "MRP-210",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 210,
+            "sale_rate": 210,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 199.5,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 199.5
+          }
+        ]
+      },
+      "created_at": "2026-12-21 15:50:31"
+    }
+  ]
+}
