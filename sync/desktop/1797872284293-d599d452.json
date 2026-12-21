@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797872284293-d599d452",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T16:58:04.293Z",
+  "changes": [
+    {
+      "sync_uuid": "9113846b-3b69-479c-959d-51ae3da4acc8",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320648",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 125,
+        "discount_amount": 4.25,
+        "cgst": 6.16,
+        "sgst": 6.16,
+        "igst": 0,
+        "round_off": 0.25,
+        "other_amount": 0,
+        "net_amount": 121,
+        "payment_mode": "cash",
+        "paid_amount": 121,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "4dd46543-0b16-4616-8c4c-11dd3c0c77c5",
+            "item": {
+              "name": "MAMY POKO PANTS S4",
+              "company": "A. SAJ AGRICARE PVT. LTD.",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 40
+            },
+            "batch_no": "OPENING",
+            "expiry": "2099-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 40,
+            "sale_rate": 40,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 40,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 40
+          },
+          {
+            "item_sync_uuid": "e6df931f-e0ee-4b12-9d02-0a47ad0f2b7b",
+            "item": {
+              "name": "MAXO MACHINE LIQUID",
+              "company": "MAX INDIA",
+              "pack": "1",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 85
+            },
+            "batch_no": "565 (85)",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 85,
+            "sale_rate": 72.03,
+            "discount_percent": 5,
+            "gst_percent": 18,
+            "taxable_amount": 68.43,
+            "cgst": 6.16,
+            "sgst": 6.16,
+            "igst": 0,
+            "total_amount": 80.75
+          }
+        ]
+      },
+      "created_at": "2026-12-21 16:58:02"
+    }
+  ]
+}
