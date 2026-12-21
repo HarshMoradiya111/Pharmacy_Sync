@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797866045507-f9526786",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T15:14:05.507Z",
+  "changes": [
+    {
+      "sync_uuid": "111355d1-d9d6-4e6e-b8f6-cc3ce41de4a7",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320614",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 69,
+        "discount_amount": 3.45,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0.45,
+        "other_amount": 0,
+        "net_amount": 66,
+        "payment_mode": "cash",
+        "paid_amount": 66,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "de947b44-1fce-42ba-95a5-731728c283f6",
+            "item": {
+              "name": "VICKS INHALER",
+              "company": "PROCTER & GEMBLE LTD.",
+              "pack": "1 PC.",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 69
+            },
+            "batch_no": "12 (69)",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 69,
+            "sale_rate": 69,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 65.55,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 65.55
+          }
+        ]
+      },
+      "created_at": "2026-12-21 15:14:03"
+    }
+  ]
+}
