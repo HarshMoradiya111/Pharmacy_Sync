@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797875241420-4946552a",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T17:47:21.420Z",
+  "changes": [
+    {
+      "sync_uuid": "12ae4af6-272b-4301-bc38-1f552197b0f6",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320664",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 121,
+        "discount_amount": 24.2,
+        "cgst": 2.3,
+        "sgst": 2.3,
+        "igst": 0,
+        "round_off": 0.2,
+        "other_amount": 0,
+        "net_amount": 97,
+        "payment_mode": "cash",
+        "paid_amount": 97,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "189b1ac9-34f0-4505-a35e-ae425b584f02",
+            "item": {
+              "name": "ACNESTAR-GEL",
+              "company": "MANKIND PHARMACEUTICALS",
+              "pack": "15GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 121.88
+            },
+            "batch_no": "K2AIX079",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 121,
+            "sale_rate": 115.24,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 92.19,
+            "cgst": 2.3,
+            "sgst": 2.3,
+            "igst": 0,
+            "total_amount": 96.8
+          }
+        ]
+      },
+      "created_at": "2026-12-21 17:47:18"
+    }
+  ]
+}
