@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797869526908-bc749f11",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T16:12:06.908Z",
+  "changes": [
+    {
+      "sync_uuid": "dd0fdc76-c70d-44dd-acfe-20aa8c8358ce",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320634",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 104.03,
+        "discount_amount": 3.25,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0.22,
+        "other_amount": 0,
+        "net_amount": 101,
+        "payment_mode": "cash",
+        "paid_amount": 101,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "9fbf543a-cb49-4582-93c7-2abaca35b40e",
+            "item": {
+              "name": "ZERODOL-SP TAB",
+              "company": "IPCA LAB.LTD.",
+              "pack": "10TAB",
+              "gst_percent": 0,
+              "units_per_pack": 10,
+              "mrp": 139.69
+            },
+            "batch_no": "FND074007BS",
+            "expiry": "2026-12",
+            "qty_packs": 0,
+            "units_sold": 3,
+            "mrp": 130.1,
+            "sale_rate": 130.1,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 39.03,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 39.03
+          },
+          {
+            "item_sync_uuid": "a951fe0c-6ad2-44a6-bbd5-ef474a2047fd",
+            "item": {
+              "name": "ENGAGE PKT.PER-CITRUS FRESH",
+              "company": "ITC DI WIILLS LTD.",
+              "pack": "1PC",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 65
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 65,
+            "sale_rate": 65,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 61.75,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 61.75
+          }
+        ]
+      },
+      "created_at": "2026-12-21 16:12:04"
+    }
+  ]
+}
