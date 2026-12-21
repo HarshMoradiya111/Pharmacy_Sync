@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797871954328-a11ac839",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T16:52:34.328Z",
+  "changes": [
+    {
+      "sync_uuid": "779f8a46-4c04-4bd7-8336-7ab1f170a2fc",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320646",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 102,
+        "discount_amount": 20.4,
+        "cgst": 1.94,
+        "sgst": 1.94,
+        "igst": 0,
+        "round_off": 0.4,
+        "other_amount": 0,
+        "net_amount": 82,
+        "payment_mode": "cash",
+        "paid_amount": 82,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "fc710373-294d-4de9-949e-2c8fe2d22a4e",
+            "item": {
+              "name": "KLINODERM DPR OINT 25GM",
+              "company": "TUT",
+              "pack": "25GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 102
+            },
+            "batch_no": "P6019",
+            "expiry": "2028-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 102,
+            "sale_rate": 97.14,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 77.71,
+            "cgst": 1.94,
+            "sgst": 1.94,
+            "igst": 0,
+            "total_amount": 81.6
+          }
+        ]
+      },
+      "created_at": "2026-12-21 16:52:34"
+    }
+  ]
+}
