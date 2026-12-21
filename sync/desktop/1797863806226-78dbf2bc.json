@@ -1,0 +1,109 @@
+{
+  "batch_id": "1797863806226-78dbf2bc",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T14:36:46.226Z",
+  "changes": [
+    {
+      "sync_uuid": "67aa8d47-d603-4e74-8b8a-6cee9c70ae67",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320605",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 146.49,
+        "discount_amount": 14.12,
+        "cgst": 9.82,
+        "sgst": 9.82,
+        "igst": 0,
+        "round_off": -0.37,
+        "other_amount": 0,
+        "net_amount": 132,
+        "payment_mode": "cash",
+        "paid_amount": 154,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "0e30ae14-982f-4188-8b38-18bbb8dde27e",
+            "item": {
+              "name": "BETACARD-AM TAB",
+              "company": "TORRENT PHARMACEUTICALS LTD",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 45.56
+            },
+            "batch_no": "2173K021",
+            "expiry": "2028-04",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 50.1,
+            "sale_rate": 47.71,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 38.17,
+            "cgst": 0.95,
+            "sgst": 0.95,
+            "igst": 0,
+            "total_amount": 40.08
+          },
+          {
+            "item_sync_uuid": "18fcb105-6eb1-43d4-8a00-224a24c488af",
+            "item": {
+              "name": "VASELINE ALOE SOOTHE LOT 100ML",
+              "company": "HINDUSTAN UNILEVER LTD.",
+              "pack": "100ML",
+              "gst_percent": 28,
+              "units_per_pack": 1,
+              "mrp": 105
+            },
+            "batch_no": "STORE",
+            "expiry": "2029-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 82.03,
+            "sale_rate": 82.03,
+            "discount_percent": 5,
+            "gst_percent": 28,
+            "taxable_amount": 60.88,
+            "cgst": 8.52,
+            "sgst": 8.52,
+            "igst": 0,
+            "total_amount": 77.93
+          },
+          {
+            "item_sync_uuid": "cb53923d-adc5-4c16-b4b5-cab864f7e5ab",
+            "item": {
+              "name": "COMBIFLAM TAB",
+              "company": "AVENTIS PHARMA LTD.",
+              "pack": "20TAB",
+              "gst_percent": 5,
+              "units_per_pack": 20,
+              "mrp": 57.45
+            },
+            "batch_no": "4NG472",
+            "expiry": "2027-02",
+            "qty_packs": 0,
+            "units_sold": 5,
+            "mrp": 57.45,
+            "sale_rate": 54.71,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 13.68,
+            "cgst": 0.34,
+            "sgst": 0.34,
+            "igst": 0,
+            "total_amount": 14.36
+          }
+        ]
+      },
+      "created_at": "2026-12-21 14:36:43"
+    }
+  ]
+}
