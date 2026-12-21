@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797857200467-9bc5488d",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T12:46:40.467Z",
+  "changes": [
+    {
+      "sync_uuid": "aa19ba8e-757a-43fb-9a78-757b1abc2c9d",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320581",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 187.5,
+        "discount_amount": 37.5,
+        "cgst": 3.57,
+        "sgst": 3.57,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 150,
+        "payment_mode": "cash",
+        "paid_amount": 150,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "e4e00430-7305-4cff-bf00-9da11575d39e",
+            "item": {
+              "name": "FACICARE CREAM",
+              "company": "ANHOX HEALTHCARE PVT. LTD.",
+              "pack": "15GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 200
+            },
+            "batch_no": "022569",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 187.5,
+            "sale_rate": 178.57,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 142.86,
+            "cgst": 3.57,
+            "sgst": 3.57,
+            "igst": 0,
+            "total_amount": 150
+          }
+        ]
+      },
+      "created_at": "2026-12-21 12:46:37"
+    }
+  ]
+}
