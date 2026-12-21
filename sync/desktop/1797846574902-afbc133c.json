@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797846574902-afbc133c",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T09:49:34.902Z",
+  "changes": [
+    {
+      "sync_uuid": "c0a5270d-49cb-422d-aae2-5d540c326007",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320551",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 278.9,
+        "discount_amount": 55.78,
+        "cgst": 5.31,
+        "sgst": 5.31,
+        "igst": 0,
+        "round_off": -0.12,
+        "other_amount": 0,
+        "net_amount": 223,
+        "payment_mode": "cash",
+        "paid_amount": 223,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "d288bc17-9abf-4dc4-962d-57d6c6dc30a4",
+            "item": {
+              "name": "NICARDIA-RETARD 20 TAB",
+              "company": "UNIQUE PHARMA.LAB.LTD.",
+              "pack": "15 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 175.5
+            },
+            "batch_no": "AKG24017",
+            "expiry": "2029-08",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 175.5,
+            "sale_rate": 167.14,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 133.71,
+            "cgst": 3.34,
+            "sgst": 3.34,
+            "igst": 0,
+            "total_amount": 140.4
+          },
+          {
+            "item_sync_uuid": "003a4976-02e9-4121-a12d-c4f8d2e7697f",
+            "item": {
+              "name": "CARCA 3.125 TAB",
+              "company": "INTAS PHRMACEUTICALS LTD",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 103.4
+            },
+            "batch_no": "N2501713",
+            "expiry": "2029-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 103.4,
+            "sale_rate": 98.48,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 78.78,
+            "cgst": 1.97,
+            "sgst": 1.97,
+            "igst": 0,
+            "total_amount": 82.72
+          }
+        ]
+      },
+      "created_at": "2026-12-21 09:49:32"
+    }
+  ]
+}
