@@ -1,0 +1,84 @@
+{
+  "batch_id": "1797859573170-7598335a",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T13:26:13.170Z",
+  "changes": [
+    {
+      "sync_uuid": "a145afdb-cb88-406d-8275-4c01d7c65f8b",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47565",
+        "supplier": {
+          "name": "AARCHI DISTRIBUTOR",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "131559",
+        "bill_date": "2026-12-21",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 408.62,
+        "discount_amount": 20.43,
+        "cgst": 9.7,
+        "sgst": 9.7,
+        "igst": 0,
+        "round_off": 0.4,
+        "net_amount": 408,
+        "items": [
+          {
+            "item_sync_uuid": "9a7879ed-6c83-4947-bb43-62e69d99a86b",
+            "item": {
+              "name": "BRITZILAM SR 50 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "2602",
+            "expiry": "2027-11",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 224.57,
+            "purchase_rate": 171.1,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 325.09,
+            "cgst": 8.13,
+            "sgst": 8.13,
+            "igst": 0,
+            "total_amount": 341.34
+          },
+          {
+            "item_sync_uuid": "857b0b0d-c01f-48b1-8f04-bd9aef805d12",
+            "item": {
+              "name": "TOBA-DM EYE DROPS",
+              "company": "MILMET LAB.PVT.LTD.",
+              "pack": "5 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "007",
+            "expiry": "2028-08",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 29.06,
+            "purchase_rate": 22.14,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 63.1,
+            "cgst": 1.58,
+            "sgst": 1.58,
+            "igst": 0,
+            "total_amount": 66.25
+          }
+        ]
+      },
+      "created_at": "2026-12-21 13:26:09"
+    }
+  ]
+}
