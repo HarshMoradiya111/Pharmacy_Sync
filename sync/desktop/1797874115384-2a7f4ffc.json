@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797874115384-2a7f4ffc",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T17:28:35.384Z",
+  "changes": [
+    {
+      "sync_uuid": "5d4408be-e115-42d6-90aa-506a8bf481ba",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320656",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 128,
+        "discount_amount": 6.4,
+        "cgst": 6.51,
+        "sgst": 6.51,
+        "igst": 0,
+        "round_off": 0.4,
+        "other_amount": 0,
+        "net_amount": 122,
+        "payment_mode": "cash",
+        "paid_amount": 122,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "d40784f4-097a-4fcf-b793-c9a6cc4914d7",
+            "item": {
+              "name": "VICKS BABY 25 G",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 128
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 128,
+            "sale_rate": 114.29,
+            "discount_percent": 5,
+            "gst_percent": 12,
+            "taxable_amount": 108.57,
+            "cgst": 6.51,
+            "sgst": 6.51,
+            "igst": 0,
+            "total_amount": 121.6
+          }
+        ]
+      },
+      "created_at": "2026-12-21 17:28:33"
+    }
+  ]
+}
