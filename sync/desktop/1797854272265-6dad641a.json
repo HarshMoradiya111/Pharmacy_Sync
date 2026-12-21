@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797854272265-6dad641a",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T11:57:52.265Z",
+  "changes": [
+    {
+      "sync_uuid": "112fe10d-b069-476d-9542-6211113b43d2",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320568",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "78508118047",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 81.05,
+        "discount_amount": 16.21,
+        "cgst": 1.54,
+        "sgst": 1.54,
+        "igst": 0,
+        "round_off": 0.16,
+        "other_amount": 0,
+        "net_amount": 65,
+        "payment_mode": "cash",
+        "paid_amount": 65,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "014b4cfe-fcf4-482f-9b15-4901c3604fc1",
+            "item": {
+              "name": "MISOPROST-200MG TAB",
+              "company": "CIPLA LTD",
+              "pack": "4 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 81.05
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 81.05,
+            "sale_rate": 77.19,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 61.75,
+            "cgst": 1.54,
+            "sgst": 1.54,
+            "igst": 0,
+            "total_amount": 64.84
+          }
+        ]
+      },
+      "created_at": "2026-12-21 11:57:49"
+    }
+  ]
+}
