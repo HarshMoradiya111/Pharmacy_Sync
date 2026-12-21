@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797861132584-f94910d2",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T13:52:12.584Z",
+  "changes": [
+    {
+      "sync_uuid": "f48b365c-146c-4bc4-8a43-074d39fa7b4e",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47569",
+        "supplier": {
+          "name": "BRAHMANI MEDICAL AGENCY",
+          "type": "supplier",
+          "phone": "98250 56042,9879883001,9924640705",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "83097",
+        "bill_date": "2026-12-21",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 411.42,
+        "discount_amount": 8.23,
+        "cgst": 10.08,
+        "sgst": 10.08,
+        "igst": 0,
+        "round_off": -0.35,
+        "net_amount": 423,
+        "items": [
+          {
+            "item_sync_uuid": "fa064b2d-cfa3-4125-8cb4-b0d6aeb797d6",
+            "item": {
+              "name": "CONFERT M TAB",
+              "company": "ALINOL",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "2042",
+            "expiry": "2027-05",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 270,
+            "purchase_rate": 205.71,
+            "discount_percent": 2,
+            "gst_percent": 5,
+            "taxable_amount": 403.19,
+            "cgst": 10.08,
+            "sgst": 10.08,
+            "igst": 0,
+            "total_amount": 423.35
+          }
+        ]
+      },
+      "created_at": "2026-12-21 13:52:10"
+    }
+  ]
+}
