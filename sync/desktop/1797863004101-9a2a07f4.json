@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797863004101-9a2a07f4",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T14:23:24.102Z",
+  "changes": [
+    {
+      "sync_uuid": "0126cfa7-91e2-4c30-bdc2-91c2b2a85dba",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320598",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 438.44,
+        "discount_amount": 87.69,
+        "cgst": 8.35,
+        "sgst": 8.35,
+        "igst": 0,
+        "round_off": 0.25,
+        "other_amount": 0,
+        "net_amount": 351,
+        "payment_mode": "cash",
+        "paid_amount": 351,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "ee0e2b76-2c36-4dc4-a38c-abae53d0b3e8",
+            "item": {
+              "name": "AUGMENTIN-625 DUO TAB",
+              "company": "GLAXO SMITHKLINE PHARMA",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 196.65
+            },
+            "batch_no": "824D101",
+            "expiry": "2027-12",
+            "qty_packs": 0,
+            "units_sold": 6,
+            "mrp": 196.65,
+            "sale_rate": 187.29,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 89.9,
+            "cgst": 2.25,
+            "sgst": 2.25,
+            "igst": 0,
+            "total_amount": 94.39
+          },
+          {
+            "item_sync_uuid": "05010bb3-7b1e-4f8a-8884-707dd448924c",
+            "item": {
+              "name": "ITRASON-200 CAP",
+              "company": "UNISON PHARMA.",
+              "pack": "4CAP",
+              "gst_percent": 5,
+              "units_per_pack": 4,
+              "mrp": 64.48
+            },
+            "batch_no": "250410317",
+            "expiry": "2027-05",
+            "qty_packs": 5,
+            "units_sold": 20,
+            "mrp": 64.09,
+            "sale_rate": 61.04,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 244.15,
+            "cgst": 6.1,
+            "sgst": 6.1,
+            "igst": 0,
+            "total_amount": 256.36
+          }
+        ]
+      },
+      "created_at": "2026-12-21 14:23:20"
+    }
+  ]
+}
