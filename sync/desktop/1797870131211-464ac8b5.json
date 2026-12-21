@@ -1,0 +1,133 @@
+{
+  "batch_id": "1797870131211-464ac8b5",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T16:22:11.211Z",
+  "changes": [
+    {
+      "sync_uuid": "67a07991-6982-430f-a805-88da9eaf9b83",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320638",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 450.55,
+        "discount_amount": 36.21,
+        "cgst": 2.37,
+        "sgst": 2.37,
+        "igst": 0,
+        "round_off": -0.34,
+        "other_amount": 0,
+        "net_amount": 414,
+        "payment_mode": "cash",
+        "paid_amount": 414,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "32d54d83-12ad-41f9-87fb-a177273d4d33",
+            "item": {
+              "name": "T-MINIC SYRUP",
+              "company": "NOVARTIS INDIA LTD",
+              "pack": "60ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 124.55
+            },
+            "batch_no": "NS24001",
+            "expiry": "2027-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 124.55,
+            "sale_rate": 118.62,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 94.9,
+            "cgst": 2.37,
+            "sgst": 2.37,
+            "igst": 0,
+            "total_amount": 99.64
+          },
+          {
+            "item_sync_uuid": "8e084f91-894b-4789-9d77-173e804b8f66",
+            "item": {
+              "name": "VICKS BABYRUB 25ML",
+              "company": "PROCTER & GEMBLE LTD.",
+              "pack": "25ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 109
+            },
+            "batch_no": "123 (128)",
+            "expiry": "2029-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 128,
+            "sale_rate": 128,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 121.6,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 121.6
+          },
+          {
+            "item_sync_uuid": "21de70a3-2142-4652-922a-d7d3ff2dfcb7",
+            "item": {
+              "name": "LOTUS BRUS",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 50
+            },
+            "batch_no": "123",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 100,
+            "sale_rate": 100,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 100,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 100
+          },
+          {
+            "item_sync_uuid": "663640db-69c8-4ed7-8fde-096feefc5741",
+            "item": {
+              "name": "GILLETE GUARD BLADE 1PC",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 98
+            },
+            "batch_no": "MRP-98",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 98,
+            "sale_rate": 98,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 93.1,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 93.1
+          }
+        ]
+      },
+      "created_at": "2026-12-21 16:22:08"
+    }
+  ]
+}
