@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797860767341-fb4bf51a",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T13:46:07.341Z",
+  "changes": [
+    {
+      "sync_uuid": "a490af4c-1bf0-46d6-9889-679019639d86",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47568",
+        "supplier": {
+          "name": "BHARAT MEDICAL AGENCY",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "121990",
+        "bill_date": "2026-12-21",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 1064.3,
+        "discount_amount": 21.29,
+        "cgst": 26.08,
+        "sgst": 26.08,
+        "igst": 0,
+        "round_off": -0.16,
+        "net_amount": 1095,
+        "items": [
+          {
+            "item_sync_uuid": "857229a2-9155-4633-be8b-e22589778650",
+            "item": {
+              "name": "TRINFY H TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "2601",
+            "expiry": "2028-05",
+            "qty": 10,
+            "free_qty": 0,
+            "mrp": 139.69,
+            "purchase_rate": 106.43,
+            "discount_percent": 2,
+            "gst_percent": 5,
+            "taxable_amount": 1043.01,
+            "cgst": 26.08,
+            "sgst": 26.08,
+            "igst": 0,
+            "total_amount": 1095.16
+          }
+        ]
+      },
+      "created_at": "2026-12-21 13:46:04"
+    }
+  ]
+}
