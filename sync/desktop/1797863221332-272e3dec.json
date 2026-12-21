@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797863221332-272e3dec",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T14:27:01.332Z",
+  "changes": [
+    {
+      "sync_uuid": "d181524e-5201-48ea-97a0-b151d4decded",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320600",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 341.65,
+        "discount_amount": 68.33,
+        "cgst": 9.96,
+        "sgst": 9.96,
+        "igst": 0,
+        "round_off": -0.32,
+        "other_amount": -3,
+        "net_amount": 270,
+        "payment_mode": "cash",
+        "paid_amount": 270,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "ee0e2b76-2c36-4dc4-a38c-abae53d0b3e8",
+            "item": {
+              "name": "AUGMENTIN-625 DUO TAB",
+              "company": "GLAXO SMITHKLINE PHARMA",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 196.65
+            },
+            "batch_no": "824D101",
+            "expiry": "2027-12",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 196.65,
+            "sale_rate": 187.29,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 149.83,
+            "cgst": 3.75,
+            "sgst": 3.75,
+            "igst": 0,
+            "total_amount": 157.32
+          },
+          {
+            "item_sync_uuid": "d8b626d0-0b52-4fbf-a13d-211eebd1ae40",
+            "item": {
+              "name": "PANTOLYX DSR CAP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 12,
+              "units_per_pack": 10,
+              "mrp": 145
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-09",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 145,
+            "sale_rate": 129.46,
+            "discount_percent": 20,
+            "gst_percent": 12,
+            "taxable_amount": 103.57,
+            "cgst": 6.21,
+            "sgst": 6.21,
+            "igst": 0,
+            "total_amount": 116
+          }
+        ]
+      },
+      "created_at": "2026-12-21 14:26:58"
+    }
+  ]
+}
