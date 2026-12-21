@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797869160555-4074a228",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T16:06:00.555Z",
+  "changes": [
+    {
+      "sync_uuid": "c74eeb48-33a9-42c2-b6c9-cdedebd9c55c",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320633",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 105,
+        "discount_amount": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 105,
+        "payment_mode": "cash",
+        "paid_amount": 105,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "e841dedc-09a7-4a87-a498-e1e2318e46fa",
+            "item": {
+              "name": "SIDDHART",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 12,
+              "mrp": 180
+            },
+            "batch_no": "123",
+            "expiry": "2027-01",
+            "qty_packs": 0,
+            "units_sold": 7,
+            "mrp": 180,
+            "sale_rate": 180,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 105,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 105
+          }
+        ]
+      },
+      "created_at": "2026-12-21 16:05:57"
+    }
+  ]
+}
