@@ -1,0 +1,109 @@
+{
+  "batch_id": "1797833648211-4e97b151",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T06:14:08.212Z",
+  "changes": [
+    {
+      "sync_uuid": "b9dfdcba-627e-4133-9170-b94e047407ce",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320545",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 1046.82,
+        "discount_amount": 209.36,
+        "cgst": 19.94,
+        "sgst": 19.94,
+        "igst": 0,
+        "round_off": -0.46,
+        "other_amount": 0,
+        "net_amount": 837,
+        "payment_mode": "cash",
+        "paid_amount": 837,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "749996b5-b4a4-41d4-b333-912161aa1eeb",
+            "item": {
+              "name": "COBAFAST 2500 INJ.1ML",
+              "company": "LEE",
+              "pack": "1ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 95
+            },
+            "batch_no": "LFP26121",
+            "expiry": "2028-07",
+            "qty_packs": 5,
+            "units_sold": 5,
+            "mrp": 95,
+            "sale_rate": 90.48,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 361.9,
+            "cgst": 9.05,
+            "sgst": 9.05,
+            "igst": 0,
+            "total_amount": 380
+          },
+          {
+            "item_sync_uuid": "856945d1-5ebb-48fd-a035-778f13b00e91",
+            "item": {
+              "name": "ROSEDAY 5 CD6%",
+              "company": "USV",
+              "pack": "1*15",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 123.94
+            },
+            "batch_no": "48021042",
+            "expiry": "2028-06",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 123.94,
+            "sale_rate": 118.04,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 283.29,
+            "cgst": 7.08,
+            "sgst": 7.08,
+            "igst": 0,
+            "total_amount": 297.46
+          },
+          {
+            "item_sync_uuid": "42d3480d-de5c-43b9-8580-7b43806d20d6",
+            "item": {
+              "name": "BETADINE GARGLE 50",
+              "company": "WIN",
+              "pack": "50M",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 200
+            },
+            "batch_no": "GC06826",
+            "expiry": "2027-08",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 200,
+            "sale_rate": 190.48,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 152.38,
+            "cgst": 3.81,
+            "sgst": 3.81,
+            "igst": 0,
+            "total_amount": 160
+          }
+        ]
+      },
+      "created_at": "2026-12-21 06:14:05"
+    }
+  ]
+}
