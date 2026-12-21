@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797828654180-a36735fe",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T04:50:54.180Z",
+  "changes": [
+    {
+      "sync_uuid": "ed76f024-2b91-48c5-9b0f-61b65f65fb64",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320535",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 551.8,
+        "discount_amount": 110.36,
+        "cgst": 10.51,
+        "sgst": 10.51,
+        "igst": 0,
+        "round_off": -0.44,
+        "other_amount": 0,
+        "net_amount": 441,
+        "payment_mode": "cash",
+        "paid_amount": 441,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "7f649e78-0177-4970-9da6-88230c31a6b3",
+            "item": {
+              "name": "TRIGLIMIGEM 2/15TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 99.5
+            },
+            "batch_no": "ST241440",
+            "expiry": "2028-01",
+            "qty_packs": 5,
+            "units_sold": 5,
+            "mrp": 90.46,
+            "sale_rate": 86.15,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 344.61,
+            "cgst": 8.62,
+            "sgst": 8.62,
+            "igst": 0,
+            "total_amount": 361.84
+          },
+          {
+            "item_sync_uuid": "7f649e78-0177-4970-9da6-88230c31a6b3",
+            "item": {
+              "name": "TRIGLIMIGEM 2/15TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 99.5
+            },
+            "batch_no": "ST241440",
+            "expiry": "2028-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 99.5,
+            "sale_rate": 94.76,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 75.81,
+            "cgst": 1.9,
+            "sgst": 1.9,
+            "igst": 0,
+            "total_amount": 79.6
+          }
+        ]
+      },
+      "created_at": "2026-12-21 04:50:51"
+    }
+  ]
+}
