@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797870277942-0165e46d",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T16:24:37.942Z",
+  "changes": [
+    {
+      "sync_uuid": "9913832b-5f1a-4822-9c8b-3b9c860234e6",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320639",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 144,
+        "discount_amount": 9.9,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": -0.1,
+        "other_amount": 0,
+        "net_amount": 134,
+        "payment_mode": "cash",
+        "paid_amount": 134,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "3780d904-e130-4398-b10e-f01ce7778bae",
+            "item": {
+              "name": "MANFORCE CONDOM 10PC",
+              "company": "MANKIND PHARMACEUTICALS",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 99
+            },
+            "batch_no": "MRP-99",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 99,
+            "sale_rate": 99,
+            "discount_percent": 10,
+            "gst_percent": 0,
+            "taxable_amount": 89.1,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 89.1
+          },
+          {
+            "item_sync_uuid": "c83d283a-6121-4192-b958-c8d2ce4363f0",
+            "item": {
+              "name": "BOROLINE CREAM(20G)",
+              "company": "G.D.PHARMACEUTICALS LTD.",
+              "pack": "20GM",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 45
+            },
+            "batch_no": "MRP-45",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 45,
+            "sale_rate": 45,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 45,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 45
+          }
+        ]
+      },
+      "created_at": "2026-12-21 16:24:35"
+    }
+  ]
+}
