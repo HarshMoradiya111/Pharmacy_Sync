@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797828183795-2b121e85",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T04:43:03.796Z",
+  "changes": [
+    {
+      "sync_uuid": "fec95cf9-44be-4a34-92a9-231ad5f5407a",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320533",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 33.6,
+        "discount_amount": 0,
+        "cgst": 0.8,
+        "sgst": 0.8,
+        "igst": 0,
+        "round_off": 0.4,
+        "other_amount": 0,
+        "net_amount": 34,
+        "payment_mode": "cash",
+        "paid_amount": 34,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "c2dc71c4-9749-4ee2-8531-daf883c57ea0",
+            "item": {
+              "name": "B-FOLCIN PLUS",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 84
+            },
+            "batch_no": "WG23406",
+            "expiry": "2027-12",
+            "qty_packs": 0,
+            "units_sold": 4,
+            "mrp": 84,
+            "sale_rate": 80,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 32,
+            "cgst": 0.8,
+            "sgst": 0.8,
+            "igst": 0,
+            "total_amount": 33.6
+          }
+        ]
+      },
+      "created_at": "2026-12-21 04:43:01"
+    }
+  ]
+}
