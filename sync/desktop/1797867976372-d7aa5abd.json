@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797867976372-d7aa5abd",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T15:46:16.372Z",
+  "changes": [
+    {
+      "sync_uuid": "bb138266-75ff-4594-a62e-9f290e60c6d3",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320624",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 124.6,
+        "discount_amount": 24.92,
+        "cgst": 2.37,
+        "sgst": 2.37,
+        "igst": 0,
+        "round_off": 0.32,
+        "other_amount": 0,
+        "net_amount": 100,
+        "payment_mode": "cash",
+        "paid_amount": 100,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "f5c148b3-1bb2-4e9c-8f78-a2996e3b1a9a",
+            "item": {
+              "name": "LEVOCET-M SYP",
+              "company": "LYKA LABS LTD",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 124.6
+            },
+            "batch_no": "RMAKL2301",
+            "expiry": "2028-04",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 124.6,
+            "sale_rate": 118.67,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 94.93,
+            "cgst": 2.37,
+            "sgst": 2.37,
+            "igst": 0,
+            "total_amount": 99.68
+          }
+        ]
+      },
+      "created_at": "2026-12-21 15:46:13"
+    }
+  ]
+}
