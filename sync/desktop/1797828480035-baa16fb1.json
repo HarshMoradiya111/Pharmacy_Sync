@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797828480035-baa16fb1",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T04:48:00.035Z",
+  "changes": [
+    {
+      "sync_uuid": "2c65576f-2a24-43d4-8d8f-e71f781ce9e4",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320534",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 117.31,
+        "discount_amount": 23.46,
+        "cgst": 2.23,
+        "sgst": 2.23,
+        "igst": 0,
+        "round_off": 0.16,
+        "other_amount": 0,
+        "net_amount": 94,
+        "payment_mode": "cash",
+        "paid_amount": 94,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "72309457-caf4-4389-8499-b1adbd870e15",
+            "item": {
+              "name": "GEENOXI CV 625MG",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 195.51
+            },
+            "batch_no": "BT0226",
+            "expiry": "2027-08",
+            "qty_packs": 0,
+            "units_sold": 6,
+            "mrp": 195.51,
+            "sale_rate": 186.2,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 89.38,
+            "cgst": 2.23,
+            "sgst": 2.23,
+            "igst": 0,
+            "total_amount": 93.84
+          }
+        ]
+      },
+      "created_at": "2026-12-21 04:47:59"
+    }
+  ]
+}
