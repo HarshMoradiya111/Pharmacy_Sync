@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797876501795-19ee03cf",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T18:08:21.795Z",
+  "changes": [
+    {
+      "sync_uuid": "b2d6bd53-6166-4417-863d-a6a103d9f1de",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320668",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 333,
+        "discount_amount": 66.6,
+        "cgst": 6.34,
+        "sgst": 6.34,
+        "igst": 0,
+        "round_off": -0.4,
+        "other_amount": 0,
+        "net_amount": 266,
+        "payment_mode": "cash",
+        "paid_amount": 266,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "45bfb914-3972-4f45-84dd-6c2b35faea2d",
+            "item": {
+              "name": "SUCRAL O SY",
+              "company": "DEY'S MEDICAL STORES",
+              "pack": "100ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 333
+            },
+            "batch_no": "S01220725",
+            "expiry": "2027-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 333,
+            "sale_rate": 317.14,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 253.71,
+            "cgst": 6.34,
+            "sgst": 6.34,
+            "igst": 0,
+            "total_amount": 266.4
+          }
+        ]
+      },
+      "created_at": "2026-12-21 18:08:19"
+    }
+  ]
+}
