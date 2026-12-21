@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797875189633-e95294bd",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T17:46:29.633Z",
+  "changes": [
+    {
+      "sync_uuid": "1460ad63-6d8d-4293-8326-e701ff27b002",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320663",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 1895,
+        "discount_amount": 379,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 1516,
+        "payment_mode": "cash",
+        "paid_amount": 1516,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "309e7f75-2d8f-4741-828b-86c56a186c38",
+            "item": {
+              "name": "PHILIPS PROSKIN ADV.TRIMMER",
+              "company": "PHILIPS INDIA LTD.",
+              "pack": "1PC",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 1895
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 1895,
+            "sale_rate": 1895,
+            "discount_percent": 20,
+            "gst_percent": 0,
+            "taxable_amount": 1516,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 1516
+          }
+        ]
+      },
+      "created_at": "2026-12-21 17:46:26"
+    }
+  ]
+}
