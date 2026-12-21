@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797867352107-465fc584",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T15:35:52.108Z",
+  "changes": [
+    {
+      "sync_uuid": "83679cf6-b073-4899-b327-a9d813830834",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320621",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 102.26,
+        "discount_amount": 20.45,
+        "cgst": 1.95,
+        "sgst": 1.95,
+        "igst": 0,
+        "round_off": 0.19,
+        "other_amount": 0,
+        "net_amount": 82,
+        "payment_mode": "cash",
+        "paid_amount": 82,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "c6d0aeef-a0d9-458d-a5bc-0a5943037506",
+            "item": {
+              "name": "TELMIRIDE-40MG TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 25.04
+            },
+            "batch_no": "250510446",
+            "expiry": "2028-06",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 25.04,
+            "sale_rate": 23.85,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 38.16,
+            "cgst": 0.95,
+            "sgst": 0.95,
+            "igst": 0,
+            "total_amount": 40.06
+          },
+          {
+            "item_sync_uuid": "0089ec95-d4df-4e7b-8b74-ebfa05cfd844",
+            "item": {
+              "name": "TORVASON-10MG TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 26.09
+            },
+            "batch_no": "230830108",
+            "expiry": "2029-05",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 26.09,
+            "sale_rate": 24.85,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 39.76,
+            "cgst": 0.99,
+            "sgst": 0.99,
+            "igst": 0,
+            "total_amount": 41.74
+          }
+        ]
+      },
+      "created_at": "2026-12-21 15:35:49"
+    }
+  ]
+}
