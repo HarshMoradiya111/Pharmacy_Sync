@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797876538103-c7f96e25",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T18:08:58.104Z",
+  "changes": [
+    {
+      "sync_uuid": "117e268f-ea5c-4182-9853-5705c2729509",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320669",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 225,
+        "discount_amount": 11.25,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0.25,
+        "other_amount": 0,
+        "net_amount": 214,
+        "payment_mode": "cash",
+        "paid_amount": 214,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "469a6f89-6bb3-4233-8858-6d917b63cfc4",
+            "item": {
+              "name": "GILLETE MACH-3 RAZOR",
+              "company": "GILLETE INDIA LTD.",
+              "pack": "1PC",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 225
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 225,
+            "sale_rate": 225,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 213.75,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 213.75
+          }
+        ]
+      },
+      "created_at": "2026-12-21 18:08:55"
+    }
+  ]
+}
