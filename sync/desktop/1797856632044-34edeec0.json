@@ -1,0 +1,157 @@
+{
+  "batch_id": "1797856632044-34edeec0",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T12:37:12.044Z",
+  "changes": [
+    {
+      "sync_uuid": "1d35fe95-e676-47ec-9d4b-af54b10ae039",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320578",
+        "customer": null,
+        "customer_name": "dada",
+        "customer_phone": "9825597461",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 665.48,
+        "discount_amount": 113.41,
+        "cgst": 13.14,
+        "sgst": 13.14,
+        "igst": 0,
+        "round_off": -0.07,
+        "other_amount": 0,
+        "net_amount": 552,
+        "payment_mode": "cash",
+        "paid_amount": 552,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "a39be9a1-f943-463a-a908-53c3e5d7c729",
+            "item": {
+              "name": "GLIMP M2 SR TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 35
+            },
+            "batch_no": "OPENING",
+            "expiry": "2026-12",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 32.81,
+            "sale_rate": 31.25,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 93.74,
+            "cgst": 2.34,
+            "sgst": 2.34,
+            "igst": 0,
+            "total_amount": 98.43
+          },
+          {
+            "item_sync_uuid": "5e6f2e24-7731-494b-98d7-be0e8b59fa34",
+            "item": {
+              "name": "SITASON DM 500 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 115
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-05",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 115,
+            "sale_rate": 109.52,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 175.24,
+            "cgst": 4.38,
+            "sgst": 4.38,
+            "igst": 0,
+            "total_amount": 184
+          },
+          {
+            "item_sync_uuid": "d288bc17-9abf-4dc4-962d-57d6c6dc30a4",
+            "item": {
+              "name": "NICARDIA-RETARD 20 TAB",
+              "company": "UNIQUE PHARMA.LAB.LTD.",
+              "pack": "15 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 175.5
+            },
+            "batch_no": "AKG24017",
+            "expiry": "2029-08",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 175.5,
+            "sale_rate": 167.14,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 133.71,
+            "cgst": 3.34,
+            "sgst": 3.34,
+            "igst": 0,
+            "total_amount": 140.4
+          },
+          {
+            "item_sync_uuid": "f6224658-34e6-449b-9ab3-79ec79e5eab0",
+            "item": {
+              "name": "TELMIRIDE-AMH TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 44.4
+            },
+            "batch_no": "2252",
+            "expiry": "2028-09",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 44.4,
+            "sale_rate": 42.29,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 67.66,
+            "cgst": 1.69,
+            "sgst": 1.69,
+            "igst": 0,
+            "total_amount": 71.04
+          },
+          {
+            "item_sync_uuid": "40482617-af11-4679-98c4-5a52d5ef1ecd",
+            "item": {
+              "name": "VOGLYSON-M 0.2MG TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "15TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 72.75
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 72.75,
+            "sale_rate": 69.29,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 55.43,
+            "cgst": 1.39,
+            "sgst": 1.39,
+            "igst": 0,
+            "total_amount": 58.2
+          }
+        ]
+      },
+      "created_at": "2026-12-21 12:37:09"
+    }
+  ]
+}
