@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797843692348-d3268b4d",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T09:01:32.348Z",
+  "changes": [
+    {
+      "sync_uuid": "20bdd5c7-63a8-4291-a7b6-6bf0abc326b1",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320550",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 597.3,
+        "discount_amount": 119.46,
+        "cgst": 11.38,
+        "sgst": 11.38,
+        "igst": 0,
+        "round_off": 0.16,
+        "other_amount": 0,
+        "net_amount": 478,
+        "payment_mode": "cash",
+        "paid_amount": 478,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "4120a94d-2527-413e-bcc9-c91660db0768",
+            "item": {
+              "name": "ATOKREZ 40 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 199.1
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-01",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 199.1,
+            "sale_rate": 189.62,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 455.09,
+            "cgst": 11.38,
+            "sgst": 11.38,
+            "igst": 0,
+            "total_amount": 477.84
+          }
+        ]
+      },
+      "created_at": "2026-12-21 09:01:29"
+    }
+  ]
+}
