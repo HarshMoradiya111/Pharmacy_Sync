@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797830803060-4ed80954",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T05:26:43.060Z",
+  "changes": [
+    {
+      "sync_uuid": "e9867f0f-152b-4ac7-a95a-f2b1e6e9739d",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320540",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 448,
+        "discount_amount": 22.4,
+        "cgst": 7.53,
+        "sgst": 7.53,
+        "igst": 0,
+        "round_off": 0.4,
+        "other_amount": 0,
+        "net_amount": 426,
+        "payment_mode": "cash",
+        "paid_amount": 426,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "f8755e5e-e8ab-4bb2-afb5-c8edb35ec797",
+            "item": {
+              "name": "GHAR FACE WASH",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 333
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 333,
+            "sale_rate": 317.14,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 301.29,
+            "cgst": 7.53,
+            "sgst": 7.53,
+            "igst": 0,
+            "total_amount": 316.35
+          },
+          {
+            "item_sync_uuid": "b2e24247-4b1b-450a-8262-b2c6e385d3b0",
+            "item": {
+              "name": "NIVEA BO.LOT.EX.WHT.CELL.RE(75ML)",
+              "company": "NIVEA INDIA PVT. LTD.",
+              "pack": "75ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 115
+            },
+            "batch_no": "123 (115)",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 115,
+            "sale_rate": 115,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 109.25,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 109.25
+          }
+        ]
+      },
+      "created_at": "2026-12-21 05:26:41"
+    }
+  ]
+}
