@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797855962910-951958f2",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T12:26:02.910Z",
+  "changes": [
+    {
+      "sync_uuid": "d24acc57-0180-4b11-b7b8-31ad164d22ab",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47557",
+        "supplier": {
+          "name": "BLISS MEDICAL AGENCY",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "043221",
+        "bill_date": "2026-12-21",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 763.4,
+        "discount_amount": 22.9,
+        "cgst": 18.51,
+        "sgst": 18.51,
+        "igst": 0,
+        "round_off": 0.48,
+        "net_amount": 778,
+        "items": [
+          {
+            "item_sync_uuid": "fce48406-6ce7-4e29-8fe0-a10abc9c6fda",
+            "item": {
+              "name": "MPROL-AM TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "866",
+            "expiry": "2029-06",
+            "qty": 20,
+            "free_qty": 0,
+            "mrp": 49.6,
+            "purchase_rate": 38.17,
+            "discount_percent": 3,
+            "gst_percent": 5,
+            "taxable_amount": 740.5,
+            "cgst": 18.51,
+            "sgst": 18.51,
+            "igst": 0,
+            "total_amount": 777.52
+          }
+        ]
+      },
+      "created_at": "2026-12-21 12:26:00"
+    }
+  ]
+}
