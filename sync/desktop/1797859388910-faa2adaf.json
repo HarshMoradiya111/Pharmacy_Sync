@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797859388910-faa2adaf",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T13:23:08.910Z",
+  "changes": [
+    {
+      "sync_uuid": "e3776394-7b55-4d8a-913e-3e9ee913018e",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320591",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 182.52,
+        "discount_amount": 36.5,
+        "cgst": 3.48,
+        "sgst": 3.48,
+        "igst": 0,
+        "round_off": -0.02,
+        "other_amount": 0,
+        "net_amount": 146,
+        "payment_mode": "cash",
+        "paid_amount": 146,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "bc22d9ac-9968-41c8-b010-573d816571fe",
+            "item": {
+              "name": "GLIMNEX M1 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 60.84
+            },
+            "batch_no": "DT0136C",
+            "expiry": "2027-12",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 60.84,
+            "sale_rate": 57.94,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 139.06,
+            "cgst": 3.48,
+            "sgst": 3.48,
+            "igst": 0,
+            "total_amount": 146.02
+          }
+        ]
+      },
+      "created_at": "2026-12-21 13:23:06"
+    }
+  ]
+}
