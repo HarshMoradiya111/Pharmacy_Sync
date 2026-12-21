@@ -1,0 +1,133 @@
+{
+  "batch_id": "1797867032966-45b60dca",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T15:30:32.967Z",
+  "changes": [
+    {
+      "sync_uuid": "ed6e7145-3790-4936-b5c5-89ca7be644d8",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320618",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 1045.57,
+        "discount_amount": 202.71,
+        "cgst": 19.31,
+        "sgst": 19.31,
+        "igst": 0,
+        "round_off": 0.14,
+        "other_amount": 0,
+        "net_amount": 843,
+        "payment_mode": "cash",
+        "paid_amount": 843,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "b9c0d809-d2cb-40b8-b0bf-48a47554676e",
+            "item": {
+              "name": "FELICE EAR STIK",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 32
+            },
+            "batch_no": "MRP-32",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 32,
+            "sale_rate": 32,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 32,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 32
+          },
+          {
+            "item_sync_uuid": "9aca2586-b427-43ef-9e5e-7fbe72d3f709",
+            "item": {
+              "name": "EMBETA AM 50 TAB.",
+              "company": "INTAS PHRMACEUTICALS LTD",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 153.52
+            },
+            "batch_no": "N2501760",
+            "expiry": "2028-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 180,
+            "sale_rate": 171.43,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 137.14,
+            "cgst": 3.43,
+            "sgst": 3.43,
+            "igst": 0,
+            "total_amount": 144
+          },
+          {
+            "item_sync_uuid": "9a7879ed-6c83-4947-bb43-62e69d99a86b",
+            "item": {
+              "name": "BRITZILAM SR 50 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 224.57
+            },
+            "batch_no": "2602",
+            "expiry": "2027-11",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 224.57,
+            "sale_rate": 213.88,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 171.1,
+            "cgst": 4.28,
+            "sgst": 4.28,
+            "igst": 0,
+            "total_amount": 179.66
+          },
+          {
+            "item_sync_uuid": "77d2f629-c092-4d95-88ba-a72c14e3838d",
+            "item": {
+              "name": "ROSEDAY EZ TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 305.45
+            },
+            "batch_no": "ROE23004",
+            "expiry": "2027-01",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 304.5,
+            "sale_rate": 290,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 464,
+            "cgst": 11.6,
+            "sgst": 11.6,
+            "igst": 0,
+            "total_amount": 487.2
+          }
+        ]
+      },
+      "created_at": "2026-12-21 15:30:31"
+    }
+  ]
+}
