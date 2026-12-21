@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797877174599-f666a504",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T18:19:34.599Z",
+  "changes": [
+    {
+      "sync_uuid": "dbdb107f-97cd-4880-8609-b06c2a140ddd",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320671",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 273.7,
+        "discount_amount": 11.75,
+        "cgst": 17.03,
+        "sgst": 17.03,
+        "igst": 0,
+        "round_off": 0.05,
+        "other_amount": 0,
+        "net_amount": 262,
+        "payment_mode": "cash",
+        "paid_amount": 262,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "479d6608-f124-4e0f-9748-6c150770721d",
+            "item": {
+              "name": "CLOSE UP PASTE RED 300GM",
+              "company": "HINDUSTAN UNILEVER LTD.",
+              "pack": "300GM",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 235
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 235,
+            "sale_rate": 199.15,
+            "discount_percent": 5,
+            "gst_percent": 18,
+            "taxable_amount": 189.19,
+            "cgst": 17.03,
+            "sgst": 17.03,
+            "igst": 0,
+            "total_amount": 223.25
+          },
+          {
+            "item_sync_uuid": "dd314691-7439-4788-8d4a-1fcab4533df1",
+            "item": {
+              "name": "KOHINOOR 3 PCS R/G/B",
+              "company": "SUMMIT REMEDIES(P)LTD.",
+              "pack": "3 PIC",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 38.7
+            },
+            "batch_no": "123",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 38.7,
+            "sale_rate": 38.7,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 38.7,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 38.7
+          }
+        ]
+      },
+      "created_at": "2026-12-21 18:19:32"
+    }
+  ]
+}
