@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797865443270-13b61073",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T15:04:03.270Z",
+  "changes": [
+    {
+      "sync_uuid": "8ca1df68-0afd-4cbc-a7c7-f9e396c368fe",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320611",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 62.4,
+        "discount_amount": 12.48,
+        "cgst": 1.19,
+        "sgst": 1.19,
+        "igst": 0,
+        "round_off": 0.08,
+        "other_amount": 0,
+        "net_amount": 50,
+        "payment_mode": "cash",
+        "paid_amount": 50,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "50307ae3-44b8-4b1f-bbba-64d3a4fc949b",
+            "item": {
+              "name": "CEFITAXE 200 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 105.1
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-06",
+            "qty_packs": 0,
+            "units_sold": 6,
+            "mrp": 104,
+            "sale_rate": 99.05,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 47.54,
+            "cgst": 1.19,
+            "sgst": 1.19,
+            "igst": 0,
+            "total_amount": 49.92
+          }
+        ]
+      },
+      "created_at": "2026-12-21 15:04:02"
+    }
+  ]
+}
