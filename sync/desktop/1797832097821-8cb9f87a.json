@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797832097821-8cb9f87a",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T05:48:17.821Z",
+  "changes": [
+    {
+      "sync_uuid": "b38640af-22fd-47d9-8832-80e6f7f58546",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320543",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 158.5,
+        "discount_amount": 15.85,
+        "cgst": 3.4,
+        "sgst": 3.4,
+        "igst": 0,
+        "round_off": 0.35,
+        "other_amount": 0,
+        "net_amount": 143,
+        "payment_mode": "cash",
+        "paid_amount": 143,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "05a9d013-f8a2-446b-918a-144ae90cb049",
+            "item": {
+              "name": "RA-THERMOSEAL PASTE 100GM",
+              "company": "ICPA HEALTH PRODUCTS PVT.LTD.",
+              "pack": "100GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 158.5
+            },
+            "batch_no": "O25585",
+            "expiry": "2029-07",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 158.5,
+            "sale_rate": 150.95,
+            "discount_percent": 10,
+            "gst_percent": 5,
+            "taxable_amount": 135.86,
+            "cgst": 3.4,
+            "sgst": 3.4,
+            "igst": 0,
+            "total_amount": 142.65
+          }
+        ]
+      },
+      "created_at": "2026-12-21 05:48:15"
+    }
+  ]
+}
