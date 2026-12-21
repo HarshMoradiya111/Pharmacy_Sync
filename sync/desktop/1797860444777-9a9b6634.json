@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797860444777-9a9b6634",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T13:40:44.777Z",
+  "changes": [
+    {
+      "sync_uuid": "5a1a7120-3f88-4d50-b61f-ea06260f1e2a",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320593",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 186,
+        "discount_amount": 37.2,
+        "cgst": 3.54,
+        "sgst": 3.54,
+        "igst": 0,
+        "round_off": 0.2,
+        "other_amount": 0,
+        "net_amount": 149,
+        "payment_mode": "cash",
+        "paid_amount": 149,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "91460396-dac9-4d52-b496-b469d47d61fe",
+            "item": {
+              "name": "MELAMET-CREAM",
+              "company": "UNIVERSAL PHARMA",
+              "pack": "15GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 87
+            },
+            "batch_no": "F-18207",
+            "expiry": "2028-04",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 87,
+            "sale_rate": 82.86,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 66.29,
+            "cgst": 1.66,
+            "sgst": 1.66,
+            "igst": 0,
+            "total_amount": 69.6
+          },
+          {
+            "item_sync_uuid": "2269a492-f948-4075-b3fa-41d65513f839",
+            "item": {
+              "name": "CLINSOL GEL",
+              "company": "LEFORD",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 99
+            },
+            "batch_no": "MRP-99",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 99,
+            "sale_rate": 94.29,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 75.43,
+            "cgst": 1.89,
+            "sgst": 1.89,
+            "igst": 0,
+            "total_amount": 79.2
+          }
+        ]
+      },
+      "created_at": "2026-12-21 13:40:42"
+    }
+  ]
+}
