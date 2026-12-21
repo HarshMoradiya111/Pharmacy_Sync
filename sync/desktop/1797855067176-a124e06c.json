@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797855067176-a124e06c",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T12:11:07.176Z",
+  "changes": [
+    {
+      "sync_uuid": "bbdbec4c-a1ec-484e-9fdc-ead2cb104549",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320571",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 324,
+        "discount_amount": 42.3,
+        "cgst": 14.18,
+        "sgst": 14.18,
+        "igst": 0,
+        "round_off": 0.3,
+        "other_amount": 0,
+        "net_amount": 282,
+        "payment_mode": "cash",
+        "paid_amount": 282,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "91460396-dac9-4d52-b496-b469d47d61fe",
+            "item": {
+              "name": "MELAMET-CREAM",
+              "company": "UNIVERSAL PHARMA",
+              "pack": "15GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 87
+            },
+            "batch_no": "F-18207",
+            "expiry": "2028-04",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 87,
+            "sale_rate": 82.86,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 132.57,
+            "cgst": 3.31,
+            "sgst": 3.31,
+            "igst": 0,
+            "total_amount": 139.2
+          },
+          {
+            "item_sync_uuid": "49e1213f-6071-4ccd-82db-fec7863d772b",
+            "item": {
+              "name": "NIVEA CREAM 200ML",
+              "company": "NIVEA INDIA PVT. LTD.",
+              "pack": "200ML",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 310
+            },
+            "batch_no": "MRP-150",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 150,
+            "sale_rate": 127.12,
+            "discount_percent": 5,
+            "gst_percent": 18,
+            "taxable_amount": 120.76,
+            "cgst": 10.87,
+            "sgst": 10.87,
+            "igst": 0,
+            "total_amount": 142.5
+          }
+        ]
+      },
+      "created_at": "2026-12-21 12:11:04"
+    }
+  ]
+}
