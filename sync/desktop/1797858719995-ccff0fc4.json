@@ -1,0 +1,133 @@
+{
+  "batch_id": "1797858719995-ccff0fc4",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T13:11:59.995Z",
+  "changes": [
+    {
+      "sync_uuid": "5651b3b2-b029-458e-80b0-38d611be78d2",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320586",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 505,
+        "discount_amount": 24.5,
+        "cgst": 1.7,
+        "sgst": 1.7,
+        "igst": 0,
+        "round_off": 0.5,
+        "other_amount": 0,
+        "net_amount": 481,
+        "payment_mode": "cash",
+        "paid_amount": 481,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "7b1543ad-e2b3-43d9-bfd4-15ee82be8345",
+            "item": {
+              "name": "ODOMOS CREAM-50GM",
+              "company": "DABUR AYURVEDIC",
+              "pack": "50GM",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 65
+            },
+            "batch_no": "124 (65)",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 65,
+            "sale_rate": 65,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 61.75,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 61.75
+          },
+          {
+            "item_sync_uuid": "cc891ff6-696d-496c-94d9-42a449c6d526",
+            "item": {
+              "name": "MOSQAWAY CREAM",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 75
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-02",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 75,
+            "sale_rate": 71.43,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 67.86,
+            "cgst": 1.7,
+            "sgst": 1.7,
+            "igst": 0,
+            "total_amount": 71.25
+          },
+          {
+            "item_sync_uuid": "e841dedc-09a7-4a87-a498-e1e2318e46fa",
+            "item": {
+              "name": "SIDDHART",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 12,
+              "mrp": 180
+            },
+            "batch_no": "123",
+            "expiry": "2027-01",
+            "qty_packs": 0,
+            "units_sold": 1,
+            "mrp": 180,
+            "sale_rate": 180,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 15,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 15
+          },
+          {
+            "item_sync_uuid": "7f3ecb36-deac-4b41-92d7-b2d55b52ba1a",
+            "item": {
+              "name": "WHISPER CHOICE WINGS(20P)",
+              "company": "PROCTER & GEMBLE LTD.",
+              "pack": "20PCS",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 350
+            },
+            "batch_no": "59",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 350,
+            "sale_rate": 350,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 332.5,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 332.5
+          }
+        ]
+      },
+      "created_at": "2026-12-21 13:11:57"
+    }
+  ]
+}
