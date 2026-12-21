@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797853457752-6ac1ae11",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T11:44:17.752Z",
+  "changes": [
+    {
+      "sync_uuid": "a1705993-5efd-445f-8f82-4625c1c8a5e1",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320563",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 263.8,
+        "discount_amount": 52.76,
+        "cgst": 5.02,
+        "sgst": 5.02,
+        "igst": 0,
+        "round_off": -0.04,
+        "other_amount": 0,
+        "net_amount": 211,
+        "payment_mode": "cash",
+        "paid_amount": 211,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "5ffef138-36f5-46d3-bddb-de113d4d7319",
+            "item": {
+              "name": "GLYCOMET-GP1 TAB",
+              "company": "USV LTD.",
+              "pack": "15TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 131.9
+            },
+            "batch_no": "600000129",
+            "expiry": "2028-07",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 131.9,
+            "sale_rate": 125.62,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 200.99,
+            "cgst": 5.02,
+            "sgst": 5.02,
+            "igst": 0,
+            "total_amount": 211.04
+          }
+        ]
+      },
+      "created_at": "2026-12-21 11:44:15"
+    }
+  ]
+}
