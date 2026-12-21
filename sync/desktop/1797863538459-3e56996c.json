@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797863538459-3e56996c",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T14:32:18.459Z",
+  "changes": [
+    {
+      "sync_uuid": "96f35eec-1e2b-4102-98b3-e2538e9bac6b",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320603",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 75.47,
+        "discount_amount": 15.09,
+        "cgst": 1.44,
+        "sgst": 1.44,
+        "igst": 0,
+        "round_off": -0.37,
+        "other_amount": 0,
+        "net_amount": 60,
+        "payment_mode": "cash",
+        "paid_amount": 60,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "e3be01cc-2ff6-47eb-803b-5afea6895783",
+            "item": {
+              "name": "PANTOP DSR CAP",
+              "company": "ARISTO PHARMA.LTD.",
+              "pack": "10 CAP",
+              "gst_percent": 5,
+              "units_per_pack": 15,
+              "mrp": 226.4
+            },
+            "batch_no": "SPJ221454",
+            "expiry": "2028-01",
+            "qty_packs": 0,
+            "units_sold": 5,
+            "mrp": 226.4,
+            "sale_rate": 215.62,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 57.5,
+            "cgst": 1.44,
+            "sgst": 1.44,
+            "igst": 0,
+            "total_amount": 60.37
+          }
+        ]
+      },
+      "created_at": "2026-12-21 14:32:15"
+    }
+  ]
+}
