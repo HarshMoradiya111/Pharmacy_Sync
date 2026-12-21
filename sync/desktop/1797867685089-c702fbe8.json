@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797867685089-c702fbe8",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T15:41:25.089Z",
+  "changes": [
+    {
+      "sync_uuid": "70dd2c1a-5307-43b2-8964-4f935b8bf756",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320622",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 95,
+        "discount_amount": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 95,
+        "payment_mode": "cash",
+        "paid_amount": 95,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "d6aeeefe-4c27-4370-ac92-fdd8d2519a89",
+            "item": {
+              "name": "SAIF CARE BLED",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 30
+            },
+            "batch_no": "123",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 30,
+            "sale_rate": 30,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 30,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 30
+          },
+          {
+            "item_sync_uuid": "f36a315a-ed52-466c-8718-4474bc223aa7",
+            "item": {
+              "name": "NIVEA CREAM 30ML",
+              "company": "NIVEA INDIA PVT. LTD.",
+              "pack": "30ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 65
+            },
+            "batch_no": "123 (65)",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 65,
+            "sale_rate": 65,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 65,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 65
+          }
+        ]
+      },
+      "created_at": "2026-12-21 15:41:22"
+    }
+  ]
+}
