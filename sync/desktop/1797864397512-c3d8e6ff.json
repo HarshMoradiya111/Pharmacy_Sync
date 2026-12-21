@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797864397512-c3d8e6ff",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T14:46:37.512Z",
+  "changes": [
+    {
+      "sync_uuid": "4571de88-d175-4b1d-a8d4-ee8285474327",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320609",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 622,
+        "discount_amount": 282,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 340,
+        "payment_mode": "cash",
+        "paid_amount": 340,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "474386f3-2f9e-4b37-aeb3-e66ac76d76b2",
+            "item": {
+              "name": "IODEX RUB 50GM",
+              "company": "GLAXO SMITHKLINE PHARMA",
+              "pack": "50 GM",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 190
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 190,
+            "sale_rate": 190,
+            "discount_percent": 12,
+            "gst_percent": 0,
+            "taxable_amount": 167.2,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 167.2
+          },
+          {
+            "item_sync_uuid": "0821b020-4b78-4a11-a91c-c4a8d810bc2f",
+            "item": {
+              "name": "KNEE BRACE LARGE",
+              "company": "EURO ORTHOTICS INDIA",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 432
+            },
+            "batch_no": "MRP-432",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 432,
+            "sale_rate": 432,
+            "discount_percent": 60,
+            "gst_percent": 0,
+            "taxable_amount": 172.8,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 172.8
+          }
+        ]
+      },
+      "created_at": "2026-12-21 14:46:34"
+    }
+  ]
+}
