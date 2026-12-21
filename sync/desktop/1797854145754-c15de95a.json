@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797854145754-c15de95a",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T11:55:45.754Z",
+  "changes": [
+    {
+      "sync_uuid": "3648aa0c-8ac9-4b6f-83e6-7678bb3e6c22",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320567",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 99,
+        "discount_amount": 19.8,
+        "cgst": 1.89,
+        "sgst": 1.89,
+        "igst": 0,
+        "round_off": -0.2,
+        "other_amount": 0,
+        "net_amount": 79,
+        "payment_mode": "cash",
+        "paid_amount": 79,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "de6870b1-d150-420f-9088-7603a85ccc8c",
+            "item": {
+              "name": "VOVEDIC PLUS GEL 15 GM",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "15 GMN",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 99
+            },
+            "batch_no": "MRP-99",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 99,
+            "sale_rate": 94.29,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 75.43,
+            "cgst": 1.89,
+            "sgst": 1.89,
+            "igst": 0,
+            "total_amount": 79.2
+          }
+        ]
+      },
+      "created_at": "2026-12-21 11:55:43"
+    }
+  ]
+}
