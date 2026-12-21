@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797859129205-2a6bb5e5",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T13:18:49.205Z",
+  "changes": [
+    {
+      "sync_uuid": "78817e6d-7c7e-412d-857e-4ca211577b7f",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320588",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 160.17,
+        "discount_amount": 32.03,
+        "cgst": 9.77,
+        "sgst": 9.77,
+        "igst": 0,
+        "round_off": -0.14,
+        "other_amount": 0,
+        "net_amount": 128,
+        "payment_mode": "cash",
+        "paid_amount": 128,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "4bcd25ca-f0f2-48bd-8228-69999b0c1d33",
+            "item": {
+              "name": "ZINCOVIT SYRUP",
+              "company": "APEX PHARMA",
+              "pack": "200 ML",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 160.77
+            },
+            "batch_no": "0000",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 160.17,
+            "sale_rate": 135.74,
+            "discount_percent": 20,
+            "gst_percent": 18,
+            "taxable_amount": 108.59,
+            "cgst": 9.77,
+            "sgst": 9.77,
+            "igst": 0,
+            "total_amount": 128.14
+          }
+        ]
+      },
+      "created_at": "2026-12-21 13:18:46"
+    }
+  ]
+}
