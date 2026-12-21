@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797843311627-3f28e5c5",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T08:55:11.628Z",
+  "changes": [
+    {
+      "sync_uuid": "e635590a-c380-4c32-95b2-3c8dc94ced3f",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320549",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 64.22,
+        "discount_amount": 12.84,
+        "cgst": 1.22,
+        "sgst": 1.22,
+        "igst": 0,
+        "round_off": -0.38,
+        "other_amount": 0,
+        "net_amount": 51,
+        "payment_mode": "cash",
+        "paid_amount": 51,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "0680ba30-f7f6-4cdd-8db4-5e259911f6e7",
+            "item": {
+              "name": "TRIGLYNASE-1 TAB",
+              "company": "USV LTD.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 64.22
+            },
+            "batch_no": "28024047",
+            "expiry": "2027-07",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 64.22,
+            "sale_rate": 61.16,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 48.93,
+            "cgst": 1.22,
+            "sgst": 1.22,
+            "igst": 0,
+            "total_amount": 51.38
+          }
+        ]
+      },
+      "created_at": "2026-12-21 08:55:08"
+    }
+  ]
+}
