@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797867730175-78f7b087",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T15:42:10.175Z",
+  "changes": [
+    {
+      "sync_uuid": "7272fb3b-f99c-4d9c-adb3-e9364f4070e9",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320206",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "9106780401",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-17",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 4692.02,
+        "discount_amount": 938.4,
+        "cgst": 89.37,
+        "sgst": 89.37,
+        "igst": 0,
+        "round_off": 0.38,
+        "other_amount": 0,
+        "net_amount": 3754,
+        "payment_mode": "cash",
+        "paid_amount": 3754,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "f3d4a262-f613-46dc-b265-0cbb3f70fd3d",
+            "item": {
+              "name": "GLYCLAZAR MV 80/03 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 121.88
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-03",
+            "qty_packs": 4,
+            "units_sold": 4,
+            "mrp": 121.88,
+            "sale_rate": 116.08,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 371.44,
+            "cgst": 9.29,
+            "sgst": 9.29,
+            "igst": 0,
+            "total_amount": 390.02
+          },
+          {
+            "item_sync_uuid": "33d22195-5607-4baf-8a6c-5d73f5a5989f",
+            "item": {
+              "name": "KERENDIA 20 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 1401.5
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-04",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 1401.5,
+            "sale_rate": 1334.76,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 3203.43,
+            "cgst": 80.09,
+            "sgst": 80.09,
+            "igst": 0,
+            "total_amount": 3363.6
+          }
+        ]
+      },
+      "created_at": "2026-12-21 15:42:07"
+    }
+  ]
+}
