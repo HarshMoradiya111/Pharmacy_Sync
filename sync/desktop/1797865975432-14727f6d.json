@@ -1,0 +1,133 @@
+{
+  "batch_id": "1797865975432-14727f6d",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T15:12:55.432Z",
+  "changes": [
+    {
+      "sync_uuid": "cad0880f-139a-4c5b-bd7b-81ef966cfb4b",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320613",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 1042.45,
+        "discount_amount": 130.19,
+        "cgst": 21.72,
+        "sgst": 21.72,
+        "igst": 0,
+        "round_off": -0.26,
+        "other_amount": 0,
+        "net_amount": 912,
+        "payment_mode": "cash",
+        "paid_amount": 912,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "877492e5-a26e-4763-b7ce-9d50fbb4eb42",
+            "item": {
+              "name": "SALACTIN PAINT 10ML",
+              "company": "NULIFE PHARMA.",
+              "pack": "10ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 512
+            },
+            "batch_no": "AZ051",
+            "expiry": "2027-03",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 458,
+            "sale_rate": 436.19,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 348.95,
+            "cgst": 8.72,
+            "sgst": 8.72,
+            "igst": 0,
+            "total_amount": 366.4
+          },
+          {
+            "item_sync_uuid": "be9dcee8-367f-4620-8ccd-aa505131d0c7",
+            "item": {
+              "name": "SOFRAMYCIN CREAM 30GM",
+              "company": "AVENTIS PHARMA LTD.",
+              "pack": "30GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 53.53
+            },
+            "batch_no": "3CH74",
+            "expiry": "2029-02",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 62.45,
+            "sale_rate": 59.48,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 47.58,
+            "cgst": 1.19,
+            "sgst": 1.19,
+            "igst": 0,
+            "total_amount": 49.96
+          },
+          {
+            "item_sync_uuid": "994c1172-648e-4d52-a0a2-3150c79643a7",
+            "item": {
+              "name": "MGSHINE DROP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 123
+            },
+            "batch_no": "ML260137",
+            "expiry": "2027-07",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 123,
+            "sale_rate": 117.14,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 111.29,
+            "cgst": 2.78,
+            "sgst": 2.78,
+            "igst": 0,
+            "total_amount": 116.85
+          },
+          {
+            "item_sync_uuid": "d475aa16-3d44-4f68-bb12-a27801bac660",
+            "item": {
+              "name": "HAIR POWDER WAX",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 399
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 399,
+            "sale_rate": 380,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 361,
+            "cgst": 9.03,
+            "sgst": 9.03,
+            "igst": 0,
+            "total_amount": 379.05
+          }
+        ]
+      },
+      "created_at": "2026-12-21 15:12:52"
+    }
+  ]
+}
