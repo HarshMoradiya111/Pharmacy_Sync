@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797848493848-ba784119",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T10:21:33.848Z",
+  "changes": [
+    {
+      "sync_uuid": "af2d7a6f-aed3-440e-934b-75f87c6b217f",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320554",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 103.13,
+        "discount_amount": 0,
+        "cgst": 2.46,
+        "sgst": 2.46,
+        "igst": 0,
+        "round_off": -0.13,
+        "other_amount": 0,
+        "net_amount": 103,
+        "payment_mode": "cash",
+        "paid_amount": 103,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "fa73a20d-ebd6-46cf-8eb9-68c939ca8e79",
+            "item": {
+              "name": "METOLERA R 50TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 103.13
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 103.13,
+            "sale_rate": 98.22,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 98.22,
+            "cgst": 2.46,
+            "sgst": 2.46,
+            "igst": 0,
+            "total_amount": 103.13
+          }
+        ]
+      },
+      "created_at": "2026-12-21 10:21:31"
+    }
+  ]
+}
