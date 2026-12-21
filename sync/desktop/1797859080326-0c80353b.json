@@ -1,0 +1,130 @@
+{
+  "batch_id": "1797859080326-0c80353b",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T13:18:00.326Z",
+  "changes": [
+    {
+      "sync_uuid": "015b171e-b044-4e15-86e1-f229c2c9dc3e",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47564",
+        "supplier": {
+          "name": "SWASTIK MEDICAL AGENCY",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "5817",
+        "bill_date": "2026-12-21",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 2307.45,
+        "discount_amount": 173.96,
+        "cgst": 91.35,
+        "sgst": 91.35,
+        "igst": 0,
+        "round_off": -0.19,
+        "net_amount": 2316,
+        "items": [
+          {
+            "item_sync_uuid": "ac887e90-f1a0-4c70-b4a6-740303b71bae",
+            "item": {
+              "name": "VILDAMBIC M 500",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "382",
+            "expiry": "2028-04",
+            "qty": 10,
+            "free_qty": 0,
+            "mrp": 153.28,
+            "purchase_rate": 116.78,
+            "discount_percent": 7,
+            "gst_percent": 12,
+            "taxable_amount": 1086.05,
+            "cgst": 65.16,
+            "sgst": 65.16,
+            "igst": 0,
+            "total_amount": 1216.38
+          },
+          {
+            "item_sync_uuid": "7e91f67e-3c56-4578-baa8-2e6913886c23",
+            "item": {
+              "name": "FORACORT 400 ROTACAPS",
+              "company": "CIPLA LTD",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "986",
+            "expiry": "2028-07",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 224.27,
+            "purchase_rate": 170.87,
+            "discount_percent": 8,
+            "gst_percent": 5,
+            "taxable_amount": 314.4,
+            "cgst": 7.86,
+            "sgst": 7.86,
+            "igst": 0,
+            "total_amount": 330.12
+          },
+          {
+            "item_sync_uuid": "3d638a6c-5d0f-4459-970d-ae85888c5b2f",
+            "item": {
+              "name": "SEROFLO 250 ROTACAP",
+              "company": "CIPLA LTD",
+              "pack": "30 CAP.",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "555",
+            "expiry": "2028-05",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 591.77,
+            "purchase_rate": 450.87,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 410.29,
+            "cgst": 10.26,
+            "sgst": 10.26,
+            "igst": 0,
+            "total_amount": 430.81
+          },
+          {
+            "item_sync_uuid": "25817776-796b-4fda-9a0f-1a38b4bf3ef3",
+            "item": {
+              "name": "CTD MT 12.5/50/40 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "2505",
+            "expiry": "2027-11",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 151.83,
+            "purchase_rate": 115.68,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 322.75,
+            "cgst": 8.07,
+            "sgst": 8.07,
+            "igst": 0,
+            "total_amount": 338.88
+          }
+        ]
+      },
+      "created_at": "2026-12-21 13:17:59"
+    }
+  ]
+}
