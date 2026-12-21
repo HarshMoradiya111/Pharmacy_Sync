@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797874518146-a4d293c0",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T17:35:18.146Z",
+  "changes": [
+    {
+      "sync_uuid": "054dfcb1-4eba-43d7-8a49-b1b7dce440a3",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320659",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 11.39,
+        "discount_amount": 2.28,
+        "cgst": 0.22,
+        "sgst": 0.22,
+        "igst": 0,
+        "round_off": -0.11,
+        "other_amount": 0,
+        "net_amount": 9,
+        "payment_mode": "cash",
+        "paid_amount": 9,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "4264cc64-4927-49f8-ba9e-bb135a4e9163",
+            "item": {
+              "name": "OMNACORTIL-2.5MG TAB",
+              "company": "MACLEODS PHARMA.PVT.LTD.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 11.39
+            },
+            "batch_no": "OPENING",
+            "expiry": "2029-12",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 11.39,
+            "sale_rate": 10.85,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 8.68,
+            "cgst": 0.22,
+            "sgst": 0.22,
+            "igst": 0,
+            "total_amount": 9.11
+          }
+        ]
+      },
+      "created_at": "2026-12-21 17:35:15"
+    }
+  ]
+}
