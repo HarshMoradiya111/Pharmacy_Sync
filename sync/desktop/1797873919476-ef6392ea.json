@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797873919476-ef6392ea",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T17:25:19.476Z",
+  "changes": [
+    {
+      "sync_uuid": "75e4f538-b112-4177-9a8b-7978decf7f15",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320655",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 75,
+        "discount_amount": 15,
+        "cgst": 1.43,
+        "sgst": 1.43,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 60,
+        "payment_mode": "cash",
+        "paid_amount": 60,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "737773a9-9370-4e4e-ae7c-1b933d1e6f6e",
+            "item": {
+              "name": "COFNEST LS SYP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 75
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-04",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 75,
+            "sale_rate": 71.43,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 57.14,
+            "cgst": 1.43,
+            "sgst": 1.43,
+            "igst": 0,
+            "total_amount": 60
+          }
+        ]
+      },
+      "created_at": "2026-12-21 17:25:16"
+    }
+  ]
+}
