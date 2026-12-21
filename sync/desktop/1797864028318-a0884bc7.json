@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797864028318-a0884bc7",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T14:40:28.318Z",
+  "changes": [
+    {
+      "sync_uuid": "f024d854-4f12-4164-8552-6c1a3ddce246",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320607",
+        "customer": null,
+        "customer_name": "SANJAYBHAI",
+        "customer_phone": "9726221942",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 241.7,
+        "discount_amount": 48.34,
+        "cgst": 4.6,
+        "sgst": 4.6,
+        "igst": 0,
+        "round_off": -0.36,
+        "other_amount": 0,
+        "net_amount": 193,
+        "payment_mode": "cash",
+        "paid_amount": 193,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "2f2100e7-989a-4cd5-90a7-faeda36e63be",
+            "item": {
+              "name": "TORVASON-F TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 77.7
+            },
+            "batch_no": "OPENING",
+            "expiry": "2029-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 77.7,
+            "sale_rate": 74,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 59.2,
+            "cgst": 1.48,
+            "sgst": 1.48,
+            "igst": 0,
+            "total_amount": 62.16
+          },
+          {
+            "item_sync_uuid": "3bd7e9a3-ece6-409c-9337-d0fd6a8c1dd1",
+            "item": {
+              "name": "PANTAFOL IT CAP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 164
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-04",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 164,
+            "sale_rate": 156.19,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 124.95,
+            "cgst": 3.12,
+            "sgst": 3.12,
+            "igst": 0,
+            "total_amount": 131.2
+          }
+        ]
+      },
+      "created_at": "2026-12-21 14:40:25"
+    }
+  ]
+}
