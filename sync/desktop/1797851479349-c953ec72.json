@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797851479349-c953ec72",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T11:11:19.349Z",
+  "changes": [
+    {
+      "sync_uuid": "731d29a4-88f7-4f10-890b-2f7c1d3ab09e",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320560",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 119.53,
+        "discount_amount": 17.93,
+        "cgst": 2.42,
+        "sgst": 2.42,
+        "igst": 0,
+        "round_off": 0.4,
+        "other_amount": 0,
+        "net_amount": 102,
+        "payment_mode": "cash",
+        "paid_amount": 102,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "8e18ce4c-ccf0-447d-9e8d-69216dff9696",
+            "item": {
+              "name": "VIGORA 100MG TAB",
+              "company": "GERMAN GENERIC",
+              "pack": "1*4",
+              "gst_percent": 5,
+              "units_per_pack": 4,
+              "mrp": 119.53
+            },
+            "batch_no": "ZSI0121",
+            "expiry": "2028-02",
+            "qty_packs": 1,
+            "units_sold": 4,
+            "mrp": 119.53,
+            "sale_rate": 113.84,
+            "discount_percent": 15,
+            "gst_percent": 5,
+            "taxable_amount": 96.76,
+            "cgst": 2.42,
+            "sgst": 2.42,
+            "igst": 0,
+            "total_amount": 101.6
+          }
+        ]
+      },
+      "created_at": "2026-12-21 11:11:17"
+    }
+  ]
+}
