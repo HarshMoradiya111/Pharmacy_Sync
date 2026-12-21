@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797858322560-9fa1cab8",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T13:05:22.560Z",
+  "changes": [
+    {
+      "sync_uuid": "a7376093-4564-4e94-a157-b208dff5eab2",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320584",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 72,
+        "discount_amount": 3.6,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": -0.4,
+        "other_amount": 0,
+        "net_amount": 68,
+        "payment_mode": "cash",
+        "paid_amount": 68,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "01d85c3f-1f69-4dd2-98da-8aecb97840fd",
+            "item": {
+              "name": "FAIR & LOVELY CREAM 25GM",
+              "company": "HINDUSTAN UNILEVER LTD.",
+              "pack": "25 GM",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 72
+            },
+            "batch_no": "123",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 72,
+            "sale_rate": 72,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 68.4,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 68.4
+          }
+        ]
+      },
+      "created_at": "2026-12-21 13:05:20"
+    }
+  ]
+}
