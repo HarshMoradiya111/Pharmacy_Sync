@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797871339389-d2b505b3",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T16:42:19.389Z",
+  "changes": [
+    {
+      "sync_uuid": "66e67fe5-169c-49d0-8b7a-d43b295a2414",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320642",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 388.25,
+        "discount_amount": 50.8,
+        "cgst": 16.96,
+        "sgst": 16.96,
+        "igst": 0,
+        "round_off": -0.45,
+        "other_amount": 0,
+        "net_amount": 337,
+        "payment_mode": "cash",
+        "paid_amount": 337,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "6ab03872-f4ad-476d-b736-0850ff9ca152",
+            "item": {
+              "name": "EPILIVE-500MG TAB",
+              "company": "LUPIN LTD.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 209.25
+            },
+            "batch_no": "OPENING",
+            "expiry": "2029-03",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 209.25,
+            "sale_rate": 199.29,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 159.43,
+            "cgst": 3.99,
+            "sgst": 3.99,
+            "igst": 0,
+            "total_amount": 167.4
+          },
+          {
+            "item_sync_uuid": "0f715bc1-596b-423c-8ee5-2828eb254c4d",
+            "item": {
+              "name": "HIMALAYA SHAMPOO NHAIR",
+              "company": "HIMALAYA DRUG CO.",
+              "pack": "400ML",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 179
+            },
+            "batch_no": "MRP-179",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 179,
+            "sale_rate": 151.69,
+            "discount_percent": 5,
+            "gst_percent": 18,
+            "taxable_amount": 144.11,
+            "cgst": 12.97,
+            "sgst": 12.97,
+            "igst": 0,
+            "total_amount": 170.05
+          }
+        ]
+      },
+      "created_at": "2026-12-21 16:42:17"
+    }
+  ]
+}
