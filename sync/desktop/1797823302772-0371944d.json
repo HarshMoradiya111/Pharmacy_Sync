@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797823302772-0371944d",
+  "device_id": "desktop",
+  "created_at": "2026-12-21T03:21:42.772Z",
+  "changes": [
+    {
+      "sync_uuid": "3f82f0f7-5b0f-4c36-a7b5-728058eb9981",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320532",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-21",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 299.65,
+        "discount_amount": 59.93,
+        "cgst": 5.71,
+        "sgst": 5.71,
+        "igst": 0,
+        "round_off": 0.28,
+        "other_amount": 0,
+        "net_amount": 240,
+        "payment_mode": "cash",
+        "paid_amount": 240,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "e800419e-9acc-41c0-ad71-c5ecb91923b9",
+            "item": {
+              "name": "GLUCONORM-G3 FORTE TAB",
+              "company": "LUPIN LTD.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 299.65
+            },
+            "batch_no": "UA01028",
+            "expiry": "2027-04",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 299.65,
+            "sale_rate": 285.38,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 228.3,
+            "cgst": 5.71,
+            "sgst": 5.71,
+            "igst": 0,
+            "total_amount": 239.72
+          }
+        ]
+      },
+      "created_at": "2026-12-21 03:21:40"
+    }
+  ]
+}
