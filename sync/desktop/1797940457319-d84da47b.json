@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797940457319-d84da47b",
+  "device_id": "desktop",
+  "created_at": "2026-12-22T11:54:17.319Z",
+  "changes": [
+    {
+      "sync_uuid": "49d8156a-4386-4042-98ee-6c0cf6c645b0",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320701",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-22",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 314,
+        "discount_amount": 62.8,
+        "cgst": 5.98,
+        "sgst": 5.98,
+        "igst": 0,
+        "round_off": -0.2,
+        "other_amount": 0,
+        "net_amount": 251,
+        "payment_mode": "cash",
+        "paid_amount": 251,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "13a0baa0-3be2-44b7-abc1-406926b9c1cd",
+            "item": {
+              "name": "TENIHOP M500 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 140
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 140,
+            "sale_rate": 133.33,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 106.67,
+            "cgst": 2.67,
+            "sgst": 2.67,
+            "igst": 0,
+            "total_amount": 112
+          },
+          {
+            "item_sync_uuid": "59566c78-e4b5-4bb1-a4d4-c6a0d316b7ad",
+            "item": {
+              "name": "HOLYTEL TRIO 40 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 87
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-01",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 87,
+            "sale_rate": 82.86,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 132.57,
+            "cgst": 3.31,
+            "sgst": 3.31,
+            "igst": 0,
+            "total_amount": 139.2
+          }
+        ]
+      },
+      "created_at": "2026-12-22 11:54:15"
+    }
+  ]
+}
