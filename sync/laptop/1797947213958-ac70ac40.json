@@ -1,0 +1,199 @@
+{
+  "batch_id": "1797947213958-ac70ac40",
+  "device_id": "laptop",
+  "created_at": "2026-12-22T13:46:53.958Z",
+  "changes": [
+    {
+      "sync_uuid": "64a27118-e03c-4414-98ea-6fc5d0876d56",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47581",
+        "supplier": {
+          "name": "NISHA DRUG HOUSE",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "A000054",
+        "bill_date": "2026-12-21",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 613.52,
+        "discount_amount": 0,
+        "cgst": 24.92,
+        "sgst": 24.92,
+        "igst": 0,
+        "round_off": -0.37,
+        "net_amount": 663,
+        "items": [
+          {
+            "item_sync_uuid": "d3b0d2d6-c838-4d10-a830-b8283d90b2fd",
+            "item": {
+              "name": "SKINSHINE CREAM 15GM",
+              "company": "CADILA PHARMACEUTICALS",
+              "pack": "15GM",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "E26277",
+            "expiry": "2028-03",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 154.55,
+            "purchase_rate": 51.06,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 102.12,
+            "cgst": 2.55,
+            "sgst": 2.55,
+            "igst": 0,
+            "total_amount": 107.23
+          },
+          {
+            "item_sync_uuid": "061731b1-8ba5-44f6-85f5-edd41dc389c8",
+            "item": {
+              "name": "INSULIN SYRINGE 1*1",
+              "company": "HMD",
+              "pack": "1*1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "612014BG",
+            "expiry": "2031-02",
+            "qty": 20,
+            "free_qty": 0,
+            "mrp": 11.25,
+            "purchase_rate": 4.87,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 97.4,
+            "cgst": 2.44,
+            "sgst": 2.44,
+            "igst": 0,
+            "total_amount": 102.27
+          },
+          {
+            "item_sync_uuid": "22d26f50-522d-4178-aa18-a6c4af4a3428",
+            "item": {
+              "name": "OPTISOOTH EYE DROPS 1*10ML",
+              "company": "INNOVE",
+              "pack": "1*10ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "26EH13A",
+            "expiry": "2028-07",
+            "qty": 5,
+            "free_qty": 0,
+            "mrp": 126.5,
+            "purchase_rate": 13.92,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 69.6,
+            "cgst": 1.74,
+            "sgst": 1.74,
+            "igst": 0,
+            "total_amount": 73.08
+          },
+          {
+            "item_sync_uuid": "4a5260c8-8099-4017-b540-273fc42046a7",
+            "item": {
+              "name": "PANTOLIUM 40 TABLET 1*10",
+              "company": "INNOVE",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "GF986002A",
+            "expiry": "2027-12",
+            "qty": 5,
+            "free_qty": 0,
+            "mrp": 104.8,
+            "purchase_rate": 10.62,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 53.1,
+            "cgst": 1.33,
+            "sgst": 1.33,
+            "igst": 0,
+            "total_amount": 55.75
+          },
+          {
+            "item_sync_uuid": "530b06b2-ba74-4654-8f06-60290b2be6cc",
+            "item": {
+              "name": "OVREAL L TABLET 1*21",
+              "company": "MEDOZ",
+              "pack": "1*21",
+              "gst_percent": 0,
+              "units_per_pack": 1
+            },
+            "batch_no": "MHTS-25055",
+            "expiry": "2027-08",
+            "qty": 5,
+            "free_qty": 0,
+            "mrp": 67.83,
+            "purchase_rate": 10.2,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 51,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 51
+          },
+          {
+            "item_sync_uuid": "b3f9f8f5-3d9e-42f5-ab81-214c531586d3",
+            "item": {
+              "name": "CALMIN LOTION 100ML",
+              "company": "WILL I",
+              "pack": "100ML",
+              "gst_percent": 18,
+              "units_per_pack": 1
+            },
+            "batch_no": "C-607",
+            "expiry": "2029-07",
+            "qty": 5,
+            "free_qty": 0,
+            "mrp": 200,
+            "purchase_rate": 33.42,
+            "discount_percent": 0,
+            "gst_percent": 18,
+            "taxable_amount": 167.1,
+            "cgst": 15.04,
+            "sgst": 15.04,
+            "igst": 0,
+            "total_amount": 197.18
+          },
+          {
+            "item_sync_uuid": "bef6c626-c81d-43fc-8a01-d89645d3c660",
+            "item": {
+              "name": "WELLMOIST CREAM 1*75GM",
+              "company": "WILL I",
+              "pack": "1*75GM",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "H272",
+            "expiry": "2028-07",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 120,
+            "purchase_rate": 36.6,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 73.2,
+            "cgst": 1.83,
+            "sgst": 1.83,
+            "igst": 0,
+            "total_amount": 76.86
+          }
+        ]
+      },
+      "created_at": "2026-12-22 13:46:51"
+    }
+  ]
+}
