@@ -1,0 +1,77 @@
+{
+  "batch_id": "1797936590584-0cba15fd",
+  "device_id": "desktop",
+  "created_at": "2026-12-22T10:49:50.584Z",
+  "changes": [
+    {
+      "sync_uuid": "84a53a8e-3117-47fb-b077-5f21140dda07",
+      "entity_type": "purchase",
+      "action": "payment",
+      "payload": {
+        "bill_no": "OLD-PUR-1796",
+        "supplier_bill_no": "1822",
+        "bill_date": "2026-07-05",
+        "net_amount": 1159,
+        "paid_amount": 1159,
+        "payment_mode": "cash"
+      },
+      "created_at": "2026-12-22 10:49:48"
+    },
+    {
+      "sync_uuid": "b3896b3a-c3c3-4178-9ede-f989de087c28",
+      "entity_type": "purchase",
+      "action": "payment",
+      "payload": {
+        "bill_no": "OLD-PUR-3188",
+        "supplier_bill_no": "3024",
+        "bill_date": "2026-09-10",
+        "net_amount": 9595,
+        "paid_amount": 9595,
+        "payment_mode": "cash"
+      },
+      "created_at": "2026-12-22 10:49:48"
+    },
+    {
+      "sync_uuid": "e8372494-4059-4bc2-ba92-1092cddf25c2",
+      "entity_type": "purchase",
+      "action": "payment",
+      "payload": {
+        "bill_no": "OLD-PUR-3672",
+        "supplier_bill_no": "3515",
+        "bill_date": "2026-10-04",
+        "net_amount": 2527,
+        "paid_amount": 2527,
+        "payment_mode": "cash"
+      },
+      "created_at": "2026-12-22 10:49:48"
+    },
+    {
+      "sync_uuid": "b1fde3cc-d6eb-4a71-ac37-6fd540a0b044",
+      "entity_type": "purchase",
+      "action": "payment",
+      "payload": {
+        "bill_no": "OLD-PUR-3819",
+        "supplier_bill_no": "3697",
+        "bill_date": "2026-10-12",
+        "net_amount": 363,
+        "paid_amount": 363,
+        "payment_mode": "cash"
+      },
+      "created_at": "2026-12-22 10:49:48"
+    },
+    {
+      "sync_uuid": "6a5a04cf-5dc9-4234-9a8b-88d3c0bd8b1c",
+      "entity_type": "purchase",
+      "action": "payment",
+      "payload": {
+        "bill_no": "OLD-PUR-3879",
+        "supplier_bill_no": "3757",
+        "bill_date": "2026-10-15",
+        "net_amount": 1187,
+        "paid_amount": 1187,
+        "payment_mode": "cash"
+      },
+      "created_at": "2026-12-22 10:49:48"
+    }
+  ]
+}
