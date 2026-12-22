@@ -1,0 +1,109 @@
+{
+  "batch_id": "1797954375437-02d7dd3c",
+  "device_id": "desktop",
+  "created_at": "2026-12-22T15:46:15.437Z",
+  "changes": [
+    {
+      "sync_uuid": "0ef7bed5-286a-4a29-88f3-741c045b2a45",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320762",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-22",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 200.55,
+        "discount_amount": 47.33,
+        "cgst": 3.65,
+        "sgst": 3.65,
+        "igst": 0,
+        "round_off": -0.22,
+        "other_amount": 0,
+        "net_amount": 153,
+        "payment_mode": "cash",
+        "paid_amount": 153,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "01651e7d-be12-45c7-8bd1-1eca0dc61e76",
+            "item": {
+              "name": "PHENSEDYL-DX 100ML SYP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 144.49
+            },
+            "batch_no": "ALD0024",
+            "expiry": "2027-08",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 144.49,
+            "sale_rate": 137.61,
+            "discount_percent": 25,
+            "gst_percent": 5,
+            "taxable_amount": 103.21,
+            "cgst": 2.58,
+            "sgst": 2.58,
+            "igst": 0,
+            "total_amount": 108.37
+          },
+          {
+            "item_sync_uuid": "c324a432-c355-4236-8fce-7ce591ffd7c1",
+            "item": {
+              "name": "MOX 250MG CAP",
+              "company": "REXCEL PHARMACEUTICALS",
+              "pack": "15 CAP",
+              "gst_percent": 5,
+              "units_per_pack": 15,
+              "mrp": 39.06
+            },
+            "batch_no": "DFE3344A",
+            "expiry": "2027-10",
+            "qty_packs": 1,
+            "units_sold": 15,
+            "mrp": 39.06,
+            "sale_rate": 37.2,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 29.76,
+            "cgst": 0.74,
+            "sgst": 0.74,
+            "igst": 0,
+            "total_amount": 31.25
+          },
+          {
+            "item_sync_uuid": "7326eea4-3486-49d5-b1cf-077af41fd59f",
+            "item": {
+              "name": "BETNESOL TAB",
+              "company": "GLAXO SMITHKLINE PHARMA",
+              "pack": "20TAB",
+              "gst_percent": 5,
+              "units_per_pack": 20,
+              "mrp": 17
+            },
+            "batch_no": "YF2S",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 20,
+            "mrp": 17,
+            "sale_rate": 16.19,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 12.95,
+            "cgst": 0.32,
+            "sgst": 0.32,
+            "igst": 0,
+            "total_amount": 13.6
+          }
+        ]
+      },
+      "created_at": "2026-12-22 15:46:13"
+    }
+  ]
+}
