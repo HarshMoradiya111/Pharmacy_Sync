@@ -1,0 +1,133 @@
+{
+  "batch_id": "1797936826555-bc32f178",
+  "device_id": "desktop",
+  "created_at": "2026-12-22T10:53:46.555Z",
+  "changes": [
+    {
+      "sync_uuid": "2ab609de-9230-41c7-b32b-ccd133c3343c",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320694",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-22",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 379,
+        "discount_amount": 13.45,
+        "cgst": 4.58,
+        "sgst": 4.58,
+        "igst": 0,
+        "round_off": 0.45,
+        "other_amount": 0,
+        "net_amount": 366,
+        "payment_mode": "cash",
+        "paid_amount": 366,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "813c2290-0c1d-4543-ab76-5400c1fa5203",
+            "item": {
+              "name": "CINTHOL DEO SOAP",
+              "company": "GODREJ SOAP LTD",
+              "pack": "125GM",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 140
+            },
+            "batch_no": "OPENING",
+            "expiry": "2029-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 140,
+            "sale_rate": 140,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 133,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 133
+          },
+          {
+            "item_sync_uuid": "6474e76f-4303-4d8a-aa51-a12f44279aa7",
+            "item": {
+              "name": "WHISPER CHOICE ULTRA(6P)",
+              "company": "PROCTER & GEMBLE LTD.",
+              "pack": "6PCS",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 50
+            },
+            "batch_no": "MRP-50",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 50,
+            "sale_rate": 50,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 50,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 50
+          },
+          {
+            "item_sync_uuid": "7fb437f8-a879-492f-883e-f4966a80a846",
+            "item": {
+              "name": "CLOSE UP LMN 150G",
+              "company": "HINDUSTAN UNILEVER LTD.",
+              "pack": "150GM",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 129
+            },
+            "batch_no": "MRP-129",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 129,
+            "sale_rate": 129,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 122.55,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 122.55
+          },
+          {
+            "item_sync_uuid": "a7d7c2cb-7a6f-49a5-b7f7-c912bd34a3c5",
+            "item": {
+              "name": "VASELINE BODY LOTION",
+              "company": "HINDUSTAN UNILEVER LTD.",
+              "pack": "25 ML",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 60
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 60,
+            "sale_rate": 50.85,
+            "discount_percent": 0,
+            "gst_percent": 18,
+            "taxable_amount": 50.85,
+            "cgst": 4.58,
+            "sgst": 4.58,
+            "igst": 0,
+            "total_amount": 60
+          }
+        ]
+      },
+      "created_at": "2026-12-22 10:53:43"
+    }
+  ]
+}
