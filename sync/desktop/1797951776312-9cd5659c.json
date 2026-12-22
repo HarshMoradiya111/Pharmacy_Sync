@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797951776312-9cd5659c",
+  "device_id": "desktop",
+  "created_at": "2026-12-22T15:02:56.312Z",
+  "changes": [
+    {
+      "sync_uuid": "299cef22-2853-477c-b23b-9e1a81ec3dfd",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320753",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-22",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 194.58,
+        "discount_amount": 38.92,
+        "cgst": 3.71,
+        "sgst": 3.71,
+        "igst": 0,
+        "round_off": 0.34,
+        "other_amount": 0,
+        "net_amount": 156,
+        "payment_mode": "cash",
+        "paid_amount": 156,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "8ed420b0-63c4-406d-b0ce-00f8f480b7d3",
+            "item": {
+              "name": "WIKORYL-DS SYP",
+              "company": "ALEMBIC LIMITED",
+              "pack": "60ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 109.65
+            },
+            "batch_no": "000",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 102.8,
+            "sale_rate": 97.9,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 78.32,
+            "cgst": 1.96,
+            "sgst": 1.96,
+            "igst": 0,
+            "total_amount": 82.24
+          },
+          {
+            "item_sync_uuid": "cd9a879e-c77d-479a-8bbd-4c1439e985d7",
+            "item": {
+              "name": "OTRIVIN PD OXY NASAL DROP 10ML",
+              "company": "GLA",
+              "pack": "10ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 91.78
+            },
+            "batch_no": "PJ26042",
+            "expiry": "2028-09",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 91.78,
+            "sale_rate": 87.41,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 69.93,
+            "cgst": 1.75,
+            "sgst": 1.75,
+            "igst": 0,
+            "total_amount": 73.42
+          }
+        ]
+      },
+      "created_at": "2026-12-22 15:02:54"
+    }
+  ]
+}
