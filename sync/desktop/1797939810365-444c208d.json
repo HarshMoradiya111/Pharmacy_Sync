@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797939810365-444c208d",
+  "device_id": "desktop",
+  "created_at": "2026-12-22T11:43:30.365Z",
+  "changes": [
+    {
+      "sync_uuid": "b0ffe8f3-fc0d-4ddb-ba50-7fab0c6ace42",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320700",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-22",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 100,
+        "discount_amount": 40,
+        "cgst": 3.21,
+        "sgst": 3.21,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 60,
+        "payment_mode": "cash",
+        "paid_amount": 60,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "45c4d05a-3810-4e3d-b005-ddc33c159d94",
+            "item": {
+              "name": "RABISOS DSR CAP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 12,
+              "units_per_pack": 10,
+              "mrp": 100
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-06",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 100,
+            "sale_rate": 89.29,
+            "discount_percent": 40,
+            "gst_percent": 12,
+            "taxable_amount": 53.57,
+            "cgst": 3.21,
+            "sgst": 3.21,
+            "igst": 0,
+            "total_amount": 60
+          }
+        ]
+      },
+      "created_at": "2026-12-22 11:43:27"
+    }
+  ]
+}
