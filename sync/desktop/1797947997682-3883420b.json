@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797947997682-3883420b",
+  "device_id": "desktop",
+  "created_at": "2026-12-22T13:59:57.682Z",
+  "changes": [
+    {
+      "sync_uuid": "337dd5e8-02a8-45e4-adf0-c38330190d87",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320731",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-22",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 259.58,
+        "discount_amount": 51.92,
+        "cgst": 4.94,
+        "sgst": 4.94,
+        "igst": 0,
+        "round_off": 0.34,
+        "other_amount": 0,
+        "net_amount": 208,
+        "payment_mode": "cash",
+        "paid_amount": 208,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "10f777db-f201-4b9a-a2db-afb84d0a07d1",
+            "item": {
+              "name": "GLICON-M TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 110
+            },
+            "batch_no": "DF24274",
+            "expiry": "2028-08",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 110,
+            "sale_rate": 104.76,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 83.81,
+            "cgst": 2.1,
+            "sgst": 2.1,
+            "igst": 0,
+            "total_amount": 88
+          },
+          {
+            "item_sync_uuid": "1c9cb3b7-ea2b-499f-8080-7344d1e6923e",
+            "item": {
+              "name": "DYNAGLIPT-M TAB",
+              "company": "MANKIND PHARMACEUTICALS",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 149.58
+            },
+            "batch_no": "I95X035",
+            "expiry": "2028-03",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 149.58,
+            "sale_rate": 142.46,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 113.97,
+            "cgst": 2.85,
+            "sgst": 2.85,
+            "igst": 0,
+            "total_amount": 119.66
+          }
+        ]
+      },
+      "created_at": "2026-12-22 13:59:54"
+    }
+  ]
+}
