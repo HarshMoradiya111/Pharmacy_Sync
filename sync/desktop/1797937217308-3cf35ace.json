@@ -1,0 +1,21 @@
+{
+  "batch_id": "1797937217308-3cf35ace",
+  "device_id": "desktop",
+  "created_at": "2026-12-22T11:00:17.308Z",
+  "changes": [
+    {
+      "sync_uuid": "84fb30e0-ea50-4bac-85be-709c1b8dd64a",
+      "entity_type": "purchase",
+      "action": "payment",
+      "payload": {
+        "bill_no": "OLD-PUR-3529",
+        "supplier_bill_no": "11864",
+        "bill_date": "2026-09-29",
+        "net_amount": 302,
+        "paid_amount": 302,
+        "payment_mode": "cash"
+      },
+      "created_at": "2026-12-22 11:00:14"
+    }
+  ]
+}
