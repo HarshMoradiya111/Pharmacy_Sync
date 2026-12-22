@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797949897259-e444a111",
+  "device_id": "desktop",
+  "created_at": "2026-12-22T14:31:37.259Z",
+  "changes": [
+    {
+      "sync_uuid": "e5e5c16a-9363-4e51-a0be-7db41892472f",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320741",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-22",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 276.5,
+        "discount_amount": 41.48,
+        "cgst": 5.6,
+        "sgst": 5.6,
+        "igst": 0,
+        "round_off": -0.03,
+        "other_amount": 0,
+        "net_amount": 235,
+        "payment_mode": "cash",
+        "paid_amount": 235,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "8bdb24fb-4f8a-4686-9413-f6a17f1b333b",
+            "item": {
+              "name": "FEMITE LIQUID",
+              "company": "FEM LTD",
+              "pack": "1*9ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 276.5
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 276.5,
+            "sale_rate": 263.33,
+            "discount_percent": 15,
+            "gst_percent": 5,
+            "taxable_amount": 223.83,
+            "cgst": 5.6,
+            "sgst": 5.6,
+            "igst": 0,
+            "total_amount": 235.03
+          }
+        ]
+      },
+      "created_at": "2026-12-22 14:31:34"
+    }
+  ]
+}
