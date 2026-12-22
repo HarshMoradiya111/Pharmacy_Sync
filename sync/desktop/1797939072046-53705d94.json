@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797939072046-53705d94",
+  "device_id": "desktop",
+  "created_at": "2026-12-22T11:31:12.046Z",
+  "changes": [
+    {
+      "sync_uuid": "b8ad0d6a-5b42-49a4-9b8c-516058c6d8ee",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320699",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-22",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 8.15,
+        "discount_amount": 0,
+        "cgst": 0.19,
+        "sgst": 0.19,
+        "igst": 0,
+        "round_off": -0.15,
+        "other_amount": 0,
+        "net_amount": 8,
+        "payment_mode": "cash",
+        "paid_amount": 8,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "068a084a-1632-4cd9-8e48-0e1297343435",
+            "item": {
+              "name": "NICIP 100MG TAB",
+              "company": "CIPLA GENERIC",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 67.13
+            },
+            "batch_no": "123",
+            "expiry": "2027-01",
+            "qty_packs": 0,
+            "units_sold": 2,
+            "mrp": 40.73,
+            "sale_rate": 38.79,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 7.76,
+            "cgst": 0.19,
+            "sgst": 0.19,
+            "igst": 0,
+            "total_amount": 8.15
+          }
+        ]
+      },
+      "created_at": "2026-12-22 11:28:59"
+    }
+  ]
+}
