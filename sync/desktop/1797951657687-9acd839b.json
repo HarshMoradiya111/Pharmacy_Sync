@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797951657687-9acd839b",
+  "device_id": "desktop",
+  "created_at": "2026-12-22T15:00:57.688Z",
+  "changes": [
+    {
+      "sync_uuid": "e5724e93-08fc-4474-b2a9-c31274807ae6",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320752",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-22",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 110,
+        "discount_amount": 22,
+        "cgst": 2.1,
+        "sgst": 2.1,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 88,
+        "payment_mode": "cash",
+        "paid_amount": 88,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "e481bf73-8328-4e12-a320-d0c0e5c1b013",
+            "item": {
+              "name": "ITRASOFT OZ OINT",
+              "company": "COMMON PRODUCT",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 110
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 110,
+            "sale_rate": 104.76,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 83.81,
+            "cgst": 2.1,
+            "sgst": 2.1,
+            "igst": 0,
+            "total_amount": 88
+          }
+        ]
+      },
+      "created_at": "2026-12-22 15:00:54"
+    }
+  ]
+}
