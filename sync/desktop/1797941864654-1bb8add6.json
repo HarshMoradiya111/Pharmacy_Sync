@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797941864654-1bb8add6",
+  "device_id": "desktop",
+  "created_at": "2026-12-22T12:17:44.654Z",
+  "changes": [
+    {
+      "sync_uuid": "c55e67d7-b706-400d-a462-cac034bc5865",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320705",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-22",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 354.3,
+        "discount_amount": 70.86,
+        "cgst": 6.75,
+        "sgst": 6.75,
+        "igst": 0,
+        "round_off": -0.44,
+        "other_amount": 0,
+        "net_amount": 283,
+        "payment_mode": "cash",
+        "paid_amount": 283,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "2b414dd9-1cc0-48bd-b302-27b8feb36396",
+            "item": {
+              "name": "RABESEC-DSR CAP",
+              "company": "CIPLA GENERIC",
+              "pack": "10CAP",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 177.15
+            },
+            "batch_no": "GL2977 (177.15)",
+            "expiry": "2027-01",
+            "qty_packs": 2,
+            "units_sold": 20,
+            "mrp": 177.15,
+            "sale_rate": 168.71,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 269.94,
+            "cgst": 6.75,
+            "sgst": 6.75,
+            "igst": 0,
+            "total_amount": 283.44
+          }
+        ]
+      },
+      "created_at": "2026-12-22 12:17:42"
+    }
+  ]
+}
