@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797959782904-18121016",
+  "device_id": "desktop",
+  "created_at": "2026-12-22T17:16:22.904Z",
+  "changes": [
+    {
+      "sync_uuid": "139a432d-5a36-4197-887a-9ec7608382af",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320781",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-22",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 198.45,
+        "discount_amount": 39.69,
+        "cgst": 3.78,
+        "sgst": 3.78,
+        "igst": 0,
+        "round_off": 0.24,
+        "other_amount": 0,
+        "net_amount": 159,
+        "payment_mode": "cash",
+        "paid_amount": 159,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "070450de-085b-4e5f-95b6-b0b1e1eab5f5",
+            "item": {
+              "name": "BETADINE SOLUTION 100ML",
+              "company": "WIN-MEDICARE LTD.",
+              "pack": "100 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 103.95
+            },
+            "batch_no": "SPB240200",
+            "expiry": "2028-05",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 103.95,
+            "sale_rate": 99,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 79.2,
+            "cgst": 1.98,
+            "sgst": 1.98,
+            "igst": 0,
+            "total_amount": 83.16
+          },
+          {
+            "item_sync_uuid": "985a6736-c3c9-49cd-b9b0-7d7e1bc55288",
+            "item": {
+              "name": "ORS LIQ.",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 32.24
+            },
+            "batch_no": "DRO30511 (31.5)",
+            "expiry": "2027-01",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 31.5,
+            "sale_rate": 30,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 72,
+            "cgst": 1.8,
+            "sgst": 1.8,
+            "igst": 0,
+            "total_amount": 75.6
+          }
+        ]
+      },
+      "created_at": "2026-12-22 17:16:19"
+    }
+  ]
+}
