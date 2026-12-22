@@ -1,0 +1,63 @@
+{
+  "batch_id": "1797936515799-2dc8705b",
+  "device_id": "desktop",
+  "created_at": "2026-12-22T10:48:35.799Z",
+  "changes": [
+    {
+      "sync_uuid": "663af0f2-f575-448f-9e9f-cad32d2d20ad",
+      "entity_type": "purchase",
+      "action": "payment",
+      "payload": {
+        "bill_no": "OLD-PUR-1382",
+        "supplier_bill_no": "8708",
+        "bill_date": "2026-06-16",
+        "net_amount": 539,
+        "paid_amount": 539,
+        "payment_mode": "cash"
+      },
+      "created_at": "2026-12-22 10:48:33"
+    },
+    {
+      "sync_uuid": "496a5882-4be9-4639-9cda-ced7a1fac01d",
+      "entity_type": "purchase",
+      "action": "payment",
+      "payload": {
+        "bill_no": "OLD-PUR-1530",
+        "supplier_bill_no": "9529",
+        "bill_date": "2026-06-22",
+        "net_amount": 4490,
+        "paid_amount": 4490,
+        "payment_mode": "cash"
+      },
+      "created_at": "2026-12-22 10:48:33"
+    },
+    {
+      "sync_uuid": "eb89fd61-49c1-4016-b7f5-41c67bf9220f",
+      "entity_type": "purchase",
+      "action": "payment",
+      "payload": {
+        "bill_no": "OLD-PUR-1817",
+        "supplier_bill_no": "11378",
+        "bill_date": "2026-07-08",
+        "net_amount": 756,
+        "paid_amount": 756,
+        "payment_mode": "cash"
+      },
+      "created_at": "2026-12-22 10:48:33"
+    },
+    {
+      "sync_uuid": "e12b958a-dc75-4953-936c-1cd43519f432",
+      "entity_type": "purchase",
+      "action": "payment",
+      "payload": {
+        "bill_no": "OLD-PUR-2004",
+        "supplier_bill_no": "12539",
+        "bill_date": "2026-07-17",
+        "net_amount": 521,
+        "paid_amount": 521,
+        "payment_mode": "cash"
+      },
+      "created_at": "2026-12-22 10:48:33"
+    }
+  ]
+}
