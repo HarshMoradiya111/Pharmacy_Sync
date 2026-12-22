@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797953092127-19b65048",
+  "device_id": "desktop",
+  "created_at": "2026-12-22T15:24:52.127Z",
+  "changes": [
+    {
+      "sync_uuid": "301cdc5c-a927-4949-8276-b31914651489",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320758",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "9824777328",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-22",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 5196.7,
+        "discount_amount": 779.5,
+        "cgst": 105.17,
+        "sgst": 105.17,
+        "igst": 0,
+        "round_off": -0.19,
+        "other_amount": 0,
+        "net_amount": 4417,
+        "payment_mode": "cash",
+        "paid_amount": 4417,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "5908e83a-8e20-42f2-adfa-d802fbdbb69f",
+            "item": {
+              "name": "LYUMJEV CARTRIDE",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 5,
+              "mrp": 1039.34
+            },
+            "batch_no": "0628",
+            "expiry": "2028-06",
+            "qty_packs": 5,
+            "units_sold": 25,
+            "mrp": 1039.34,
+            "sale_rate": 989.85,
+            "discount_percent": 15,
+            "gst_percent": 5,
+            "taxable_amount": 4206.85,
+            "cgst": 105.17,
+            "sgst": 105.17,
+            "igst": 0,
+            "total_amount": 4417.19
+          }
+        ]
+      },
+      "created_at": "2026-12-22 15:24:49"
+    }
+  ]
+}
