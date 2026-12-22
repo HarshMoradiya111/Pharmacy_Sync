@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797950993005-1e3b4fae",
+  "device_id": "desktop",
+  "created_at": "2026-12-22T14:49:53.005Z",
+  "changes": [
+    {
+      "sync_uuid": "121f8e82-e56c-4ee0-904a-27dae9526367",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320746",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-22",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 62,
+        "discount_amount": 12.4,
+        "cgst": 1.18,
+        "sgst": 1.18,
+        "igst": 0,
+        "round_off": 0.4,
+        "other_amount": 0,
+        "net_amount": 50,
+        "payment_mode": "cash",
+        "paid_amount": 50,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "ce668933-56d1-40d8-a1d2-05d2eba9b522",
+            "item": {
+              "name": "CEPRON PLUS DROP",
+              "company": "HARI OM GRU UDHYOG",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 62
+            },
+            "batch_no": "251021",
+            "expiry": "2028-03",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 62,
+            "sale_rate": 59.05,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 47.24,
+            "cgst": 1.18,
+            "sgst": 1.18,
+            "igst": 0,
+            "total_amount": 49.6
+          }
+        ]
+      },
+      "created_at": "2026-12-22 14:49:50"
+    }
+  ]
+}
