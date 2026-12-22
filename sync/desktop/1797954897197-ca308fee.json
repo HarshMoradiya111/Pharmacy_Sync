@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797954897197-ca308fee",
+  "device_id": "desktop",
+  "created_at": "2026-12-22T15:54:57.198Z",
+  "changes": [
+    {
+      "sync_uuid": "8155ee68-174b-4d8a-8938-e8bce513819b",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320767",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-22",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 160,
+        "discount_amount": 22.4,
+        "cgst": 2.13,
+        "sgst": 2.13,
+        "igst": 0,
+        "round_off": 0.4,
+        "other_amount": 0,
+        "net_amount": 138,
+        "payment_mode": "cash",
+        "paid_amount": 138,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "bddf198a-f223-4c9d-aeb8-33bd3ab6fa60",
+            "item": {
+              "name": "LEVOCET-M TAB",
+              "company": "LYKA HETERO HEALTHCARE LIMITED",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 112
+            },
+            "batch_no": "OPENING",
+            "expiry": "2029-04",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 112,
+            "sale_rate": 106.67,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 85.33,
+            "cgst": 2.13,
+            "sgst": 2.13,
+            "igst": 0,
+            "total_amount": 89.6
+          },
+          {
+            "item_sync_uuid": "219d7187-e780-4f33-a0da-369b7636df0d",
+            "item": {
+              "name": "VICKS VAPORUB 10GM",
+              "company": "PROCTER & GEMBLE LTD.",
+              "pack": "10GM",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 48
+            },
+            "batch_no": "123",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 48,
+            "sale_rate": 48,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 48,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 48
+          }
+        ]
+      },
+      "created_at": "2026-12-22 15:54:54"
+    }
+  ]
+}
