@@ -1,0 +1,199 @@
+{
+  "batch_id": "1797946998997-e9579b41",
+  "device_id": "laptop",
+  "created_at": "2026-12-22T13:43:18.997Z",
+  "changes": [
+    {
+      "sync_uuid": "594c651a-92db-463d-aac8-6c00a08843f3",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47574",
+        "supplier": {
+          "name": "AAYUSH PHARMA",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "DB-T/113945",
+        "bill_date": "2026-12-22",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 1671.19,
+        "discount_amount": 141.24,
+        "cgst": 38.25,
+        "sgst": 38.25,
+        "igst": 0,
+        "round_off": -0.45,
+        "net_amount": 1606,
+        "items": [
+          {
+            "item_sync_uuid": "9c453402-b4df-4277-8fd1-8db18d9caf0c",
+            "item": {
+              "name": "SEIZAMIDE 50 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "AKS03BCB",
+            "expiry": "2029-09",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 81.98,
+            "purchase_rate": 62.46,
+            "discount_percent": 8,
+            "gst_percent": 5,
+            "taxable_amount": 172.39,
+            "cgst": 4.31,
+            "sgst": 4.31,
+            "igst": 0,
+            "total_amount": 181.01
+          },
+          {
+            "item_sync_uuid": "3f461a0e-af17-4f4e-b971-9ca428ab3d80",
+            "item": {
+              "name": "T-MINIC SYP",
+              "company": "GLAX",
+              "pack": "60ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "NS26002",
+            "expiry": "2027-06",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 124.55,
+            "purchase_rate": 98.85,
+            "discount_percent": 8,
+            "gst_percent": 5,
+            "taxable_amount": 272.83,
+            "cgst": 6.82,
+            "sgst": 6.82,
+            "igst": 0,
+            "total_amount": 286.47
+          },
+          {
+            "item_sync_uuid": "acc31764-c4ec-461e-9e73-f8dde971ec95",
+            "item": {
+              "name": "BRIMOTAS T EYE DROPS",
+              "company": "INTA",
+              "pack": "1*",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "VI26008",
+            "expiry": "2028-03",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 191.25,
+            "purchase_rate": 145.71,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 132.6,
+            "cgst": 3.31,
+            "sgst": 3.31,
+            "igst": 0,
+            "total_amount": 139.23
+          },
+          {
+            "item_sync_uuid": "1ed02c3c-0145-4dc5-8ac0-3570afa818b8",
+            "item": {
+              "name": "SAAZ 500 TAB",
+              "company": "IPCA",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "JMT0526013",
+            "expiry": "2029-05",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 76.07,
+            "purchase_rate": 57.96,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 107.81,
+            "cgst": 2.7,
+            "sgst": 2.7,
+            "igst": 0,
+            "total_amount": 113.2
+          },
+          {
+            "item_sync_uuid": "af1cf047-4242-448a-8e92-5233b97b5f40",
+            "item": {
+              "name": "SILOCAP D TAB",
+              "company": "OVER",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "SCD49",
+            "expiry": "2028-05",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 696.09,
+            "purchase_rate": 530.35,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 482.62,
+            "cgst": 12.07,
+            "sgst": 12.07,
+            "igst": 0,
+            "total_amount": 506.75
+          },
+          {
+            "item_sync_uuid": "0d45a976-186b-41d1-a93c-da4e5e20a8da",
+            "item": {
+              "name": "GLYCOMET GP 1 TAB",
+              "company": "USV",
+              "pack": "1*15",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "60003193",
+            "expiry": "2028-08",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 131.9,
+            "purchase_rate": 100.5,
+            "discount_percent": 8,
+            "gst_percent": 5,
+            "taxable_amount": 184.92,
+            "cgst": 4.62,
+            "sgst": 4.62,
+            "igst": 0,
+            "total_amount": 194.17
+          },
+          {
+            "item_sync_uuid": "5dd11813-21d7-4bc6-9cce-aa7b7cca5953",
+            "item": {
+              "name": "MAXTRA P DS SYP",
+              "company": "ZUVE",
+              "pack": "1*",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "Z06AX25004",
+            "expiry": "2027-07",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 127.5,
+            "purchase_rate": 97.14,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 176.79,
+            "cgst": 4.42,
+            "sgst": 4.42,
+            "igst": 0,
+            "total_amount": 185.63
+          }
+        ]
+      },
+      "created_at": "2026-12-22 13:43:16"
+    }
+  ]
+}
