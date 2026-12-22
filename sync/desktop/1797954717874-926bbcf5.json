@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797954717874-926bbcf5",
+  "device_id": "desktop",
+  "created_at": "2026-12-22T15:51:57.874Z",
+  "changes": [
+    {
+      "sync_uuid": "ee54205d-e0a7-4e57-b61a-712b9c90e4f0",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320765",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-22",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 900,
+        "discount_amount": 90,
+        "cgst": 61.78,
+        "sgst": 61.78,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 810,
+        "payment_mode": "cash",
+        "paid_amount": 810,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "9dac3b2a-44fe-4cd3-a8a8-c330a8825246",
+            "item": {
+              "name": "SEBAMED LOTION",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 900
+            },
+            "batch_no": "MRP-900",
+            "expiry": "2028-09",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 900,
+            "sale_rate": 762.71,
+            "discount_percent": 10,
+            "gst_percent": 18,
+            "taxable_amount": 686.44,
+            "cgst": 61.78,
+            "sgst": 61.78,
+            "igst": 0,
+            "total_amount": 810
+          }
+        ]
+      },
+      "created_at": "2026-12-22 15:51:55"
+    }
+  ]
+}
