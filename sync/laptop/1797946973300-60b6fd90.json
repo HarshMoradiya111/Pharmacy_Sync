@@ -1,0 +1,130 @@
+{
+  "batch_id": "1797946973300-60b6fd90",
+  "device_id": "laptop",
+  "created_at": "2026-12-22T13:42:53.300Z",
+  "changes": [
+    {
+      "sync_uuid": "028e2c79-0bda-42e4-bc30-401e5eb8f6c5",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47573",
+        "supplier": {
+          "name": "AAYUSH PHARMA",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "DB-T/113468",
+        "bill_date": "2026-12-22",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 1224.26,
+        "discount_amount": 104.38,
+        "cgst": 26.89,
+        "sgst": 26.89,
+        "igst": 0,
+        "round_off": -44.66,
+        "net_amount": 1129,
+        "items": [
+          {
+            "item_sync_uuid": "88b1a792-8d82-42e1-add8-290716b1fe6b",
+            "item": {
+              "name": "CREMAFFIN PLUS SYP",
+              "company": "ABBO",
+              "pack": "225ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "93256207",
+            "expiry": "2029-08",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 371.58,
+            "purchase_rate": 293.07,
+            "discount_percent": 8,
+            "gst_percent": 5,
+            "taxable_amount": 269.62,
+            "cgst": 6.74,
+            "sgst": 6.74,
+            "igst": 0,
+            "total_amount": 283.11
+          },
+          {
+            "item_sync_uuid": "977d7803-ab63-4732-9130-15ba2177d8f8",
+            "item": {
+              "name": "ATEN H 12.5 TAB",
+              "company": "CADILA PHAMRA",
+              "pack": "1*10",
+              "gst_percent": 12,
+              "units_per_pack": 10
+            },
+            "batch_no": "SB00146A",
+            "expiry": "2028-01",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 121.22,
+            "purchase_rate": 95.61,
+            "discount_percent": 8,
+            "gst_percent": 5,
+            "taxable_amount": 263.88,
+            "cgst": 6.6,
+            "sgst": 6.6,
+            "igst": 0,
+            "total_amount": 277.08
+          },
+          {
+            "item_sync_uuid": "179ce69b-29c2-4a84-a9fb-f5bdb4adea86",
+            "item": {
+              "name": "RENALKA SYP 100ML",
+              "company": "HIMA",
+              "pack": "100ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "111250898",
+            "expiry": "2028-06",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 120,
+            "purchase_rate": 89.31,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 81.27,
+            "cgst": 2.03,
+            "sgst": 2.03,
+            "igst": 0,
+            "total_amount": 85.34
+          },
+          {
+            "item_sync_uuid": "af1cf047-4242-448a-8e92-5233b97b5f40",
+            "item": {
+              "name": "SILOCAP D TAB",
+              "company": "OVER",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "SCD49",
+            "expiry": "2028-05",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 696.09,
+            "purchase_rate": 555.05,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 505.1,
+            "cgst": 12.63,
+            "sgst": 12.63,
+            "igst": 0,
+            "total_amount": 530.35
+          }
+        ]
+      },
+      "created_at": "2026-12-22 13:42:50"
+    }
+  ]
+}
