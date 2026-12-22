@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797949678400-6f1f9117",
+  "device_id": "desktop",
+  "created_at": "2026-12-22T14:27:58.400Z",
+  "changes": [
+    {
+      "sync_uuid": "6db8ba7e-b3e2-40f5-893d-5988821e112d",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320737",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-22",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 432.66,
+        "discount_amount": 86.53,
+        "cgst": 8.24,
+        "sgst": 8.24,
+        "igst": 0,
+        "round_off": -0.13,
+        "other_amount": 0,
+        "net_amount": 346,
+        "payment_mode": "cash",
+        "paid_amount": 346,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "5135e62c-a71a-4014-9f3f-26e30c63f5c5",
+            "item": {
+              "name": "ABD PLUS SYP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 57.66
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 57.66,
+            "sale_rate": 54.91,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 43.93,
+            "cgst": 1.1,
+            "sgst": 1.1,
+            "igst": 0,
+            "total_amount": 46.13
+          },
+          {
+            "item_sync_uuid": "c61f1a12-a8de-480a-88cf-aced0a67b73c",
+            "item": {
+              "name": "MOIZ-LMF 48 LOTION",
+              "company": "GLODERMA",
+              "pack": "75ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 375
+            },
+            "batch_no": "S25004LM",
+            "expiry": "2027-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 375,
+            "sale_rate": 357.14,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 285.71,
+            "cgst": 7.14,
+            "sgst": 7.14,
+            "igst": 0,
+            "total_amount": 300
+          }
+        ]
+      },
+      "created_at": "2026-12-22 14:27:56"
+    }
+  ]
+}
