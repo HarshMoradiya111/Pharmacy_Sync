@@ -1,0 +1,84 @@
+{
+  "batch_id": "1797947023830-4b625888",
+  "device_id": "laptop",
+  "created_at": "2026-12-22T13:43:43.830Z",
+  "changes": [
+    {
+      "sync_uuid": "c100b715-3b58-43d0-9e36-b9694f50c043",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47576",
+        "supplier": {
+          "name": "AAYUSH PHARMA",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "DB-T/113845",
+        "bill_date": "2026-12-22",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 372.44,
+        "discount_amount": 33.52,
+        "cgst": 8.47,
+        "sgst": 8.47,
+        "igst": 0,
+        "round_off": 0.13,
+        "net_amount": 356,
+        "items": [
+          {
+            "item_sync_uuid": "ee807675-bc05-454f-91c0-ace56de744a4",
+            "item": {
+              "name": "PALOCAP P TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "ACP260306",
+            "expiry": "2028-02",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 126.5,
+            "purchase_rate": 96.38,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 87.71,
+            "cgst": 2.19,
+            "sgst": 2.19,
+            "igst": 0,
+            "total_amount": 92.09
+          },
+          {
+            "item_sync_uuid": "6451a44a-d9f2-494f-86d8-5a64ab4985b9",
+            "item": {
+              "name": "GABATOR NT 300 TAB",
+              "company": "TORR",
+              "pack": "1*15",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "AJX02AUB",
+            "expiry": "2028-04",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 362.34,
+            "purchase_rate": 276.06,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 251.21,
+            "cgst": 6.28,
+            "sgst": 6.28,
+            "igst": 0,
+            "total_amount": 263.78
+          }
+        ]
+      },
+      "created_at": "2026-12-22 13:43:42"
+    }
+  ]
+}
