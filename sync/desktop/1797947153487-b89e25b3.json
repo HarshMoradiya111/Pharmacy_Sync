@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797947153487-b89e25b3",
+  "device_id": "desktop",
+  "created_at": "2026-12-22T13:45:53.487Z",
+  "changes": [
+    {
+      "sync_uuid": "85f65d31-1168-45ad-9603-116b1642811f",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320725",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-22",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 109,
+        "discount_amount": 3.2,
+        "cgst": 1.45,
+        "sgst": 1.45,
+        "igst": 0,
+        "round_off": 0.2,
+        "other_amount": 0,
+        "net_amount": 106,
+        "payment_mode": "cash",
+        "paid_amount": 106,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "8819497b-8c57-472b-80ff-0157233b0239",
+            "item": {
+              "name": "BORO PLUS CREAM 45",
+              "company": "",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 45
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 45,
+            "sale_rate": 45,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 45,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 45
+          },
+          {
+            "item_sync_uuid": "d1baff94-f683-46cb-957a-af9ebe6bd272",
+            "item": {
+              "name": "LIPSY LIPGRURD",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 64
+            },
+            "batch_no": "OPENING",
+            "expiry": "2029-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 64,
+            "sale_rate": 60.95,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 57.9,
+            "cgst": 1.45,
+            "sgst": 1.45,
+            "igst": 0,
+            "total_amount": 60.8
+          }
+        ]
+      },
+      "created_at": "2026-12-22 13:45:52"
+    }
+  ]
+}
