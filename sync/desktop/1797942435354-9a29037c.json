@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797942435354-9a29037c",
+  "device_id": "desktop",
+  "created_at": "2026-12-22T12:27:15.354Z",
+  "changes": [
+    {
+      "sync_uuid": "29a5e237-f040-4122-9a4b-3b5085a210a8",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320708",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-22",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 281.62,
+        "discount_amount": 56.32,
+        "cgst": 5.36,
+        "sgst": 5.36,
+        "igst": 0,
+        "round_off": -0.3,
+        "other_amount": 0,
+        "net_amount": 225,
+        "payment_mode": "cash",
+        "paid_amount": 225,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "83eef021-3a55-4793-8e0d-51954fe66cb8",
+            "item": {
+              "name": "CORTEL-A TAB",
+              "company": "CORONA REMEDIES",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 140.81
+            },
+            "batch_no": "01221021",
+            "expiry": "2027-12",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 140.81,
+            "sale_rate": 134.1,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 214.57,
+            "cgst": 5.36,
+            "sgst": 5.36,
+            "igst": 0,
+            "total_amount": 225.3
+          }
+        ]
+      },
+      "created_at": "2026-12-22 12:27:13"
+    }
+  ]
+}
