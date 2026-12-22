@@ -1,0 +1,91 @@
+{
+  "batch_id": "1797937103818-010ad01d",
+  "device_id": "desktop",
+  "created_at": "2026-12-22T10:58:23.818Z",
+  "changes": [
+    {
+      "sync_uuid": "b6890068-5ba3-4b79-80cf-b36b7dd2fd2d",
+      "entity_type": "purchase",
+      "action": "payment",
+      "payload": {
+        "bill_no": "OLD-PUR-312",
+        "supplier_bill_no": "421",
+        "bill_date": "2026-04-17",
+        "net_amount": 480,
+        "paid_amount": 480,
+        "payment_mode": "cash"
+      },
+      "created_at": "2026-12-22 10:58:21"
+    },
+    {
+      "sync_uuid": "3d079924-088f-4f97-b1d7-4195359bd31c",
+      "entity_type": "purchase",
+      "action": "payment",
+      "payload": {
+        "bill_no": "OLD-PUR-2294",
+        "supplier_bill_no": "4780",
+        "bill_date": "2026-07-31",
+        "net_amount": 1034,
+        "paid_amount": 1034,
+        "payment_mode": "cash"
+      },
+      "created_at": "2026-12-22 10:58:21"
+    },
+    {
+      "sync_uuid": "8a0c44bc-56b3-4f7c-8295-1e05dd430778",
+      "entity_type": "purchase",
+      "action": "payment",
+      "payload": {
+        "bill_no": "OLD-PUR-2792",
+        "supplier_bill_no": "6108",
+        "bill_date": "2026-08-21",
+        "net_amount": 255,
+        "paid_amount": 255,
+        "payment_mode": "cash"
+      },
+      "created_at": "2026-12-22 10:58:21"
+    },
+    {
+      "sync_uuid": "42d8e3e5-3104-471c-83cc-317433373f0d",
+      "entity_type": "purchase",
+      "action": "payment",
+      "payload": {
+        "bill_no": "OLD-PUR-3342",
+        "supplier_bill_no": "7392",
+        "bill_date": "2026-09-18",
+        "net_amount": 405,
+        "paid_amount": 405,
+        "payment_mode": "cash"
+      },
+      "created_at": "2026-12-22 10:58:21"
+    },
+    {
+      "sync_uuid": "768f09b9-7581-4330-915b-4bb793182117",
+      "entity_type": "purchase",
+      "action": "payment",
+      "payload": {
+        "bill_no": "OLD-PUR-4527",
+        "supplier_bill_no": "10260",
+        "bill_date": "2026-11-20",
+        "net_amount": 255,
+        "paid_amount": 255,
+        "payment_mode": "cash"
+      },
+      "created_at": "2026-12-22 10:58:21"
+    },
+    {
+      "sync_uuid": "8522073e-fb9b-4ec0-aa52-35b1f675750a",
+      "entity_type": "purchase",
+      "action": "payment",
+      "payload": {
+        "bill_no": "OLD-PUR-3092",
+        "supplier_bill_no": "6774",
+        "bill_date": "2026-09-07",
+        "net_amount": 773,
+        "paid_amount": 773,
+        "payment_mode": "cash"
+      },
+      "created_at": "2026-12-22 10:58:21"
+    }
+  ]
+}
