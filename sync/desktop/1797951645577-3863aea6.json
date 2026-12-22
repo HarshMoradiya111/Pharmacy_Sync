@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797951645577-3863aea6",
+  "device_id": "desktop",
+  "created_at": "2026-12-22T15:00:45.577Z",
+  "changes": [
+    {
+      "sync_uuid": "db4235e9-5407-40f5-aa21-05bc5d6ab35c",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320751",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-22",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 174.87,
+        "discount_amount": 16.22,
+        "cgst": 0.95,
+        "sgst": 0.95,
+        "igst": 0,
+        "round_off": 0.35,
+        "other_amount": 0,
+        "net_amount": 159,
+        "payment_mode": "cash",
+        "paid_amount": 159,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "66989ee4-586c-4082-af83-098899d07621",
+            "item": {
+              "name": "LEVOCAD TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 49.87
+            },
+            "batch_no": "1125520",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 49.87,
+            "sale_rate": 47.5,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 38,
+            "cgst": 0.95,
+            "sgst": 0.95,
+            "igst": 0,
+            "total_amount": 39.9
+          },
+          {
+            "item_sync_uuid": "fb0e9bde-ac13-4971-acdd-bc33156d6443",
+            "item": {
+              "name": "NIVEA ROLLON BIG",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 125
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 125,
+            "sale_rate": 125,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 118.75,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 118.75
+          }
+        ]
+      },
+      "created_at": "2026-12-22 15:00:42"
+    }
+  ]
+}
