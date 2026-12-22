@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797955342525-e976488c",
+  "device_id": "desktop",
+  "created_at": "2026-12-22T16:02:22.525Z",
+  "changes": [
+    {
+      "sync_uuid": "20e46117-e5f8-4c36-9071-8716ebc03c7d",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320769",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-22",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 235,
+        "discount_amount": 11.75,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": -0.25,
+        "other_amount": 0,
+        "net_amount": 223,
+        "payment_mode": "cash",
+        "paid_amount": 223,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "6d36afec-9a4f-493d-bba0-1a4123440aa2",
+            "item": {
+              "name": "HIMALAYA HAIR OIL 120",
+              "company": "HIMALAYA DRUG CO.",
+              "pack": "120 ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 75
+            },
+            "batch_no": "MRP-75",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 75,
+            "sale_rate": 75,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 71.25,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 71.25
+          },
+          {
+            "item_sync_uuid": "ff2c4ef3-4dda-4d32-acd2-0c93b9709e3c",
+            "item": {
+              "name": "WOWPER PED",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 45
+            },
+            "batch_no": "MRP-80",
+            "expiry": "1000-01",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 80,
+            "sale_rate": 80,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 152,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 152
+          }
+        ]
+      },
+      "created_at": "2026-12-22 16:02:19"
+    }
+  ]
+}
