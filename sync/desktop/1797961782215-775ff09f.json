@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797961782215-775ff09f",
+  "device_id": "desktop",
+  "created_at": "2026-12-22T17:49:42.216Z",
+  "changes": [
+    {
+      "sync_uuid": "31374d0c-22d0-4c58-8e6e-6a283229b78c",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320783",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-22",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 103.12,
+        "discount_amount": 20.62,
+        "cgst": 1.96,
+        "sgst": 1.96,
+        "igst": 0,
+        "round_off": -0.5,
+        "other_amount": 0,
+        "net_amount": 82,
+        "payment_mode": "cash",
+        "paid_amount": 82,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "66fe0bdd-2ed9-4ac0-bf82-bbf0c33b71b6",
+            "item": {
+              "name": "ASTHAKIND DX SYRP 50ML",
+              "company": "MAN LABORATORIES LTD.",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 80.12
+            },
+            "batch_no": "002152",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 103.12,
+            "sale_rate": 98.21,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 78.57,
+            "cgst": 1.96,
+            "sgst": 1.96,
+            "igst": 0,
+            "total_amount": 82.5
+          }
+        ]
+      },
+      "created_at": "2026-12-22 17:49:39"
+    }
+  ]
+}
