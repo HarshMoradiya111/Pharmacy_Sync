@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797959720996-e95eda12",
+  "device_id": "desktop",
+  "created_at": "2026-12-22T17:15:20.997Z",
+  "changes": [
+    {
+      "sync_uuid": "139a432d-5a36-4197-887a-9ec7608382af",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320781",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-22",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 103.95,
+        "discount_amount": 20.79,
+        "cgst": 1.98,
+        "sgst": 1.98,
+        "igst": 0,
+        "round_off": -0.16,
+        "other_amount": 0,
+        "net_amount": 83,
+        "payment_mode": "cash",
+        "paid_amount": 83,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "070450de-085b-4e5f-95b6-b0b1e1eab5f5",
+            "item": {
+              "name": "BETADINE SOLUTION 100ML",
+              "company": "WIN-MEDICARE LTD.",
+              "pack": "100 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 103.95
+            },
+            "batch_no": "SPB240200",
+            "expiry": "2028-05",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 103.95,
+            "sale_rate": 99,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 79.2,
+            "cgst": 1.98,
+            "sgst": 1.98,
+            "igst": 0,
+            "total_amount": 83.16
+          }
+        ]
+      },
+      "created_at": "2026-12-22 17:15:18"
+    }
+  ]
+}
