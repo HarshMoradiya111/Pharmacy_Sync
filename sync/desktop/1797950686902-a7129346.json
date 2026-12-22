@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797950686902-a7129346",
+  "device_id": "desktop",
+  "created_at": "2026-12-22T14:44:46.902Z",
+  "changes": [
+    {
+      "sync_uuid": "6f50ca00-e0e6-4712-95a5-8a005203d506",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320745",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-22",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 479.43,
+        "discount_amount": 321.22,
+        "cgst": 3.77,
+        "sgst": 3.77,
+        "igst": 0,
+        "round_off": -0.21,
+        "other_amount": 0,
+        "net_amount": 158,
+        "payment_mode": "cash",
+        "paid_amount": 158,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "e264f1e8-b36d-4a44-9664-017cf774288d",
+            "item": {
+              "name": "RZOLE-DSR CAP",
+              "company": "ABBOTT LABORATORIES",
+              "pack": "10CAP",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 159.81
+            },
+            "batch_no": "0052250",
+            "expiry": "2027-12",
+            "qty_packs": 3,
+            "units_sold": 30,
+            "mrp": 159.81,
+            "sale_rate": 152.2,
+            "discount_percent": 67,
+            "gst_percent": 5,
+            "taxable_amount": 150.68,
+            "cgst": 3.77,
+            "sgst": 3.77,
+            "igst": 0,
+            "total_amount": 158.21
+          }
+        ]
+      },
+      "created_at": "2026-12-22 14:44:43"
+    }
+  ]
+}
