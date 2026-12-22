@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797951915135-a0403dc8",
+  "device_id": "desktop",
+  "created_at": "2026-12-22T15:05:15.135Z",
+  "changes": [
+    {
+      "sync_uuid": "c333ef12-a57e-44b5-af8c-0efd3e0c7a14",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320754",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-22",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 132.86,
+        "discount_amount": 26.57,
+        "cgst": 2.53,
+        "sgst": 2.53,
+        "igst": 0,
+        "round_off": -0.29,
+        "other_amount": 0,
+        "net_amount": 106,
+        "payment_mode": "cash",
+        "paid_amount": 106,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "ed67f350-8a3d-45d6-8b2f-140a6f62fa26",
+            "item": {
+              "name": "OTRIVIN ADULT (FAST RELIFE)",
+              "company": "GLA",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 132.86
+            },
+            "batch_no": "PX26152",
+            "expiry": "2029-09",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 132.86,
+            "sale_rate": 126.53,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 101.23,
+            "cgst": 2.53,
+            "sgst": 2.53,
+            "igst": 0,
+            "total_amount": 106.29
+          }
+        ]
+      },
+      "created_at": "2026-12-22 15:05:12"
+    }
+  ]
+}
