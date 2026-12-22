@@ -1,0 +1,109 @@
+{
+  "batch_id": "1797951019376-151c02b2",
+  "device_id": "desktop",
+  "created_at": "2026-12-22T14:50:19.376Z",
+  "changes": [
+    {
+      "sync_uuid": "0562bd87-fe56-40ef-8820-5d2ca6928d49",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320747",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-22",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 200,
+        "discount_amount": 4.65,
+        "cgst": 1.4,
+        "sgst": 1.4,
+        "igst": 0,
+        "round_off": -0.35,
+        "other_amount": 0,
+        "net_amount": 195,
+        "payment_mode": "cash",
+        "paid_amount": 195,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "18e70e92-a925-42ec-95cf-44c1949f9ce3",
+            "item": {
+              "name": "VICKS BABY RUB 25ML",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 59
+            },
+            "batch_no": "MRP-59",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 59,
+            "sale_rate": 56.19,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 56.19,
+            "cgst": 1.4,
+            "sgst": 1.4,
+            "igst": 0,
+            "total_amount": 59
+          },
+          {
+            "item_sync_uuid": "219d7187-e780-4f33-a0da-369b7636df0d",
+            "item": {
+              "name": "VICKS VAPORUB 10GM",
+              "company": "PROCTER & GEMBLE LTD.",
+              "pack": "10GM",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 48
+            },
+            "batch_no": "123",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 48,
+            "sale_rate": 48,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 48,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 48
+          },
+          {
+            "item_sync_uuid": "b4769791-4943-4b46-9607-a8dba4cba6b8",
+            "item": {
+              "name": "PAMPERS AB LG 18P",
+              "company": "PROCTER & GEMBLE LTD.",
+              "pack": "18PCS",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 98
+            },
+            "batch_no": "MRP-93",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 93,
+            "sale_rate": 93,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 88.35,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 88.35
+          }
+        ]
+      },
+      "created_at": "2026-12-22 14:50:16"
+    }
+  ]
+}
