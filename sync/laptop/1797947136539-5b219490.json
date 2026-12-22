@@ -1,0 +1,84 @@
+{
+  "batch_id": "1797947136539-5b219490",
+  "device_id": "laptop",
+  "created_at": "2026-12-22T13:45:36.539Z",
+  "changes": [
+    {
+      "sync_uuid": "b9b36e51-b55a-4021-a57e-a57abb02d567",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47579",
+        "supplier": {
+          "name": "GLOBAL PHARMA AND SPECIALITY",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "1534",
+        "bill_date": "2026-12-22",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 456.94,
+        "discount_amount": 0,
+        "cgst": 11.42,
+        "sgst": 11.42,
+        "igst": 0,
+        "round_off": 0.21,
+        "net_amount": 480,
+        "items": [
+          {
+            "item_sync_uuid": "f07c8329-6a22-4264-8427-10c0dfb25937",
+            "item": {
+              "name": "T BACT CREAM",
+              "company": "GLA",
+              "pack": "10GM",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "6V2H",
+            "expiry": "2027-05",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 218.09,
+            "purchase_rate": 152.31,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 304.62,
+            "cgst": 7.62,
+            "sgst": 7.62,
+            "igst": 0,
+            "total_amount": 319.85
+          },
+          {
+            "item_sync_uuid": "82ba8761-d202-454d-80ec-4173d4d373c4",
+            "item": {
+              "name": "T BACT 5GM OINTMENT",
+              "company": "GLA",
+              "pack": "5GM",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "BA6E",
+            "expiry": "2027-10",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 109.04,
+            "purchase_rate": 76.16,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 152.32,
+            "cgst": 3.81,
+            "sgst": 3.81,
+            "igst": 0,
+            "total_amount": 159.94
+          }
+        ]
+      },
+      "created_at": "2026-12-22 13:45:33"
+    }
+  ]
+}
