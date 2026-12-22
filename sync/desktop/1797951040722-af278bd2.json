@@ -1,0 +1,130 @@
+{
+  "batch_id": "1797951040722-af278bd2",
+  "device_id": "desktop",
+  "created_at": "2026-12-22T14:50:40.722Z",
+  "changes": [
+    {
+      "sync_uuid": "150b71d7-e3e9-4a8d-8784-520d29bcd283",
+      "entity_type": "purchase",
+      "action": "update",
+      "payload": {
+        "bill_no": "PUR-47578",
+        "supplier": {
+          "name": "HAREKRISHNA MEDICAL",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "95295",
+        "bill_date": "2026-12-22",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 662.65,
+        "discount_amount": 38.71,
+        "cgst": 15.6,
+        "sgst": 15.6,
+        "igst": 0,
+        "round_off": -0.14,
+        "net_amount": 655,
+        "items": [
+          {
+            "item_sync_uuid": "babf3dfd-d815-4673-9561-3e92fbb6e939",
+            "item": {
+              "name": "PREGASON TOTAL XR TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "26L3GTA191",
+            "expiry": "2028-06",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 120,
+            "purchase_rate": 91.43,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 260.58,
+            "cgst": 6.51,
+            "sgst": 6.51,
+            "igst": 0,
+            "total_amount": 273.6
+          },
+          {
+            "item_sync_uuid": "067b2f43-bbc5-460e-8ec7-fa48bc081a56",
+            "item": {
+              "name": "ZIFI 100DT TAB",
+              "company": "FDC",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "0126J057",
+            "expiry": "2028-03",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 108.38,
+            "purchase_rate": 82.58,
+            "discount_percent": 6,
+            "gst_percent": 5,
+            "taxable_amount": 77.63,
+            "cgst": 1.94,
+            "sgst": 1.94,
+            "igst": 0,
+            "total_amount": 81.51
+          },
+          {
+            "item_sync_uuid": "d0e910ca-e44b-42a9-8c33-b81aa714fd45",
+            "item": {
+              "name": "ATOKREZ GOLD 20 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "DY001AFB",
+            "expiry": "2028-07",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 89.62,
+            "purchase_rate": 68.28,
+            "discount_percent": 6,
+            "gst_percent": 5,
+            "taxable_amount": 128.37,
+            "cgst": 3.21,
+            "sgst": 3.21,
+            "igst": 0,
+            "total_amount": 134.78
+          },
+          {
+            "item_sync_uuid": "a4667695-ab01-4822-a7b9-57e80c877597",
+            "item": {
+              "name": "CREVAST EZ 20 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "ECRE26011",
+            "expiry": "2028-08",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 222.1,
+            "purchase_rate": 169.22,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 157.37,
+            "cgst": 3.93,
+            "sgst": 3.93,
+            "igst": 0,
+            "total_amount": 165.24
+          }
+        ]
+      },
+      "created_at": "2026-12-22 14:50:38"
+    }
+  ]
+}
