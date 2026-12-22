@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797957925342-c0698ecb",
+  "device_id": "desktop",
+  "created_at": "2026-12-22T16:45:25.343Z",
+  "changes": [
+    {
+      "sync_uuid": "55165fc6-8119-4637-9791-405326cf52c2",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320778",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-22",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 104.1,
+        "discount_amount": 20.82,
+        "cgst": 1.98,
+        "sgst": 1.98,
+        "igst": 0,
+        "round_off": -0.28,
+        "other_amount": 0,
+        "net_amount": 83,
+        "payment_mode": "cash",
+        "paid_amount": 83,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "e09c159f-ce3f-4271-9b40-58b9ab12e6c1",
+            "item": {
+              "name": "FLANXIT TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 104.1
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-08",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 104.1,
+            "sale_rate": 99.14,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 79.31,
+            "cgst": 1.98,
+            "sgst": 1.98,
+            "igst": 0,
+            "total_amount": 83.28
+          }
+        ]
+      },
+      "created_at": "2026-12-22 16:45:22"
+    }
+  ]
+}
