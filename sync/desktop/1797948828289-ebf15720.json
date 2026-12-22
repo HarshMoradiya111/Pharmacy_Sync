@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797948828289-ebf15720",
+  "device_id": "desktop",
+  "created_at": "2026-12-22T14:13:48.289Z",
+  "changes": [
+    {
+      "sync_uuid": "78966c4b-2f6a-4b2e-a3e9-6574913ef558",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320735",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-22",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 120,
+        "discount_amount": 24,
+        "cgst": 5.14,
+        "sgst": 5.14,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 96,
+        "payment_mode": "cash",
+        "paid_amount": 96,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "2aee0d49-f02d-472c-a659-8d5307193c97",
+            "item": {
+              "name": "AMBRODIL S SYP",
+              "company": "ARIS",
+              "pack": "100",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 40
+            },
+            "batch_no": "SB201B086",
+            "expiry": "2028-12",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 40,
+            "sale_rate": 35.71,
+            "discount_percent": 20,
+            "gst_percent": 12,
+            "taxable_amount": 85.71,
+            "cgst": 5.14,
+            "sgst": 5.14,
+            "igst": 0,
+            "total_amount": 96
+          }
+        ]
+      },
+      "created_at": "2026-12-22 14:13:45"
+    }
+  ]
+}
