@@ -1,0 +1,109 @@
+{
+  "batch_id": "1797952941182-186a6f13",
+  "device_id": "desktop",
+  "created_at": "2026-12-22T15:22:21.182Z",
+  "changes": [
+    {
+      "sync_uuid": "09c0bd2b-b40f-44cf-9b23-ec2a52201759",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320757",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "9979418222",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-22",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 639,
+        "discount_amount": 31.95,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": -0.05,
+        "other_amount": 0,
+        "net_amount": 607,
+        "payment_mode": "cash",
+        "paid_amount": 607,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "f3112727-d64b-4acb-8a00-629ca1cb2aaf",
+            "item": {
+              "name": "FIGARO-OIL 100ML",
+              "company": "GENARAL PRODUCT",
+              "pack": "100 ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 99
+            },
+            "batch_no": "MRP-189",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 189,
+            "sale_rate": 189,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 179.55,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 179.55
+          },
+          {
+            "item_sync_uuid": "e0bef420-6015-411d-af71-83ba91f8c18a",
+            "item": {
+              "name": "JASMINE BOTTLE 200ML",
+              "company": "MARICO INDUSTRIES LTD.",
+              "pack": "200 ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 100
+            },
+            "batch_no": "MRP-100",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 100,
+            "sale_rate": 100,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 95,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 95
+          },
+          {
+            "item_sync_uuid": "e597a0b5-62e1-4f03-8380-ff8183b08b3c",
+            "item": {
+              "name": "HAIR SHAMPOO COLUR",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 350
+            },
+            "batch_no": "MRP-350",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 350,
+            "sale_rate": 350,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 332.5,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 332.5
+          }
+        ]
+      },
+      "created_at": "2026-12-22 15:22:18"
+    }
+  ]
+}
