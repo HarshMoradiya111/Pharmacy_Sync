@@ -1,0 +1,130 @@
+{
+  "batch_id": "1797947048687-abe9c9f2",
+  "device_id": "laptop",
+  "created_at": "2026-12-22T13:44:08.687Z",
+  "changes": [
+    {
+      "sync_uuid": "f2a65e02-ce8a-4d49-937d-be92ca9e94d7",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47577",
+        "supplier": {
+          "name": "HAREKRISHNA MEDICAL",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "95690",
+        "bill_date": "2026-12-22",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 847.94,
+        "discount_amount": 53.87,
+        "cgst": 19.85,
+        "sgst": 19.85,
+        "igst": 0,
+        "round_off": 0.23,
+        "net_amount": 834,
+        "items": [
+          {
+            "item_sync_uuid": "babf3dfd-d815-4673-9561-3e92fbb6e939",
+            "item": {
+              "name": "PREGASON TOTAL XR TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "26L3GTA191",
+            "expiry": "2028-06",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 120,
+            "purchase_rate": 91.43,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 260.58,
+            "cgst": 6.51,
+            "sgst": 6.51,
+            "igst": 0,
+            "total_amount": 273.6
+          },
+          {
+            "item_sync_uuid": "fc710373-294d-4de9-949e-2c8fe2d22a4e",
+            "item": {
+              "name": "KLINODERM DPR OINT 25GM",
+              "company": "TUT",
+              "pack": "25GM",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "P6019",
+            "expiry": "2028-06",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 102,
+            "purchase_rate": 77.71,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 72.27,
+            "cgst": 1.81,
+            "sgst": 1.81,
+            "igst": 0,
+            "total_amount": 75.88
+          },
+          {
+            "item_sync_uuid": "0297efb1-18d5-4249-a371-b1e25fec1929",
+            "item": {
+              "name": "ASCORIL D+ SYP 100ML",
+              "company": "GLE",
+              "pack": "100ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "11260566",
+            "expiry": "2028-03",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 158.43,
+            "purchase_rate": 120.73,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 224.56,
+            "cgst": 5.61,
+            "sgst": 5.61,
+            "igst": 0,
+            "total_amount": 235.79
+          },
+          {
+            "item_sync_uuid": "50c29e9e-3968-48b1-9b65-52380dc46162",
+            "item": {
+              "name": "SUCRAL O SYP",
+              "company": "STR",
+              "pack": "200ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "SO1630926",
+            "expiry": "2029-02",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 334,
+            "purchase_rate": 254.48,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 236.67,
+            "cgst": 5.92,
+            "sgst": 5.92,
+            "igst": 0,
+            "total_amount": 248.5
+          }
+        ]
+      },
+      "created_at": "2026-12-22 13:44:04"
+    }
+  ]
+}
