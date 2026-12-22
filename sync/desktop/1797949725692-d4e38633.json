@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797949725692-d4e38633",
+  "device_id": "desktop",
+  "created_at": "2026-12-22T14:28:45.692Z",
+  "changes": [
+    {
+      "sync_uuid": "2bc0f9d4-bdbc-4292-82a4-44427832debe",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320738",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-22",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 329.05,
+        "discount_amount": 65.81,
+        "cgst": 6.27,
+        "sgst": 6.27,
+        "igst": 0,
+        "round_off": -0.24,
+        "other_amount": 0,
+        "net_amount": 263,
+        "payment_mode": "cash",
+        "paid_amount": 263,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "a375faf7-b66c-4019-950a-7a5099b4de3c",
+            "item": {
+              "name": "GLUFORMIN-G2 FORTE TAB",
+              "company": "NICHOLAS PIRAMAL INDIA LIMITED",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 329.05
+            },
+            "batch_no": "AYK0135",
+            "expiry": "2028-07",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 329.05,
+            "sale_rate": 313.38,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 250.7,
+            "cgst": 6.27,
+            "sgst": 6.27,
+            "igst": 0,
+            "total_amount": 263.24
+          }
+        ]
+      },
+      "created_at": "2026-12-22 14:28:43"
+    }
+  ]
+}
