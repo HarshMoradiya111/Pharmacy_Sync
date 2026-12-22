@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797942563537-df05fce3",
+  "device_id": "desktop",
+  "created_at": "2026-12-22T12:29:23.537Z",
+  "changes": [
+    {
+      "sync_uuid": "b8f39164-003b-48d3-9a86-46b0ee36716d",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320709",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-22",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 234.69,
+        "discount_amount": 117.34,
+        "cgst": 2.79,
+        "sgst": 2.79,
+        "igst": 0,
+        "round_off": -0.34,
+        "other_amount": 0,
+        "net_amount": 117,
+        "payment_mode": "cash",
+        "paid_amount": 117,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "03384339-b935-464f-be0d-fb11699394d8",
+            "item": {
+              "name": "PANTOSEC-DSR CAP",
+              "company": "CIPLA LTD",
+              "pack": "10CAP",
+              "gst_percent": 5,
+              "units_per_pack": 15,
+              "mrp": 234.69
+            },
+            "batch_no": "G6444001",
+            "expiry": "2028-03",
+            "qty_packs": 1,
+            "units_sold": 15,
+            "mrp": 234.69,
+            "sale_rate": 223.51,
+            "discount_percent": 50,
+            "gst_percent": 5,
+            "taxable_amount": 111.76,
+            "cgst": 2.79,
+            "sgst": 2.79,
+            "igst": 0,
+            "total_amount": 117.34
+          }
+        ]
+      },
+      "created_at": "2026-12-22 12:29:21"
+    }
+  ]
+}
