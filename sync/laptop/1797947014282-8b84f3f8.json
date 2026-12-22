@@ -1,0 +1,222 @@
+{
+  "batch_id": "1797947014282-8b84f3f8",
+  "device_id": "laptop",
+  "created_at": "2026-12-22T13:43:34.282Z",
+  "changes": [
+    {
+      "sync_uuid": "3ff03350-f20f-473f-b9be-c6dc082123c1",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47575",
+        "supplier": {
+          "name": "SWASTIK MEDICAL AGENCY",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "26/SZ-005839",
+        "bill_date": "2026-12-22",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 1987.46,
+        "discount_amount": 184.9,
+        "cgst": 45.06,
+        "sgst": 45.06,
+        "igst": 0,
+        "round_off": 0.31,
+        "net_amount": 1893,
+        "items": [
+          {
+            "item_sync_uuid": "397cf260-2c10-420e-bd3a-a04bb18c3a1e",
+            "item": {
+              "name": "BIDIN LS EYE DROP",
+              "company": "AJANTA",
+              "pack": "5ML-ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "AD0296G",
+            "expiry": "2028-06",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 325,
+            "purchase_rate": 247.62,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 225.33,
+            "cgst": 5.63,
+            "sgst": 5.63,
+            "igst": 0,
+            "total_amount": 236.6
+          },
+          {
+            "item_sync_uuid": "4c1a965a-090d-4440-b2de-5253f1948080",
+            "item": {
+              "name": "CLINDAC A GEL",
+              "company": "RANBAXY LAB.LTD.",
+              "pack": "1*10GM",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "I26115",
+            "expiry": "2028-09",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 285,
+            "purchase_rate": 217.14,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 201.94,
+            "cgst": 5.05,
+            "sgst": 5.05,
+            "igst": 0,
+            "total_amount": 212.04
+          },
+          {
+            "item_sync_uuid": "4dc876bc-8499-4960-a303-07cb45d4682a",
+            "item": {
+              "name": "DORZOX EYE DROP",
+              "company": "CIPLA LTD",
+              "pack": "5 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "5C80258",
+            "expiry": "2027-06",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 583,
+            "purchase_rate": 416.41,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 387.26,
+            "cgst": 9.68,
+            "sgst": 9.68,
+            "igst": 0,
+            "total_amount": 406.62
+          },
+          {
+            "item_sync_uuid": "f74fa137-8988-49cd-b8bd-70a0468688f7",
+            "item": {
+              "name": "LEVOCET M SYP",
+              "company": "HETERO",
+              "pack": "1X30ML-",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "LCE26005",
+            "expiry": "2028-04",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 124.6,
+            "purchase_rate": 94.95,
+            "discount_percent": 16,
+            "gst_percent": 5,
+            "taxable_amount": 79.76,
+            "cgst": 1.99,
+            "sgst": 1.99,
+            "igst": 0,
+            "total_amount": 83.75
+          },
+          {
+            "item_sync_uuid": "8c06a79d-0234-490c-ab74-c98ee7152f18",
+            "item": {
+              "name": "OPOX 200 TAB",
+              "company": "HETERO",
+              "pack": "1X10-TAE",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "HH2602066",
+            "expiry": "2028-01",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 148.5,
+            "purchase_rate": 113.14,
+            "discount_percent": 16,
+            "gst_percent": 5,
+            "taxable_amount": 190.08,
+            "cgst": 4.75,
+            "sgst": 4.75,
+            "igst": 0,
+            "total_amount": 199.58
+          },
+          {
+            "item_sync_uuid": "0913e025-36c4-4830-aeca-74bd4d7481f5",
+            "item": {
+              "name": "TRIBET 2 MG TAB",
+              "company": "NICHOL",
+              "pack": "1X10-TAE",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "AJM0133",
+            "expiry": "2028-05",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 413.58,
+            "purchase_rate": 315.15,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 573.57,
+            "cgst": 14.34,
+            "sgst": 14.34,
+            "igst": 0,
+            "total_amount": 602.25
+          },
+          {
+            "item_sync_uuid": "9cc882ca-aa4a-4ea3-8e5f-3ea64f03df88",
+            "item": {
+              "name": "BETACARD AM TAB",
+              "company": "TORREN",
+              "pack": "1X10-TAE",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "2173M014",
+            "expiry": "2027-10",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 45.56,
+            "purchase_rate": 34.71,
+            "discount_percent": 6,
+            "gst_percent": 5,
+            "taxable_amount": 65.25,
+            "cgst": 1.63,
+            "sgst": 1.63,
+            "igst": 0,
+            "total_amount": 68.52
+          },
+          {
+            "item_sync_uuid": "10869a65-efab-4207-8d19-d4a69e64f87f",
+            "item": {
+              "name": "SALINE NASAL DROP",
+              "company": "WEST-C",
+              "pack": "1X10ML-",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "GS2629",
+            "expiry": "2029-03",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 56,
+            "purchase_rate": 42.67,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 79.37,
+            "cgst": 1.98,
+            "sgst": 1.98,
+            "igst": 0,
+            "total_amount": 83.33
+          }
+        ]
+      },
+      "created_at": "2026-12-22 13:43:31"
+    }
+  ]
+}
