@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797945786458-99540c32",
+  "device_id": "desktop",
+  "created_at": "2026-12-22T13:23:06.458Z",
+  "changes": [
+    {
+      "sync_uuid": "ae04440a-0701-44a1-befc-6519ac02ac6a",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320716",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-22",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 190,
+        "discount_amount": 38,
+        "cgst": 3.62,
+        "sgst": 3.62,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 152,
+        "payment_mode": "cash",
+        "paid_amount": 152,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "b52bfe9d-140a-41f6-8605-59ddecee5aa4",
+            "item": {
+              "name": "CREMOPEN PLUS SYRUP.170ML",
+              "company": "MOR",
+              "pack": "1X170",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 190
+            },
+            "batch_no": "B6I0754",
+            "expiry": "2028-08",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 190,
+            "sale_rate": 180.95,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 144.76,
+            "cgst": 3.62,
+            "sgst": 3.62,
+            "igst": 0,
+            "total_amount": 152
+          }
+        ]
+      },
+      "created_at": "2026-12-22 13:23:03"
+    }
+  ]
+}
