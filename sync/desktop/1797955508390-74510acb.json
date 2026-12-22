@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797955508390-74510acb",
+  "device_id": "desktop",
+  "created_at": "2026-12-22T16:05:08.390Z",
+  "changes": [
+    {
+      "sync_uuid": "71606550-2b2e-48bf-8c3d-ca84a4f02017",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320770",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-22",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 117,
+        "discount_amount": 5.85,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": -0.15,
+        "other_amount": 0,
+        "net_amount": 111,
+        "payment_mode": "cash",
+        "paid_amount": 111,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "b4769791-4943-4b46-9607-a8dba4cba6b8",
+            "item": {
+              "name": "PAMPERS AB LG 18P",
+              "company": "PROCTER & GEMBLE LTD.",
+              "pack": "18PCS",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 98
+            },
+            "batch_no": "MRP-117",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 117,
+            "sale_rate": 117,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 111.15,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 111.15
+          }
+        ]
+      },
+      "created_at": "2026-12-22 16:05:06"
+    }
+  ]
+}
