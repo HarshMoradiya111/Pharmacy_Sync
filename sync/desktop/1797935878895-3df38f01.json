@@ -1,0 +1,61 @@
+{
+  "batch_id": "1797935878895-3df38f01",
+  "device_id": "desktop",
+  "created_at": "2026-12-22T10:37:58.895Z",
+  "changes": [
+    {
+      "sync_uuid": "4870e74d-59c4-494b-bf4c-d77f84df2a6d",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320692",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-22",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 177,
+        "discount_amount": 35.4,
+        "cgst": 3.37,
+        "sgst": 3.37,
+        "igst": 0,
+        "round_off": 0.4,
+        "other_amount": 8,
+        "net_amount": 150,
+        "payment_mode": "cash",
+        "paid_amount": 150,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "8993f84b-e5e4-4a95-a264-24f9a86a64a8",
+            "item": {
+              "name": "DENTAL 91 ENAMEL PRO 100GM",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 177
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-05",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 177,
+            "sale_rate": 168.57,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 134.86,
+            "cgst": 3.37,
+            "sgst": 3.37,
+            "igst": 0,
+            "total_amount": 141.6
+          }
+        ]
+      },
+      "created_at": "2026-12-22 10:37:55"
+    }
+  ]
+}
