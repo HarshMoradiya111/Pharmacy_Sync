@@ -1,0 +1,85 @@
+{
+  "batch_id": "1797940822580-fbe34b5e",
+  "device_id": "desktop",
+  "created_at": "2026-12-22T12:00:22.581Z",
+  "changes": [
+    {
+      "sync_uuid": "5d30611a-c7cc-4b1a-9a5a-5a1437043e1e",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320702",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-22",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 73.98,
+        "discount_amount": 4.8,
+        "cgst": 4.27,
+        "sgst": 4.27,
+        "igst": 0,
+        "round_off": -0.18,
+        "other_amount": 0,
+        "net_amount": 69,
+        "payment_mode": "cash",
+        "paid_amount": 69,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "8c2608f9-d7ca-4008-bfbd-ec3696c4af53",
+            "item": {
+              "name": "V WASH PLUS 100ML",
+              "company": "GLENMARK GENERIC LTD",
+              "pack": "",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 215
+            },
+            "batch_no": "B229",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 50,
+            "sale_rate": 42.37,
+            "discount_percent": 0,
+            "gst_percent": 18,
+            "taxable_amount": 42.37,
+            "cgst": 3.81,
+            "sgst": 3.81,
+            "igst": 0,
+            "total_amount": 50
+          },
+          {
+            "item_sync_uuid": "d8985918-0b39-4bc3-b787-a2009cb5a3b2",
+            "item": {
+              "name": "OTI EAR DROP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 23.98
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-05",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 23.98,
+            "sale_rate": 22.84,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 18.27,
+            "cgst": 0.46,
+            "sgst": 0.46,
+            "igst": 0,
+            "total_amount": 19.18
+          }
+        ]
+      },
+      "created_at": "2026-12-22 12:00:20"
+    }
+  ]
+}
