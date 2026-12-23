@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798031907627-8db76a8a",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T13:18:27.627Z",
+  "changes": [
+    {
+      "sync_uuid": "8554a7ed-30ed-44d2-87fd-4d2aa4c63f20",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320827",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 109,
+        "discount_amount": 5.45,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0.45,
+        "other_amount": 0,
+        "net_amount": 104,
+        "payment_mode": "cash",
+        "paid_amount": 104,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "67d32caf-36c8-44fb-9a76-310921fc57ed",
+            "item": {
+              "name": "DETTOL HAND WASH LIQVIDE",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 109
+            },
+            "batch_no": "MRP-109",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 109,
+            "sale_rate": 109,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 103.55,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 103.55
+          }
+        ]
+      },
+      "created_at": "2026-12-23 13:18:25"
+    }
+  ]
+}
