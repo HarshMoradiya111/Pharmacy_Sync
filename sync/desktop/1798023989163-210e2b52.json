@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798023989163-210e2b52",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T11:06:29.164Z",
+  "changes": [
+    {
+      "sync_uuid": "c456a2df-0441-43e8-a884-12af3dec9f00",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320802",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 42.24,
+        "discount_amount": 8.45,
+        "cgst": 0.8,
+        "sgst": 0.8,
+        "igst": 0,
+        "round_off": 0.21,
+        "other_amount": 0,
+        "net_amount": 34,
+        "payment_mode": "cash",
+        "paid_amount": 34,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "31a84f0f-5efc-4348-bfcf-867d0076551b",
+            "item": {
+              "name": "GLYCOMET SR 500  TAB",
+              "company": "USV LTD.",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 42.24
+            },
+            "batch_no": "28024353",
+            "expiry": "2029-05",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 42.24,
+            "sale_rate": 40.23,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 32.18,
+            "cgst": 0.8,
+            "sgst": 0.8,
+            "igst": 0,
+            "total_amount": 33.79
+          }
+        ]
+      },
+      "created_at": "2026-12-23 11:06:26"
+    }
+  ]
+}
