@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798036589890-a3b0042a",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T14:36:29.890Z",
+  "changes": [
+    {
+      "sync_uuid": "8d0eca45-2eaf-43e8-99da-ed56affda064",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320844",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 95,
+        "discount_amount": 4.75,
+        "cgst": 2.15,
+        "sgst": 2.15,
+        "igst": 0,
+        "round_off": -0.25,
+        "other_amount": 0,
+        "net_amount": 90,
+        "payment_mode": "cash",
+        "paid_amount": 90,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "5e72a4df-6fc8-47a4-a403-1b89e049e0f6",
+            "item": {
+              "name": "FLO KIDS PAST",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 95
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 95,
+            "sale_rate": 90.48,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 85.95,
+            "cgst": 2.15,
+            "sgst": 2.15,
+            "igst": 0,
+            "total_amount": 90.25
+          }
+        ]
+      },
+      "created_at": "2026-12-23 14:36:27"
+    }
+  ]
+}
