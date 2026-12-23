@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798042265629-2a18dfa1",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T16:11:05.629Z",
+  "changes": [
+    {
+      "sync_uuid": "00bed53d-3a96-4d29-8969-76d0ff5364e7",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320875",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 138.6,
+        "discount_amount": 27.72,
+        "cgst": 2.64,
+        "sgst": 2.64,
+        "igst": 0,
+        "round_off": 0.12,
+        "other_amount": 0,
+        "net_amount": 111,
+        "payment_mode": "cash",
+        "paid_amount": 111,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "6cdab2fc-1f28-404e-a65b-c5b78c3ec581",
+            "item": {
+              "name": "FORACORT 100 ROTACAP",
+              "company": "CIPLA LTD",
+              "pack": "30 CAP",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 138.6
+            },
+            "batch_no": "5SA1680",
+            "expiry": "2027-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 138.6,
+            "sale_rate": 132,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 105.6,
+            "cgst": 2.64,
+            "sgst": 2.64,
+            "igst": 0,
+            "total_amount": 110.88
+          }
+        ]
+      },
+      "created_at": "2026-12-23 16:11:03"
+    }
+  ]
+}
