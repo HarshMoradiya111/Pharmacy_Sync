@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798043174700-586e63a9",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T16:26:14.700Z",
+  "changes": [
+    {
+      "sync_uuid": "d9600dde-ffad-483d-a008-108f356b3eba",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320878",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 810,
+        "discount_amount": 162,
+        "cgst": 15.43,
+        "sgst": 15.43,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 648,
+        "payment_mode": "cash",
+        "paid_amount": 648,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "87d6ccaf-10d8-4bb0-b258-5e4d448401fc",
+            "item": {
+              "name": "CYRA-LS TAB",
+              "company": "SYSTOPIC LAB.PVT.LTD.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 118
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 8,
+            "units_sold": 8,
+            "mrp": 101.25,
+            "sale_rate": 96.43,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 617.14,
+            "cgst": 15.43,
+            "sgst": 15.43,
+            "igst": 0,
+            "total_amount": 648
+          }
+        ]
+      },
+      "created_at": "2026-12-23 16:26:13"
+    }
+  ]
+}
