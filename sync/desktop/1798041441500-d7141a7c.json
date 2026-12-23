@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798041441500-d7141a7c",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T15:57:21.500Z",
+  "changes": [
+    {
+      "sync_uuid": "d2689986-2791-41af-a4e6-c1ce44694bf0",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320871",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 117.37,
+        "discount_amount": 23.47,
+        "cgst": 2.24,
+        "sgst": 2.24,
+        "igst": 0,
+        "round_off": 0.1,
+        "other_amount": 0,
+        "net_amount": 94,
+        "payment_mode": "cash",
+        "paid_amount": 94,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "c931dcff-c258-4b48-be3b-ef6e1df0bf68",
+            "item": {
+              "name": "WIKORYL SYRUP",
+              "company": "ALEMBIC LIMITED",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 117.37
+            },
+            "batch_no": "2613000002",
+            "expiry": "2029-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 117.37,
+            "sale_rate": 111.78,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 89.42,
+            "cgst": 2.24,
+            "sgst": 2.24,
+            "igst": 0,
+            "total_amount": 93.9
+          }
+        ]
+      },
+      "created_at": "2026-12-23 15:57:18"
+    }
+  ]
+}
