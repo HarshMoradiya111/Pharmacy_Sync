@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798024468021-ee06b9fe",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T11:14:28.021Z",
+  "changes": [
+    {
+      "sync_uuid": "e69a46fa-1670-412a-856a-0b67a2ed145e",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320803",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 56.34,
+        "discount_amount": 11.27,
+        "cgst": 1.07,
+        "sgst": 1.07,
+        "igst": 0,
+        "round_off": -0.07,
+        "other_amount": 0,
+        "net_amount": 45,
+        "payment_mode": "cash",
+        "paid_amount": 45,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "f89cb92b-4d40-45f0-8ad4-6fbb2f976d61",
+            "item": {
+              "name": "STAMLO-2.5MG TAB",
+              "company": "DR.REDDY'S  LABORATORIES LTD.",
+              "pack": "15 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 60.1
+            },
+            "batch_no": "E2402959",
+            "expiry": "2027-10",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 56.34,
+            "sale_rate": 53.66,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 42.93,
+            "cgst": 1.07,
+            "sgst": 1.07,
+            "igst": 0,
+            "total_amount": 45.07
+          }
+        ]
+      },
+      "created_at": "2026-12-23 11:14:25"
+    }
+  ]
+}
