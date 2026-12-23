@@ -1,0 +1,157 @@
+{
+  "batch_id": "1798035756620-7b592fdc",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T14:22:36.621Z",
+  "changes": [
+    {
+      "sync_uuid": "8c246e3a-f2cf-4c0d-9de7-2dad160f7bfa",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320839",
+        "customer": null,
+        "customer_name": "hardik bhai",
+        "customer_phone": "7874939534",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 3446.8,
+        "discount_amount": 861.7,
+        "cgst": 61.55,
+        "sgst": 61.55,
+        "igst": 0,
+        "round_off": -0.1,
+        "other_amount": 0,
+        "net_amount": 2585,
+        "payment_mode": "cash",
+        "paid_amount": 2585,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "18d4ac10-219d-44e3-b9bd-87197b42e761",
+            "item": {
+              "name": "TRI VOGLIZAR 0.2/2",
+              "company": "SPEC",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 123.2
+            },
+            "batch_no": "ST26-2450",
+            "expiry": "2028-06",
+            "qty_packs": 12,
+            "units_sold": 12,
+            "mrp": 123.2,
+            "sale_rate": 117.33,
+            "discount_percent": 25,
+            "gst_percent": 5,
+            "taxable_amount": 1056,
+            "cgst": 26.4,
+            "sgst": 26.4,
+            "igst": 0,
+            "total_amount": 1108.8
+          },
+          {
+            "item_sync_uuid": "0306f1be-4111-4d41-bf57-a582f422d28a",
+            "item": {
+              "name": "NEBICIA AM TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 70.31
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-02",
+            "qty_packs": 6,
+            "units_sold": 6,
+            "mrp": 75,
+            "sale_rate": 71.43,
+            "discount_percent": 25,
+            "gst_percent": 5,
+            "taxable_amount": 321.43,
+            "cgst": 8.04,
+            "sgst": 8.04,
+            "igst": 0,
+            "total_amount": 337.5
+          },
+          {
+            "item_sync_uuid": "fa064b2d-cfa3-4125-8cb4-b0d6aeb797d6",
+            "item": {
+              "name": "CONFERT M TAB",
+              "company": "ALINOL",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 270
+            },
+            "batch_no": "2042",
+            "expiry": "2027-05",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 270,
+            "sale_rate": 257.14,
+            "discount_percent": 25,
+            "gst_percent": 5,
+            "taxable_amount": 385.71,
+            "cgst": 9.64,
+            "sgst": 9.64,
+            "igst": 0,
+            "total_amount": 405
+          },
+          {
+            "item_sync_uuid": "019eeb4c-a657-4a9a-a9a9-d8292346483d",
+            "item": {
+              "name": "ECOSPRIN-GOLD 20 CAP",
+              "company": "USV LTD.",
+              "pack": "15TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 199.75
+            },
+            "batch_no": "EGTC24034",
+            "expiry": "2027-12",
+            "qty_packs": 4,
+            "units_sold": 4,
+            "mrp": 199.75,
+            "sale_rate": 190.24,
+            "discount_percent": 25,
+            "gst_percent": 5,
+            "taxable_amount": 570.71,
+            "cgst": 14.27,
+            "sgst": 14.27,
+            "igst": 0,
+            "total_amount": 599.25
+          },
+          {
+            "item_sync_uuid": "b152a9e8-67cf-4587-a107-c3a80def4235",
+            "item": {
+              "name": "SITASPEC TRIO TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 179.4
+            },
+            "batch_no": "MT254007B",
+            "expiry": "2028-04",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 179.4,
+            "sale_rate": 170.86,
+            "discount_percent": 25,
+            "gst_percent": 5,
+            "taxable_amount": 128.14,
+            "cgst": 3.2,
+            "sgst": 3.2,
+            "igst": 0,
+            "total_amount": 134.55
+          }
+        ]
+      },
+      "created_at": "2026-12-23 14:22:33"
+    }
+  ]
+}
