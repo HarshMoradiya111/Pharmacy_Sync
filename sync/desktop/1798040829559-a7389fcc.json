@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798040829559-a7389fcc",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T15:47:09.559Z",
+  "changes": [
+    {
+      "sync_uuid": "20bdd508-bd61-4390-a82f-f15ed07b3128",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320867",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 66.36,
+        "discount_amount": 13.27,
+        "cgst": 1.26,
+        "sgst": 1.26,
+        "igst": 0,
+        "round_off": -0.09,
+        "other_amount": 0,
+        "net_amount": 53,
+        "payment_mode": "cash",
+        "paid_amount": 53,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "8129b6a0-146a-4c7d-874f-6da2b3835881",
+            "item": {
+              "name": "UDP-AT-TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "14 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 33.18
+            },
+            "batch_no": "240410367",
+            "expiry": "2028-06",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 33.18,
+            "sale_rate": 31.6,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 50.56,
+            "cgst": 1.26,
+            "sgst": 1.26,
+            "igst": 0,
+            "total_amount": 53.09
+          }
+        ]
+      },
+      "created_at": "2026-12-23 15:47:07"
+    }
+  ]
+}
