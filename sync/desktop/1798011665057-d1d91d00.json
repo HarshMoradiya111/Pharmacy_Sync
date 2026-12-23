@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798011665057-d1d91d00",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T07:41:05.057Z",
+  "changes": [
+    {
+      "sync_uuid": "7b97b756-a621-4b18-ba17-7ff5af52ecf8",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320794",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 605.75,
+        "discount_amount": 121.15,
+        "cgst": 11.54,
+        "sgst": 11.54,
+        "igst": 0,
+        "round_off": 0.4,
+        "other_amount": 0,
+        "net_amount": 485,
+        "payment_mode": "cash",
+        "paid_amount": 485,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "8502d55e-f52e-489b-bc08-f6107cf659a1",
+            "item": {
+              "name": "N-B PLUS D3 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 130
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-07",
+            "qty_packs": 2,
+            "units_sold": 20,
+            "mrp": 130,
+            "sale_rate": 123.81,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 198.1,
+            "cgst": 4.95,
+            "sgst": 4.95,
+            "igst": 0,
+            "total_amount": 208
+          },
+          {
+            "item_sync_uuid": "7d971b3d-02a9-4219-b08a-f8101a9e1635",
+            "item": {
+              "name": "HCQS-300MG TAB",
+              "company": "IPCA LAB.LTD.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 345.75
+            },
+            "batch_no": "GPI062013BH",
+            "expiry": "2028-05",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 345.75,
+            "sale_rate": 329.29,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 263.43,
+            "cgst": 6.59,
+            "sgst": 6.59,
+            "igst": 0,
+            "total_amount": 276.6
+          }
+        ]
+      },
+      "created_at": "2026-12-23 07:41:02"
+    }
+  ]
+}
