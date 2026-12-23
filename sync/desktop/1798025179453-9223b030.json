@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798025179453-9223b030",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T11:26:19.453Z",
+  "changes": [
+    {
+      "sync_uuid": "c89e00e1-7586-42e3-9a93-5304dfb7e378",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320807",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 103.6,
+        "discount_amount": 20.72,
+        "cgst": 1.97,
+        "sgst": 1.97,
+        "igst": 0,
+        "round_off": 0.12,
+        "other_amount": 0,
+        "net_amount": 83,
+        "payment_mode": "cash",
+        "paid_amount": 83,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "18d7c139-9085-4af7-b7b4-65c1dc9ea62e",
+            "item": {
+              "name": "LTK-AM TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 51.8
+            },
+            "batch_no": "221210980",
+            "expiry": "2028-04",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 51.8,
+            "sale_rate": 49.33,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 78.93,
+            "cgst": 1.97,
+            "sgst": 1.97,
+            "igst": 0,
+            "total_amount": 82.88
+          }
+        ]
+      },
+      "created_at": "2026-12-23 11:26:17"
+    }
+  ]
+}
