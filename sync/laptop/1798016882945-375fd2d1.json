@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798016882945-375fd2d1",
+  "device_id": "laptop",
+  "created_at": "2026-12-23T09:08:02.945Z",
+  "changes": [
+    {
+      "sync_uuid": "312b90b7-d29c-40a0-8703-f389181b1622",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47584",
+        "supplier": {
+          "name": "BHOOLA DISTRIBUTORS",
+          "type": "supplier",
+          "phone": "9824295280",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "67398",
+        "bill_date": "2026-12-22",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 303,
+        "discount_amount": 0,
+        "cgst": 7.58,
+        "sgst": 7.58,
+        "igst": 0,
+        "round_off": -0.15,
+        "net_amount": 318,
+        "items": [
+          {
+            "item_sync_uuid": "19a1823a-0f73-4e38-8845-afa142f765da",
+            "item": {
+              "name": "SENSODYNE PRO KIDS BU",
+              "company": "",
+              "pack": "70GM",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "BGC260004",
+            "expiry": "2028-01",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 175,
+            "purchase_rate": 151.5,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 303,
+            "cgst": 7.58,
+            "sgst": 7.58,
+            "igst": 0,
+            "total_amount": 318.15
+          }
+        ]
+      },
+      "created_at": "2026-12-23 09:07:58"
+    }
+  ]
+}
