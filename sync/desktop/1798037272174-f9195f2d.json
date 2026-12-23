@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798037272174-f9195f2d",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T14:47:52.174Z",
+  "changes": [
+    {
+      "sync_uuid": "3baee3e3-1693-48e4-a124-0769d9351f81",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320846",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 148.9,
+        "discount_amount": 29.78,
+        "cgst": 2.84,
+        "sgst": 2.84,
+        "igst": 0,
+        "round_off": -0.12,
+        "other_amount": 0,
+        "net_amount": 119,
+        "payment_mode": "cash",
+        "paid_amount": 119,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "508fe4cc-7ca6-458b-a245-cf0fd6788930",
+            "item": {
+              "name": "OMNIGEL 35GM SPREY",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "35 GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 148.91
+            },
+            "batch_no": "S",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 148.9,
+            "sale_rate": 141.81,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 113.45,
+            "cgst": 2.84,
+            "sgst": 2.84,
+            "igst": 0,
+            "total_amount": 119.12
+          }
+        ]
+      },
+      "created_at": "2026-12-23 14:47:48"
+    }
+  ]
+}
