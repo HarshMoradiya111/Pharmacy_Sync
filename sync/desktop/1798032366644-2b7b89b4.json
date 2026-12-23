@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798032366644-2b7b89b4",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T13:26:06.644Z",
+  "changes": [
+    {
+      "sync_uuid": "1c3df59d-6d20-4616-9461-05a088bf264e",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320829",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 75,
+        "discount_amount": 15,
+        "cgst": 1.43,
+        "sgst": 1.43,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 60,
+        "payment_mode": "cash",
+        "paid_amount": 60,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "53ec0824-8885-496c-b84c-7bf15bcabfd3",
+            "item": {
+              "name": "ATAROCK 25 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "15",
+              "gst_percent": 5,
+              "units_per_pack": 15,
+              "mrp": 75
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-08",
+            "qty_packs": 1,
+            "units_sold": 15,
+            "mrp": 75,
+            "sale_rate": 71.43,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 57.14,
+            "cgst": 1.43,
+            "sgst": 1.43,
+            "igst": 0,
+            "total_amount": 60
+          }
+        ]
+      },
+      "created_at": "2026-12-23 13:26:04"
+    }
+  ]
+}
