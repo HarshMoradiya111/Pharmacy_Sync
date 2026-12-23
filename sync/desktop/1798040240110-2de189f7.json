@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798040240110-2de189f7",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T15:37:20.110Z",
+  "changes": [
+    {
+      "sync_uuid": "c2a95559-a93e-49a1-91b5-ba44c29fcc7c",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320862",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 484.5,
+        "discount_amount": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0.5,
+        "other_amount": 0,
+        "net_amount": 485,
+        "payment_mode": "cash",
+        "paid_amount": 485,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "f02804f8-7798-4c7a-b8f8-2798c57ebd45",
+            "item": {
+              "name": "SLIMTONE-CAP",
+              "company": "GERMAN REMEDIES LTD.",
+              "pack": "10CAP",
+              "gst_percent": 0,
+              "units_per_pack": 10,
+              "mrp": 161.5
+            },
+            "batch_no": "STORE",
+            "expiry": "2029-12",
+            "qty_packs": 3,
+            "units_sold": 30,
+            "mrp": 161.5,
+            "sale_rate": 161.5,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 484.5,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 484.5
+          }
+        ]
+      },
+      "created_at": "2026-12-23 15:37:17"
+    }
+  ]
+}
