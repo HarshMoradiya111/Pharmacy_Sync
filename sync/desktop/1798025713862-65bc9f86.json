@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798025713862-65bc9f86",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T11:35:13.862Z",
+  "changes": [
+    {
+      "sync_uuid": "e8c3720d-e412-4141-9275-cf0e8cc741ce",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320809",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 312,
+        "discount_amount": 138,
+        "cgst": 5.57,
+        "sgst": 5.57,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 174,
+        "payment_mode": "cash",
+        "paid_amount": 174,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "68e18312-b20b-423c-879e-33f8f239b168",
+            "item": {
+              "name": "ITRATEK-200 CAP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 236.25
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-03",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 252,
+            "sale_rate": 240,
+            "discount_percent": 50,
+            "gst_percent": 5,
+            "taxable_amount": 120,
+            "cgst": 3,
+            "sgst": 3,
+            "igst": 0,
+            "total_amount": 126
+          },
+          {
+            "item_sync_uuid": "2319e72e-2ec4-4332-8b22-2a2b99e5558d",
+            "item": {
+              "name": "GEENLEE TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 12,
+              "units_per_pack": 10,
+              "mrp": 60
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-05",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 60,
+            "sale_rate": 53.57,
+            "discount_percent": 20,
+            "gst_percent": 12,
+            "taxable_amount": 42.86,
+            "cgst": 2.57,
+            "sgst": 2.57,
+            "igst": 0,
+            "total_amount": 48
+          }
+        ]
+      },
+      "created_at": "2026-12-23 11:35:11"
+    }
+  ]
+}
