@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798040352322-a1d2b1bd",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T15:39:12.322Z",
+  "changes": [
+    {
+      "sync_uuid": "528d7eba-f4fd-40ee-9c01-3322a813ba55",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320864",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 561.52,
+        "discount_amount": 130.7,
+        "cgst": 10.26,
+        "sgst": 10.26,
+        "igst": 0,
+        "round_off": 0.18,
+        "other_amount": -25,
+        "net_amount": 406,
+        "payment_mode": "cash",
+        "paid_amount": 406,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "78d5e344-8928-4d86-90ea-3b5f30ed649a",
+            "item": {
+              "name": "TELMIRIDE-H TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 39.7
+            },
+            "batch_no": "260310272",
+            "expiry": "2028-05",
+            "qty_packs": 6,
+            "units_sold": 6,
+            "mrp": 39.7,
+            "sale_rate": 37.81,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 181.49,
+            "cgst": 4.54,
+            "sgst": 4.54,
+            "igst": 0,
+            "total_amount": 190.56
+          },
+          {
+            "item_sync_uuid": "1d6a5258-b51d-4773-a403-e9a2b935b84a",
+            "item": {
+              "name": "ECOSPRIN-AV-75MG CAP",
+              "company": "USV LTD.",
+              "pack": "15cap",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 61.22
+            },
+            "batch_no": "28025985",
+            "expiry": "2028-01",
+            "qty_packs": 4,
+            "units_sold": 4,
+            "mrp": 65.5,
+            "sale_rate": 62.38,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 199.62,
+            "cgst": 4.99,
+            "sgst": 4.99,
+            "igst": 0,
+            "total_amount": 209.6
+          },
+          {
+            "item_sync_uuid": "7a1dab7d-919d-43ba-b5ce-8c9b57c4216c",
+            "item": {
+              "name": "OMEPRAZOLE CAP",
+              "company": "CADILA GENERIC",
+              "pack": "10 CAP",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 30.66
+            },
+            "batch_no": "123 (30.66)",
+            "expiry": "2027-08",
+            "qty_packs": 2,
+            "units_sold": 20,
+            "mrp": 30.66,
+            "sale_rate": 29.2,
+            "discount_percent": 50,
+            "gst_percent": 5,
+            "taxable_amount": 29.2,
+            "cgst": 0.73,
+            "sgst": 0.73,
+            "igst": 0,
+            "total_amount": 30.66
+          }
+        ]
+      },
+      "created_at": "2026-12-23 15:39:09"
+    }
+  ]
+}
