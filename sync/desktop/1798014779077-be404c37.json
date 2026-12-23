@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798014779077-be404c37",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T08:32:59.077Z",
+  "changes": [
+    {
+      "sync_uuid": "d0e3237e-6693-4415-91bb-6057a6379b7f",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320797",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 92.67,
+        "discount_amount": 8.91,
+        "cgst": 1.99,
+        "sgst": 1.99,
+        "igst": 0,
+        "round_off": 0.24,
+        "other_amount": 0,
+        "net_amount": 84,
+        "payment_mode": "cash",
+        "paid_amount": 84,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "9c2af26e-36b2-48bc-a4d9-faa924de6fd6",
+            "item": {
+              "name": "NIMESON-P TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 46.69
+            },
+            "batch_no": "240210132",
+            "expiry": "2027-01",
+            "qty_packs": 0,
+            "units_sold": 6,
+            "mrp": 38.63,
+            "sale_rate": 36.79,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 22.07,
+            "cgst": 0.55,
+            "sgst": 0.55,
+            "igst": 0,
+            "total_amount": 23.18
+          },
+          {
+            "item_sync_uuid": "f1321b6e-538a-4e49-a931-08543e092c3c",
+            "item": {
+              "name": "AZEE-250MG TAB",
+              "company": "PROTEC (CIPLA)",
+              "pack": "6 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 125.46
+            },
+            "batch_no": "2SN1163",
+            "expiry": "2027-03",
+            "qty_packs": 0,
+            "units_sold": 4,
+            "mrp": 124.63,
+            "sale_rate": 118.7,
+            "discount_percent": 10,
+            "gst_percent": 5,
+            "taxable_amount": 42.73,
+            "cgst": 1.07,
+            "sgst": 1.07,
+            "igst": 0,
+            "total_amount": 44.87
+          },
+          {
+            "item_sync_uuid": "d6fb9a8e-1e93-4b16-80eb-6e9ea5c09633",
+            "item": {
+              "name": "L DIO 1 M TAB",
+              "company": "UNISO",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 49.1
+            },
+            "batch_no": "260610741",
+            "expiry": "2028-05",
+            "qty_packs": 0,
+            "units_sold": 0.4,
+            "mrp": 49.1,
+            "sale_rate": 46.76,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 14.96,
+            "cgst": 0.37,
+            "sgst": 0.37,
+            "igst": 0,
+            "total_amount": 15.71
+          }
+        ]
+      },
+      "created_at": "2026-12-23 08:32:55"
+    }
+  ]
+}
