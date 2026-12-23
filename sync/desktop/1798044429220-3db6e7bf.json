@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798044429220-3db6e7bf",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T16:47:09.220Z",
+  "changes": [
+    {
+      "sync_uuid": "5bf9a98e-99fa-49cf-abac-7c387e78af02",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320886",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 26.58,
+        "discount_amount": 5.32,
+        "cgst": 0.51,
+        "sgst": 0.51,
+        "igst": 0,
+        "round_off": -0.26,
+        "other_amount": 0,
+        "net_amount": 21,
+        "payment_mode": "cash",
+        "paid_amount": 21,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "e788b53d-8945-4897-8d01-f18f975767fa",
+            "item": {
+              "name": "PPSON-D CAP",
+              "company": "UNISON PHARMA.",
+              "pack": "10CAP",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 58.4
+            },
+            "batch_no": "241211063",
+            "expiry": "2028-04",
+            "qty_packs": 0,
+            "units_sold": 5,
+            "mrp": 53.16,
+            "sale_rate": 50.63,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 20.25,
+            "cgst": 0.51,
+            "sgst": 0.51,
+            "igst": 0,
+            "total_amount": 21.26
+          }
+        ]
+      },
+      "created_at": "2026-12-23 16:47:06"
+    }
+  ]
+}
