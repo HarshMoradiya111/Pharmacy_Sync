@@ -1,0 +1,247 @@
+{
+  "batch_id": "1798004769080-2905a77a",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T05:46:09.081Z",
+  "changes": [
+    {
+      "sync_uuid": "6685a2d5-a0bc-4792-9a4e-72c485962744",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320785",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 68,
+        "discount_amount": 3.4,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0.4,
+        "other_amount": 0,
+        "net_amount": 65,
+        "payment_mode": "cash",
+        "paid_amount": 65,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "e3736207-5839-4e91-b87a-c4d0e3854c70",
+            "item": {
+              "name": "COLGATE COBACA 175 GM 68",
+              "company": "",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 68
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 68,
+            "sale_rate": 68,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 64.6,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 64.6
+          }
+        ]
+      },
+      "created_at": "2026-12-23 04:48:20"
+    },
+    {
+      "sync_uuid": "923e2cd8-326a-4d87-a3bb-1bdaed93835f",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320786",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 195.16,
+        "discount_amount": 39.03,
+        "cgst": 3.72,
+        "sgst": 3.72,
+        "igst": 0,
+        "round_off": -0.13,
+        "other_amount": 0,
+        "net_amount": 156,
+        "payment_mode": "cash",
+        "paid_amount": 156,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "d4a18c27-f55f-4a80-b84c-fbea20738d68",
+            "item": {
+              "name": "BRO-ZEDEX SYRUP",
+              "company": "WOCKHARDT LTD.",
+              "pack": "100 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 195.16
+            },
+            "batch_no": "D240681",
+            "expiry": "2028-04",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 195.16,
+            "sale_rate": 185.87,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 148.69,
+            "cgst": 3.72,
+            "sgst": 3.72,
+            "igst": 0,
+            "total_amount": 156.13
+          }
+        ]
+      },
+      "created_at": "2026-12-23 05:04:36"
+    },
+    {
+      "sync_uuid": "2a57bc53-37ed-4eca-8355-0bcb343b7c1a",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320787",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 247.97,
+        "discount_amount": 49.59,
+        "cgst": 4.72,
+        "sgst": 4.72,
+        "igst": 0,
+        "round_off": -0.38,
+        "other_amount": 0,
+        "net_amount": 198,
+        "payment_mode": "cash",
+        "paid_amount": 198,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "39c72205-d1d8-4f31-9a9b-348f88db30c8",
+            "item": {
+              "name": "BROZEET SYP",
+              "company": "ALEMBIC LIMITED",
+              "pack": "100ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 137.06
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-02",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 137.06,
+            "sale_rate": 130.53,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 104.43,
+            "cgst": 2.61,
+            "sgst": 2.61,
+            "igst": 0,
+            "total_amount": 109.65
+          },
+          {
+            "item_sync_uuid": "92a82dab-3a15-4f5f-9f47-56f6941467ee",
+            "item": {
+              "name": "WIKORYL AF SUP",
+              "company": "ALEMBIC LIMITED",
+              "pack": "60ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 110.91
+            },
+            "batch_no": "250800179",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 110.91,
+            "sale_rate": 105.63,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 84.5,
+            "cgst": 2.11,
+            "sgst": 2.11,
+            "igst": 0,
+            "total_amount": 88.73
+          }
+        ]
+      },
+      "created_at": "2026-12-23 05:08:51"
+    },
+    {
+      "sync_uuid": "45dfe884-d96a-4161-91bc-66764829c822",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320788",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 89,
+        "discount_amount": 8.9,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": -0.1,
+        "other_amount": 0,
+        "net_amount": 80,
+        "payment_mode": "cash",
+        "paid_amount": 80,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "60acb9ec-df45-4a5c-add5-95cf0abf9ca0",
+            "item": {
+              "name": "SWASTIK ISABGOL 50GM 89",
+              "company": "",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 89
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 89,
+            "sale_rate": 89,
+            "discount_percent": 10,
+            "gst_percent": 0,
+            "taxable_amount": 80.1,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 80.1
+          }
+        ]
+      },
+      "created_at": "2026-12-23 05:31:47"
+    }
+  ]
+}
