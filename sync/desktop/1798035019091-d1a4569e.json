@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798035019091-d1a4569e",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T14:10:19.091Z",
+  "changes": [
+    {
+      "sync_uuid": "ab86e28c-0d03-40a0-87ac-880cd7253df8",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320837",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 172.57,
+        "discount_amount": 34.51,
+        "cgst": 3.29,
+        "sgst": 3.29,
+        "igst": 0,
+        "round_off": -0.06,
+        "other_amount": 0,
+        "net_amount": 138,
+        "payment_mode": "cash",
+        "paid_amount": 138,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "7ac2dcf6-65ab-45a6-88a8-b4fd0229187a",
+            "item": {
+              "name": "DEFRUSH 6 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 92
+            },
+            "batch_no": "T052405",
+            "expiry": "2028-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 92,
+            "sale_rate": 87.62,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 70.1,
+            "cgst": 1.75,
+            "sgst": 1.75,
+            "igst": 0,
+            "total_amount": 73.6
+          },
+          {
+            "item_sync_uuid": "462be2db-a7b8-4acf-abdd-78bdd881d180",
+            "item": {
+              "name": "AZICIP-500MG TAB",
+              "company": "CIPLA LTD",
+              "pack": "3TAB",
+              "gst_percent": 5,
+              "units_per_pack": 3,
+              "mrp": 75.53
+            },
+            "batch_no": "01250",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 3,
+            "mrp": 80.57,
+            "sale_rate": 76.73,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 61.39,
+            "cgst": 1.53,
+            "sgst": 1.53,
+            "igst": 0,
+            "total_amount": 64.46
+          }
+        ]
+      },
+      "created_at": "2026-12-23 14:10:16"
+    }
+  ]
+}
