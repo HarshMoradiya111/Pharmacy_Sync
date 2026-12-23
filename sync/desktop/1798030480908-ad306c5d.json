@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798030480908-ad306c5d",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T12:54:40.908Z",
+  "changes": [
+    {
+      "sync_uuid": "94fcd79e-4034-4940-bd2e-431aca9c69d1",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320820",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 475,
+        "discount_amount": 95,
+        "cgst": 9.05,
+        "sgst": 9.05,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 380,
+        "payment_mode": "cash",
+        "paid_amount": 380,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "749996b5-b4a4-41d4-b333-912161aa1eeb",
+            "item": {
+              "name": "COBAFAST 2500 INJ.1ML",
+              "company": "LEE",
+              "pack": "1ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 95
+            },
+            "batch_no": "LFP26121",
+            "expiry": "2028-07",
+            "qty_packs": 5,
+            "units_sold": 5,
+            "mrp": 95,
+            "sale_rate": 90.48,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 361.9,
+            "cgst": 9.05,
+            "sgst": 9.05,
+            "igst": 0,
+            "total_amount": 380
+          }
+        ]
+      },
+      "created_at": "2026-12-23 12:54:38"
+    }
+  ]
+}
