@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798038970578-2ad95f73",
+  "device_id": "laptop",
+  "created_at": "2026-12-23T15:16:10.578Z",
+  "changes": [
+    {
+      "sync_uuid": "993c820f-064e-42f7-8a2b-8dd12a11feed",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47606",
+        "supplier": {
+          "name": "BRAHMANI MEDICAL AGENCY",
+          "type": "supplier",
+          "phone": "98250 56042,9879883001,9924640705",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "T-83902",
+        "bill_date": "2026-12-23",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 243.8,
+        "discount_amount": 4.88,
+        "cgst": 5.97,
+        "sgst": 5.97,
+        "igst": 0,
+        "round_off": 0.13,
+        "net_amount": 251,
+        "items": [
+          {
+            "item_sync_uuid": "ea51c0e3-d484-4619-9a2c-11b63e3922e7",
+            "item": {
+              "name": "CALOFT-P SYP",
+              "company": "ALINOI",
+              "pack": "200ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "YN-66055",
+            "expiry": "2027-12",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 160,
+            "purchase_rate": 121.9,
+            "discount_percent": 2,
+            "gst_percent": 5,
+            "taxable_amount": 238.92,
+            "cgst": 5.97,
+            "sgst": 5.97,
+            "igst": 0,
+            "total_amount": 250.87
+          }
+        ]
+      },
+      "created_at": "2026-12-23 15:16:06"
+    }
+  ]
+}
