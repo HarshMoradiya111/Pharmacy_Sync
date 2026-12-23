@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798017141041-bab81034",
+  "device_id": "laptop",
+  "created_at": "2026-12-23T09:12:21.041Z",
+  "changes": [
+    {
+      "sync_uuid": "cb822a31-36b5-4f7f-9cd0-b7a0d2f75fe9",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47588",
+        "supplier": {
+          "name": "NILKANTH MEDICAL AGENCY",
+          "type": "supplier",
+          "phone": "9825492203",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "127996",
+        "bill_date": "2026-12-22",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 130,
+        "discount_amount": 2.6,
+        "cgst": 3.18,
+        "sgst": 3.1,
+        "igst": 0,
+        "round_off": 0.32,
+        "net_amount": 134,
+        "items": [
+          {
+            "item_sync_uuid": "64d7ad99-2f0f-4e7c-9fed-9f9f47cccdbb",
+            "item": {
+              "name": "FAMVILA 400 1X10",
+              "company": "ABE4",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "T260090",
+            "expiry": "2027-12",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 221,
+            "purchase_rate": 63.17,
+            "discount_percent": 2,
+            "gst_percent": 5,
+            "taxable_amount": 123.81,
+            "cgst": 3.1,
+            "sgst": 3.1,
+            "igst": 0,
+            "total_amount": 130
+          }
+        ]
+      },
+      "created_at": "2026-12-23 09:12:18"
+    }
+  ]
+}
