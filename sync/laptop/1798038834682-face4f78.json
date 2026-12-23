@@ -1,0 +1,107 @@
+{
+  "batch_id": "1798038834682-face4f78",
+  "device_id": "laptop",
+  "created_at": "2026-12-23T15:13:54.682Z",
+  "changes": [
+    {
+      "sync_uuid": "24ff0f25-a99d-4666-b8fa-d333139f3509",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47601",
+        "supplier": {
+          "name": "AARCHI DISTRIBUTOR",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "T-132141",
+        "bill_date": "2026-12-22",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 1246.78,
+        "discount_amount": 62.34,
+        "cgst": 29.61,
+        "sgst": 29.61,
+        "igst": 0,
+        "round_off": 0.34,
+        "net_amount": 1244,
+        "items": [
+          {
+            "item_sync_uuid": "9fc218d4-46b4-49c0-a65d-c774cfb214e4",
+            "item": {
+              "name": "OXETOL 300 TAB",
+              "company": "SUNP",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "SIH2028A",
+            "expiry": "2029-09",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 166,
+            "purchase_rate": 126.48,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 360.47,
+            "cgst": 9.01,
+            "sgst": 9.01,
+            "igst": 0,
+            "total_amount": 378.49
+          },
+          {
+            "item_sync_uuid": "fdda5a89-d993-4b0e-b971-ba4fdcc8892a",
+            "item": {
+              "name": "SILODAL D 8MG CAP",
+              "company": "SUNP",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "GKH1788A",
+            "expiry": "2028-08",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 470,
+            "purchase_rate": 358.1,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 680.39,
+            "cgst": 17.01,
+            "sgst": 17.01,
+            "igst": 0,
+            "total_amount": 714.41
+          },
+          {
+            "item_sync_uuid": "b60ea426-9489-42b8-bbab-3c6ecef03cca",
+            "item": {
+              "name": "TELMIKAA AMH TAB",
+              "company": "TROIK",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "TA126004",
+            "expiry": "2028-05",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 99.18,
+            "purchase_rate": 75.57,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 143.58,
+            "cgst": 3.59,
+            "sgst": 3.59,
+            "igst": 0,
+            "total_amount": 150.76
+          }
+        ]
+      },
+      "created_at": "2026-12-23 15:13:51"
+    }
+  ]
+}
