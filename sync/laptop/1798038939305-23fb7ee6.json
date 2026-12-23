@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798038939305-23fb7ee6",
+  "device_id": "laptop",
+  "created_at": "2026-12-23T15:15:39.305Z",
+  "changes": [
+    {
+      "sync_uuid": "53b40ff2-8c7a-4273-af65-e8ccd3f3b422",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47604",
+        "supplier": {
+          "name": "A.B.C. AGENCIES",
+          "type": "supplier",
+          "phone": "9825861920",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "203571",
+        "bill_date": "2026-12-23",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 175.24,
+        "discount_amount": 0,
+        "cgst": 4.38,
+        "sgst": 4.38,
+        "igst": 0,
+        "round_off": 0,
+        "net_amount": 184,
+        "items": [
+          {
+            "item_sync_uuid": "8e2092a0-857c-4cc1-864c-9fcdb3c3bb3d",
+            "item": {
+              "name": "ANXIT 0.5 TAB (NRX)",
+              "company": "MIC",
+              "pack": "15 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "AXBS0114",
+            "expiry": "2029-07",
+            "qty": 4,
+            "free_qty": 0,
+            "mrp": 57.5,
+            "purchase_rate": 43.81,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 175.24,
+            "cgst": 4.38,
+            "sgst": 4.38,
+            "igst": 0,
+            "total_amount": 184
+          }
+        ]
+      },
+      "created_at": "2026-12-23 15:15:36"
+    }
+  ]
+}
