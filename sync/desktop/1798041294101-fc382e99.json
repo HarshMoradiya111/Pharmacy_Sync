@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798041294101-fc382e99",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T15:54:54.101Z",
+  "changes": [
+    {
+      "sync_uuid": "0acc1835-b0a6-4d0f-9865-b3043f7a8e9f",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320870",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 590,
+        "discount_amount": 59,
+        "cgst": 40.5,
+        "sgst": 40.5,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 531,
+        "payment_mode": "cash",
+        "paid_amount": 531,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "1d1115bc-c92e-44d9-ae7b-da30f5a3dbd4",
+            "item": {
+              "name": "SEBAMED BABY WASH",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 590
+            },
+            "batch_no": "123",
+            "expiry": "2029-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 590,
+            "sale_rate": 500,
+            "discount_percent": 10,
+            "gst_percent": 18,
+            "taxable_amount": 450,
+            "cgst": 40.5,
+            "sgst": 40.5,
+            "igst": 0,
+            "total_amount": 531
+          }
+        ]
+      },
+      "created_at": "2026-12-23 15:54:51"
+    }
+  ]
+}
