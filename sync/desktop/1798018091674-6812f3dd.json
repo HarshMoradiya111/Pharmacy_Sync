@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798018091674-6812f3dd",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T09:28:11.674Z",
+  "changes": [
+    {
+      "sync_uuid": "78a41d68-0857-43ac-b9c0-a6ea8b5abbd0",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320799",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 408.51,
+        "discount_amount": 81.7,
+        "cgst": 10.4,
+        "sgst": 10.4,
+        "igst": 0,
+        "round_off": 0.19,
+        "other_amount": 0,
+        "net_amount": 327,
+        "payment_mode": "cash",
+        "paid_amount": 327,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "0a1c7c1b-364c-4133-adbb-cab6bc77ba29",
+            "item": {
+              "name": "RABICOR  DSR CAP",
+              "company": "A.S. ATTARWALA & SONS",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 113
+            },
+            "batch_no": "123",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 103,
+            "sale_rate": 98.1,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 78.48,
+            "cgst": 1.96,
+            "sgst": 1.96,
+            "igst": 0,
+            "total_amount": 82.4
+          },
+          {
+            "item_sync_uuid": "2803b9c7-5e12-4251-9986-7f3679ec7f69",
+            "item": {
+              "name": "AGEEN SP TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 12,
+              "units_per_pack": 10,
+              "mrp": 110
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-06",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 110,
+            "sale_rate": 98.21,
+            "discount_percent": 20,
+            "gst_percent": 12,
+            "taxable_amount": 78.57,
+            "cgst": 4.71,
+            "sgst": 4.71,
+            "igst": 0,
+            "total_amount": 88
+          },
+          {
+            "item_sync_uuid": "72309457-caf4-4389-8499-b1adbd870e15",
+            "item": {
+              "name": "GEENOXI CV 625MG",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 195.51
+            },
+            "batch_no": "BT0226",
+            "expiry": "2027-08",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 195.51,
+            "sale_rate": 186.2,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 148.96,
+            "cgst": 3.72,
+            "sgst": 3.72,
+            "igst": 0,
+            "total_amount": 156.41
+          }
+        ]
+      },
+      "created_at": "2026-12-23 09:28:08"
+    }
+  ]
+}
