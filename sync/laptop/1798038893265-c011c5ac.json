@@ -1,0 +1,130 @@
+{
+  "batch_id": "1798038893265-c011c5ac",
+  "device_id": "laptop",
+  "created_at": "2026-12-23T15:14:53.265Z",
+  "changes": [
+    {
+      "sync_uuid": "8a3e09bb-3840-4c54-9a27-3c76a2c070e4",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47602",
+        "supplier": {
+          "name": "HAREKRISHNA MEDICAL",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "96132",
+        "bill_date": "2026-12-23",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 1784.78,
+        "discount_amount": 121.45,
+        "cgst": 41.59,
+        "sgst": 41.59,
+        "igst": 0,
+        "round_off": 0.49,
+        "net_amount": 1747,
+        "items": [
+          {
+            "item_sync_uuid": "61025e47-b53b-416b-a2de-8768efe2eb7d",
+            "item": {
+              "name": "TUSQ X SYP 100ML",
+              "company": "BLU",
+              "pack": "100ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "ZAEB2657",
+            "expiry": "2028-09",
+            "qty": 9,
+            "free_qty": 1,
+            "mrp": 113,
+            "purchase_rate": 86.1,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 720.66,
+            "cgst": 18.02,
+            "sgst": 18.02,
+            "igst": 0,
+            "total_amount": 756.69
+          },
+          {
+            "item_sync_uuid": "7aba3c33-096f-4a70-ac8b-8d197bc7d08f",
+            "item": {
+              "name": "LIV 52 SYP 100ML",
+              "company": "HIM",
+              "pack": "100ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "111261086",
+            "expiry": "2029-08",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 140,
+            "purchase_rate": 106.67,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 97.07,
+            "cgst": 2.43,
+            "sgst": 2.43,
+            "igst": 0,
+            "total_amount": 101.92
+          },
+          {
+            "item_sync_uuid": "d08ad4bc-73a4-4f17-aa1c-6eaac4b0d08e",
+            "item": {
+              "name": "CLID VL TAB",
+              "company": "BEN",
+              "pack": "6",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "BPLT-26164",
+            "expiry": "2028-06",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 149.5,
+            "purchase_rate": 113.9,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 103.65,
+            "cgst": 2.59,
+            "sgst": 2.59,
+            "igst": 0,
+            "total_amount": 108.83
+          },
+          {
+            "item_sync_uuid": "66e90e89-f502-424e-a703-cfd8915f7991",
+            "item": {
+              "name": "GLICTRIO MV 80/0.3 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "GCR26003",
+            "expiry": "2028-07",
+            "qty": 4,
+            "free_qty": 0,
+            "mrp": 259,
+            "purchase_rate": 197.33,
+            "discount_percent": 6,
+            "gst_percent": 5,
+            "taxable_amount": 741.96,
+            "cgst": 18.55,
+            "sgst": 18.55,
+            "igst": 0,
+            "total_amount": 779.06
+          }
+        ]
+      },
+      "created_at": "2026-12-23 15:14:49"
+    }
+  ]
+}
