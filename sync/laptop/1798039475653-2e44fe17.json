@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798039475653-2e44fe17",
+  "device_id": "laptop",
+  "created_at": "2026-12-23T15:24:35.653Z",
+  "changes": [
+    {
+      "sync_uuid": "882dbb69-9466-43fb-a207-535988031273",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47613",
+        "supplier": {
+          "name": "BALAJI SALES",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "A/8220",
+        "bill_date": "2026-12-23",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 160,
+        "discount_amount": 0,
+        "cgst": 4,
+        "sgst": 4,
+        "igst": 0,
+        "round_off": 0,
+        "net_amount": 168,
+        "items": [
+          {
+            "item_sync_uuid": "00d387b0-8abd-4d0c-b2d2-7fcae6d375d2",
+            "item": {
+              "name": "DUCH CAN SET-MARUTI",
+              "company": "49",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "243",
+            "expiry": "2028-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 365,
+            "purchase_rate": 160,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 160,
+            "cgst": 4,
+            "sgst": 4,
+            "igst": 0,
+            "total_amount": 168
+          }
+        ]
+      },
+      "created_at": "2026-12-23 15:24:35"
+    }
+  ]
+}
