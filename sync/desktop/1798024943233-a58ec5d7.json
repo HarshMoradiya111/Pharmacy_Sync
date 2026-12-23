@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798024943233-a58ec5d7",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T11:22:23.233Z",
+  "changes": [
+    {
+      "sync_uuid": "df92ea3b-0c8e-40c7-937f-b5452959f039",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320805",
+        "customer": null,
+        "customer_name": "rajesh bhai",
+        "customer_phone": "9723248118",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 630.34,
+        "discount_amount": 126.07,
+        "cgst": 12.01,
+        "sgst": 12.01,
+        "igst": 0,
+        "round_off": -0.27,
+        "other_amount": 0,
+        "net_amount": 504,
+        "payment_mode": "cash",
+        "paid_amount": 504,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "db1acd7e-2e55-4630-b424-789d4801c97f",
+            "item": {
+              "name": "SITASPEC M 100/500 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 135.46
+            },
+            "batch_no": "CMT242441",
+            "expiry": "2028-08",
+            "qty_packs": 4,
+            "units_sold": 4,
+            "mrp": 135.46,
+            "sale_rate": 129.01,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 412.83,
+            "cgst": 10.32,
+            "sgst": 10.32,
+            "igst": 0,
+            "total_amount": 433.47
+          },
+          {
+            "item_sync_uuid": "9fbd8232-2152-486a-bf75-9456f9fda94c",
+            "item": {
+              "name": "ACMEGLIM M2 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 29.5
+            },
+            "batch_no": "ALT240452",
+            "expiry": "2028-02",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 29.5,
+            "sale_rate": 28.1,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 67.43,
+            "cgst": 1.69,
+            "sgst": 1.69,
+            "igst": 0,
+            "total_amount": 70.8
+          }
+        ]
+      },
+      "created_at": "2026-12-23 11:22:20"
+    }
+  ]
+}
