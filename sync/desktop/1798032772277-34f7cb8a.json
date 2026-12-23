@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798032772277-34f7cb8a",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T13:32:52.278Z",
+  "changes": [
+    {
+      "sync_uuid": "3ec136f4-8e2b-4bd9-b88d-535a697b4c2c",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320831",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 23.34,
+        "discount_amount": 0,
+        "cgst": 0.56,
+        "sgst": 0.56,
+        "igst": 0,
+        "round_off": -0.34,
+        "other_amount": 0,
+        "net_amount": 23,
+        "payment_mode": "cash",
+        "paid_amount": 23,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "9c2af26e-36b2-48bc-a4d9-faa924de6fd6",
+            "item": {
+              "name": "NIMESON-P TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 46.69
+            },
+            "batch_no": "240410362",
+            "expiry": "2027-03",
+            "qty_packs": 0,
+            "units_sold": 5,
+            "mrp": 46.69,
+            "sale_rate": 44.47,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 22.23,
+            "cgst": 0.56,
+            "sgst": 0.56,
+            "igst": 0,
+            "total_amount": 23.34
+          }
+        ]
+      },
+      "created_at": "2026-12-23 13:32:49"
+    }
+  ]
+}
