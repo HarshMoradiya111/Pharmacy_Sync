@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798040008476-2123f372",
+  "device_id": "laptop",
+  "created_at": "2026-12-23T15:33:28.476Z",
+  "changes": [
+    {
+      "sync_uuid": "4dfad2d6-11e5-49ed-9b72-c8569de8b528",
+      "entity_type": "purchase",
+      "action": "update",
+      "payload": {
+        "bill_no": "PUR-47614",
+        "supplier": {
+          "name": "B.S (ESTIMATE)",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "non_gst",
+        "supplier_bill_no": "I/4986",
+        "bill_date": "2026-12-23",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 148,
+        "discount_amount": 49.5,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 49.5,
+        "net_amount": 148,
+        "items": [
+          {
+            "item_sync_uuid": "6d99519b-b96f-46e9-98ea-da1d71121b44",
+            "item": {
+              "name": "VES DENTASSURE PEST",
+              "company": "",
+              "pack": "v",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 99,
+            "purchase_rate": 99,
+            "discount_percent": 25,
+            "gst_percent": 0,
+            "taxable_amount": 148.5,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 148.5
+          }
+        ]
+      },
+      "created_at": "2026-12-23 15:33:25"
+    }
+  ]
+}
