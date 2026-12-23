@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798033026233-0931c06f",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T13:37:06.233Z",
+  "changes": [
+    {
+      "sync_uuid": "d66e8f23-63d7-4dbe-b7a0-74fa375acbd4",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320832",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 295.56,
+        "discount_amount": 4.75,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0.19,
+        "other_amount": 0,
+        "net_amount": 291,
+        "payment_mode": "cash",
+        "paid_amount": 291,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "d1e9323d-37f4-45f5-b0ab-93edd406366a",
+            "item": {
+              "name": "GILLETE MACH-3 COMBO",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 16,
+              "mrp": 2249
+            },
+            "batch_no": "MRP-2249",
+            "expiry": "1000-01",
+            "qty_packs": 0,
+            "units_sold": 1,
+            "mrp": 2249,
+            "sale_rate": 2249,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 140.56,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 140.56
+          },
+          {
+            "item_sync_uuid": "286940ba-5a6d-4614-b53d-80af3796af96",
+            "item": {
+              "name": "GILLETE SHAVING FOAM 50GM REG",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 95
+            },
+            "batch_no": "MRP-95",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 95,
+            "sale_rate": 95,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 90.25,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 90.25
+          },
+          {
+            "item_sync_uuid": "6053b601-cb4c-4ac0-91c2-c2300314865c",
+            "item": {
+              "name": "NAILCUTTER BIG BELL",
+              "company": "GENARAL PRODUCT",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 60
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 60,
+            "sale_rate": 60,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 60,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 60
+          }
+        ]
+      },
+      "created_at": "2026-12-23 13:37:03"
+    }
+  ]
+}
