@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798043838694-c6860962",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T16:37:18.694Z",
+  "changes": [
+    {
+      "sync_uuid": "f13108d8-15f2-411f-b610-da4813e79743",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320884",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 50.55,
+        "discount_amount": 0,
+        "cgst": 0.25,
+        "sgst": 0.25,
+        "igst": 0,
+        "round_off": 0.45,
+        "other_amount": 0,
+        "net_amount": 51,
+        "payment_mode": "cash",
+        "paid_amount": 51,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "71190714-eb61-4641-9bbd-72f887620d0a",
+            "item": {
+              "name": "GODREJ EXP.COLOUR-3",
+              "company": "GODREJ SARA LEE LTD.",
+              "pack": "1SAC",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 37
+            },
+            "batch_no": "123 (40)",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 40,
+            "sale_rate": 40,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 40,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 40
+          },
+          {
+            "item_sync_uuid": "18c4b90c-de6a-44a0-9628-4c694534be22",
+            "item": {
+              "name": "DOLO 650MG TAB",
+              "company": "MICRO PHARMA LTD.",
+              "pack": "15TAB",
+              "gst_percent": 5,
+              "units_per_pack": 15,
+              "mrp": 32.28
+            },
+            "batch_no": "DOBS3307",
+            "expiry": "2027-06",
+            "qty_packs": 0,
+            "units_sold": 5,
+            "mrp": 31.65,
+            "sale_rate": 30.14,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 10.05,
+            "cgst": 0.25,
+            "sgst": 0.25,
+            "igst": 0,
+            "total_amount": 10.55
+          }
+        ]
+      },
+      "created_at": "2026-12-23 16:37:16"
+    }
+  ]
+}
