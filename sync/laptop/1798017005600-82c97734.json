@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798017005600-82c97734",
+  "device_id": "laptop",
+  "created_at": "2026-12-23T09:10:05.601Z",
+  "changes": [
+    {
+      "sync_uuid": "4cf218dc-63d2-4a4e-8977-b72613f89f06",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47586",
+        "supplier": {
+          "name": "A.B.C. AGENCIES",
+          "type": "supplier",
+          "phone": "9825861920",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "202388",
+        "bill_date": "2026-12-22",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 399.38,
+        "discount_amount": 0,
+        "cgst": 9.98,
+        "sgst": 9.98,
+        "igst": 0,
+        "round_off": -0.35,
+        "net_amount": 419,
+        "items": [
+          {
+            "item_sync_uuid": "73c17998-1419-4ef5-a120-ea12cacc8a80",
+            "item": {
+              "name": "ROVOR 15 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "2LN7N001",
+            "expiry": "2027-10",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 267.45,
+            "purchase_rate": 199.69,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 399.38,
+            "cgst": 9.98,
+            "sgst": 9.98,
+            "igst": 0,
+            "total_amount": 419.35
+          }
+        ]
+      },
+      "created_at": "2026-12-23 09:10:02"
+    }
+  ]
+}
