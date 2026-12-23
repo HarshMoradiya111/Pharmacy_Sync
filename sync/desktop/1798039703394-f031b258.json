@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798039703394-f031b258",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T15:28:23.394Z",
+  "changes": [
+    {
+      "sync_uuid": "58f04807-0985-4e5d-961a-6044f3445978",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320858",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 1123.35,
+        "discount_amount": 224.67,
+        "cgst": 21.4,
+        "sgst": 21.4,
+        "igst": 0,
+        "round_off": 0.32,
+        "other_amount": 0,
+        "net_amount": 899,
+        "payment_mode": "cash",
+        "paid_amount": 899,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "50c719bc-8519-4e86-90ee-a88a3f2fe391",
+            "item": {
+              "name": "EUREPA V 1/0.3 TAB",
+              "company": "TOR",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 224.67
+            },
+            "batch_no": "DKR826005A",
+            "expiry": "2029-07",
+            "qty_packs": 5,
+            "units_sold": 5,
+            "mrp": 224.67,
+            "sale_rate": 213.97,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 855.89,
+            "cgst": 21.4,
+            "sgst": 21.4,
+            "igst": 0,
+            "total_amount": 898.68
+          }
+        ]
+      },
+      "created_at": "2026-12-23 15:28:20"
+    }
+  ]
+}
