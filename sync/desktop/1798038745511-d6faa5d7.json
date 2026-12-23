@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798038745511-d6faa5d7",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T15:12:25.511Z",
+  "changes": [
+    {
+      "sync_uuid": "217ccf25-ddda-4de8-8c8a-34499d1c3309",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320853",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 92.5,
+        "discount_amount": 18.5,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 74,
+        "payment_mode": "cash",
+        "paid_amount": 74,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "f20f49e9-e6fb-4f52-9686-101e06c18965",
+            "item": {
+              "name": "REVELOL-25 H TAB",
+              "company": "IPCA LAB.LTD.",
+              "pack": "10TAB",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 92.5
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 92.5,
+            "sale_rate": 92.5,
+            "discount_percent": 20,
+            "gst_percent": 0,
+            "taxable_amount": 74,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 74
+          }
+        ]
+      },
+      "created_at": "2026-12-23 15:12:22"
+    }
+  ]
+}
