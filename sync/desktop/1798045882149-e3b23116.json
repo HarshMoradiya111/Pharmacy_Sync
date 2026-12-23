@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798045882149-e3b23116",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T17:11:22.149Z",
+  "changes": [
+    {
+      "sync_uuid": "b0222f98-a9c7-4bd4-9a48-c0dab1e8e2fe",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320890",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 129,
+        "discount_amount": 3.5,
+        "cgst": 4.74,
+        "sgst": 4.74,
+        "igst": 0,
+        "round_off": 0.5,
+        "other_amount": 0,
+        "net_amount": 126,
+        "payment_mode": "cash",
+        "paid_amount": 126,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "688dea53-fa09-4d90-b565-54bffb8c338d",
+            "item": {
+              "name": "VICKS BABY 10 G",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 59
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 59,
+            "sale_rate": 52.68,
+            "discount_percent": 0,
+            "gst_percent": 12,
+            "taxable_amount": 52.68,
+            "cgst": 3.16,
+            "sgst": 3.16,
+            "igst": 0,
+            "total_amount": 59
+          },
+          {
+            "item_sync_uuid": "385865f2-60cc-4b38-926a-4d3d4e1af019",
+            "item": {
+              "name": "NIDHI VEDANA BLUE",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 70
+            },
+            "batch_no": "5",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 70,
+            "sale_rate": 66.67,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 63.33,
+            "cgst": 1.58,
+            "sgst": 1.58,
+            "igst": 0,
+            "total_amount": 66.5
+          }
+        ]
+      },
+      "created_at": "2026-12-23 17:11:19"
+    }
+  ]
+}
