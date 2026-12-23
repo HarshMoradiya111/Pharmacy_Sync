@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798031891644-861e2c63",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T13:18:11.644Z",
+  "changes": [
+    {
+      "sync_uuid": "e52710b2-1da1-458b-ba08-e76b242effcf",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320826",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 310.08,
+        "discount_amount": 23.02,
+        "cgst": 6.83,
+        "sgst": 6.83,
+        "igst": 0,
+        "round_off": -0.06,
+        "other_amount": 0,
+        "net_amount": 287,
+        "payment_mode": "cash",
+        "paid_amount": 287,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "c6d0aeef-a0d9-458d-a5bc-0a5943037506",
+            "item": {
+              "name": "TELMIRIDE-40MG TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 25.04
+            },
+            "batch_no": "250510446",
+            "expiry": "2028-06",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 25.04,
+            "sale_rate": 23.85,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 38.16,
+            "cgst": 0.95,
+            "sgst": 0.95,
+            "igst": 0,
+            "total_amount": 40.06
+          },
+          {
+            "item_sync_uuid": "6dd6c8d9-8b7b-49a2-a7e3-77501a1d9f01",
+            "item": {
+              "name": "KESHROOT AYURVEDIC SHAMPO 200",
+              "company": "SMA",
+              "pack": "200ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 260
+            },
+            "batch_no": "SKRS612",
+            "expiry": "2029-09",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 260,
+            "sale_rate": 247.62,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 235.24,
+            "cgst": 5.88,
+            "sgst": 5.88,
+            "igst": 0,
+            "total_amount": 247
+          }
+        ]
+      },
+      "created_at": "2026-12-23 13:18:08"
+    }
+  ]
+}
