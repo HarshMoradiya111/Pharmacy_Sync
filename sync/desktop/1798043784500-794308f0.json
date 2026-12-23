@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798043784500-794308f0",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T16:36:24.500Z",
+  "changes": [
+    {
+      "sync_uuid": "1e04b63c-2fa6-490f-946d-54e46c07a6ca",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320883",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 149,
+        "discount_amount": 7.45,
+        "cgst": 1.45,
+        "sgst": 1.45,
+        "igst": 0,
+        "round_off": 0.45,
+        "other_amount": 0,
+        "net_amount": 142,
+        "payment_mode": "cash",
+        "paid_amount": 142,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "d1baff94-f683-46cb-957a-af9ebe6bd272",
+            "item": {
+              "name": "LIPSY LIPGRURD",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 64
+            },
+            "batch_no": "OPENING",
+            "expiry": "2029-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 64,
+            "sale_rate": 60.95,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 57.9,
+            "cgst": 1.45,
+            "sgst": 1.45,
+            "igst": 0,
+            "total_amount": 60.8
+          },
+          {
+            "item_sync_uuid": "c83d283a-6121-4192-b958-c8d2ce4363f0",
+            "item": {
+              "name": "BOROLINE CREAM(20G)",
+              "company": "G.D.PHARMACEUTICALS LTD.",
+              "pack": "20GM",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 45
+            },
+            "batch_no": "MRP-85",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 85,
+            "sale_rate": 85,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 80.75,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 80.75
+          }
+        ]
+      },
+      "created_at": "2026-12-23 16:36:21"
+    }
+  ]
+}
