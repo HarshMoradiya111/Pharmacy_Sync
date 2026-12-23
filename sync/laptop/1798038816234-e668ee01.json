@@ -1,0 +1,107 @@
+{
+  "batch_id": "1798038816234-e668ee01",
+  "device_id": "laptop",
+  "created_at": "2026-12-23T15:13:36.235Z",
+  "changes": [
+    {
+      "sync_uuid": "e31a006e-a8c1-490c-b00d-f6c6c104eaa5",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47600",
+        "supplier": {
+          "name": "BHARAT MEDICAL AGENCY",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "T-123116",
+        "bill_date": "2026-12-23",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 677.05,
+        "discount_amount": 0,
+        "cgst": 16.93,
+        "sgst": 16.93,
+        "igst": 0,
+        "round_off": 0.1,
+        "net_amount": 711,
+        "items": [
+          {
+            "item_sync_uuid": "c0799296-18a6-4256-afb9-1268882b0adf",
+            "item": {
+              "name": "LTK AM TAB",
+              "company": "UNISO",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "260510506",
+            "expiry": "2029-04",
+            "qty": 10,
+            "free_qty": 0,
+            "mrp": 51.8,
+            "purchase_rate": 38.68,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 386.8,
+            "cgst": 9.67,
+            "sgst": 9.67,
+            "igst": 0,
+            "total_amount": 406.14
+          },
+          {
+            "item_sync_uuid": "5541f4ec-8530-446b-874c-fd888fe7cc59",
+            "item": {
+              "name": "FDSON MP FORTE TAB",
+              "company": "UNISO",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "260911086",
+            "expiry": "2028-08",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 64.88,
+            "purchase_rate": 48.44,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 145.32,
+            "cgst": 3.63,
+            "sgst": 3.63,
+            "igst": 0,
+            "total_amount": 152.59
+          },
+          {
+            "item_sync_uuid": "427f78b1-1147-4e4d-8990-a8b190265047",
+            "item": {
+              "name": "AKILOS SP TAB",
+              "company": "UNISO",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "260911024",
+            "expiry": "2028-08",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 64.7,
+            "purchase_rate": 48.31,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 144.93,
+            "cgst": 3.62,
+            "sgst": 3.62,
+            "igst": 0,
+            "total_amount": 152.18
+          }
+        ]
+      },
+      "created_at": "2026-12-23 15:13:35"
+    }
+  ]
+}
