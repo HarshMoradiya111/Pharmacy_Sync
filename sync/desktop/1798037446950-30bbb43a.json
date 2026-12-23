@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798037446950-30bbb43a",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T14:50:46.950Z",
+  "changes": [
+    {
+      "sync_uuid": "43ab635d-48c5-457d-9e62-45ed6f406b47",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320847",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 201.8,
+        "discount_amount": 0,
+        "cgst": 2.81,
+        "sgst": 2.81,
+        "igst": 0,
+        "round_off": 0.2,
+        "other_amount": 0,
+        "net_amount": 202,
+        "payment_mode": "cash",
+        "paid_amount": 202,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "9fbf543a-cb49-4582-93c7-2abaca35b40e",
+            "item": {
+              "name": "ZERODOL-SP TAB",
+              "company": "IPCA LAB.LTD.",
+              "pack": "10TAB",
+              "gst_percent": 0,
+              "units_per_pack": 10,
+              "mrp": 139.69
+            },
+            "batch_no": "FND052077AS",
+            "expiry": "2027-06",
+            "qty_packs": 0,
+            "units_sold": 6,
+            "mrp": 139.69,
+            "sale_rate": 139.69,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 83.81,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 83.81
+          },
+          {
+            "item_sync_uuid": "ee0e2b76-2c36-4dc4-a38c-abae53d0b3e8",
+            "item": {
+              "name": "AUGMENTIN-625 DUO TAB",
+              "company": "GLAXO SMITHKLINE PHARMA",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 196.65
+            },
+            "batch_no": "824D101",
+            "expiry": "2027-12",
+            "qty_packs": 0,
+            "units_sold": 6,
+            "mrp": 196.65,
+            "sale_rate": 187.29,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 112.37,
+            "cgst": 2.81,
+            "sgst": 2.81,
+            "igst": 0,
+            "total_amount": 117.99
+          }
+        ]
+      },
+      "created_at": "2026-12-23 14:50:44"
+    }
+  ]
+}
