@@ -1,0 +1,130 @@
+{
+  "batch_id": "1798017279032-2c68bce8",
+  "device_id": "laptop",
+  "created_at": "2026-12-23T09:14:39.032Z",
+  "changes": [
+    {
+      "sync_uuid": "b8177606-a4f7-49cd-bd5a-84dd97565ca8",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47593",
+        "supplier": {
+          "name": "KIRAN MEDICINE",
+          "type": "supplier",
+          "phone": "9825196265",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "88324",
+        "bill_date": "2026-12-22",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 1312,
+        "discount_amount": 26.24,
+        "cgst": 32.14,
+        "sgst": 32.14,
+        "igst": 0,
+        "round_off": -0.05,
+        "net_amount": 1350,
+        "items": [
+          {
+            "item_sync_uuid": "d43f0035-e743-464e-91d7-bc2eccc072fb",
+            "item": {
+              "name": "FUNGICIP 200",
+              "company": "CIPL",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "6030016",
+            "expiry": "2029-02",
+            "qty": 6,
+            "free_qty": 0,
+            "mrp": 18.76,
+            "purchase_rate": 8.5,
+            "discount_percent": 2,
+            "gst_percent": 5,
+            "taxable_amount": 49.98,
+            "cgst": 1.25,
+            "sgst": 1.25,
+            "igst": 0,
+            "total_amount": 52.48
+          },
+          {
+            "item_sync_uuid": "00d0f11e-57ee-47a6-811b-3b8afce3c981",
+            "item": {
+              "name": "PREGABANYL M 75 SR",
+              "company": "LEEF",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "8706005",
+            "expiry": "2028-08",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 135,
+            "purchase_rate": 38,
+            "discount_percent": 2,
+            "gst_percent": 5,
+            "taxable_amount": 111.72,
+            "cgst": 2.79,
+            "sgst": 2.79,
+            "igst": 0,
+            "total_amount": 117.31
+          },
+          {
+            "item_sync_uuid": "d64591b7-e492-4bb0-9e8c-958e14cf854a",
+            "item": {
+              "name": "MP-8 TAB",
+              "company": "HOR",
+              "pack": "1*15",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "TG-26320",
+            "expiry": "2028-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 66.75,
+            "purchase_rate": 22,
+            "discount_percent": 2,
+            "gst_percent": 5,
+            "taxable_amount": 21.56,
+            "cgst": 0.54,
+            "sgst": 0.54,
+            "igst": 0,
+            "total_amount": 22.64
+          },
+          {
+            "item_sync_uuid": "dd47009e-7543-490a-856a-825962ece302",
+            "item": {
+              "name": "ZYDUS OMEGA-3 CAP",
+              "company": "ZYD",
+              "pack": "1*60",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "GMR0603",
+            "expiry": "2028-04",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 850,
+            "purchase_rate": 375,
+            "discount_percent": 2,
+            "gst_percent": 5,
+            "taxable_amount": 1102.5,
+            "cgst": 27.56,
+            "sgst": 27.56,
+            "igst": 0,
+            "total_amount": 1157.63
+          }
+        ]
+      },
+      "created_at": "2026-12-23 09:14:38"
+    }
+  ]
+}
