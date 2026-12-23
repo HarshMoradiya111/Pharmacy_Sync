@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798038950320-01917b98",
+  "device_id": "laptop",
+  "created_at": "2026-12-23T15:15:50.320Z",
+  "changes": [
+    {
+      "sync_uuid": "f70d4fab-d7f2-449f-8871-17865531a335",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47605",
+        "supplier": {
+          "name": "NILKANTH MEDICAL AGENCY",
+          "type": "supplier",
+          "phone": "9825492203",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "128601",
+        "bill_date": "2026-12-23",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 90,
+        "discount_amount": 1.8,
+        "cgst": 2.21,
+        "sgst": 2.21,
+        "igst": 0,
+        "round_off": 0.39,
+        "net_amount": 93,
+        "items": [
+          {
+            "item_sync_uuid": "6b187cd0-5541-40bc-be6b-c22c01293120",
+            "item": {
+              "name": "HALDWILL S CREAM 1X15GM",
+              "company": "",
+              "pack": "1X15GM",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "HA02",
+            "expiry": "2028-09",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 0,
+            "purchase_rate": 30,
+            "discount_percent": 2,
+            "gst_percent": 5,
+            "taxable_amount": 88.2,
+            "cgst": 2.21,
+            "sgst": 2.21,
+            "igst": 0,
+            "total_amount": 92.61
+          }
+        ]
+      },
+      "created_at": "2026-12-23 15:15:47"
+    }
+  ]
+}
