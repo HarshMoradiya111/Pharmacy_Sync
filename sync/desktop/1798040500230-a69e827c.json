@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798040500230-a69e827c",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T15:41:40.230Z",
+  "changes": [
+    {
+      "sync_uuid": "cce04740-692c-4de8-85c7-4aaf3ffce13f",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320865",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 86.72,
+        "discount_amount": 17.34,
+        "cgst": 1.65,
+        "sgst": 1.65,
+        "igst": 0,
+        "round_off": -0.38,
+        "other_amount": 0,
+        "net_amount": 69,
+        "payment_mode": "cash",
+        "paid_amount": 69,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "b3d693fb-32d0-4b72-91b8-b217f0c7b6db",
+            "item": {
+              "name": "NASORYL ADULT NASAL DROP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 86.72
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 86.72,
+            "sale_rate": 82.59,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 66.07,
+            "cgst": 1.65,
+            "sgst": 1.65,
+            "igst": 0,
+            "total_amount": 69.38
+          }
+        ]
+      },
+      "created_at": "2026-12-23 15:41:36"
+    }
+  ]
+}
