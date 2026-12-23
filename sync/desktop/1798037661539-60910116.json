@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798037661539-60910116",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T14:54:21.539Z",
+  "changes": [
+    {
+      "sync_uuid": "2455a313-27fc-4831-b1c5-4fd2951cf152",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320849",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 474,
+        "discount_amount": 23.7,
+        "cgst": 4.7,
+        "sgst": 4.7,
+        "igst": 0,
+        "round_off": -0.3,
+        "other_amount": 0,
+        "net_amount": 450,
+        "payment_mode": "cash",
+        "paid_amount": 450,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "b3d408b8-390a-4cb9-aa05-eb838636a5f9",
+            "item": {
+              "name": "HIMALAYA SHAMPOO DDHAIR",
+              "company": "HIMALAYA DRUG CO.",
+              "pack": "400ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 146
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 146,
+            "sale_rate": 146,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 138.7,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 138.7
+          },
+          {
+            "item_sync_uuid": "0a820cb6-2710-4269-8522-ba52da8df939",
+            "item": {
+              "name": "COLGATE PASTE ( 300 GM )",
+              "company": "COLGATE PALMOLIVE (INDIA) LTD.",
+              "pack": "300 GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 208
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 208,
+            "sale_rate": 198.1,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 188.19,
+            "cgst": 4.7,
+            "sgst": 4.7,
+            "igst": 0,
+            "total_amount": 197.6
+          },
+          {
+            "item_sync_uuid": "e89b4e12-ec8d-47bf-856e-7d7543788803",
+            "item": {
+              "name": "HAIR & CARE 300 ML",
+              "company": "MARICO INDUSTRIES LTD.",
+              "pack": "300 ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 120
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 120,
+            "sale_rate": 120,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 114,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 114
+          }
+        ]
+      },
+      "created_at": "2026-12-23 14:54:18"
+    }
+  ]
+}
