@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798046414244-f2d5a5be",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T17:20:14.244Z",
+  "changes": [
+    {
+      "sync_uuid": "9b719d75-8a17-4378-a4d1-a2820f0a7461",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320891",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 46,
+        "discount_amount": 9.2,
+        "cgst": 0.88,
+        "sgst": 0.88,
+        "igst": 0,
+        "round_off": 0.2,
+        "other_amount": 0,
+        "net_amount": 37,
+        "payment_mode": "cash",
+        "paid_amount": 37,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "21721979-4112-4807-84ac-dc58e84c68ef",
+            "item": {
+              "name": "TELMIRIDE MT 25 TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 47.4
+            },
+            "batch_no": "01250",
+            "expiry": "2027-11",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 46,
+            "sale_rate": 43.81,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 35.05,
+            "cgst": 0.88,
+            "sgst": 0.88,
+            "igst": 0,
+            "total_amount": 36.8
+          }
+        ]
+      },
+      "created_at": "2026-12-23 17:20:12"
+    }
+  ]
+}
