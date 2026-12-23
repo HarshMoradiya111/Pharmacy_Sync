@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798025009437-e033a3a9",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T11:23:29.437Z",
+  "changes": [
+    {
+      "sync_uuid": "6c5db247-a1ea-401c-a607-7ec5bd588974",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320806",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 64.95,
+        "discount_amount": 12.99,
+        "cgst": 1.24,
+        "sgst": 1.24,
+        "igst": 0,
+        "round_off": 0.04,
+        "other_amount": 0,
+        "net_amount": 52,
+        "payment_mode": "cash",
+        "paid_amount": 52,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "4a64e2a1-e2d5-4d75-8a5b-e2f40e63e894",
+            "item": {
+              "name": "ALMEKEM SPAS TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 64.95
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-11",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 64.95,
+            "sale_rate": 61.86,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 49.49,
+            "cgst": 1.24,
+            "sgst": 1.24,
+            "igst": 0,
+            "total_amount": 51.96
+          }
+        ]
+      },
+      "created_at": "2026-12-23 11:23:26"
+    }
+  ]
+}
