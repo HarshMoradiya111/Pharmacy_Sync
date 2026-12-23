@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798040545511-f306949d",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T15:42:25.511Z",
+  "changes": [
+    {
+      "sync_uuid": "12e7c31f-bbcf-4fc3-9d8f-57d427ff6c26",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320866",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 651.98,
+        "discount_amount": 130.4,
+        "cgst": 12.42,
+        "sgst": 12.42,
+        "igst": 0,
+        "round_off": 0.42,
+        "other_amount": 0,
+        "net_amount": 522,
+        "payment_mode": "cash",
+        "paid_amount": 522,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "246b9f30-5239-41fd-99a4-958e917d4d19",
+            "item": {
+              "name": "LANTUS-CARTRIDGES",
+              "company": "AVENTIS PHARMA LTD",
+              "pack": "3ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 651.98
+            },
+            "batch_no": "3F299B",
+            "expiry": "2028-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 651.98,
+            "sale_rate": 651.98,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 496.75,
+            "cgst": 12.42,
+            "sgst": 12.42,
+            "igst": 0,
+            "total_amount": 521.58
+          }
+        ]
+      },
+      "created_at": "2026-12-23 15:42:23"
+    }
+  ]
+}
