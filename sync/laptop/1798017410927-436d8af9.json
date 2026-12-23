@@ -1,0 +1,107 @@
+{
+  "batch_id": "1798017410927-436d8af9",
+  "device_id": "laptop",
+  "created_at": "2026-12-23T09:16:50.927Z",
+  "changes": [
+    {
+      "sync_uuid": "e99cc03a-f380-40a3-acff-03aeaa7d33d2",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47594",
+        "supplier": {
+          "name": "NILKANTH PHARMA & SURGICAL",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "9817",
+        "bill_date": "2026-12-22",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 245.92,
+        "discount_amount": 4.92,
+        "cgst": 6.03,
+        "sgst": 6.03,
+        "igst": 0,
+        "round_off": -0.05,
+        "net_amount": 253,
+        "items": [
+          {
+            "item_sync_uuid": "6f7cede0-a3d6-4ba8-9e02-699c94558fce",
+            "item": {
+              "name": "ACECLOWAL SP 1X10",
+              "company": "WAL",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "1352",
+            "expiry": "2027-05",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 103,
+            "purchase_rate": 14,
+            "discount_percent": 2,
+            "gst_percent": 5,
+            "taxable_amount": 27.44,
+            "cgst": 0.69,
+            "sgst": 0.69,
+            "igst": 0,
+            "total_amount": 28.81
+          },
+          {
+            "item_sync_uuid": "dc3ef4e9-a049-4abc-a59e-326f56ac93d3",
+            "item": {
+              "name": "ARISTATIN GOLD 10",
+              "company": "ARIS",
+              "pack": "1X15",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "26S2GCA434.",
+            "expiry": "2027-12",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 92,
+            "purchase_rate": 48.96,
+            "discount_percent": 2,
+            "gst_percent": 5,
+            "taxable_amount": 95.96,
+            "cgst": 2.4,
+            "sgst": 2.4,
+            "igst": 0,
+            "total_amount": 100.76
+          },
+          {
+            "item_sync_uuid": "c7cdbec5-a5b4-4a74-a0fd-f009da4e02f4",
+            "item": {
+              "name": "ARISTATIN GOLD 20",
+              "company": "ARIS",
+              "pack": "1X15",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "2231",
+            "expiry": "2027-04",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 181,
+            "purchase_rate": 60,
+            "discount_percent": 2,
+            "gst_percent": 5,
+            "taxable_amount": 117.6,
+            "cgst": 2.94,
+            "sgst": 2.94,
+            "igst": 0,
+            "total_amount": 123.48
+          }
+        ]
+      },
+      "created_at": "2026-12-23 09:16:47"
+    }
+  ]
+}
