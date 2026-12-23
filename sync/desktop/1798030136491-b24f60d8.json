@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798030136491-b24f60d8",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T12:48:56.491Z",
+  "changes": [
+    {
+      "sync_uuid": "10a7e9ce-3307-471c-a437-802d1a07732f",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320818",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 2155.65,
+        "discount_amount": 906.13,
+        "cgst": 4.87,
+        "sgst": 4.87,
+        "igst": 0,
+        "round_off": 0.48,
+        "other_amount": 0,
+        "net_amount": 1250,
+        "payment_mode": "cash",
+        "paid_amount": 1250,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "01897720-31e9-45bf-a724-64f70f0071f0",
+            "item": {
+              "name": "NEBULIZER MACHINE",
+              "company": "COMMON PRODUCT",
+              "pack": "1*1PCS",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 1950
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 1900,
+            "sale_rate": 1900,
+            "discount_percent": 45,
+            "gst_percent": 0,
+            "taxable_amount": 1045,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 1045
+          },
+          {
+            "item_sync_uuid": "5ab2a4ea-c820-4d81-af74-4514fae0833f",
+            "item": {
+              "name": "DUOLIN RESPULES",
+              "company": "CIPLA LTD",
+              "pack": "2 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 28.28
+            },
+            "batch_no": "SN21769",
+            "expiry": "2027-05",
+            "qty_packs": 5,
+            "units_sold": 5,
+            "mrp": 25.71,
+            "sale_rate": 24.49,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 97.94,
+            "cgst": 2.45,
+            "sgst": 2.45,
+            "igst": 0,
+            "total_amount": 102.84
+          },
+          {
+            "item_sync_uuid": "9fa6b028-ced8-4657-86ba-fd3bbb056432",
+            "item": {
+              "name": "BUDECORT 0.5 RESPULES",
+              "company": "CIPLA LTD",
+              "pack": "2 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 25.42
+            },
+            "batch_no": "T0305151",
+            "expiry": "2027-02",
+            "qty_packs": 5,
+            "units_sold": 5,
+            "mrp": 25.42,
+            "sale_rate": 24.21,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 96.84,
+            "cgst": 2.42,
+            "sgst": 2.42,
+            "igst": 0,
+            "total_amount": 101.68
+          }
+        ]
+      },
+      "created_at": "2026-12-23 12:48:53"
+    }
+  ]
+}
