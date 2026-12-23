@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798042070281-4ae143f5",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T16:07:50.281Z",
+  "changes": [
+    {
+      "sync_uuid": "35651dc1-c74d-4390-a229-11c44f5d855d",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320874",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 110,
+        "discount_amount": 5.5,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0.5,
+        "other_amount": 0,
+        "net_amount": 105,
+        "payment_mode": "cash",
+        "paid_amount": 105,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "7447b8b3-a991-4ae5-bd35-25974535f399",
+            "item": {
+              "name": "STREAX HAIR COLOUR (COPPER BROWN)",
+              "company": "HYGIENIC RESEARCH INST.",
+              "pack": "1*1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 22
+            },
+            "batch_no": "MRP-22",
+            "expiry": "2027-01",
+            "qty_packs": 5,
+            "units_sold": 5,
+            "mrp": 22,
+            "sale_rate": 22,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 104.5,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 104.5
+          }
+        ]
+      },
+      "created_at": "2026-12-23 16:07:47"
+    }
+  ]
+}
