@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798031178037-5246543b",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T13:06:18.037Z",
+  "changes": [
+    {
+      "sync_uuid": "aac4984a-a7d9-49e8-94fc-f3b3bb1d526a",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320822",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 58.87,
+        "discount_amount": 11.77,
+        "cgst": 1.12,
+        "sgst": 1.12,
+        "igst": 0,
+        "round_off": -0.1,
+        "other_amount": 0,
+        "net_amount": 47,
+        "payment_mode": "cash",
+        "paid_amount": 47,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "891dfdf6-fe0e-4e01-80f1-04f710b31a97",
+            "item": {
+              "name": "DROXYL-250 DT TAB",
+              "company": "TORRENT PHARMACEUTICALS LTD",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 58.87
+            },
+            "batch_no": "000252",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 58.87,
+            "sale_rate": 56.07,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 44.85,
+            "cgst": 1.12,
+            "sgst": 1.12,
+            "igst": 0,
+            "total_amount": 47.1
+          }
+        ]
+      },
+      "created_at": "2026-12-23 13:06:15"
+    }
+  ]
+}
