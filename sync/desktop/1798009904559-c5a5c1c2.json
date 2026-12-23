@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798009904559-c5a5c1c2",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T07:11:44.559Z",
+  "changes": [
+    {
+      "sync_uuid": "9e4fdb6d-c4f5-4ac1-87b9-90c145eeabab",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320793",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 400,
+        "discount_amount": 20,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 380,
+        "payment_mode": "cash",
+        "paid_amount": 380,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "cec3a8f4-8833-49d2-8658-90bb4eb5a0a1",
+            "item": {
+              "name": "COLGATE-TOTAL-300GM",
+              "company": "",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 400
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 400,
+            "sale_rate": 400,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 380,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 380
+          }
+        ]
+      },
+      "created_at": "2026-12-23 07:11:41"
+    }
+  ]
+}
