@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798032558635-9001566f",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T13:29:18.636Z",
+  "changes": [
+    {
+      "sync_uuid": "d59dda00-55b9-4e10-a7df-6224d4bf746b",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320830",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 789.6,
+        "discount_amount": 207.82,
+        "cgst": 5.54,
+        "sgst": 5.54,
+        "igst": 0,
+        "round_off": 0.22,
+        "other_amount": 0,
+        "net_amount": 582,
+        "payment_mode": "cash",
+        "paid_amount": 582,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "74b82415-8fac-4191-8c56-bd783b144312",
+            "item": {
+              "name": "CANDIFORCE-100MG CAP",
+              "company": "MANKIND PHARMACEUTICALS",
+              "pack": "4CAP",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 137.9
+            },
+            "batch_no": "G45X009",
+            "expiry": "2027-11",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 137.9,
+            "sale_rate": 131.33,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 210.13,
+            "cgst": 5.25,
+            "sgst": 5.25,
+            "igst": 0,
+            "total_amount": 220.64
+          },
+          {
+            "item_sync_uuid": "9e50bfa0-dcd4-4199-ad04-7ecccf61432e",
+            "item": {
+              "name": "L-DIO 1 TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 14.8
+            },
+            "batch_no": "241110968",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 14.8,
+            "sale_rate": 14.1,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 11.28,
+            "cgst": 0.28,
+            "sgst": 0.28,
+            "igst": 0,
+            "total_amount": 11.84
+          },
+          {
+            "item_sync_uuid": "ddd62fa1-dafe-4cdf-96ba-722c49da6644",
+            "item": {
+              "name": "HAIR REMOVAL SPRAY",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 245
+            },
+            "batch_no": "01522",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 499,
+            "sale_rate": 499,
+            "discount_percent": 30,
+            "gst_percent": 0,
+            "taxable_amount": 349.3,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 349.3
+          }
+        ]
+      },
+      "created_at": "2026-12-23 13:29:16"
+    }
+  ]
+}
