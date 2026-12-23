@@ -1,0 +1,153 @@
+{
+  "batch_id": "1798039040774-aa524cf9",
+  "device_id": "laptop",
+  "created_at": "2026-12-23T15:17:20.774Z",
+  "changes": [
+    {
+      "sync_uuid": "8f4de1b4-044a-4fcc-a56f-b21e3233590e",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47610",
+        "supplier": {
+          "name": "BLISS MEDICAL AGENCY",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "BMA043676",
+        "bill_date": "2026-12-23",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 1188.08,
+        "discount_amount": 59.4,
+        "cgst": 28.22,
+        "sgst": 28.22,
+        "igst": 0,
+        "round_off": -0.11,
+        "net_amount": 1185,
+        "items": [
+          {
+            "item_sync_uuid": "4154255b-2f46-4fa7-8a2c-573895718f6e",
+            "item": {
+              "name": "GUPTAGREAT-M 500 TAB",
+              "company": "MA",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "W7AFZ001",
+            "expiry": "2028-05",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 92.57,
+            "purchase_rate": 71.24,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 67.68,
+            "cgst": 1.69,
+            "sgst": 1.69,
+            "igst": 0,
+            "total_amount": 71.06
+          },
+          {
+            "item_sync_uuid": "138f75c5-cf2f-4c36-a9f3-d1f90e90610a",
+            "item": {
+              "name": "GP-1",
+              "company": "USV",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "48021792",
+            "expiry": "2028-08",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 39.48,
+            "purchase_rate": 30.38,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 86.58,
+            "cgst": 2.16,
+            "sgst": 2.16,
+            "igst": 0,
+            "total_amount": 90.91
+          },
+          {
+            "item_sync_uuid": "e0ed6f22-9bd8-41cb-b9cd-0c0523f5efcc",
+            "item": {
+              "name": "NOVAMOX DROPS",
+              "company": "CIPL",
+              "pack": "10 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "SKP0338",
+            "expiry": "2027-04",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 73.96,
+            "purchase_rate": 56.91,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 54.06,
+            "cgst": 1.35,
+            "sgst": 1.35,
+            "igst": 0,
+            "total_amount": 56.77
+          },
+          {
+            "item_sync_uuid": "c430ea74-07ae-463a-8819-359d83bd25af",
+            "item": {
+              "name": "OPOX 100 DRY SYP",
+              "company": "HET",
+              "pack": "1*30M",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "HH2607340",
+            "expiry": "2027-10",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 135.6,
+            "purchase_rate": 104.34,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 99.12,
+            "cgst": 2.48,
+            "sgst": 2.48,
+            "igst": 0,
+            "total_amount": 104.08
+          },
+          {
+            "item_sync_uuid": "50c719bc-8519-4e86-90ee-a88a3f2fe391",
+            "item": {
+              "name": "EUREPA V 1/0.3 TAB",
+              "company": "TOR",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "DKR826005A",
+            "expiry": "2029-07",
+            "qty": 5,
+            "free_qty": 0,
+            "mrp": 224.67,
+            "purchase_rate": 172.89,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 821.23,
+            "cgst": 20.53,
+            "sgst": 20.53,
+            "igst": 0,
+            "total_amount": 862.29
+          }
+        ]
+      },
+      "created_at": "2026-12-23 15:17:17"
+    }
+  ]
+}
