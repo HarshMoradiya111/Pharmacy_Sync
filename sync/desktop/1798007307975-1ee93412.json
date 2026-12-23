@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798007307975-1ee93412",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T06:28:27.975Z",
+  "changes": [
+    {
+      "sync_uuid": "63a830b2-8ce2-417a-8dc6-b48506e68c87",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320792",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 114.75,
+        "discount_amount": 28.69,
+        "cgst": 0.66,
+        "sgst": 0.66,
+        "igst": 0,
+        "round_off": -0.06,
+        "other_amount": 0,
+        "net_amount": 86,
+        "payment_mode": "cash",
+        "paid_amount": 86,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "9fbf543a-cb49-4582-93c7-2abaca35b40e",
+            "item": {
+              "name": "ZERODOL-SP TAB",
+              "company": "IPCA LAB.LTD.",
+              "pack": "10TAB",
+              "gst_percent": 0,
+              "units_per_pack": 10,
+              "mrp": 139.69
+            },
+            "batch_no": "FND074007BS",
+            "expiry": "2026-12",
+            "qty_packs": 0,
+            "units_sold": 6,
+            "mrp": 130.1,
+            "sale_rate": 130.1,
+            "discount_percent": 25,
+            "gst_percent": 0,
+            "taxable_amount": 58.54,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 58.54
+          },
+          {
+            "item_sync_uuid": "44c4688d-3147-4d99-b464-77ff4c05a99b",
+            "item": {
+              "name": "KETOROL-DT TAB",
+              "company": "DR.REDDY'S  LABORATORIES LTD.",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 15,
+              "mrp": 182.7
+            },
+            "batch_no": "0100",
+            "expiry": "2027-01",
+            "qty_packs": 0,
+            "units_sold": 4,
+            "mrp": 137.58,
+            "sale_rate": 131.03,
+            "discount_percent": 25,
+            "gst_percent": 5,
+            "taxable_amount": 26.21,
+            "cgst": 0.66,
+            "sgst": 0.66,
+            "igst": 0,
+            "total_amount": 27.52
+          }
+        ]
+      },
+      "created_at": "2026-12-23 06:28:25"
+    }
+  ]
+}
