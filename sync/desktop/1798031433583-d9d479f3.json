@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798031433583-d9d479f3",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T13:10:33.583Z",
+  "changes": [
+    {
+      "sync_uuid": "bd9be0ce-acf8-4816-8eaf-ccee924c4ece",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320824",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 966,
+        "discount_amount": 240.45,
+        "cgst": 22.99,
+        "sgst": 22.99,
+        "igst": 0,
+        "round_off": 0.45,
+        "other_amount": 0,
+        "net_amount": 726,
+        "payment_mode": "cash",
+        "paid_amount": 726,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "76da1268-c971-41d4-ad6a-6e0e2936eca1",
+            "item": {
+              "name": "TERBICAD 250 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 167
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-03",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 126.75,
+            "sale_rate": 120.71,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 193.14,
+            "cgst": 4.83,
+            "sgst": 4.83,
+            "igst": 0,
+            "total_amount": 202.8
+          },
+          {
+            "item_sync_uuid": "68e18312-b20b-423c-879e-33f8f239b168",
+            "item": {
+              "name": "ITRATEK-200 CAP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 236.25
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-05",
+            "qty_packs": 2,
+            "units_sold": 20,
+            "mrp": 236.25,
+            "sale_rate": 225,
+            "discount_percent": 30,
+            "gst_percent": 5,
+            "taxable_amount": 315,
+            "cgst": 7.88,
+            "sgst": 7.88,
+            "igst": 0,
+            "total_amount": 330.75
+          },
+          {
+            "item_sync_uuid": "6f5f4548-99e0-475f-a508-02b6863b60c6",
+            "item": {
+              "name": "GEESOS LM TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 12,
+              "units_per_pack": 10,
+              "mrp": 120
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-08",
+            "qty_packs": 2,
+            "units_sold": 20,
+            "mrp": 120,
+            "sale_rate": 107.14,
+            "discount_percent": 20,
+            "gst_percent": 12,
+            "taxable_amount": 171.43,
+            "cgst": 10.29,
+            "sgst": 10.29,
+            "igst": 0,
+            "total_amount": 192
+          }
+        ]
+      },
+      "created_at": "2026-12-23 13:10:31"
+    }
+  ]
+}
