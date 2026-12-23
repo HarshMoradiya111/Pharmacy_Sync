@@ -1,0 +1,84 @@
+{
+  "batch_id": "1798019236605-8a10b98d",
+  "device_id": "laptop",
+  "created_at": "2026-12-23T09:47:16.605Z",
+  "changes": [
+    {
+      "sync_uuid": "4aac7743-adea-4f3d-9d33-d83ecf6fede6",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47598",
+        "supplier": {
+          "name": "BALAJI SALES",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "A/8174",
+        "bill_date": "2026-12-22",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 1759.3,
+        "discount_amount": 351.86,
+        "cgst": 126.67,
+        "sgst": 126.67,
+        "igst": 0,
+        "round_off": 0.22,
+        "net_amount": 1661,
+        "items": [
+          {
+            "item_sync_uuid": "b0775c3e-686b-4a07-848e-0985eaa6f45b",
+            "item": {
+              "name": "CH WASH&SHAMPOO 200M",
+              "company": "49",
+              "pack": "1",
+              "gst_percent": 18,
+              "units_per_pack": 1
+            },
+            "batch_no": "339",
+            "expiry": "2000-01",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 339,
+            "purchase_rate": 287.29,
+            "discount_percent": 20,
+            "gst_percent": 18,
+            "taxable_amount": 459.66,
+            "cgst": 41.37,
+            "sgst": 41.37,
+            "igst": 0,
+            "total_amount": 542.4
+          },
+          {
+            "item_sync_uuid": "4459f7e7-0686-4ffe-8b1c-d585ca1b440a",
+            "item": {
+              "name": "CH WASH&SHAMPOO 500M",
+              "company": "49",
+              "pack": "1",
+              "gst_percent": 18,
+              "units_per_pack": 1
+            },
+            "batch_no": "699",
+            "expiry": "2000-01",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 699,
+            "purchase_rate": 592.36,
+            "discount_percent": 20,
+            "gst_percent": 18,
+            "taxable_amount": 947.78,
+            "cgst": 85.3,
+            "sgst": 85.3,
+            "igst": 0,
+            "total_amount": 1118.38
+          }
+        ]
+      },
+      "created_at": "2026-12-23 09:47:11"
+    }
+  ]
+}
