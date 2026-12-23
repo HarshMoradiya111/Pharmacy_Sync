@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798037082110-81f8f645",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T14:44:42.110Z",
+  "changes": [
+    {
+      "sync_uuid": "f2303f74-4efb-47b8-bcf8-35f578643c88",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320845",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 516.32,
+        "discount_amount": 111.24,
+        "cgst": 9.64,
+        "sgst": 9.64,
+        "igst": 0,
+        "round_off": -0.08,
+        "other_amount": 0,
+        "net_amount": 405,
+        "payment_mode": "cash",
+        "paid_amount": 405,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "5e32064f-cee4-47a1-8b30-cd7cfcbed2fe",
+            "item": {
+              "name": "CARDIVAS-3.125MG TAB",
+              "company": "SUN PHARMA",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 88
+            },
+            "batch_no": "SIE2541A",
+            "expiry": "2029-07",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 88,
+            "sale_rate": 83.81,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 134.1,
+            "cgst": 3.35,
+            "sgst": 3.35,
+            "igst": 0,
+            "total_amount": 140.8
+          },
+          {
+            "item_sync_uuid": "b5aadbbd-be68-4bb6-b624-afd164bd598b",
+            "item": {
+              "name": "ECOSPRIN GOLD 10 CD",
+              "company": "USV",
+              "pack": "1*15",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 139.5
+            },
+            "batch_no": "EGSC26025",
+            "expiry": "2027-10",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 139.5,
+            "sale_rate": 132.86,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 212.57,
+            "cgst": 5.31,
+            "sgst": 5.31,
+            "igst": 0,
+            "total_amount": 223.2
+          },
+          {
+            "item_sync_uuid": "7a1dab7d-919d-43ba-b5ce-8c9b57c4216c",
+            "item": {
+              "name": "OMEPRAZOLE CAP",
+              "company": "CADILA GENERIC",
+              "pack": "10 CAP",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 30.66
+            },
+            "batch_no": "123 (30.66)",
+            "expiry": "2027-08",
+            "qty_packs": 2,
+            "units_sold": 20,
+            "mrp": 30.66,
+            "sale_rate": 29.2,
+            "discount_percent": 33,
+            "gst_percent": 5,
+            "taxable_amount": 39.13,
+            "cgst": 0.98,
+            "sgst": 0.98,
+            "igst": 0,
+            "total_amount": 41.08
+          }
+        ]
+      },
+      "created_at": "2026-12-23 14:44:40"
+    }
+  ]
+}
