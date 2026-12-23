@@ -1,0 +1,133 @@
+{
+  "batch_id": "1798036483812-83942a0d",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T14:34:43.812Z",
+  "changes": [
+    {
+      "sync_uuid": "95979b43-e2a7-4bab-98cd-ff13f8ffcdff",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320842",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 561,
+        "discount_amount": 112.2,
+        "cgst": 10.69,
+        "sgst": 10.69,
+        "igst": 0,
+        "round_off": 0.2,
+        "other_amount": 0,
+        "net_amount": 449,
+        "payment_mode": "cash",
+        "paid_amount": 449,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "f6224658-34e6-449b-9ab3-79ec79e5eab0",
+            "item": {
+              "name": "TELMIRIDE-AMH TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 44.4
+            },
+            "batch_no": "2252",
+            "expiry": "2028-09",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 44.4,
+            "sale_rate": 42.29,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 101.49,
+            "cgst": 2.54,
+            "sgst": 2.54,
+            "igst": 0,
+            "total_amount": 106.56
+          },
+          {
+            "item_sync_uuid": "46a0cbfc-04c9-49ee-89ca-a22a39a42a10",
+            "item": {
+              "name": "GLIMISON-MP2 TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "15TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 90.8
+            },
+            "batch_no": "240510389",
+            "expiry": "2028-08",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 90.8,
+            "sale_rate": 86.48,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 138.36,
+            "cgst": 3.46,
+            "sgst": 3.46,
+            "igst": 0,
+            "total_amount": 145.28
+          },
+          {
+            "item_sync_uuid": "ec909586-b5cf-48f0-ab77-5d8fd0cff507",
+            "item": {
+              "name": "TENLISON M 500 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 66.9
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-07",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 66.9,
+            "sale_rate": 63.71,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 152.91,
+            "cgst": 3.82,
+            "sgst": 3.82,
+            "igst": 0,
+            "total_amount": 160.56
+          },
+          {
+            "item_sync_uuid": "bc6b9d6a-c25e-4cb6-825c-015f636110a2",
+            "item": {
+              "name": "GLYNASE MF CD6%",
+              "company": "USV",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 22.75
+            },
+            "batch_no": "04012411",
+            "expiry": "2028-02",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 22.75,
+            "sale_rate": 21.67,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 34.67,
+            "cgst": 0.87,
+            "sgst": 0.87,
+            "igst": 0,
+            "total_amount": 36.4
+          }
+        ]
+      },
+      "created_at": "2026-12-23 14:34:41"
+    }
+  ]
+}
