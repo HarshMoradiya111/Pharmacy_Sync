@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798041849333-90c9d7c3",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T16:04:09.333Z",
+  "changes": [
+    {
+      "sync_uuid": "84d23ef1-355c-4309-8861-7009eb766da0",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320872",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 1194.13,
+        "discount_amount": 238.83,
+        "cgst": 22.75,
+        "sgst": 22.75,
+        "igst": 0,
+        "round_off": -0.3,
+        "other_amount": 0,
+        "net_amount": 955,
+        "payment_mode": "cash",
+        "paid_amount": 955,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "1fdbdc99-7512-495c-9fb1-87783fb39aed",
+            "item": {
+              "name": "DEPLATT CV 20 CAP",
+              "company": "TORRE",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 220.83
+            },
+            "batch_no": "BBRNSA004",
+            "expiry": "2028-06",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 220.83,
+            "sale_rate": 210.31,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 336.5,
+            "cgst": 8.41,
+            "sgst": 8.41,
+            "igst": 0,
+            "total_amount": 353.33
+          },
+          {
+            "item_sync_uuid": "8bb16e76-90ef-49f8-9e5d-2f704b5d1f4f",
+            "item": {
+              "name": "FEBURIC-40MG TAB",
+              "company": "AJANTA PHARMA PVT.LTD",
+              "pack": "7TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 238.12
+            },
+            "batch_no": "GT05004",
+            "expiry": "2029-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 238.12,
+            "sale_rate": 226.78,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 181.42,
+            "cgst": 4.54,
+            "sgst": 4.54,
+            "igst": 0,
+            "total_amount": 190.5
+          },
+          {
+            "item_sync_uuid": "31d68921-15ef-467a-90fd-e72dc478eeaf",
+            "item": {
+              "name": "METOLAR TL 25TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 171.45
+            },
+            "batch_no": "CKCI2404",
+            "expiry": "2027-05",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 171.45,
+            "sale_rate": 163.29,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 391.89,
+            "cgst": 9.8,
+            "sgst": 9.8,
+            "igst": 0,
+            "total_amount": 411.48
+          }
+        ]
+      },
+      "created_at": "2026-12-23 16:04:06"
+    }
+  ]
+}
