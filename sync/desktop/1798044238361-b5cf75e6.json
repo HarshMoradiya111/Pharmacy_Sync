@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798044238361-b5cf75e6",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T16:43:58.361Z",
+  "changes": [
+    {
+      "sync_uuid": "2dcce0f7-41f2-4fc3-9ad1-16b047e724dc",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320885",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 88,
+        "discount_amount": 4.4,
+        "cgst": 1.99,
+        "sgst": 1.99,
+        "igst": 0,
+        "round_off": 0.4,
+        "other_amount": 0,
+        "net_amount": 84,
+        "payment_mode": "cash",
+        "paid_amount": 84,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "5c8eb36f-be74-4202-8700-86c3f0465c7a",
+            "item": {
+              "name": "MAMY POKO PANTS XL13",
+              "company": "UNICHARM",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 88
+            },
+            "batch_no": "MRP-88",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 88,
+            "sale_rate": 83.81,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 79.62,
+            "cgst": 1.99,
+            "sgst": 1.99,
+            "igst": 0,
+            "total_amount": 83.6
+          }
+        ]
+      },
+      "created_at": "2026-12-23 16:43:55"
+    }
+  ]
+}
