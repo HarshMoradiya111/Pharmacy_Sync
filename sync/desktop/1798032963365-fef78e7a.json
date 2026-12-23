@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798032963365-fef78e7a",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T13:36:03.365Z",
+  "changes": [
+    {
+      "sync_uuid": "7c2b7db1-b0d3-4e16-866d-6fe46bee285a",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320833",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 75,
+        "discount_amount": 15,
+        "cgst": 1.43,
+        "sgst": 1.43,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 60,
+        "payment_mode": "cash",
+        "paid_amount": 60,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "24e285a2-2e0d-4c82-afb0-7bf7b151b797",
+            "item": {
+              "name": "PILESOFT OINT",
+              "company": "SMART LABORATORIES",
+              "pack": "20GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 75
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-03",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 75,
+            "sale_rate": 71.43,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 57.14,
+            "cgst": 1.43,
+            "sgst": 1.43,
+            "igst": 0,
+            "total_amount": 60
+          }
+        ]
+      },
+      "created_at": "2026-12-23 13:36:00"
+    }
+  ]
+}
