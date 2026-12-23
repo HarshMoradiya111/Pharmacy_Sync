@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798025834768-b734cfbb",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T11:37:14.768Z",
+  "changes": [
+    {
+      "sync_uuid": "0d818b1f-a477-4c3a-a6ec-a0d4ad868e99",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320811",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 90.8,
+        "discount_amount": 18.16,
+        "cgst": 1.73,
+        "sgst": 1.73,
+        "igst": 0,
+        "round_off": 0.36,
+        "other_amount": 0,
+        "net_amount": 73,
+        "payment_mode": "cash",
+        "paid_amount": 73,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "46a0cbfc-04c9-49ee-89ca-a22a39a42a10",
+            "item": {
+              "name": "GLIMISON-MP2 TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "15TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 90.8
+            },
+            "batch_no": "240510389",
+            "expiry": "2028-02",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 90.8,
+            "sale_rate": 86.48,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 69.18,
+            "cgst": 1.73,
+            "sgst": 1.73,
+            "igst": 0,
+            "total_amount": 72.64
+          }
+        ]
+      },
+      "created_at": "2026-12-23 11:37:12"
+    }
+  ]
+}
