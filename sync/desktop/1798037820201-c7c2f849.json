@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798037820201-c7c2f849",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T14:57:00.201Z",
+  "changes": [
+    {
+      "sync_uuid": "8db27d93-2834-4e01-ac84-95926494248e",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320851",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 743.6,
+        "discount_amount": 148.72,
+        "cgst": 14.16,
+        "sgst": 14.16,
+        "igst": 0,
+        "round_off": 0.12,
+        "other_amount": 0,
+        "net_amount": 595,
+        "payment_mode": "cash",
+        "paid_amount": 595,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "6519894c-3ece-4fbb-a933-66eb2141af39",
+            "item": {
+              "name": "ROSUSON-10MG TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 41.5
+            },
+            "batch_no": "240610483",
+            "expiry": "2029-04",
+            "qty_packs": 3,
+            "units_sold": 30,
+            "mrp": 41.5,
+            "sale_rate": 39.52,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 94.86,
+            "cgst": 2.37,
+            "sgst": 2.37,
+            "igst": 0,
+            "total_amount": 99.6
+          },
+          {
+            "item_sync_uuid": "98177da6-5b06-4c36-8101-f9847d7c33e4",
+            "item": {
+              "name": "K-PIO M TAB",
+              "company": "BLUE CROSS LAB.LTD.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 51.56
+            },
+            "batch_no": "ZAAS2302",
+            "expiry": "2028-04",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 56.5,
+            "sale_rate": 53.81,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 86.1,
+            "cgst": 2.15,
+            "sgst": 2.15,
+            "igst": 0,
+            "total_amount": 90.4
+          },
+          {
+            "item_sync_uuid": "581b8e05-2060-4274-8f7a-96f38c6b64c8",
+            "item": {
+              "name": "VILPOWER DM 500 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 168.7
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-03",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 168.7,
+            "sale_rate": 160.67,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 385.6,
+            "cgst": 9.64,
+            "sgst": 9.64,
+            "igst": 0,
+            "total_amount": 404.88
+          }
+        ]
+      },
+      "created_at": "2026-12-23 14:56:57"
+    }
+  ]
+}
