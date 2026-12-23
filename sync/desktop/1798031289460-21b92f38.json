@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798031289460-21b92f38",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T13:08:09.460Z",
+  "changes": [
+    {
+      "sync_uuid": "17d372d8-0e02-48c8-9d5a-fc3535b23d6a",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320823",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 1350.84,
+        "discount_amount": 270.17,
+        "cgst": 25.73,
+        "sgst": 25.73,
+        "igst": 0,
+        "round_off": 0.33,
+        "other_amount": 0,
+        "net_amount": 1081,
+        "payment_mode": "cash",
+        "paid_amount": 1081,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "6de3d825-abe6-485d-b459-b86444f844fa",
+            "item": {
+              "name": "METFINE XL 50 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 60
+            },
+            "batch_no": "MXS5003",
+            "expiry": "2027-08",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 60,
+            "sale_rate": 57.14,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 137.14,
+            "cgst": 3.43,
+            "sgst": 3.43,
+            "igst": 0,
+            "total_amount": 144
+          },
+          {
+            "item_sync_uuid": "584ce04a-ed31-4497-884a-847d26391770",
+            "item": {
+              "name": "CTD-T AM 12.5/40/5 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 168
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-03",
+            "qty_packs": 6,
+            "units_sold": 60,
+            "mrp": 168,
+            "sale_rate": 160,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 768,
+            "cgst": 19.2,
+            "sgst": 19.2,
+            "igst": 0,
+            "total_amount": 806.4
+          },
+          {
+            "item_sync_uuid": "7dcd4722-969e-4a25-9eb1-b0d166fb9c49",
+            "item": {
+              "name": "TELMIRIDE MT 50MG TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 59.6
+            },
+            "batch_no": "240410326",
+            "expiry": "2028-05",
+            "qty_packs": 3,
+            "units_sold": 30,
+            "mrp": 54.28,
+            "sale_rate": 51.7,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 124.07,
+            "cgst": 3.1,
+            "sgst": 3.1,
+            "igst": 0,
+            "total_amount": 130.27
+          }
+        ]
+      },
+      "created_at": "2026-12-23 13:08:06"
+    }
+  ]
+}
