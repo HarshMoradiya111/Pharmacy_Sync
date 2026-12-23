@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798005318958-8150dde0",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T05:55:18.958Z",
+  "changes": [
+    {
+      "sync_uuid": "176cd107-de13-4343-b5b9-f246b9a06483",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320790",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 75,
+        "discount_amount": 3.75,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": -0.25,
+        "other_amount": 0,
+        "net_amount": 71,
+        "payment_mode": "cash",
+        "paid_amount": 71,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "305aea63-403d-4021-b5ea-25235d1fa409",
+            "item": {
+              "name": "DABUR LAL PASTE",
+              "company": "DABUR PHARMACEUTICALS LTD",
+              "pack": "50 GM",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 75
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 75,
+            "sale_rate": 75,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 71.25,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 71.25
+          }
+        ]
+      },
+      "created_at": "2026-12-23 05:55:16"
+    }
+  ]
+}
