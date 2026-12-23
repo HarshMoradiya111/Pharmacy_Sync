@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798017213371-d3403f4f",
+  "device_id": "laptop",
+  "created_at": "2026-12-23T09:13:33.371Z",
+  "changes": [
+    {
+      "sync_uuid": "763288bd-4b6a-4024-ae37-b7099d6a5427",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47590",
+        "supplier": {
+          "name": "BRAHMANI MEDICAL AGENCY",
+          "type": "supplier",
+          "phone": "98250 56042,9879883001,9924640705",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "T-83508",
+        "bill_date": "2026-12-22",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 102.87,
+        "discount_amount": 0,
+        "cgst": 2.57,
+        "sgst": 2.57,
+        "igst": 0,
+        "round_off": -0.01,
+        "net_amount": 108,
+        "items": [
+          {
+            "item_sync_uuid": "101d56c7-4331-478b-bc8b-ba221702f716",
+            "item": {
+              "name": "MGSHINE DROPS",
+              "company": "MORG",
+              "pack": "30ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "ML260524",
+            "expiry": "2027-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 135,
+            "purchase_rate": 102.87,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 102.87,
+            "cgst": 2.57,
+            "sgst": 2.57,
+            "igst": 0,
+            "total_amount": 108.01
+          }
+        ]
+      },
+      "created_at": "2026-12-23 09:13:30"
+    }
+  ]
+}
