@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798025687870-af791122",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T11:34:47.871Z",
+  "changes": [
+    {
+      "sync_uuid": "4f1c44c9-6249-4ea9-99ef-dafd1de4ab06",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320810",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 57.14,
+        "discount_amount": 11.43,
+        "cgst": 1.09,
+        "sgst": 1.09,
+        "igst": 0,
+        "round_off": 0.29,
+        "other_amount": 0,
+        "net_amount": 46,
+        "payment_mode": "cash",
+        "paid_amount": 48,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "c5b3d5f5-cce9-4ac9-97c8-8c0a00d9419f",
+            "item": {
+              "name": "PREGA FEEL CARD",
+              "company": "MAPRA LABORATORIES PVT. LTD.",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 60
+            },
+            "batch_no": "STORE",
+            "expiry": "2029-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 57.14,
+            "sale_rate": 57.14,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 43.54,
+            "cgst": 1.09,
+            "sgst": 1.09,
+            "igst": 0,
+            "total_amount": 45.71
+          }
+        ]
+      },
+      "created_at": "2026-12-23 11:34:45"
+    }
+  ]
+}
