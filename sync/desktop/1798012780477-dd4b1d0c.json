@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798012780477-dd4b1d0c",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T07:59:40.477Z",
+  "changes": [
+    {
+      "sync_uuid": "9fdc4f67-bb67-4035-83ac-09e147d280d4",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320795",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 136,
+        "discount_amount": 27.2,
+        "cgst": 2.59,
+        "sgst": 2.59,
+        "igst": 0,
+        "round_off": 0.2,
+        "other_amount": 0,
+        "net_amount": 109,
+        "payment_mode": "cash",
+        "paid_amount": 109,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "a61436b7-fa1b-4297-9c02-adca88775d9f",
+            "item": {
+              "name": "MAXTRA PDS 60ML",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 136
+            },
+            "batch_no": "Z06AX24002 (136)",
+            "expiry": "2027-07",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 136,
+            "sale_rate": 129.52,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 103.62,
+            "cgst": 2.59,
+            "sgst": 2.59,
+            "igst": 0,
+            "total_amount": 108.8
+          }
+        ]
+      },
+      "created_at": "2026-12-23 07:59:37"
+    }
+  ]
+}
