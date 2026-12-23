@@ -1,0 +1,107 @@
+{
+  "batch_id": "1798017073757-3dba62a6",
+  "device_id": "laptop",
+  "created_at": "2026-12-23T09:11:13.757Z",
+  "changes": [
+    {
+      "sync_uuid": "62723397-187b-4381-b23f-da7d954d21b8",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47587",
+        "supplier": {
+          "name": "BHARAT MEDICAL AGENCY",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "T-122584",
+        "bill_date": "2026-12-22",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 646.07,
+        "discount_amount": 0,
+        "cgst": 36.88,
+        "sgst": 36.88,
+        "igst": 0,
+        "round_off": 0.17,
+        "net_amount": 720,
+        "items": [
+          {
+            "item_sync_uuid": "ea08973a-9d1a-4652-8b37-22118a982bf0",
+            "item": {
+              "name": "EVERA CREAM 50 GM",
+              "company": "DERM",
+              "pack": "1*50",
+              "gst_percent": 18,
+              "units_per_pack": 1
+            },
+            "batch_no": "AL26A027",
+            "expiry": "2028-10",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 240,
+            "purchase_rate": 159.45,
+            "discount_percent": 0,
+            "gst_percent": 18,
+            "taxable_amount": 318.9,
+            "cgst": 28.7,
+            "sgst": 28.7,
+            "igst": 0,
+            "total_amount": 376.3
+          },
+          {
+            "item_sync_uuid": "70e27900-91a0-40bd-802e-ee2eb83eea1c",
+            "item": {
+              "name": "FA 612 TAB",
+              "company": "V CAR",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "ST-5171",
+            "expiry": "2028-02",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 49.5,
+            "purchase_rate": 37.07,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 37.07,
+            "cgst": 0.93,
+            "sgst": 0.93,
+            "igst": 0,
+            "total_amount": 38.92
+          },
+          {
+            "item_sync_uuid": "b9cf0037-639b-4582-a397-df611b074f04",
+            "item": {
+              "name": "TORVASON F TAB",
+              "company": "UNISO",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "260710822",
+            "expiry": "2029-06",
+            "qty": 5,
+            "free_qty": 0,
+            "mrp": 77.7,
+            "purchase_rate": 58.02,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 290.1,
+            "cgst": 7.25,
+            "sgst": 7.25,
+            "igst": 0,
+            "total_amount": 304.61
+          }
+        ]
+      },
+      "created_at": "2026-12-23 09:11:10"
+    }
+  ]
+}
