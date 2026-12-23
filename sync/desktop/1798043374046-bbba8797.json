@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798043374046-bbba8797",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T16:29:34.046Z",
+  "changes": [
+    {
+      "sync_uuid": "a27755b9-29aa-4a83-aab3-98bba6373243",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320880",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 50,
+        "discount_amount": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 50,
+        "payment_mode": "cash",
+        "paid_amount": 50,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "f25c2fff-6dc3-45cf-a5b7-54ac261486fd",
+            "item": {
+              "name": "SOFY OV.NI.XXL(5P)",
+              "company": "UNICHARM",
+              "pack": "5P",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 50
+            },
+            "batch_no": "MRP-50",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 50,
+            "sale_rate": 50,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 50,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 50
+          }
+        ]
+      },
+      "created_at": "2026-12-23 16:29:31"
+    }
+  ]
+}
