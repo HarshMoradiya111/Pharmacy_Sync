@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798032048469-71c1da93",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T13:20:48.469Z",
+  "changes": [
+    {
+      "sync_uuid": "cd89af37-b47a-45f1-b29a-e1da642bb5b1",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320828",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 114,
+        "discount_amount": 5.7,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": -0.3,
+        "other_amount": 0,
+        "net_amount": 108,
+        "payment_mode": "cash",
+        "paid_amount": 108,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "acf9436b-face-4d5f-aeda-776ac9cda935",
+            "item": {
+              "name": "PATANJALI PAST 200 GM",
+              "company": "PATANJALI AYURVEDIC LTD",
+              "pack": "200 GM",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 114
+            },
+            "batch_no": "MRP-114",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 114,
+            "sale_rate": 114,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 108.3,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 108.3
+          }
+        ]
+      },
+      "created_at": "2026-12-23 13:20:45"
+    }
+  ]
+}
