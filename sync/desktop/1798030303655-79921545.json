@@ -1,0 +1,181 @@
+{
+  "batch_id": "1798030303655-79921545",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T12:51:43.655Z",
+  "changes": [
+    {
+      "sync_uuid": "b3f88464-00f1-483f-a33b-7ad407b70c02",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320819",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 641.59,
+        "discount_amount": 128.32,
+        "cgst": 12.22,
+        "sgst": 12.22,
+        "igst": 0,
+        "round_off": -0.27,
+        "other_amount": 0,
+        "net_amount": 513,
+        "payment_mode": "cash",
+        "paid_amount": 513,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "9f744af3-ac15-4997-995c-7b16a612f3da",
+            "item": {
+              "name": "MET-XL 50MG TAB",
+              "company": "AJANTA PHARMA PVT.LTD",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 124.73
+            },
+            "batch_no": "GT07605",
+            "expiry": "2028-03",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 130.81,
+            "sale_rate": 124.58,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 199.33,
+            "cgst": 4.98,
+            "sgst": 4.98,
+            "igst": 0,
+            "total_amount": 209.3
+          },
+          {
+            "item_sync_uuid": "e93c1799-8a69-4470-8568-ba86a16c91db",
+            "item": {
+              "name": "LTK-H TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 44.7
+            },
+            "batch_no": "240530063",
+            "expiry": "2029-05",
+            "qty_packs": 2,
+            "units_sold": 20,
+            "mrp": 44.7,
+            "sale_rate": 42.57,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 68.11,
+            "cgst": 1.7,
+            "sgst": 1.7,
+            "igst": 0,
+            "total_amount": 71.52
+          },
+          {
+            "item_sync_uuid": "6fa16668-e369-4dca-a67c-f83a01832568",
+            "item": {
+              "name": "GLIMISON-M1 TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "15TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 40.32
+            },
+            "batch_no": "241110954",
+            "expiry": "2028-01",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 40.32,
+            "sale_rate": 38.4,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 61.44,
+            "cgst": 1.54,
+            "sgst": 1.54,
+            "igst": 0,
+            "total_amount": 64.51
+          },
+          {
+            "item_sync_uuid": "bddf198a-f223-4c9d-aeb8-33bd3ab6fa60",
+            "item": {
+              "name": "LEVOCET-M TAB",
+              "company": "LYKA HETERO HEALTHCARE LIMITED",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 112
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-09",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 80,
+            "sale_rate": 76.19,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 60.95,
+            "cgst": 1.52,
+            "sgst": 1.52,
+            "igst": 0,
+            "total_amount": 64
+          },
+          {
+            "item_sync_uuid": "8926bf4a-3b06-4d22-b0e2-1bd147642452",
+            "item": {
+              "name": "FLIPTEL AM TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 72
+            },
+            "batch_no": "PFLBK01",
+            "expiry": "2028-03",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 72,
+            "sale_rate": 68.57,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 54.86,
+            "cgst": 1.37,
+            "sgst": 1.37,
+            "igst": 0,
+            "total_amount": 57.6
+          },
+          {
+            "item_sync_uuid": "fd6742fa-17cc-4358-8238-55f9a42f78e2",
+            "item": {
+              "name": "GLIMIGEM-M1 TAB",
+              "company": "STERLING LAB",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 57.93
+            },
+            "batch_no": "DT2145",
+            "expiry": "2028-03",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 57.93,
+            "sale_rate": 55.17,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 44.14,
+            "cgst": 1.1,
+            "sgst": 1.1,
+            "igst": 0,
+            "total_amount": 46.34
+          }
+        ]
+      },
+      "created_at": "2026-12-23 12:51:41"
+    }
+  ]
+}
