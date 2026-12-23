@@ -1,0 +1,130 @@
+{
+  "batch_id": "1798039805575-9e25a78c",
+  "device_id": "laptop",
+  "created_at": "2026-12-23T15:30:05.575Z",
+  "changes": [
+    {
+      "sync_uuid": "34f81e93-bb96-4b7e-aa1b-954cbf5b264e",
+      "entity_type": "purchase",
+      "action": "update",
+      "payload": {
+        "bill_no": "PUR-47615",
+        "supplier": {
+          "name": "AARCHI DISTRIBUTOR",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "T-132725",
+        "bill_date": "2026-12-23",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 640.38,
+        "discount_amount": 0,
+        "cgst": 16.01,
+        "sgst": 16.01,
+        "igst": 0,
+        "round_off": -0.4,
+        "net_amount": 672,
+        "items": [
+          {
+            "item_sync_uuid": "1fdbdc99-7512-495c-9fb1-87783fb39aed",
+            "item": {
+              "name": "DEPLATT CV 20 CAP",
+              "company": "TORRE",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "BBRNSA004",
+            "expiry": "2028-06",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 220.83,
+            "purchase_rate": 159.84,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 319.68,
+            "cgst": 7.99,
+            "sgst": 7.99,
+            "igst": 0,
+            "total_amount": 335.66
+          },
+          {
+            "item_sync_uuid": "dce7993e-41a0-4068-ad81-5c16746497e4",
+            "item": {
+              "name": "ASTHALIN AX 100ML SYP",
+              "company": "CIPLA",
+              "pack": "100ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "AHN26002",
+            "expiry": "2028-04",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 130.59,
+            "purchase_rate": 94.51,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 94.51,
+            "cgst": 2.36,
+            "sgst": 2.36,
+            "igst": 0,
+            "total_amount": 99.24
+          },
+          {
+            "item_sync_uuid": "909f1440-113d-4def-9192-d6f4705340c4",
+            "item": {
+              "name": "REVELOL 25 H TAB",
+              "company": "IPCA L",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "BRZ0626004AK",
+            "expiry": "2028-02",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 97.5,
+            "purchase_rate": 66.95,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 66.95,
+            "cgst": 1.67,
+            "sgst": 1.67,
+            "igst": 0,
+            "total_amount": 70.3
+          },
+          {
+            "item_sync_uuid": "e5b5a0c9-37b8-4698-a7eb-cc5b2d2424c9",
+            "item": {
+              "name": "GLICON M TAB",
+              "company": "ONE U",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "DFL26-193",
+            "expiry": "2028-08",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 110,
+            "purchase_rate": 79.62,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 159.24,
+            "cgst": 3.98,
+            "sgst": 3.98,
+            "igst": 0,
+            "total_amount": 167.2
+          }
+        ]
+      },
+      "created_at": "2026-12-23 15:30:03"
+    }
+  ]
+}
