@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798033083597-21732c72",
+  "device_id": "desktop",
+  "created_at": "2026-12-23T13:38:03.597Z",
+  "changes": [
+    {
+      "sync_uuid": "a2fae795-bb46-4d64-932e-71bad72cca52",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-320834",
+        "customer": null,
+        "customer_name": "harjibhai",
+        "customer_phone": "9978804668",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 119.1,
+        "discount_amount": 23.82,
+        "cgst": 2.27,
+        "sgst": 2.27,
+        "igst": 0,
+        "round_off": -0.28,
+        "other_amount": 0,
+        "net_amount": 95,
+        "payment_mode": "cash",
+        "paid_amount": 95,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "78d5e344-8928-4d86-90ea-3b5f30ed649a",
+            "item": {
+              "name": "TELMIRIDE-H TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 39.7
+            },
+            "batch_no": "260310272",
+            "expiry": "2028-05",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 39.7,
+            "sale_rate": 37.81,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 90.74,
+            "cgst": 2.27,
+            "sgst": 2.27,
+            "igst": 0,
+            "total_amount": 95.28
+          }
+        ]
+      },
+      "created_at": "2026-12-23 13:38:00"
+    }
+  ]
+}
