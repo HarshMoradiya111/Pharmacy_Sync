@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798130062170-e8c2b001",
+  "device_id": "desktop",
+  "created_at": "2026-12-24T16:34:22.171Z",
+  "changes": [
+    {
+      "sync_uuid": "1da0ad32-86bb-4ad6-b9b1-cb335e203e59",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321001",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-24",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 113.44,
+        "discount_amount": 22.69,
+        "cgst": 2.16,
+        "sgst": 2.16,
+        "igst": 0,
+        "round_off": 0.25,
+        "other_amount": 0,
+        "net_amount": 91,
+        "payment_mode": "cash",
+        "paid_amount": 91,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "684fc95a-bb9a-4c76-b820-c79b6b76e7bf",
+            "item": {
+              "name": "CORTEL 3D 12.5 TAB",
+              "company": "CORO",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 113.44
+            },
+            "batch_no": "346526002",
+            "expiry": "2028-08",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 113.44,
+            "sale_rate": 108.04,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 86.43,
+            "cgst": 2.16,
+            "sgst": 2.16,
+            "igst": 0,
+            "total_amount": 90.75
+          }
+        ]
+      },
+      "created_at": "2026-12-24 16:34:17"
+    }
+  ]
+}
