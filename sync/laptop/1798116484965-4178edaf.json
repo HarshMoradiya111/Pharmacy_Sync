@@ -1,0 +1,176 @@
+{
+  "batch_id": "1798116484965-4178edaf",
+  "device_id": "laptop",
+  "created_at": "2026-12-24T12:48:04.965Z",
+  "changes": [
+    {
+      "sync_uuid": "38c672c2-7fc3-4df1-94f9-611c6357a3ce",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47619",
+        "supplier": {
+          "name": "AAYUSH PHARMA",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "DB-T/115000",
+        "bill_date": "2026-12-24",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 1877.36,
+        "discount_amount": 156.18,
+        "cgst": 43.03,
+        "sgst": 43.03,
+        "igst": 0,
+        "round_off": -0.24,
+        "net_amount": 1807,
+        "items": [
+          {
+            "item_sync_uuid": "684fc95a-bb9a-4c76-b820-c79b6b76e7bf",
+            "item": {
+              "name": "CORTEL 3D 12.5 TAB",
+              "company": "CORO",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "346526002",
+            "expiry": "2028-08",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 113.44,
+            "purchase_rate": 86.43,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 78.65,
+            "cgst": 1.97,
+            "sgst": 1.97,
+            "igst": 0,
+            "total_amount": 82.58
+          },
+          {
+            "item_sync_uuid": "ced7e233-44ed-4d16-9b10-a09fb9dcb8a5",
+            "item": {
+              "name": "CIZASPA X TABLET",
+              "company": "LUPI",
+              "pack": "1*15",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "M260464",
+            "expiry": "2029-03",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 218.75,
+            "purchase_rate": 166.67,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 151.67,
+            "cgst": 3.79,
+            "sgst": 3.79,
+            "igst": 0,
+            "total_amount": 159.25
+          },
+          {
+            "item_sync_uuid": "ced7e233-44ed-4d16-9b10-a09fb9dcb8a5",
+            "item": {
+              "name": "CIZASPA X TABLET",
+              "company": "LUPI",
+              "pack": "1*15",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "M260998",
+            "expiry": "2029-06",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 240.6,
+            "purchase_rate": 183.31,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 166.81,
+            "cgst": 4.17,
+            "sgst": 4.17,
+            "igst": 0,
+            "total_amount": 175.15
+          },
+          {
+            "item_sync_uuid": "64a13410-546d-4ba8-8f3a-f3a958f4bc99",
+            "item": {
+              "name": "VILPOWER M 500 TAB",
+              "company": "MICR",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "VIES0041",
+            "expiry": "2028-01",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 178.1,
+            "purchase_rate": 135.7,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 246.97,
+            "cgst": 6.17,
+            "sgst": 6.17,
+            "igst": 0,
+            "total_amount": 259.32
+          },
+          {
+            "item_sync_uuid": "af1cf047-4242-448a-8e92-5233b97b5f40",
+            "item": {
+              "name": "SILOCAP D TAB",
+              "company": "OVER",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "SCD49",
+            "expiry": "2028-05",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 696.09,
+            "purchase_rate": 530.35,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 482.62,
+            "cgst": 12.07,
+            "sgst": 12.07,
+            "igst": 0,
+            "total_amount": 506.75
+          },
+          {
+            "item_sync_uuid": "3e989ab0-debb-4898-865f-0be099a8af45",
+            "item": {
+              "name": "ECOSPRIN GOLD 20 CAP",
+              "company": "USV",
+              "pack": "1*15",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "EGTC26058",
+            "expiry": "2028-01",
+            "qty": 4,
+            "free_qty": 0,
+            "mrp": 199.75,
+            "purchase_rate": 159.8,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 594.46,
+            "cgst": 14.86,
+            "sgst": 14.86,
+            "igst": 0,
+            "total_amount": 624.18
+          }
+        ]
+      },
+      "created_at": "2026-12-24 12:48:01"
+    }
+  ]
+}
