@@ -1,0 +1,291 @@
+{
+  "batch_id": "1798116473460-a4551d1e",
+  "device_id": "laptop",
+  "created_at": "2026-12-24T12:47:53.460Z",
+  "changes": [
+    {
+      "sync_uuid": "79f8256d-0b9f-4f19-94f6-2211acfb3594",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47618",
+        "supplier": {
+          "name": "RAVI DISTRIBUTOR'S",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "HD49086",
+        "bill_date": "2026-12-23",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 1996,
+        "discount_amount": 26.34,
+        "cgst": 115.85,
+        "sgst": 115.85,
+        "igst": 0,
+        "round_off": -0.35,
+        "net_amount": 2201,
+        "items": [
+          {
+            "item_sync_uuid": "090182bf-742e-40a3-8af8-ff5c8df4d32d",
+            "item": {
+              "name": "MOSQAWAY ROLL ON 10ML",
+              "company": "LEE",
+              "pack": "10ML",
+              "gst_percent": 18,
+              "units_per_pack": 1
+            },
+            "batch_no": "2246001",
+            "expiry": "2028-02",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 95,
+            "purchase_rate": 42,
+            "discount_percent": 1.5,
+            "gst_percent": 18,
+            "taxable_amount": 124.11,
+            "cgst": 11.17,
+            "sgst": 11.17,
+            "igst": 0,
+            "total_amount": 146.45
+          },
+          {
+            "item_sync_uuid": "4425f14e-0d13-427f-82ca-f95ecdc6a5ee",
+            "item": {
+              "name": "AJAPRIDE-M1 TAB",
+              "company": "AJA",
+              "pack": "1*15",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "HCL6393",
+            "expiry": "2029-03",
+            "qty": 4,
+            "free_qty": 0,
+            "mrp": 94.68,
+            "purchase_rate": 23.5,
+            "discount_percent": 1.5,
+            "gst_percent": 5,
+            "taxable_amount": 92.59,
+            "cgst": 2.31,
+            "sgst": 2.31,
+            "igst": 0,
+            "total_amount": 97.22
+          },
+          {
+            "item_sync_uuid": "8a011612-2374-4219-8d32-2397649e39f9",
+            "item": {
+              "name": "AIRVEL POUCH (FRUITY PUNCH)",
+              "company": "LEE",
+              "pack": "1X10G",
+              "gst_percent": 18,
+              "units_per_pack": 1
+            },
+            "batch_no": "RCL262034",
+            "expiry": "2029-04",
+            "qty": 4,
+            "free_qty": 0,
+            "mrp": 75,
+            "purchase_rate": 38.5,
+            "discount_percent": 1.5,
+            "gst_percent": 18,
+            "taxable_amount": 151.69,
+            "cgst": 13.65,
+            "sgst": 13.65,
+            "igst": 0,
+            "total_amount": 178.99
+          },
+          {
+            "item_sync_uuid": "8e94a5a9-30db-4943-ba21-c8949ce91324",
+            "item": {
+              "name": "AIRVEL POUCH (LAVENDER)",
+              "company": "LEE",
+              "pack": "1X10G",
+              "gst_percent": 18,
+              "units_per_pack": 1
+            },
+            "batch_no": "RCL264047",
+            "expiry": "2029-06",
+            "qty": 4,
+            "free_qty": 0,
+            "mrp": 75,
+            "purchase_rate": 38.5,
+            "discount_percent": 1.5,
+            "gst_percent": 18,
+            "taxable_amount": 151.69,
+            "cgst": 13.65,
+            "sgst": 13.65,
+            "igst": 0,
+            "total_amount": 178.99
+          },
+          {
+            "item_sync_uuid": "22a32766-4535-4461-969a-5adf63ae47ba",
+            "item": {
+              "name": "AIRVEL POUCH (BERRY BLOSSOM)",
+              "company": "LEE",
+              "pack": "1X10G",
+              "gst_percent": 18,
+              "units_per_pack": 1
+            },
+            "batch_no": "RCL263033",
+            "expiry": "2029-04",
+            "qty": 4,
+            "free_qty": 0,
+            "mrp": 75,
+            "purchase_rate": 38.5,
+            "discount_percent": 1.5,
+            "gst_percent": 18,
+            "taxable_amount": 151.69,
+            "cgst": 13.65,
+            "sgst": 13.65,
+            "igst": 0,
+            "total_amount": 178.99
+          },
+          {
+            "item_sync_uuid": "6bbb03dc-a52e-44d1-967b-f30b04004bec",
+            "item": {
+              "name": "DRYVEL ULTRA XXL (1X8)",
+              "company": "LEE",
+              "pack": "1X8",
+              "gst_percent": 18,
+              "units_per_pack": 1
+            },
+            "batch_no": "BC121425F",
+            "expiry": "2029-06",
+            "qty": 4,
+            "free_qty": 0,
+            "mrp": 85,
+            "purchase_rate": 60,
+            "discount_percent": 1.5,
+            "gst_percent": 18,
+            "taxable_amount": 236.4,
+            "cgst": 21.28,
+            "sgst": 21.28,
+            "igst": 0,
+            "total_amount": 278.95
+          },
+          {
+            "item_sync_uuid": "ebefaa23-6a2d-48bf-acca-c21577d85a68",
+            "item": {
+              "name": "ENSHINE HAIR SERUM 110ML",
+              "company": "LEE",
+              "pack": "110ML",
+              "gst_percent": 0,
+              "units_per_pack": 1
+            },
+            "batch_no": "BLEM6003",
+            "expiry": "2028-07",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 375,
+            "purchase_rate": 240,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 240,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 240
+          },
+          {
+            "item_sync_uuid": "1d7e337f-f502-4743-aab4-41f7e00f0752",
+            "item": {
+              "name": "ENSHINE KIDS TOOTHPASTE 80GM",
+              "company": "LEE",
+              "pack": "80GM",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "BLBQ6002",
+            "expiry": "2028-08",
+            "qty": 6,
+            "free_qty": 0,
+            "mrp": 149,
+            "purchase_rate": 78,
+            "discount_percent": 1.5,
+            "gst_percent": 5,
+            "taxable_amount": 460.98,
+            "cgst": 11.52,
+            "sgst": 11.52,
+            "igst": 0,
+            "total_amount": 484.03
+          },
+          {
+            "item_sync_uuid": "ceb45246-ee16-4f20-b6b1-5ded08b5e95f",
+            "item": {
+              "name": "ENSHINE MOUTH WASH 150ML",
+              "company": "LEE",
+              "pack": "150ML",
+              "gst_percent": 18,
+              "units_per_pack": 1
+            },
+            "batch_no": "BLEN6005",
+            "expiry": "2028-06",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 150,
+            "purchase_rate": 72,
+            "discount_percent": 1.5,
+            "gst_percent": 18,
+            "taxable_amount": 141.84,
+            "cgst": 12.77,
+            "sgst": 12.77,
+            "igst": 0,
+            "total_amount": 167.37
+          },
+          {
+            "item_sync_uuid": "a73f2830-e1e4-4e1a-bb32-31ae5b09f8c4",
+            "item": {
+              "name": "SOFT SOLES CREAM",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "BLBG6006",
+            "expiry": "2028-07",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 120,
+            "purchase_rate": 54,
+            "discount_percent": 1.5,
+            "gst_percent": 18,
+            "taxable_amount": 159.57,
+            "cgst": 14.36,
+            "sgst": 14.36,
+            "igst": 0,
+            "total_amount": 188.29
+          },
+          {
+            "item_sync_uuid": "9c054d1a-7167-402a-bc29-5fc36d7a5dbd",
+            "item": {
+              "name": "WALCOBAL-1500 INJ 1ML",
+              "company": "LEE",
+              "pack": "1ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "LFP26104",
+            "expiry": "2028-06",
+            "qty": 8,
+            "free_qty": 2,
+            "mrp": 45,
+            "purchase_rate": 7.5,
+            "discount_percent": 1.5,
+            "gst_percent": 5,
+            "taxable_amount": 59.1,
+            "cgst": 1.48,
+            "sgst": 1.48,
+            "igst": 0,
+            "total_amount": 62.05
+          }
+        ]
+      },
+      "created_at": "2026-12-24 12:47:49"
+    }
+  ]
+}
