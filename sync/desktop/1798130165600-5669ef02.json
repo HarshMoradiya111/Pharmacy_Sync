@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798130165600-5669ef02",
+  "device_id": "desktop",
+  "created_at": "2026-12-24T16:36:05.601Z",
+  "changes": [
+    {
+      "sync_uuid": "3213f825-f15a-41e5-8bf2-581879961189",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321003",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-24",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 1047,
+        "discount_amount": 209.4,
+        "cgst": 40.97,
+        "sgst": 40.97,
+        "igst": 0,
+        "round_off": 0.4,
+        "other_amount": 0,
+        "net_amount": 838,
+        "payment_mode": "cash",
+        "paid_amount": 838,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "127694ea-f988-49c5-b22f-e0bae375f495",
+            "item": {
+              "name": "ILUMAX ULTRA CREAM 20GM",
+              "company": "AJANTA",
+              "pack": "20 GM",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 501
+            },
+            "batch_no": "D26N9006",
+            "expiry": "2028-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 501,
+            "sale_rate": 424.58,
+            "discount_percent": 20,
+            "gst_percent": 18,
+            "taxable_amount": 339.66,
+            "cgst": 30.57,
+            "sgst": 30.57,
+            "igst": 0,
+            "total_amount": 400.8
+          },
+          {
+            "item_sync_uuid": "b8ca92e9-9da1-447c-85ee-92f75ee48303",
+            "item": {
+              "name": "DERIVA BPO GEL",
+              "company": "GLANM",
+              "pack": "15 GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 546
+            },
+            "batch_no": "10251484",
+            "expiry": "2027-05",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 546,
+            "sale_rate": 520,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 416,
+            "cgst": 10.4,
+            "sgst": 10.4,
+            "igst": 0,
+            "total_amount": 436.8
+          }
+        ]
+      },
+      "created_at": "2026-12-24 16:36:02"
+    }
+  ]
+}
