@@ -1,0 +1,84 @@
+{
+  "batch_id": "1798116704331-7e65aded",
+  "device_id": "laptop",
+  "created_at": "2026-12-24T12:51:44.331Z",
+  "changes": [
+    {
+      "sync_uuid": "1d1233a1-fc1d-4727-9ec0-4b8b44ad4421",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47625",
+        "supplier": {
+          "name": "AARCHI DISTRIBUTOR",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "T-132852",
+        "bill_date": "2026-12-24",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 1239.28,
+        "discount_amount": 61.96,
+        "cgst": 29.43,
+        "sgst": 29.43,
+        "igst": 0,
+        "round_off": -0.18,
+        "net_amount": 1236,
+        "items": [
+          {
+            "item_sync_uuid": "18969391-6214-4d2d-ba10-552868bd12ad",
+            "item": {
+              "name": "ROZUCOR ASP 10 CAP",
+              "company": "TORRE",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "AEBKSA011",
+            "expiry": "2028-08",
+            "qty": 10,
+            "free_qty": 0,
+            "mrp": 126.28,
+            "purchase_rate": 96.21,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 913.99,
+            "cgst": 22.85,
+            "sgst": 22.85,
+            "igst": 0,
+            "total_amount": 959.69
+          },
+          {
+            "item_sync_uuid": "38f173e3-d9eb-412e-9c7c-3fc7bf114373",
+            "item": {
+              "name": "PULMOSMART 200 PULMICAPS",
+              "company": "ALKE",
+              "pack": "30'S",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "2672006",
+            "expiry": "2028-08",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 181.9,
+            "purchase_rate": 138.59,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 263.32,
+            "cgst": 6.58,
+            "sgst": 6.58,
+            "igst": 0,
+            "total_amount": 276.49
+          }
+        ]
+      },
+      "created_at": "2026-12-24 12:51:40"
+    }
+  ]
+}
