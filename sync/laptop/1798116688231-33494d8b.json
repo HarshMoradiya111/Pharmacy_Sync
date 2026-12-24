@@ -1,0 +1,199 @@
+{
+  "batch_id": "1798116688231-33494d8b",
+  "device_id": "laptop",
+  "created_at": "2026-12-24T12:51:28.231Z",
+  "changes": [
+    {
+      "sync_uuid": "82bbbd4f-f46f-4deb-bf68-863b2dd5c4b9",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47624",
+        "supplier": {
+          "name": "SWASTIK MEDICAL AGENCY",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "26/SZ-005897",
+        "bill_date": "2026-12-24",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 2700.14,
+        "discount_amount": 195.02,
+        "cgst": 81.24,
+        "sgst": 81.24,
+        "igst": 0,
+        "round_off": -59.6,
+        "net_amount": 2608,
+        "items": [
+          {
+            "item_sync_uuid": "c7a451f3-6526-46dc-950e-a4888ba156c7",
+            "item": {
+              "name": "UDILIV 150 TAB",
+              "company": "DUPHAR",
+              "pack": "1*10",
+              "gst_percent": 12,
+              "units_per_pack": 10
+            },
+            "batch_no": "893024D7",
+            "expiry": "2029-04",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 579.73,
+            "purchase_rate": 447.52,
+            "discount_percent": 6,
+            "gst_percent": 5,
+            "taxable_amount": 420.67,
+            "cgst": 10.52,
+            "sgst": 10.52,
+            "igst": 0,
+            "total_amount": 441.7
+          },
+          {
+            "item_sync_uuid": "127694ea-f988-49c5-b22f-e0bae375f495",
+            "item": {
+              "name": "ILUMAX ULTRA CREAM 20GM",
+              "company": "AJANTA",
+              "pack": "20 GM",
+              "gst_percent": 18,
+              "units_per_pack": 1
+            },
+            "batch_no": "D26N9006",
+            "expiry": "2028-06",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 501,
+            "purchase_rate": 316.32,
+            "discount_percent": 9,
+            "gst_percent": 18,
+            "taxable_amount": 287.85,
+            "cgst": 25.91,
+            "sgst": 25.91,
+            "igst": 0,
+            "total_amount": 339.66
+          },
+          {
+            "item_sync_uuid": "22d927e9-20fa-455a-9249-b4e8b8571ea9",
+            "item": {
+              "name": "FORACORT 200 ROTACAPS",
+              "company": "CIPLA",
+              "pack": "1X30-CAP",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "6BA1649",
+            "expiry": "2028-06",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 184.57,
+            "purchase_rate": 144,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 267.84,
+            "cgst": 6.7,
+            "sgst": 6.7,
+            "igst": 0,
+            "total_amount": 281.23
+          },
+          {
+            "item_sync_uuid": "25ed5068-c5dd-462c-94e3-4de5e3aa0e26",
+            "item": {
+              "name": "STAMLO 2.5 TAB",
+              "company": "DR RED",
+              "pack": "1X30-TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "E2600327",
+            "expiry": "2028-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 57.31,
+            "purchase_rate": 44.72,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 41.59,
+            "cgst": 1.04,
+            "sgst": 1.04,
+            "igst": 0,
+            "total_amount": 43.67
+          },
+          {
+            "item_sync_uuid": "b8ca92e9-9da1-447c-85ee-92f75ee48303",
+            "item": {
+              "name": "DERIVA BPO GEL",
+              "company": "GLANM",
+              "pack": "15 GM",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "10251484",
+            "expiry": "2027-05",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 546,
+            "purchase_rate": 408.54,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 371.77,
+            "cgst": 9.29,
+            "sgst": 9.29,
+            "igst": 0,
+            "total_amount": 390.36
+          },
+          {
+            "item_sync_uuid": "a7a4afde-4cad-4c78-bca5-ae27a20b5d2b",
+            "item": {
+              "name": "OTRIVIN NASAL SPRAY",
+              "company": "GSK",
+              "pack": "10ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "PX26156",
+            "expiry": "2029-09",
+            "qty": 10,
+            "free_qty": 0,
+            "mrp": 132.87,
+            "purchase_rate": 110.36,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 1004.28,
+            "cgst": 25.11,
+            "sgst": 25.11,
+            "igst": 0,
+            "total_amount": 1054.49
+          },
+          {
+            "item_sync_uuid": "a136ba56-f731-42c4-9501-f87e4ca379dd",
+            "item": {
+              "name": "MOX 250 CAP",
+              "company": "SUN PH",
+              "pack": "1X15-CAP",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "DFH5156A",
+            "expiry": "2028-07",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 39.31,
+            "purchase_rate": 30.48,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 85.04,
+            "cgst": 2.13,
+            "sgst": 2.13,
+            "igst": 0,
+            "total_amount": 89.29
+          }
+        ]
+      },
+      "created_at": "2026-12-24 12:51:24"
+    }
+  ]
+}
