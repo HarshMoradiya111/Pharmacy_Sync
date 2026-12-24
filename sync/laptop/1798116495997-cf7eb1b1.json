@@ -1,0 +1,245 @@
+{
+  "batch_id": "1798116495997-cf7eb1b1",
+  "device_id": "laptop",
+  "created_at": "2026-12-24T12:48:15.998Z",
+  "changes": [
+    {
+      "sync_uuid": "173001d3-17d3-44f1-8ccd-52e42331e40d",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47620",
+        "supplier": {
+          "name": "MARUTI PHARMA DISTRIBUTORS",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "DB-T/27743",
+        "bill_date": "2026-12-24",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 2666.05,
+        "discount_amount": 169.15,
+        "cgst": 62.42,
+        "sgst": 62.42,
+        "igst": 0,
+        "round_off": 0.26,
+        "net_amount": 2622,
+        "items": [
+          {
+            "item_sync_uuid": "728c55c0-85c2-4e78-b931-9eb88d7b1ed2",
+            "item": {
+              "name": "FORACORT 100 R/C",
+              "company": "CIPL",
+              "pack": "1*30",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "6SA0584",
+            "expiry": "2028-02",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 139.57,
+            "purchase_rate": 106.32,
+            "discount_percent": 8,
+            "gst_percent": 5,
+            "taxable_amount": 195.63,
+            "cgst": 4.89,
+            "sgst": 4.89,
+            "igst": 0,
+            "total_amount": 205.41
+          },
+          {
+            "item_sync_uuid": "c9c601d5-3b0f-43e6-a924-d43ac1e971e6",
+            "item": {
+              "name": "CREVAST GOLD 20",
+              "company": "ERIS",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "CCRM2600610",
+            "expiry": "2027-10",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 332.5,
+            "purchase_rate": 253.34,
+            "discount_percent": 8,
+            "gst_percent": 5,
+            "taxable_amount": 466.15,
+            "cgst": 11.65,
+            "sgst": 11.65,
+            "igst": 0,
+            "total_amount": 489.45
+          },
+          {
+            "item_sync_uuid": "7405a7de-ce09-4afc-abc9-378d72dbcfc1",
+            "item": {
+              "name": "LEVERA SYP 100ML",
+              "company": "INTA",
+              "pack": "100",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "L526492",
+            "expiry": "2028-09",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 426.78,
+            "purchase_rate": 325.17,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 302.41,
+            "cgst": 7.56,
+            "sgst": 7.56,
+            "igst": 0,
+            "total_amount": 317.53
+          },
+          {
+            "item_sync_uuid": "dab980cc-c099-493b-abdf-dd659dd8a8c9",
+            "item": {
+              "name": "ZERODOL SP CD 6%",
+              "company": "IPCA",
+              "pack": "10*1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "FND0726059",
+            "expiry": "2029-01",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 150.85,
+            "purchase_rate": 114.92,
+            "discount_percent": 6,
+            "gst_percent": 5,
+            "taxable_amount": 324.07,
+            "cgst": 8.1,
+            "sgst": 8.1,
+            "igst": 0,
+            "total_amount": 340.28
+          },
+          {
+            "item_sync_uuid": "f32d3444-910f-459a-a48a-d7b4a6a222fe",
+            "item": {
+              "name": "CANDIFORCE 100",
+              "company": "MAN",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "G45Z016",
+            "expiry": "2028-07",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 138.79,
+            "purchase_rate": 84.59,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 84.59,
+            "cgst": 2.11,
+            "sgst": 2.11,
+            "igst": 0,
+            "total_amount": 88.82
+          },
+          {
+            "item_sync_uuid": "f32d3444-910f-459a-a48a-d7b4a6a222fe",
+            "item": {
+              "name": "CANDIFORCE 100",
+              "company": "MAN",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "H6HPY002",
+            "expiry": "2027-11",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 137.9,
+            "purchase_rate": 84.06,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 168.12,
+            "cgst": 4.2,
+            "sgst": 4.2,
+            "igst": 0,
+            "total_amount": 176.53
+          },
+          {
+            "item_sync_uuid": "25cb416a-044e-4525-8a4b-d3da7f9b3da4",
+            "item": {
+              "name": "HEXIDINE MOUTH WASH 160",
+              "company": "ICPA",
+              "pack": "160",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "L26295",
+            "expiry": "2029-07",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 149.96,
+            "purchase_rate": 114.26,
+            "discount_percent": 6,
+            "gst_percent": 5,
+            "taxable_amount": 214.81,
+            "cgst": 5.37,
+            "sgst": 5.37,
+            "igst": 0,
+            "total_amount": 225.55
+          },
+          {
+            "item_sync_uuid": "1992e2dc-4c83-4cd2-a013-84af09592557",
+            "item": {
+              "name": "HEXIDINE MOUTH WASH 80M",
+              "company": "IPCA",
+              "pack": "80M",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "L26181",
+            "expiry": "2029-04",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 81.5,
+            "purchase_rate": 62.1,
+            "discount_percent": 6,
+            "gst_percent": 5,
+            "taxable_amount": 116.75,
+            "cgst": 2.92,
+            "sgst": 2.92,
+            "igst": 0,
+            "total_amount": 122.59
+          },
+          {
+            "item_sync_uuid": "9714df62-714d-40e8-94f1-2562da5826bc",
+            "item": {
+              "name": "NICONTINE 100",
+              "company": "MOD",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "H01426",
+            "expiry": "2029-06",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 293.7,
+            "purchase_rate": 223.79,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 624.37,
+            "cgst": 15.61,
+            "sgst": 15.61,
+            "igst": 0,
+            "total_amount": 655.59
+          }
+        ]
+      },
+      "created_at": "2026-12-24 12:48:12"
+    }
+  ]
+}
