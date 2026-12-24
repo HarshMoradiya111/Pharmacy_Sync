@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798116505339-f043882e",
+  "device_id": "laptop",
+  "created_at": "2026-12-24T12:48:25.340Z",
+  "changes": [
+    {
+      "sync_uuid": "305c777b-b1d4-474d-8bb1-163d458e2388",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47621",
+        "supplier": {
+          "name": "SAHKAR MEDICAL STORE",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "T75012",
+        "bill_date": "2026-12-24",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 595.71,
+        "discount_amount": 0,
+        "cgst": 14.89,
+        "sgst": 14.89,
+        "igst": 0,
+        "round_off": -0.5,
+        "net_amount": 625,
+        "items": [
+          {
+            "item_sync_uuid": "c328f876-0406-4567-bf9c-5aa9f265fb8a",
+            "item": {
+              "name": "GJMIL PREMIUM-2 400GM TN",
+              "company": "",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "B15K62P2425",
+            "expiry": "2028-04",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 695,
+            "purchase_rate": 595.71,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 595.71,
+            "cgst": 14.89,
+            "sgst": 14.89,
+            "igst": 0,
+            "total_amount": 625.5
+          }
+        ]
+      },
+      "created_at": "2026-12-24 12:48:21"
+    }
+  ]
+}
