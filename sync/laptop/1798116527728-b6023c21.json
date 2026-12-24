@@ -1,0 +1,222 @@
+{
+  "batch_id": "1798116527728-b6023c21",
+  "device_id": "laptop",
+  "created_at": "2026-12-24T12:48:47.728Z",
+  "changes": [
+    {
+      "sync_uuid": "5edfd4e4-ea5a-4b60-be90-ab0724e5317e",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47623",
+        "supplier": {
+          "name": "SHIVAM MEDICINE",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "A010580",
+        "bill_date": "2026-12-23",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 1534,
+        "discount_amount": 46.02,
+        "cgst": 69.73,
+        "sgst": 69.73,
+        "igst": 0,
+        "round_off": -0.45,
+        "net_amount": 1627,
+        "items": [
+          {
+            "item_sync_uuid": "a54f53cb-e7f4-4978-899a-48413fc6d47e",
+            "item": {
+              "name": "CUFLIFT LS SYP 100ML",
+              "company": "LEEFOR",
+              "pack": "1*100M",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "BMLH25014",
+            "expiry": "2027-10",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 112.5,
+            "purchase_rate": 42,
+            "discount_percent": 3,
+            "gst_percent": 5,
+            "taxable_amount": 122.22,
+            "cgst": 3.06,
+            "sgst": 3.06,
+            "igst": 0,
+            "total_amount": 128.33
+          },
+          {
+            "item_sync_uuid": "9c7ba210-0084-4a59-a5d5-038d5a70ab38",
+            "item": {
+              "name": "LIPSY LIPGAURD",
+              "company": "CURETE",
+              "pack": "1*10GM",
+              "gst_percent": 18,
+              "units_per_pack": 1
+            },
+            "batch_no": "BCC6923",
+            "expiry": "2029-01",
+            "qty": 24,
+            "free_qty": 0,
+            "mrp": 64,
+            "purchase_rate": 21.5,
+            "discount_percent": 3,
+            "gst_percent": 18,
+            "taxable_amount": 500.52,
+            "cgst": 45.05,
+            "sgst": 45.05,
+            "igst": 0,
+            "total_amount": 590.61
+          },
+          {
+            "item_sync_uuid": "ea19dbaa-edbe-4e0a-acb5-2bda984d92ad",
+            "item": {
+              "name": "WELLMOIST CREAM 75GM",
+              "company": "WILL I",
+              "pack": "75GM",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "1340",
+            "expiry": "2028-08",
+            "qty": 4,
+            "free_qty": 0,
+            "mrp": 120,
+            "purchase_rate": 38.5,
+            "discount_percent": 3,
+            "gst_percent": 5,
+            "taxable_amount": 149.38,
+            "cgst": 3.73,
+            "sgst": 3.73,
+            "igst": 0,
+            "total_amount": 156.85
+          },
+          {
+            "item_sync_uuid": "df067fb0-be89-49eb-9b53-b95cbdc729de",
+            "item": {
+              "name": "LEVOCAD TAB ALU ALU",
+              "company": "ZYDUS",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "GCH2047",
+            "expiry": "2028-03",
+            "qty": 20,
+            "free_qty": 0,
+            "mrp": 49.87,
+            "purchase_rate": 5.5,
+            "discount_percent": 3,
+            "gst_percent": 5,
+            "taxable_amount": 106.7,
+            "cgst": 2.67,
+            "sgst": 2.67,
+            "igst": 0,
+            "total_amount": 112.03
+          },
+          {
+            "item_sync_uuid": "acdbde09-1962-4fab-a3f2-b27b658c97eb",
+            "item": {
+              "name": "FUNGICIP-200 TAB",
+              "company": "CIPLA",
+              "pack": "1*1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "6030037",
+            "expiry": "2029-05",
+            "qty": 5,
+            "free_qty": 0,
+            "mrp": 18.64,
+            "purchase_rate": 8,
+            "discount_percent": 3,
+            "gst_percent": 5,
+            "taxable_amount": 38.8,
+            "cgst": 0.97,
+            "sgst": 0.97,
+            "igst": 0,
+            "total_amount": 40.74
+          },
+          {
+            "item_sync_uuid": "9a367a09-1b0d-4934-9713-4324a0ebfd97",
+            "item": {
+              "name": "SENSOPIL 50GM",
+              "company": "PILL",
+              "pack": "1*50GM",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "AFR26170",
+            "expiry": "2028-03",
+            "qty": 6,
+            "free_qty": 0,
+            "mrp": 89,
+            "purchase_rate": 44,
+            "discount_percent": 3,
+            "gst_percent": 5,
+            "taxable_amount": 256.08,
+            "cgst": 6.4,
+            "sgst": 6.4,
+            "igst": 0,
+            "total_amount": 268.88
+          },
+          {
+            "item_sync_uuid": "fc8fdfb0-e6ae-4208-863e-5eb30b92c8c0",
+            "item": {
+              "name": "WARTSRUB-S SOLUTION",
+              "company": "LEEFOR",
+              "pack": "1*10ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "BBR04AAB",
+            "expiry": "2028-04",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 250,
+            "purchase_rate": 162,
+            "discount_percent": 3,
+            "gst_percent": 5,
+            "taxable_amount": 157.14,
+            "cgst": 3.93,
+            "sgst": 3.93,
+            "igst": 0,
+            "total_amount": 165
+          },
+          {
+            "item_sync_uuid": "fc8fdfb0-e6ae-4208-863e-5eb30b92c8c0",
+            "item": {
+              "name": "WARTSRUB-S SOLUTION",
+              "company": "LEEFOR",
+              "pack": "1*10ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "BBR04AAB",
+            "expiry": "2028-04",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 250,
+            "purchase_rate": 162,
+            "discount_percent": 3,
+            "gst_percent": 5,
+            "taxable_amount": 157.14,
+            "cgst": 3.93,
+            "sgst": 3.93,
+            "igst": 0,
+            "total_amount": 165
+          }
+        ]
+      },
+      "created_at": "2026-12-24 12:48:44"
+    }
+  ]
+}
