@@ -1,0 +1,176 @@
+{
+  "batch_id": "1798190492504-e5d16231",
+  "device_id": "laptop",
+  "created_at": "2026-12-25T09:21:32.504Z",
+  "changes": [
+    {
+      "sync_uuid": "b6fdd6f4-8cf4-403f-ab18-525bb49bdfcd",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47635",
+        "supplier": {
+          "name": "BHARAT MEDICAL AGENCY",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "T-123594",
+        "bill_date": "2026-12-24",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 1707.21,
+        "discount_amount": 0,
+        "cgst": 42.68,
+        "sgst": 42.68,
+        "igst": 0,
+        "round_off": 0.43,
+        "net_amount": 1793,
+        "items": [
+          {
+            "item_sync_uuid": "4fcfbd50-cbe9-4df9-babb-40a83b99e040",
+            "item": {
+              "name": "TELMIRIDE 40 TAB",
+              "company": "UNISO",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "261011183",
+            "expiry": "2028-09",
+            "qty": 20,
+            "free_qty": 0,
+            "mrp": 25.04,
+            "purchase_rate": 18.7,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 374,
+            "cgst": 9.35,
+            "sgst": 9.35,
+            "igst": 0,
+            "total_amount": 392.7
+          },
+          {
+            "item_sync_uuid": "eb5fb333-ff51-41c6-9dff-57a7260095d7",
+            "item": {
+              "name": "TELMIRIDE AMH TAB",
+              "company": "UNISON PHARMA",
+              "pack": "1*10",
+              "gst_percent": 12,
+              "units_per_pack": 10
+            },
+            "batch_no": "261011118",
+            "expiry": "2028-09",
+            "qty": 20,
+            "free_qty": 0,
+            "mrp": 44.4,
+            "purchase_rate": 33.14,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 662.8,
+            "cgst": 16.57,
+            "sgst": 16.57,
+            "igst": 0,
+            "total_amount": 695.94
+          },
+          {
+            "item_sync_uuid": "97fcb7da-6901-4bc4-bd84-9e4c26a14141",
+            "item": {
+              "name": "PPSON D CAP",
+              "company": "UNISO",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "260910992",
+            "expiry": "2028-08",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 58.4,
+            "purchase_rate": 43.61,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 130.83,
+            "cgst": 3.27,
+            "sgst": 3.27,
+            "igst": 0,
+            "total_amount": 137.37
+          },
+          {
+            "item_sync_uuid": "47151671-b174-4f0f-8832-50839d56d01f",
+            "item": {
+              "name": "TELMIRIDE H TAB",
+              "company": "UNISO",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "261011149",
+            "expiry": "2028-08",
+            "qty": 10,
+            "free_qty": 0,
+            "mrp": 39.7,
+            "purchase_rate": 29.64,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 296.4,
+            "cgst": 7.41,
+            "sgst": 7.41,
+            "igst": 0,
+            "total_amount": 311.22
+          },
+          {
+            "item_sync_uuid": "44d47ede-72b7-4545-b233-cfbab65ea477",
+            "item": {
+              "name": "CLITINA GEL 15GM",
+              "company": "ORIZA",
+              "pack": "1*15G",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "60519",
+            "expiry": "2029-06",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 125,
+            "purchase_rate": 93.33,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 93.33,
+            "cgst": 2.33,
+            "sgst": 2.33,
+            "igst": 0,
+            "total_amount": 98
+          },
+          {
+            "item_sync_uuid": "ec909586-b5cf-48f0-ab77-5d8fd0cff507",
+            "item": {
+              "name": "TENLISON M 500 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "260810966",
+            "expiry": "2028-07",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 66.9,
+            "purchase_rate": 49.95,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 149.85,
+            "cgst": 3.75,
+            "sgst": 3.75,
+            "igst": 0,
+            "total_amount": 157.34
+          }
+        ]
+      },
+      "created_at": "2026-12-25 09:21:29"
+    }
+  ]
+}
