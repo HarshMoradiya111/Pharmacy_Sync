@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798209171749-e1d0ad49",
+  "device_id": "laptop",
+  "created_at": "2026-12-25T14:32:51.749Z",
+  "changes": [
+    {
+      "sync_uuid": "566b7d2e-a3bd-487d-9855-aa403e504aeb",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47642",
+        "supplier": {
+          "name": "BRAHMANI MEDICAL AGENCY",
+          "type": "supplier",
+          "phone": "98250 56042,9879883001,9924640705",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "T-84562",
+        "bill_date": "2026-12-25",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 82.29,
+        "discount_amount": 0,
+        "cgst": 2.06,
+        "sgst": 2.06,
+        "igst": 0,
+        "round_off": -0.4,
+        "net_amount": 86,
+        "items": [
+          {
+            "item_sync_uuid": "df81a922-6e4a-4abd-a2ac-57f768591edc",
+            "item": {
+              "name": "ITRACURE CREAM",
+              "company": "CURIS",
+              "pack": "15GM",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "490",
+            "expiry": "2027-07",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 108,
+            "purchase_rate": 82.29,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 82.29,
+            "cgst": 2.06,
+            "sgst": 2.06,
+            "igst": 0,
+            "total_amount": 86.4
+          }
+        ]
+      },
+      "created_at": "2026-12-25 14:32:48"
+    }
+  ]
+}
