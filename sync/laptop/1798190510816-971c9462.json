@@ -1,0 +1,199 @@
+{
+  "batch_id": "1798190510816-971c9462",
+  "device_id": "laptop",
+  "created_at": "2026-12-25T09:21:50.817Z",
+  "changes": [
+    {
+      "sync_uuid": "9ee72592-2942-4967-91ab-bc18eb5450fa",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47636",
+        "supplier": {
+          "name": "HAPPY PHARMA",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "A002875",
+        "bill_date": "2026-12-24",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 1455.7,
+        "discount_amount": 41.51,
+        "cgst": 33.55,
+        "sgst": 33.55,
+        "igst": 0,
+        "round_off": -0.3,
+        "net_amount": 1481,
+        "items": [
+          {
+            "item_sync_uuid": "d28db846-9766-4b10-8fe7-9a137cd58357",
+            "item": {
+              "name": "KRANTI TOOTH POWDER 80GM",
+              "company": "",
+              "pack": "80GM",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "05",
+            "expiry": "2028-12",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 110,
+            "purchase_rate": 70,
+            "discount_percent": 3,
+            "gst_percent": 5,
+            "taxable_amount": 135.8,
+            "cgst": 3.4,
+            "sgst": 3.4,
+            "igst": 0,
+            "total_amount": 142.59
+          },
+          {
+            "item_sync_uuid": "b36bb56b-5ec4-4664-b1b6-f204792f9830",
+            "item": {
+              "name": "GAUMUTRA 100ML",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 4,
+            "free_qty": 0,
+            "mrp": 36,
+            "purchase_rate": 18,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 72,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 72
+          },
+          {
+            "item_sync_uuid": "df5afb24-b204-46b1-ac4e-d7c1bcf4982e",
+            "item": {
+              "name": "HETAL DILL WATER",
+              "company": "B.BHARATKUMAR N BROS",
+              "pack": "100ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "9220",
+            "expiry": "2029-07",
+            "qty": 4,
+            "free_qty": 0,
+            "mrp": 60,
+            "purchase_rate": 36,
+            "discount_percent": 3,
+            "gst_percent": 5,
+            "taxable_amount": 139.68,
+            "cgst": 3.49,
+            "sgst": 3.49,
+            "igst": 0,
+            "total_amount": 146.66
+          },
+          {
+            "item_sync_uuid": "518714cd-2ac5-4c2e-a7f2-6e4662ed3f2c",
+            "item": {
+              "name": "BALA AUSHADH",
+              "company": "GAYATRI AYURVEDIC PHARMACY",
+              "pack": "100 ML.",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "458",
+            "expiry": "2031-04",
+            "qty": 6,
+            "free_qty": 0,
+            "mrp": 80,
+            "purchase_rate": 66.7,
+            "discount_percent": 3,
+            "gst_percent": 5,
+            "taxable_amount": 388.19,
+            "cgst": 9.7,
+            "sgst": 9.7,
+            "igst": 0,
+            "total_amount": 407.6
+          },
+          {
+            "item_sync_uuid": "d8985918-0b39-4bc3-b787-a2009cb5a3b2",
+            "item": {
+              "name": "OTI EAR DROP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "BLG-254A",
+            "expiry": "2028-09",
+            "qty": 20,
+            "free_qty": 0,
+            "mrp": 25,
+            "purchase_rate": 17.92,
+            "discount_percent": 3,
+            "gst_percent": 5,
+            "taxable_amount": 347.65,
+            "cgst": 8.69,
+            "sgst": 8.69,
+            "igst": 0,
+            "total_amount": 365.03
+          },
+          {
+            "item_sync_uuid": "af1596ec-59be-43ee-9e8d-eae15a939016",
+            "item": {
+              "name": "FESTIVE-D DROPS",
+              "company": "",
+              "pack": "10ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "PONOL157",
+            "expiry": "2027-11",
+            "qty": 4,
+            "free_qty": 0,
+            "mrp": 64,
+            "purchase_rate": 19.65,
+            "discount_percent": 3,
+            "gst_percent": 5,
+            "taxable_amount": 76.24,
+            "cgst": 1.91,
+            "sgst": 1.91,
+            "igst": 0,
+            "total_amount": 80.05
+          },
+          {
+            "item_sync_uuid": "b457502b-ec93-4de4-825f-a3f224334bfc",
+            "item": {
+              "name": "KESAR BABY SOAP 75GM",
+              "company": "",
+              "pack": "75GM",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "B2024",
+            "expiry": "2029-06",
+            "qty": 5,
+            "free_qty": 1,
+            "mrp": 72,
+            "purchase_rate": 52.5,
+            "discount_percent": 3,
+            "gst_percent": 5,
+            "taxable_amount": 254.63,
+            "cgst": 6.37,
+            "sgst": 6.37,
+            "igst": 0,
+            "total_amount": 267.36
+          }
+        ]
+      },
+      "created_at": "2026-12-25 09:21:47"
+    }
+  ]
+}
