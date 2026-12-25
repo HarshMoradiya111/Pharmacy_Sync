@@ -1,0 +1,245 @@
+{
+  "batch_id": "1798209424337-4645da9a",
+  "device_id": "laptop",
+  "created_at": "2026-12-25T14:37:04.337Z",
+  "changes": [
+    {
+      "sync_uuid": "6a94d6fc-268b-45cc-bffe-aa67ce51075a",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "CHL-PUR-47651",
+        "supplier": {
+          "name": "SHREE HARI DISTRIBUTOR",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "non_gst",
+        "supplier_bill_no": "CWTIG02693",
+        "bill_date": "2026-12-25",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 2283.16,
+        "discount_amount": 197.81,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": -0.35,
+        "net_amount": 2085,
+        "items": [
+          {
+            "item_sync_uuid": "9de45864-c3ef-4822-84e4-494c12163784",
+            "item": {
+              "name": "COLGATE-TOTAL-200GM",
+              "company": "",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 199,
+            "purchase_rate": 180.9,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 180.9,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 180.9
+          },
+          {
+            "item_sync_uuid": "cec3a8f4-8833-49d2-8658-90bb4eb5a0a1",
+            "item": {
+              "name": "COLGATE-TOTAL-300GM",
+              "company": "",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 390,
+            "purchase_rate": 354.54,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 354.54,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 354.54
+          },
+          {
+            "item_sync_uuid": "8c791fb7-23c0-43da-9bf2-2362b3b7e1f9",
+            "item": {
+              "name": "DR-DETTOLSOAP-REGULAR-75GM",
+              "company": "",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 156,
+            "purchase_rate": 144.44,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 288.88,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 288.88
+          },
+          {
+            "item_sync_uuid": "c17e9727-ceda-4511-9f95-838059e3ecd7",
+            "item": {
+              "name": "FIAMASOAP-125GM-4+1",
+              "company": "",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 480,
+            "purchase_rate": 436.6,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 436.6,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 436.6
+          },
+          {
+            "item_sync_uuid": "2b690df6-acb3-41b3-b105-618b57c8dcfe",
+            "item": {
+              "name": "DENTOSHINE-KIDS PASTE-100GM BUBBLE GUM",
+              "company": "",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 120,
+            "purchase_rate": 107.14,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 214.28,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 214.28
+          },
+          {
+            "item_sync_uuid": "b5aa9f25-0242-46c2-b464-c3de2a6b6edf",
+            "item": {
+              "name": "CV-VISIBLE-PURPLE-060GM",
+              "company": "",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 70,
+            "purchase_rate": 63.63,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 127.26,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 127.26
+          },
+          {
+            "item_sync_uuid": "97d45d19-6290-4e99-81fa-59c43cb6234c",
+            "item": {
+              "name": "HAWABAN HARDE 5*-JAR",
+              "company": "",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 150,
+            "purchase_rate": 130.8,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 130.8,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 130.8
+          },
+          {
+            "item_sync_uuid": "d3091a2f-dcf7-47c5-aa31-a8982cd56f23",
+            "item": {
+              "name": "DOVE-UNDERARM-ROLLON BLUE",
+              "company": "",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 259,
+            "purchase_rate": 259,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 259,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 259
+          },
+          {
+            "item_sync_uuid": "40748583-f281-4498-b5f3-cb95f3d57cf3",
+            "item": {
+              "name": "VLP-VASLINE-LIP-TERPAY PINK",
+              "company": "",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 320,
+            "purchase_rate": 290.9,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 290.9,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 290.9
+          }
+        ]
+      },
+      "created_at": "2026-12-25 14:37:00"
+    }
+  ]
+}
