@@ -1,0 +1,84 @@
+{
+  "batch_id": "1798209282385-95a76311",
+  "device_id": "laptop",
+  "created_at": "2026-12-25T14:34:42.385Z",
+  "changes": [
+    {
+      "sync_uuid": "e2973761-5492-4751-8295-d3918c7ee46d",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47648",
+        "supplier": {
+          "name": "RAVI DISTRIBUTOR'S",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "HD49502",
+        "bill_date": "2026-12-25",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 165.8,
+        "discount_amount": 2.49,
+        "cgst": 4.08,
+        "sgst": 4.08,
+        "igst": 0,
+        "round_off": -0.48,
+        "net_amount": 171,
+        "items": [
+          {
+            "item_sync_uuid": "96eb9b2c-9ae3-4df4-aa53-b45625ceb650",
+            "item": {
+              "name": "HEALTROXIN 75MG TAB",
+              "company": "HEA",
+              "pack": "1X120",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "26030247E",
+            "expiry": "2028-03",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 180,
+            "purchase_rate": 50.4,
+            "discount_percent": 1.5,
+            "gst_percent": 5,
+            "taxable_amount": 99.29,
+            "cgst": 2.48,
+            "sgst": 2.48,
+            "igst": 0,
+            "total_amount": 104.25
+          },
+          {
+            "item_sync_uuid": "c7b6e2c8-7c50-4376-aa4a-c9a7f73baede",
+            "item": {
+              "name": "CLINDATE N CREAM 20GM",
+              "company": "LUC",
+              "pack": "20GM",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "1306",
+            "expiry": "2028-08",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 187,
+            "purchase_rate": 32.5,
+            "discount_percent": 1.5,
+            "gst_percent": 5,
+            "taxable_amount": 64.03,
+            "cgst": 1.6,
+            "sgst": 1.6,
+            "igst": 0,
+            "total_amount": 67.23
+          }
+        ]
+      },
+      "created_at": "2026-12-25 14:34:41"
+    }
+  ]
+}
