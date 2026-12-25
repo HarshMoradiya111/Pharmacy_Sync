@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798178471694-741c6607",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T06:01:11.694Z",
+  "changes": [
+    {
+      "sync_uuid": "dc6231ba-726f-495f-9b22-583ac9ba2cef",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321032",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 349,
+        "discount_amount": 17.45,
+        "cgst": 4.64,
+        "sgst": 4.64,
+        "igst": 0,
+        "round_off": 0.45,
+        "other_amount": 0,
+        "net_amount": 332,
+        "payment_mode": "cash",
+        "paid_amount": 332,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "00fc875e-025d-4fe1-93fd-0c93da972c70",
+            "item": {
+              "name": "JASMIN HAIR OIL 500 ML",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "500 ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 269
+            },
+            "batch_no": "MRP-144",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 144,
+            "sale_rate": 144,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 136.8,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 136.8
+          },
+          {
+            "item_sync_uuid": "2e83647d-22b3-4023-b740-512a953e7703",
+            "item": {
+              "name": "ALOVERA GEL SHAMPOO 500ML",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 205
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 205,
+            "sale_rate": 195.24,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 185.48,
+            "cgst": 4.64,
+            "sgst": 4.64,
+            "igst": 0,
+            "total_amount": 194.75
+          }
+        ]
+      },
+      "created_at": "2026-12-25 06:01:08"
+    }
+  ]
+}
