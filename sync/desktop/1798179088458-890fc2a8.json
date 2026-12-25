@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798179088458-890fc2a8",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T06:11:28.458Z",
+  "changes": [
+    {
+      "sync_uuid": "b45c675f-954c-4819-8e37-08236ec0e470",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321034",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 432,
+        "discount_amount": 162,
+        "cgst": 6.43,
+        "sgst": 6.43,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 270,
+        "payment_mode": "cash",
+        "paid_amount": 270,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "f6d0bb3d-9cae-4daf-bdad-3ba6dd8588f1",
+            "item": {
+              "name": "LEVOZET-M TAB",
+              "company": "CADILA GENERIC",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 75
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 80,
+            "sale_rate": 76.19,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 60.95,
+            "cgst": 1.52,
+            "sgst": 1.52,
+            "igst": 0,
+            "total_amount": 64
+          },
+          {
+            "item_sync_uuid": "e42f4664-1911-487d-8f67-eab8e65f04f3",
+            "item": {
+              "name": "PAAGEE GEL 30GM",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 100
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 100,
+            "sale_rate": 95.24,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 76.19,
+            "cgst": 1.9,
+            "sgst": 1.9,
+            "igst": 0,
+            "total_amount": 80
+          },
+          {
+            "item_sync_uuid": "1f36041b-3161-499e-9582-c3e90d6a0e0e",
+            "item": {
+              "name": "ITRALYX 200 CAP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 252
+            },
+            "batch_no": "EC25062",
+            "expiry": "2027-06",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 252,
+            "sale_rate": 240,
+            "discount_percent": 50,
+            "gst_percent": 5,
+            "taxable_amount": 120,
+            "cgst": 3,
+            "sgst": 3,
+            "igst": 0,
+            "total_amount": 126
+          }
+        ]
+      },
+      "created_at": "2026-12-25 06:11:26"
+    }
+  ]
+}
