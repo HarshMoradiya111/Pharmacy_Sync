@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798212704127-4747a170",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T15:31:44.127Z",
+  "changes": [
+    {
+      "sync_uuid": "45df369c-cda3-4559-9059-e9862ef14613",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321116",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 220,
+        "discount_amount": 11,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 209,
+        "payment_mode": "cash",
+        "paid_amount": 209,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "9eb0a141-89d0-4c50-aceb-fc489f5a1dc2",
+            "item": {
+              "name": "DABUR RED PASTE 100GM",
+              "company": "DABUR COSMETICS",
+              "pack": "100gm",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 220
+            },
+            "batch_no": "000",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 220,
+            "sale_rate": 220,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 209,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 209
+          }
+        ]
+      },
+      "created_at": "2026-12-25 15:31:40"
+    }
+  ]
+}
