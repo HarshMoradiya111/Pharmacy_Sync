@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798200856340-9e33d71a",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T12:14:16.340Z",
+  "changes": [
+    {
+      "sync_uuid": "f8c2e272-c6ac-45ae-a7a8-f5b35d22b335",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321065",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 169.93,
+        "discount_amount": 33.99,
+        "cgst": 3.24,
+        "sgst": 3.24,
+        "igst": 0,
+        "round_off": 0.06,
+        "other_amount": 0,
+        "net_amount": 136,
+        "payment_mode": "cash",
+        "paid_amount": 136,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "77438043-3053-4376-b678-c564e24d17c9",
+            "item": {
+              "name": "ELTROXIN 100MG TAB",
+              "company": "GLAXO SMITHKLINE PHARMA",
+              "pack": "100 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 169.93
+            },
+            "batch_no": "WD7P",
+            "expiry": "2028-03",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 169.93,
+            "sale_rate": 161.84,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 129.47,
+            "cgst": 3.24,
+            "sgst": 3.24,
+            "igst": 0,
+            "total_amount": 135.94
+          }
+        ]
+      },
+      "created_at": "2026-12-25 12:14:13"
+    }
+  ]
+}
