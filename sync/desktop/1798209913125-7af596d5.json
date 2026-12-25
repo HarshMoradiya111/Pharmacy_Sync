@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798209913125-7af596d5",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T14:45:13.125Z",
+  "changes": [
+    {
+      "sync_uuid": "ede35e53-41a6-403a-b46a-9a629c12f3dc",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321098",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 322.97,
+        "discount_amount": 64.59,
+        "cgst": 6.15,
+        "sgst": 6.15,
+        "igst": 0,
+        "round_off": -0.38,
+        "other_amount": 0,
+        "net_amount": 258,
+        "payment_mode": "cash",
+        "paid_amount": 258,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "07e0abf2-e0eb-48f1-9a09-3b1ecdba79b5",
+            "item": {
+              "name": "GLENMOX CV DDS SYP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 216
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 216,
+            "sale_rate": 205.71,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 164.57,
+            "cgst": 4.11,
+            "sgst": 4.11,
+            "igst": 0,
+            "total_amount": 172.8
+          },
+          {
+            "item_sync_uuid": "e30769bb-5554-4135-a653-8f876fd03ed5",
+            "item": {
+              "name": "RESPICURE LS JR. SYP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 106.97
+            },
+            "batch_no": "L0893008",
+            "expiry": "2027-10",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 106.97,
+            "sale_rate": 101.88,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 81.5,
+            "cgst": 2.04,
+            "sgst": 2.04,
+            "igst": 0,
+            "total_amount": 85.58
+          }
+        ]
+      },
+      "created_at": "2026-12-25 14:45:10"
+    }
+  ]
+}
