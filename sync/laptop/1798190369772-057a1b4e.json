@@ -1,0 +1,107 @@
+{
+  "batch_id": "1798190369772-057a1b4e",
+  "device_id": "laptop",
+  "created_at": "2026-12-25T09:19:29.772Z",
+  "changes": [
+    {
+      "sync_uuid": "e3762db8-8cf8-441d-a1eb-6f0e33a95a03",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47631",
+        "supplier": {
+          "name": "SANJAY AYURVEDIC",
+          "type": "supplier",
+          "phone": "2421693, 2410624, 2401491, 9898221943",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "105/11777",
+        "bill_date": "2026-12-24",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 854.25,
+        "discount_amount": 17.09,
+        "cgst": 20.93,
+        "sgst": 20.93,
+        "igst": 0,
+        "round_off": -0.02,
+        "net_amount": 879,
+        "items": [
+          {
+            "item_sync_uuid": "41d126f0-b7df-48f9-bcf2-c500df28382f",
+            "item": {
+              "name": "NIDHI ADARAK CHIPS [NO RETURN]",
+              "company": "NIDHIA",
+              "pack": "10*20G",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "AC-10",
+            "expiry": "2028-09",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 250,
+            "purchase_rate": 196.25,
+            "discount_percent": 2,
+            "gst_percent": 5,
+            "taxable_amount": 192.32,
+            "cgst": 4.81,
+            "sgst": 4.81,
+            "igst": 0,
+            "total_amount": 201.94
+          },
+          {
+            "item_sync_uuid": "15de4cef-5e22-43ef-b02f-8d7933d440e5",
+            "item": {
+              "name": "NIDHI ANARDANA [NO RETURN]",
+              "company": "NIDHIA",
+              "pack": "10*30G",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "AD-02",
+            "expiry": "2028-09",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 200,
+            "purchase_rate": 147.7,
+            "discount_percent": 2,
+            "gst_percent": 5,
+            "taxable_amount": 144.75,
+            "cgst": 3.62,
+            "sgst": 3.62,
+            "igst": 0,
+            "total_amount": 151.98
+          },
+          {
+            "item_sync_uuid": "1094cd7a-aee2-432a-9c56-0aeaf3b8d45c",
+            "item": {
+              "name": "NIDHI VEDANA BLUE ROLLON [10]",
+              "company": "NIDHIA",
+              "pack": "10 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "V-09",
+            "expiry": "2029-10",
+            "qty": 9,
+            "free_qty": 1,
+            "mrp": 75,
+            "purchase_rate": 56.7,
+            "discount_percent": 2,
+            "gst_percent": 5,
+            "taxable_amount": 500.09,
+            "cgst": 12.5,
+            "sgst": 12.5,
+            "igst": 0,
+            "total_amount": 525.1
+          }
+        ]
+      },
+      "created_at": "2026-12-25 09:19:26"
+    }
+  ]
+}
