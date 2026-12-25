@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798216055724-42d6a4fc",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T16:27:35.724Z",
+  "changes": [
+    {
+      "sync_uuid": "590eb997-4eea-4020-9f2e-16ba89e42f47",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321136",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 100,
+        "discount_amount": 5,
+        "cgst": 7.25,
+        "sgst": 7.25,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 95,
+        "payment_mode": "cash",
+        "paid_amount": 95,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "de24d22f-a277-4bb2-bfc3-42035ae3e406",
+            "item": {
+              "name": "HIMALAYA SOAP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 100
+            },
+            "batch_no": "000",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 100,
+            "sale_rate": 84.75,
+            "discount_percent": 5,
+            "gst_percent": 18,
+            "taxable_amount": 80.51,
+            "cgst": 7.25,
+            "sgst": 7.25,
+            "igst": 0,
+            "total_amount": 95
+          }
+        ]
+      },
+      "created_at": "2026-12-25 16:27:33"
+    }
+  ]
+}
