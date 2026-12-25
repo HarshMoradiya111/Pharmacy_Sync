@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798175471495-3660f77b",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T05:11:11.495Z",
+  "changes": [
+    {
+      "sync_uuid": "b8883fd4-7a34-4058-8a81-f72978d37533",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321026",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 688,
+        "discount_amount": 103.2,
+        "cgst": 13.92,
+        "sgst": 13.92,
+        "igst": 0,
+        "round_off": 0.2,
+        "other_amount": 0,
+        "net_amount": 585,
+        "payment_mode": "cash",
+        "paid_amount": 585,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "770ba6b7-0944-4e9d-a6c2-9b3f5108d383",
+            "item": {
+              "name": "SWASTIK ISABGOL-400GM",
+              "company": "SWASTIC LTD",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 176
+            },
+            "batch_no": "MRP-688",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 688,
+            "sale_rate": 655.24,
+            "discount_percent": 15,
+            "gst_percent": 5,
+            "taxable_amount": 556.95,
+            "cgst": 13.92,
+            "sgst": 13.92,
+            "igst": 0,
+            "total_amount": 584.8
+          }
+        ]
+      },
+      "created_at": "2026-12-25 05:11:08"
+    }
+  ]
+}
