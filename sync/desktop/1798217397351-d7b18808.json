@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798217397351-d7b18808",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T16:49:57.351Z",
+  "changes": [
+    {
+      "sync_uuid": "fcb53df7-d46e-4cd8-aef2-221bdffe639c",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321139",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 355,
+        "discount_amount": 71,
+        "cgst": 6.76,
+        "sgst": 6.76,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 284,
+        "payment_mode": "cash",
+        "paid_amount": 284,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "aefff4e9-1fef-4caa-b831-e8debe78c496",
+            "item": {
+              "name": "HBGEN C TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 105
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-03",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 105,
+            "sale_rate": 100,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 80,
+            "cgst": 2,
+            "sgst": 2,
+            "igst": 0,
+            "total_amount": 84
+          },
+          {
+            "item_sync_uuid": "4254aedc-842c-4296-be04-a2d2ac0c168e",
+            "item": {
+              "name": "CCD SURE TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 120
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 120,
+            "sale_rate": 114.29,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 91.43,
+            "cgst": 2.29,
+            "sgst": 2.29,
+            "igst": 0,
+            "total_amount": 96
+          },
+          {
+            "item_sync_uuid": "8502d55e-f52e-489b-bc08-f6107cf659a1",
+            "item": {
+              "name": "N-B PLUS D3 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 130
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-08",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 130,
+            "sale_rate": 123.81,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 99.05,
+            "cgst": 2.48,
+            "sgst": 2.48,
+            "igst": 0,
+            "total_amount": 104
+          }
+        ]
+      },
+      "created_at": "2026-12-25 16:49:54"
+    }
+  ]
+}
