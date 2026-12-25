@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798212771740-c9c7b8e0",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T15:32:51.740Z",
+  "changes": [
+    {
+      "sync_uuid": "76694cbf-55bf-4ff9-9ed5-e486aaf61d13",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321117",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 45,
+        "discount_amount": 0,
+        "cgst": 2.41,
+        "sgst": 2.41,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 45,
+        "payment_mode": "cash",
+        "paid_amount": 45,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "ad3b5a29-e74d-4c4f-a7c1-2fd8048018c2",
+            "item": {
+              "name": "BOROLINE 20 G RS 45 TUBE",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 45
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 45,
+            "sale_rate": 40.18,
+            "discount_percent": 0,
+            "gst_percent": 12,
+            "taxable_amount": 40.18,
+            "cgst": 2.41,
+            "sgst": 2.41,
+            "igst": 0,
+            "total_amount": 45
+          }
+        ]
+      },
+      "created_at": "2026-12-25 15:32:49"
+    }
+  ]
+}
