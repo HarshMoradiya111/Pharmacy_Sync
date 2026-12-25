@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798202868930-8d67a15b",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T12:47:48.930Z",
+  "changes": [
+    {
+      "sync_uuid": "d8df8183-2845-4ee1-b0ba-1a3079c97c3d",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321070",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 198.5,
+        "discount_amount": 39.7,
+        "cgst": 3.78,
+        "sgst": 3.78,
+        "igst": 0,
+        "round_off": 0.2,
+        "other_amount": 0,
+        "net_amount": 159,
+        "payment_mode": "cash",
+        "paid_amount": 159,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "47151671-b174-4f0f-8832-50839d56d01f",
+            "item": {
+              "name": "TELMIRIDE H TAB",
+              "company": "UNISO",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 39.7
+            },
+            "batch_no": "261011149",
+            "expiry": "2028-08",
+            "qty_packs": 5,
+            "units_sold": 5,
+            "mrp": 39.7,
+            "sale_rate": 37.81,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 151.24,
+            "cgst": 3.78,
+            "sgst": 3.78,
+            "igst": 0,
+            "total_amount": 158.8
+          }
+        ]
+      },
+      "created_at": "2026-12-25 12:47:46"
+    }
+  ]
+}
