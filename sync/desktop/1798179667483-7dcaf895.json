@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798179667483-7dcaf895",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T06:21:07.483Z",
+  "changes": [
+    {
+      "sync_uuid": "32a1e146-6717-4380-b6a8-843867a6b7a6",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321040",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 249,
+        "discount_amount": 12.45,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0.45,
+        "other_amount": 0,
+        "net_amount": 237,
+        "payment_mode": "cash",
+        "paid_amount": 237,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "10bfc4dd-079f-4e15-82a9-320bdd7041d8",
+            "item": {
+              "name": "DK FASH WASH",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 249
+            },
+            "batch_no": "MRP-249",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 249,
+            "sale_rate": 249,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 236.55,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 236.55
+          }
+        ]
+      },
+      "created_at": "2026-12-25 06:21:04"
+    }
+  ]
+}
