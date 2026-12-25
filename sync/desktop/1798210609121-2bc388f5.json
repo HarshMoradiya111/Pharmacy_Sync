@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798210609121-2bc388f5",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T14:56:49.121Z",
+  "changes": [
+    {
+      "sync_uuid": "69cb794b-48ce-436b-bbca-09ff16578cd1",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321102",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 121.5,
+        "discount_amount": 24.3,
+        "cgst": 2.31,
+        "sgst": 2.31,
+        "igst": 0,
+        "round_off": -0.2,
+        "other_amount": 0,
+        "net_amount": 97,
+        "payment_mode": "cash",
+        "paid_amount": 97,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "432dd806-2f2b-4755-82a3-a2606e2fa1f5",
+            "item": {
+              "name": "S-AMLEPD-2.5 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 40.5
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-01",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 40.5,
+            "sale_rate": 38.57,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 92.57,
+            "cgst": 2.31,
+            "sgst": 2.31,
+            "igst": 0,
+            "total_amount": 97.2
+          }
+        ]
+      },
+      "created_at": "2026-12-25 14:56:46"
+    }
+  ]
+}
