@@ -1,0 +1,222 @@
+{
+  "batch_id": "1798209837211-8e6c0d96",
+  "device_id": "laptop",
+  "created_at": "2026-12-25T14:43:57.211Z",
+  "changes": [
+    {
+      "sync_uuid": "070b0ab4-a7bc-4b5b-b345-5e7203b3e9eb",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "CHL-PUR-47652",
+        "supplier": {
+          "name": "*L A(ESTIMATE)",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "non_gst",
+        "supplier_bill_no": "I/6191",
+        "bill_date": "2026-12-25",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 4563,
+        "discount_amount": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "net_amount": 4563,
+        "items": [
+          {
+            "item_sync_uuid": "bb05297b-ece1-4f3a-8700-9e86b142eedd",
+            "item": {
+              "name": "LK BABY LOTION 200ML",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 449,
+            "purchase_rate": 449,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 449,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 449
+          },
+          {
+            "item_sync_uuid": "a760bb9f-c3e2-4cdf-aa5f-98deb391e6e0",
+            "item": {
+              "name": "LK BABY LOTION 400ML",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 749,
+            "purchase_rate": 749,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 749,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 749
+          },
+          {
+            "item_sync_uuid": "252ed36d-2306-497b-8724-a1be095ce708",
+            "item": {
+              "name": "LK BABY SHAMPOO 200ML",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 449,
+            "purchase_rate": 449,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 449,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 449
+          },
+          {
+            "item_sync_uuid": "24f356eb-8166-4d2c-acd0-35fbef2b6fe0",
+            "item": {
+              "name": "LK BABY SHAMPOO 400ML",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 749,
+            "purchase_rate": 749,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 749,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 749
+          },
+          {
+            "item_sync_uuid": "e2b89aa1-ee36-46e7-ad7f-d0c1bcf38f72",
+            "item": {
+              "name": "LK BABY W&S 200ML",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 499,
+            "purchase_rate": 499,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 499,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 499
+          },
+          {
+            "item_sync_uuid": "7be43d58-bb64-40cf-a3b4-ac6c072e0338",
+            "item": {
+              "name": "LK BABY W&S 400ML",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 799,
+            "purchase_rate": 799,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 799,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 799
+          },
+          {
+            "item_sync_uuid": "6f2dd40b-56a7-44c7-99df-994a45602c2b",
+            "item": {
+              "name": "DK WATERMALON FW",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 249,
+            "purchase_rate": 249,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 249,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 249
+          },
+          {
+            "item_sync_uuid": "7ebd839f-7771-49fd-869b-dade7fdcc6c6",
+            "item": {
+              "name": "AM TOOTHPASTE 190GM",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 310,
+            "purchase_rate": 310,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 620,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 620
+          }
+        ]
+      },
+      "created_at": "2026-12-25 14:43:53"
+    }
+  ]
+}
