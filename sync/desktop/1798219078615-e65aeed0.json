@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798219078615-e65aeed0",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T17:17:58.616Z",
+  "changes": [
+    {
+      "sync_uuid": "611df44f-2ca0-4c19-8434-a125760eb3ad",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321145",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 309,
+        "discount_amount": 13.95,
+        "cgst": 0.71,
+        "sgst": 0.71,
+        "igst": 0,
+        "round_off": -0.05,
+        "other_amount": 0,
+        "net_amount": 295,
+        "payment_mode": "cash",
+        "paid_amount": 295,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "266669e6-84bb-476a-8093-3f745abdf38d",
+            "item": {
+              "name": "BORO PLUS 150GM",
+              "company": "EMAMI LTD.",
+              "pack": "150GM",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 90
+            },
+            "batch_no": "MRP-170",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 170,
+            "sale_rate": 170,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 161.5,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 161.5
+          },
+          {
+            "item_sync_uuid": "8e084f91-894b-4789-9d77-173e804b8f66",
+            "item": {
+              "name": "VICKS BABYRUB 25ML",
+              "company": "PROCTER & GEMBLE LTD.",
+              "pack": "25ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 109
+            },
+            "batch_no": "123",
+            "expiry": "2029-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 109,
+            "sale_rate": 109,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 103.55,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 103.55
+          },
+          {
+            "item_sync_uuid": "095a094d-5b58-4b32-9e78-fc0d85a7f9e4",
+            "item": {
+              "name": "ALIVE BELLDOPLAST",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 20
+            },
+            "batch_no": "0000",
+            "expiry": "2027-01",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 15,
+            "sale_rate": 14.29,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 28.57,
+            "cgst": 0.71,
+            "sgst": 0.71,
+            "igst": 0,
+            "total_amount": 30
+          }
+        ]
+      },
+      "created_at": "2026-12-25 17:17:56"
+    }
+  ]
+}
