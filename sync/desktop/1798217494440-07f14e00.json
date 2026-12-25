@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798217494440-07f14e00",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T16:51:34.440Z",
+  "changes": [
+    {
+      "sync_uuid": "d98254ff-7821-465d-8ba6-01f9a3f6d016",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321140",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 125.91,
+        "discount_amount": 25.18,
+        "cgst": 2.4,
+        "sgst": 2.4,
+        "igst": 0,
+        "round_off": 0.27,
+        "other_amount": 0,
+        "net_amount": 101,
+        "payment_mode": "cash",
+        "paid_amount": 101,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "5674ab1e-48d9-49cb-96a7-fb1dcd244101",
+            "item": {
+              "name": "RESPICURE PDS SYP",
+              "company": "COR",
+              "pack": "60 M",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 125.91
+            },
+            "batch_no": "CR26030",
+            "expiry": "2028-04",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 125.91,
+            "sale_rate": 119.91,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 95.93,
+            "cgst": 2.4,
+            "sgst": 2.4,
+            "igst": 0,
+            "total_amount": 100.73
+          }
+        ]
+      },
+      "created_at": "2026-12-25 16:51:32"
+    }
+  ]
+}
