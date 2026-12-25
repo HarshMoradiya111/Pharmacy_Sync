@@ -1,0 +1,245 @@
+{
+  "batch_id": "1798209358960-1a351de0",
+  "device_id": "laptop",
+  "created_at": "2026-12-25T14:35:58.961Z",
+  "changes": [
+    {
+      "sync_uuid": "2c431c1e-70f2-4f8b-b3f8-631cd27f9dd6",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "CHL-PUR-47650",
+        "supplier": {
+          "name": "SHREENATHJI ENTERPRISE",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "non_gst",
+        "supplier_bill_no": "2163",
+        "bill_date": "2026-12-25",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 1817,
+        "discount_amount": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "net_amount": 1817,
+        "items": [
+          {
+            "item_sync_uuid": "6eca621a-3304-48a8-9f4c-14475a7a819f",
+            "item": {
+              "name": "VINNER COUGH DROPES",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 300,
+            "purchase_rate": 150,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 150,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 150
+          },
+          {
+            "item_sync_uuid": "590c757a-d7b4-450f-8eec-05ee4dea5f87",
+            "item": {
+              "name": "BHAVNAGARI BLACK HEENA",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 12,
+            "free_qty": 0,
+            "mrp": 50,
+            "purchase_rate": 16,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 192,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 192
+          },
+          {
+            "item_sync_uuid": "9bd8bf1b-fd3b-4425-a9df-d0b6147855ce",
+            "item": {
+              "name": "SIDHDHANT AGARBATTI",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 180,
+            "purchase_rate": 90,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 180,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 180
+          },
+          {
+            "item_sync_uuid": "1ca1de2f-5417-46b9-a872-798d1648cbc3",
+            "item": {
+              "name": "CHARCOAL NOSE MASK",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 300,
+            "purchase_rate": 110,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 220,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 220
+          },
+          {
+            "item_sync_uuid": "f2e17612-2e98-4ab4-b149-dc968dbdcafd",
+            "item": {
+              "name": "NILGIRI OIL 100ML",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 185,
+            "purchase_rate": 92.5,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 92.5,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 92.5
+          },
+          {
+            "item_sync_uuid": "6e578c00-f1dc-42db-b301-285ce8d3ffbe",
+            "item": {
+              "name": "AYODHYAM KAPOOR 20GM",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 85,
+            "purchase_rate": 42.5,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 127.5,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 127.5
+          },
+          {
+            "item_sync_uuid": "9f705bb5-822d-4750-9d87-edcf0033a9b9",
+            "item": {
+              "name": "AYODHYAM KAPOOR 40GM",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 160,
+            "purchase_rate": 80,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 240,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 240
+          },
+          {
+            "item_sync_uuid": "21b40cc0-85cd-47b3-94ec-609733e9f932",
+            "item": {
+              "name": "KAPOOR 20GM (SHREENATHJI)",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 6,
+            "free_qty": 0,
+            "mrp": 65,
+            "purchase_rate": 32.5,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 195,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 195
+          },
+          {
+            "item_sync_uuid": "5364a8da-f76b-4d6e-9ee8-b99eb3663b4e",
+            "item": {
+              "name": "KAPOOR 40GM (SHREENATHJI)",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 6,
+            "free_qty": 0,
+            "mrp": 140,
+            "purchase_rate": 70,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 420,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 420
+          }
+        ]
+      },
+      "created_at": "2026-12-25 14:35:56"
+    }
+  ]
+}
