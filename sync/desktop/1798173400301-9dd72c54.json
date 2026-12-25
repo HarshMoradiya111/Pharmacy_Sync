@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798173400301-9dd72c54",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T04:36:40.301Z",
+  "changes": [
+    {
+      "sync_uuid": "1dbf3451-2008-4bd6-8c71-652fab18418e",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321024",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 161.8,
+        "discount_amount": 32.36,
+        "cgst": 3.08,
+        "sgst": 3.08,
+        "igst": 0,
+        "round_off": -0.44,
+        "other_amount": 0,
+        "net_amount": 129,
+        "payment_mode": "cash",
+        "paid_amount": 129,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "18d01990-e210-4aef-8ab4-5fe937118386",
+            "item": {
+              "name": "LOBET 100 TAB",
+              "company": "",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 161.8
+            },
+            "batch_no": "TLBLA2212",
+            "expiry": "2027-09",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 161.8,
+            "sale_rate": 154.1,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 123.28,
+            "cgst": 3.08,
+            "sgst": 3.08,
+            "igst": 0,
+            "total_amount": 129.44
+          }
+        ]
+      },
+      "created_at": "2026-12-25 04:36:37"
+    }
+  ]
+}
