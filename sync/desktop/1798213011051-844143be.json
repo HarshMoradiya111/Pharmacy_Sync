@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798213011051-844143be",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T15:36:51.051Z",
+  "changes": [
+    {
+      "sync_uuid": "8c9bf231-38ac-4307-b944-830e5de59a21",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321119",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 72,
+        "discount_amount": 14.4,
+        "cgst": 1.37,
+        "sgst": 1.37,
+        "igst": 0,
+        "round_off": 0.4,
+        "other_amount": 0,
+        "net_amount": 58,
+        "payment_mode": "cash",
+        "paid_amount": 58,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "84585f9f-4287-4de8-8b2b-8170cca1ee55",
+            "item": {
+              "name": "COLICAID-DROPS",
+              "company": "MEYER ORGA.PVT.LTD.",
+              "pack": "15ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 72
+            },
+            "batch_no": "010E2311",
+            "expiry": "2028-04",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 72,
+            "sale_rate": 68.57,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 54.86,
+            "cgst": 1.37,
+            "sgst": 1.37,
+            "igst": 0,
+            "total_amount": 57.6
+          }
+        ]
+      },
+      "created_at": "2026-12-25 15:36:48"
+    }
+  ]
+}
