@@ -1,0 +1,133 @@
+{
+  "batch_id": "1798203703405-08983d82",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T13:01:43.405Z",
+  "changes": [
+    {
+      "sync_uuid": "186fe759-caa9-473c-9e9a-c2c9e760183d",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321072",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 1844.73,
+        "discount_amount": 368.95,
+        "cgst": 35.14,
+        "sgst": 35.14,
+        "igst": 0,
+        "round_off": 0.22,
+        "other_amount": 0,
+        "net_amount": 1476,
+        "payment_mode": "cash",
+        "paid_amount": 1476,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "973363d3-d069-4f27-a4c3-83598770c58a",
+            "item": {
+              "name": "METOSARTAN 25 TAB",
+              "company": "SUN",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 190
+            },
+            "batch_no": "GTH2372A",
+            "expiry": "2028-06",
+            "qty_packs": 6,
+            "units_sold": 6,
+            "mrp": 190,
+            "sale_rate": 180.95,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 868.57,
+            "cgst": 21.71,
+            "sgst": 21.71,
+            "igst": 0,
+            "total_amount": 912
+          },
+          {
+            "item_sync_uuid": "0e9c0870-2803-48c1-a347-143c7ce7fae8",
+            "item": {
+              "name": "FORDIL 5 TAB",
+              "company": "ACARE",
+              "pack": "1*20",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 168.75
+            },
+            "batch_no": "4F07604",
+            "expiry": "2028-05",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 168.75,
+            "sale_rate": 160.71,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 385.71,
+            "cgst": 9.64,
+            "sgst": 9.64,
+            "igst": 0,
+            "total_amount": 405
+          },
+          {
+            "item_sync_uuid": "2f1a46d1-e8eb-4a76-be9f-fe513d94fc38",
+            "item": {
+              "name": "ROSEPIL-A 75MG CAP",
+              "company": "SPECTRA THERAPEUTICS PVT LTD",
+              "pack": "10CAP",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 62.89
+            },
+            "batch_no": "DC11354C",
+            "expiry": "2028-04",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 72.7,
+            "sale_rate": 69.24,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 55.39,
+            "cgst": 1.38,
+            "sgst": 1.38,
+            "igst": 0,
+            "total_amount": 58.16
+          },
+          {
+            "item_sync_uuid": "2f1a46d1-e8eb-4a76-be9f-fe513d94fc38",
+            "item": {
+              "name": "ROSEPIL-A 75MG CAP",
+              "company": "SPECTRA THERAPEUTICS PVT LTD",
+              "pack": "10CAP",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 62.89
+            },
+            "batch_no": "DC11354C",
+            "expiry": "2027-11",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 62.89,
+            "sale_rate": 59.9,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 95.83,
+            "cgst": 2.4,
+            "sgst": 2.4,
+            "igst": 0,
+            "total_amount": 100.62
+          }
+        ]
+      },
+      "created_at": "2026-12-25 13:01:40"
+    }
+  ]
+}
