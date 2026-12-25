@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798173139454-c5cc9590",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T04:32:19.454Z",
+  "changes": [
+    {
+      "sync_uuid": "12e397f2-7f87-429e-bbc5-99d65ff413c7",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321023",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 221.75,
+        "discount_amount": 44.35,
+        "cgst": 7.68,
+        "sgst": 7.68,
+        "igst": 0,
+        "round_off": -0.4,
+        "other_amount": 0,
+        "net_amount": 177,
+        "payment_mode": "cash",
+        "paid_amount": 177,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "a9b63480-7b8a-497c-bf88-0f525ace49ef",
+            "item": {
+              "name": "REDNISOL 8 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 61.5
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-10",
+            "qty_packs": 0,
+            "units_sold": 5,
+            "mrp": 61.5,
+            "sale_rate": 58.57,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 23.43,
+            "cgst": 0.59,
+            "sgst": 0.59,
+            "igst": 0,
+            "total_amount": 24.6
+          },
+          {
+            "item_sync_uuid": "a0a63164-3d66-4f00-8e12-77ce68f2a3c8",
+            "item": {
+              "name": "DOLOFRESH-TAB",
+              "company": "SMART LABORATORIES",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 46
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 46,
+            "sale_rate": 43.81,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 35.05,
+            "cgst": 0.88,
+            "sgst": 0.88,
+            "igst": 0,
+            "total_amount": 36.8
+          },
+          {
+            "item_sync_uuid": "d8b626d0-0b52-4fbf-a13d-211eebd1ae40",
+            "item": {
+              "name": "PANTOLYX DSR CAP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 12,
+              "units_per_pack": 10,
+              "mrp": 145
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-09",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 145,
+            "sale_rate": 129.46,
+            "discount_percent": 20,
+            "gst_percent": 12,
+            "taxable_amount": 103.57,
+            "cgst": 6.21,
+            "sgst": 6.21,
+            "igst": 0,
+            "total_amount": 116
+          }
+        ]
+      },
+      "created_at": "2026-12-25 04:32:16"
+    }
+  ]
+}
