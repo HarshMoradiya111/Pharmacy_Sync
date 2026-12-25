@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798202194774-ec3eb45f",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T12:36:34.774Z",
+  "changes": [
+    {
+      "sync_uuid": "d4abbb3a-9682-473c-a75d-e451ebd1dc2b",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321068",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 580,
+        "discount_amount": 29,
+        "cgst": 29.07,
+        "sgst": 29.07,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 551,
+        "payment_mode": "cash",
+        "paid_amount": 551,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "6dd6c8d9-8b7b-49a2-a7e3-77501a1d9f01",
+            "item": {
+              "name": "KESHROOT AYURVEDIC SHAMPO 200",
+              "company": "SMA",
+              "pack": "200ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 260
+            },
+            "batch_no": "SKRS612",
+            "expiry": "2029-09",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 260,
+            "sale_rate": 247.62,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 235.24,
+            "cgst": 5.88,
+            "sgst": 5.88,
+            "igst": 0,
+            "total_amount": 247
+          },
+          {
+            "item_sync_uuid": "913fab82-9ce8-461d-ad30-d9c55077cc5a",
+            "item": {
+              "name": "KESHROOT HAIR OILL",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 180
+            },
+            "batch_no": "OPENING",
+            "expiry": "2029-08",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 320,
+            "sale_rate": 271.19,
+            "discount_percent": 5,
+            "gst_percent": 18,
+            "taxable_amount": 257.63,
+            "cgst": 23.19,
+            "sgst": 23.19,
+            "igst": 0,
+            "total_amount": 304
+          }
+        ]
+      },
+      "created_at": "2026-12-25 12:36:32"
+    }
+  ]
+}
