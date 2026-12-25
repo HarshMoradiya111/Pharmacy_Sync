@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798180744096-375b99c5",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T06:39:04.096Z",
+  "changes": [
+    {
+      "sync_uuid": "eee170e3-6812-4641-b323-0cf5593815f5",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321043",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 268,
+        "discount_amount": 53.6,
+        "cgst": 11.49,
+        "sgst": 11.49,
+        "igst": 0,
+        "round_off": -0.4,
+        "other_amount": 0,
+        "net_amount": 214,
+        "payment_mode": "cash",
+        "paid_amount": 214,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "874e049a-5cff-4739-b230-529bc614fb58",
+            "item": {
+              "name": "SITASPEC MP 500 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 134
+            },
+            "batch_no": "5223",
+            "expiry": "2027-06",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 134,
+            "sale_rate": 119.64,
+            "discount_percent": 20,
+            "gst_percent": 12,
+            "taxable_amount": 191.43,
+            "cgst": 11.49,
+            "sgst": 11.49,
+            "igst": 0,
+            "total_amount": 214.4
+          }
+        ]
+      },
+      "created_at": "2026-12-25 06:39:02"
+    }
+  ]
+}
