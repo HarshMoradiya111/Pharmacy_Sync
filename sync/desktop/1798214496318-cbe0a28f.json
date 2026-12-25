@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798214496318-cbe0a28f",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T16:01:36.318Z",
+  "changes": [
+    {
+      "sync_uuid": "593dc3e0-6b23-49e4-ae4f-ed99da871df2",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321127",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 52,
+        "discount_amount": 0,
+        "cgst": 1.24,
+        "sgst": 1.24,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 52,
+        "payment_mode": "cash",
+        "paid_amount": 52,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "1a1e6d62-3957-4ffa-bf71-1c0a530be1f9",
+            "item": {
+              "name": "CTZ TAB",
+              "company": "SYNCOM HEALTHCARE LIMITED",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 20,
+              "mrp": 39.3
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-12",
+            "qty_packs": 1,
+            "units_sold": 20,
+            "mrp": 20,
+            "sale_rate": 19.05,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 19.05,
+            "cgst": 0.48,
+            "sgst": 0.48,
+            "igst": 0,
+            "total_amount": 20
+          },
+          {
+            "item_sync_uuid": "f6d0bb3d-9cae-4daf-bdad-3ba6dd8588f1",
+            "item": {
+              "name": "LEVOZET-M TAB",
+              "company": "CADILA GENERIC",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 75
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-01",
+            "qty_packs": 0,
+            "units_sold": 4,
+            "mrp": 80,
+            "sale_rate": 76.19,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 30.48,
+            "cgst": 0.76,
+            "sgst": 0.76,
+            "igst": 0,
+            "total_amount": 32
+          }
+        ]
+      },
+      "created_at": "2026-12-25 16:01:33"
+    }
+  ]
+}
