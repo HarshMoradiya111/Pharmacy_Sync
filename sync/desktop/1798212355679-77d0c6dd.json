@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798212355679-77d0c6dd",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T15:25:55.679Z",
+  "changes": [
+    {
+      "sync_uuid": "fcd686ab-2c32-4b54-8c93-6a4d15fe3d65",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321111",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 672.14,
+        "discount_amount": 130.49,
+        "cgst": 12.9,
+        "sgst": 12.9,
+        "igst": 0,
+        "round_off": 0.35,
+        "other_amount": 0,
+        "net_amount": 542,
+        "payment_mode": "cash",
+        "paid_amount": 542,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "78659b1b-1e8d-42d8-97c0-c318ed6fc118",
+            "item": {
+              "name": "ZEFU-500MG TAB",
+              "company": "FDC LTD.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 414.39
+            },
+            "batch_no": "014B017",
+            "expiry": "2028-06",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 414.39,
+            "sale_rate": 394.66,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 315.73,
+            "cgst": 7.89,
+            "sgst": 7.89,
+            "igst": 0,
+            "total_amount": 331.51
+          },
+          {
+            "item_sync_uuid": "212f3ff2-6943-42c6-8b1b-029b4ce2a93e",
+            "item": {
+              "name": "ACBRO N TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 179
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-11",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 179,
+            "sale_rate": 170.48,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 136.38,
+            "cgst": 3.41,
+            "sgst": 3.41,
+            "igst": 0,
+            "total_amount": 143.2
+          },
+          {
+            "item_sync_uuid": "4639c5ab-2ffd-42a4-a67e-c145b642b522",
+            "item": {
+              "name": "DOXILAST LB CAP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 78.75
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-03",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 78.75,
+            "sale_rate": 75,
+            "discount_percent": 15,
+            "gst_percent": 5,
+            "taxable_amount": 63.75,
+            "cgst": 1.59,
+            "sgst": 1.59,
+            "igst": 0,
+            "total_amount": 66.94
+          }
+        ]
+      },
+      "created_at": "2026-12-25 15:25:53"
+    }
+  ]
+}
