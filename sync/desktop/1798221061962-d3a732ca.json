@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798221061962-d3a732ca",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T17:51:01.962Z",
+  "changes": [
+    {
+      "sync_uuid": "709f98c1-18e7-4357-bd16-2288d246c651",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321151",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 330.62,
+        "discount_amount": 66.12,
+        "cgst": 6.3,
+        "sgst": 6.3,
+        "igst": 0,
+        "round_off": -0.5,
+        "other_amount": 0,
+        "net_amount": 264,
+        "payment_mode": "cash",
+        "paid_amount": 264,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "6e534b4b-c5e7-4332-b9af-07e0e35ade03",
+            "item": {
+              "name": "AUGMENTIN DDS",
+              "company": "GSK",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 215.6
+            },
+            "batch_no": "824B175",
+            "expiry": "2027-08",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 215.6,
+            "sale_rate": 205.33,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 164.27,
+            "cgst": 4.11,
+            "sgst": 4.11,
+            "igst": 0,
+            "total_amount": 172.48
+          },
+          {
+            "item_sync_uuid": "66fe0bdd-2ed9-4ac0-bf82-bbf0c33b71b6",
+            "item": {
+              "name": "ASTHAKIND DX SYRP 50ML",
+              "company": "MAN LABORATORIES LTD.",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 80.12
+            },
+            "batch_no": "V22X239",
+            "expiry": "2028-04",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 80.12,
+            "sale_rate": 76.3,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 61.04,
+            "cgst": 1.53,
+            "sgst": 1.53,
+            "igst": 0,
+            "total_amount": 64.1
+          },
+          {
+            "item_sync_uuid": "2ed170c9-f6ae-473e-b433-8815a6df3a4b",
+            "item": {
+              "name": "MEFTAL-P SYRUP",
+              "company": "BLUE CROSS LAB.LTD.",
+              "pack": "60 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 34.9
+            },
+            "batch_no": "0100",
+            "expiry": "2028-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 34.9,
+            "sale_rate": 33.24,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 26.59,
+            "cgst": 0.66,
+            "sgst": 0.66,
+            "igst": 0,
+            "total_amount": 27.92
+          }
+        ]
+      },
+      "created_at": "2026-12-25 17:50:59"
+    }
+  ]
+}
