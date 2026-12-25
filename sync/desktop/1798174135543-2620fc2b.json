@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798174135543-2620fc2b",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T04:48:55.544Z",
+  "changes": [
+    {
+      "sync_uuid": "336f778a-1c6e-456a-9669-8cbfc92c11ab",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321025",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 273,
+        "discount_amount": 54.6,
+        "cgst": 5.2,
+        "sgst": 5.2,
+        "igst": 0,
+        "round_off": -0.4,
+        "other_amount": 0,
+        "net_amount": 218,
+        "payment_mode": "cash",
+        "paid_amount": 218,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "e7c908d7-68f6-4745-ae08-e1114c1a483a",
+            "item": {
+              "name": "GLICMONO XR 60 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 91
+            },
+            "batch_no": "ST20170",
+            "expiry": "2028-03",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 91,
+            "sale_rate": 86.67,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 208,
+            "cgst": 5.2,
+            "sgst": 5.2,
+            "igst": 0,
+            "total_amount": 218.4
+          }
+        ]
+      },
+      "created_at": "2026-12-25 04:48:53"
+    }
+  ]
+}
