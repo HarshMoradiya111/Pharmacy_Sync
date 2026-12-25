@@ -1,0 +1,133 @@
+{
+  "batch_id": "1798196712957-816350f9",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T11:05:12.957Z",
+  "changes": [
+    {
+      "sync_uuid": "5c504003-f8bc-408f-9e2e-7ab60634d992",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "OLD-INV-12355",
+        "customer": null,
+        "customer_name": "PRAVINA BEN VADHANI",
+        "customer_phone": "9137627090",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-08-05",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 1890.55,
+        "discount_amount": 378.11,
+        "cgst": 36.01,
+        "sgst": 36.01,
+        "igst": 0,
+        "round_off": -0.44,
+        "other_amount": 0,
+        "net_amount": 1512,
+        "payment_mode": "cash",
+        "paid_amount": 1512,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "984586a2-3e10-4649-925d-19d33dea3f8d",
+            "item": {
+              "name": "GLUCONORM-G2 FORTE TAB",
+              "company": "LUPIN LTD.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 283.3
+            },
+            "batch_no": "U202797",
+            "expiry": "2028-02",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 283.3,
+            "sale_rate": 283.3,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 431.7,
+            "cgst": 10.79,
+            "sgst": 10.79,
+            "igst": 0,
+            "total_amount": 453.28
+          },
+          {
+            "item_sync_uuid": "9f158252-606c-44c7-998d-6df5d02b1693",
+            "item": {
+              "name": "GLYCOMET-GP2 FORTE TAB",
+              "company": "USV LTD.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 126.45
+            },
+            "batch_no": "52165",
+            "expiry": "2028-07",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 115.5,
+            "sale_rate": 115.5,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 176,
+            "cgst": 4.4,
+            "sgst": 4.4,
+            "igst": 0,
+            "total_amount": 184.8
+          },
+          {
+            "item_sync_uuid": "3bb85089-8931-4055-a365-d6bec9415b03",
+            "item": {
+              "name": "PIOHOPE 30 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 87.65
+            },
+            "batch_no": "P8GKY002",
+            "expiry": "2027-08",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 87.65,
+            "sale_rate": 87.65,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 200.34,
+            "cgst": 5.01,
+            "sgst": 5.01,
+            "igst": 0,
+            "total_amount": 210.36
+          },
+          {
+            "item_sync_uuid": "6519894c-3ece-4fbb-a933-66eb2141af39",
+            "item": {
+              "name": "ROSUSON-10MG TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 41.5
+            },
+            "batch_no": "240610483",
+            "expiry": "2027-09",
+            "qty_packs": 20,
+            "units_sold": 200,
+            "mrp": 41.5,
+            "sale_rate": 41.5,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 632.38,
+            "cgst": 15.81,
+            "sgst": 15.81,
+            "igst": 0,
+            "total_amount": 664
+          }
+        ]
+      },
+      "created_at": "2026-12-25 11:05:10"
+    }
+  ]
+}
