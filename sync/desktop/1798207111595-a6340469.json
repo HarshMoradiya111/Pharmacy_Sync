@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798207111595-a6340469",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T13:58:31.595Z",
+  "changes": [
+    {
+      "sync_uuid": "8d438a17-7b2a-43aa-89bb-7048dec5470d",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321091",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 139.6,
+        "discount_amount": 27.92,
+        "cgst": 2.66,
+        "sgst": 2.66,
+        "igst": 0,
+        "round_off": 0.32,
+        "other_amount": 0,
+        "net_amount": 112,
+        "payment_mode": "cash",
+        "paid_amount": 112,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "8fe2ccfd-5764-4a27-8c17-9b64b1a0c652",
+            "item": {
+              "name": "AMLONG-H TAB",
+              "company": "MICRO PHARMA LTD.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 139.6
+            },
+            "batch_no": "AMES0101",
+            "expiry": "2029-02",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 139.6,
+            "sale_rate": 132.95,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 106.36,
+            "cgst": 2.66,
+            "sgst": 2.66,
+            "igst": 0,
+            "total_amount": 111.68
+          }
+        ]
+      },
+      "created_at": "2026-12-25 13:58:29"
+    }
+  ]
+}
