@@ -1,0 +1,268 @@
+{
+  "batch_id": "1798209329100-9e8e324d",
+  "device_id": "laptop",
+  "created_at": "2026-12-25T14:35:29.101Z",
+  "changes": [
+    {
+      "sync_uuid": "3c74d7e9-329f-4979-9af2-4911c828a3a2",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "CHL-PUR-47649",
+        "supplier": {
+          "name": "HANUMANT SALES",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "non_gst",
+        "supplier_bill_no": "1332",
+        "bill_date": "2026-12-25",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 4210.32,
+        "discount_amount": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": -0.32,
+        "net_amount": 4210,
+        "items": [
+          {
+            "item_sync_uuid": "b925730a-4d33-47cc-9bf9-f7db28bc6269",
+            "item": {
+              "name": "DOT&KEY LIP BALM (249)",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 0,
+            "purchase_rate": 174.3,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 174.3,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 174.3
+          },
+          {
+            "item_sync_uuid": "5403df85-c100-4dbf-a450-945965dda733",
+            "item": {
+              "name": "MCAFFEINE BLUE BODY LOTION (599)",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 0,
+            "purchase_rate": 420,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 420,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 420
+          },
+          {
+            "item_sync_uuid": "406eaf5f-2083-4b0c-94c4-038739d3c634",
+            "item": {
+              "name": "LOREAL ABSOLUT SHAMPOO 300MI (795)",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 0,
+            "purchase_rate": 600,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 600,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 600
+          },
+          {
+            "item_sync_uuid": "d6b2e31c-6917-4417-abc4-b6fe9d588b7e",
+            "item": {
+              "name": "MATRIX MEGA SHAMPOO 200MI (425)",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 0,
+            "purchase_rate": 319,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 638,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 638
+          },
+          {
+            "item_sync_uuid": "88e1134d-bdd6-4d3f-ae45-a215a942d999",
+            "item": {
+              "name": "MATRIX MEGA CONDITIONER 615MI (615)",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 0,
+            "purchase_rate": 461.25,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 922.5,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 922.5
+          },
+          {
+            "item_sync_uuid": "15aa0175-2686-4b85-8e29-e63ed6eb01c5",
+            "item": {
+              "name": "GHAR F.W(333)",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 0,
+            "purchase_rate": 275,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 550,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 550
+          },
+          {
+            "item_sync_uuid": "eac11bc0-7891-4724-9c4c-8cb7232ccbb3",
+            "item": {
+              "name": "FIAMA SOAP (480)",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 0,
+            "purchase_rate": 240,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 240,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 240
+          },
+          {
+            "item_sync_uuid": "27352d2e-acf6-4d1a-8758-66ea35c81b45",
+            "item": {
+              "name": "DOVE SOAP 50GM(26)",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 6,
+            "free_qty": 0,
+            "mrp": 0,
+            "purchase_rate": 23,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 138,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 138
+          },
+          {
+            "item_sync_uuid": "a355bb63-23f5-4b01-9bac-7c3b12371b93",
+            "item": {
+              "name": "GLIMMAR SHOP LEMON (135)",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 4,
+            "free_qty": 0,
+            "mrp": 0,
+            "purchase_rate": 70,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 280,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 280
+          },
+          {
+            "item_sync_uuid": "91ff672d-ab49-462a-9a18-f1748728774e",
+            "item": {
+              "name": "PARACHUTE 100ML(68)",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 4,
+            "free_qty": 0,
+            "mrp": 0,
+            "purchase_rate": 61.88,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 247.52,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 247.52
+          }
+        ]
+      },
+      "created_at": "2026-12-25 14:35:25"
+    }
+  ]
+}
