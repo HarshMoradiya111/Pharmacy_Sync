@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798210315733-b1037e25",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T14:51:55.733Z",
+  "changes": [
+    {
+      "sync_uuid": "f5767747-5e43-4fb3-ae28-c7f41db368b4",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321100",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 300,
+        "discount_amount": 7.5,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0.5,
+        "other_amount": 0,
+        "net_amount": 293,
+        "payment_mode": "cash",
+        "paid_amount": 293,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "4c29bd98-93b4-4314-a382-ac99dd8acd2c",
+            "item": {
+              "name": "PARACHUTE 250 ML",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "250 ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 150
+            },
+            "batch_no": "MRP-150",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 150,
+            "sale_rate": 150,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 150,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 150
+          },
+          {
+            "item_sync_uuid": "fe75d827-e4f4-4278-9e1c-4eb5a6d86483",
+            "item": {
+              "name": "SANTOOR SOAP 100GM",
+              "company": "WIPRO LTD.",
+              "pack": "1*100GM",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 150
+            },
+            "batch_no": "123 (150)",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 150,
+            "sale_rate": 150,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 142.5,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 142.5
+          }
+        ]
+      },
+      "created_at": "2026-12-25 14:51:55"
+    }
+  ]
+}
