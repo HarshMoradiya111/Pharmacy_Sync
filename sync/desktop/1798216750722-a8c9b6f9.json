@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798216750722-a8c9b6f9",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T16:39:10.722Z",
+  "changes": [
+    {
+      "sync_uuid": "b0bc79ed-445c-4cad-b1e3-2e2bdb5efc60",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321138",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 109,
+        "discount_amount": 5.45,
+        "cgst": 5.55,
+        "sgst": 5.55,
+        "igst": 0,
+        "round_off": 0.45,
+        "other_amount": 0,
+        "net_amount": 104,
+        "payment_mode": "cash",
+        "paid_amount": 104,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "f14daaa9-1953-48c9-8b0b-35d2c1729bce",
+            "item": {
+              "name": "GAR COLOR (S) 1 BL",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 109
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 109,
+            "sale_rate": 97.32,
+            "discount_percent": 5,
+            "gst_percent": 12,
+            "taxable_amount": 92.46,
+            "cgst": 5.55,
+            "sgst": 5.55,
+            "igst": 0,
+            "total_amount": 103.55
+          }
+        ]
+      },
+      "created_at": "2026-12-25 16:39:08"
+    }
+  ]
+}
