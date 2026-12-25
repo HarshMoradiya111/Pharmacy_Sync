@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798206705020-24459e3c",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T13:51:45.020Z",
+  "changes": [
+    {
+      "sync_uuid": "de285fd1-42a9-4078-9821-7d9e0eccb1ec",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321087",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 214,
+        "discount_amount": 10.7,
+        "cgst": 8.98,
+        "sgst": 8.98,
+        "igst": 0,
+        "round_off": -0.3,
+        "other_amount": 0,
+        "net_amount": 203,
+        "payment_mode": "cash",
+        "paid_amount": 203,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "a36fbe7b-a8b7-4652-8b60-99dc02b839fb",
+            "item": {
+              "name": "VASELIN INT.CARE LOT(100ML)",
+              "company": "HINDUSTAN UNILEVER LTD.",
+              "pack": "100ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 90
+            },
+            "batch_no": "MRP-90",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 90,
+            "sale_rate": 90,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 85.5,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 85.5
+          },
+          {
+            "item_sync_uuid": "9c7ba210-0084-4a59-a5d5-038d5a70ab38",
+            "item": {
+              "name": "LIPSY LIPGAURD",
+              "company": "CURETE",
+              "pack": "1*10GM",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 64
+            },
+            "batch_no": "BCC6923",
+            "expiry": "2029-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 64,
+            "sale_rate": 54.24,
+            "discount_percent": 5,
+            "gst_percent": 18,
+            "taxable_amount": 51.53,
+            "cgst": 4.64,
+            "sgst": 4.64,
+            "igst": 0,
+            "total_amount": 60.8
+          },
+          {
+            "item_sync_uuid": "5133d651-3ce6-4149-82e4-58a556aab770",
+            "item": {
+              "name": "NEEM SOAP",
+              "company": "A ROY & CO.",
+              "pack": "1",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 240
+            },
+            "batch_no": "123",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 60,
+            "sale_rate": 50.85,
+            "discount_percent": 5,
+            "gst_percent": 18,
+            "taxable_amount": 48.31,
+            "cgst": 4.35,
+            "sgst": 4.35,
+            "igst": 0,
+            "total_amount": 57
+          }
+        ]
+      },
+      "created_at": "2026-12-25 13:51:41"
+    }
+  ]
+}
