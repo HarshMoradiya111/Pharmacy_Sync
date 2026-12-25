@@ -1,0 +1,133 @@
+{
+  "batch_id": "1798210127082-a2159610",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T14:48:47.082Z",
+  "changes": [
+    {
+      "sync_uuid": "ede35e53-41a6-403a-b46a-9a629c12f3dc",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321098",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 599.73,
+        "discount_amount": 119.95,
+        "cgst": 11.42,
+        "sgst": 11.42,
+        "igst": 0,
+        "round_off": 0.22,
+        "other_amount": 0,
+        "net_amount": 480,
+        "payment_mode": "cash",
+        "paid_amount": 480,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "07e0abf2-e0eb-48f1-9a09-3b1ecdba79b5",
+            "item": {
+              "name": "GLENMOX CV DDS SYP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 216
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 216,
+            "sale_rate": 205.71,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 164.57,
+            "cgst": 4.11,
+            "sgst": 4.11,
+            "igst": 0,
+            "total_amount": 172.8
+          },
+          {
+            "item_sync_uuid": "e30769bb-5554-4135-a653-8f876fd03ed5",
+            "item": {
+              "name": "RESPICURE LS JR. SYP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 106.97
+            },
+            "batch_no": "L0893008",
+            "expiry": "2027-10",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 106.97,
+            "sale_rate": 101.88,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 81.5,
+            "cgst": 2.04,
+            "sgst": 2.04,
+            "igst": 0,
+            "total_amount": 85.58
+          },
+          {
+            "item_sync_uuid": "f7aca7ac-8ad6-489a-a5db-0d1812eb1247",
+            "item": {
+              "name": "CALCIGEN D3 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "4",
+              "gst_percent": 5,
+              "units_per_pack": 4,
+              "mrp": 96.76
+            },
+            "batch_no": "123",
+            "expiry": "2028-05",
+            "qty_packs": 1,
+            "units_sold": 4,
+            "mrp": 96.76,
+            "sale_rate": 92.15,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 73.72,
+            "cgst": 1.84,
+            "sgst": 1.84,
+            "igst": 0,
+            "total_amount": 77.41
+          },
+          {
+            "item_sync_uuid": "3863d447-3a48-48f3-a738-e7ecb4416005",
+            "item": {
+              "name": "CYPROFRESH SYRUP 200ML",
+              "company": "SMART LABORATORIES",
+              "pack": "200ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 180
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-07",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 180,
+            "sale_rate": 171.43,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 137.14,
+            "cgst": 3.43,
+            "sgst": 3.43,
+            "igst": 0,
+            "total_amount": 144
+          }
+        ]
+      },
+      "created_at": "2026-12-25 14:48:43"
+    }
+  ]
+}
