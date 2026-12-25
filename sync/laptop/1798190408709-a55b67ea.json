@@ -1,0 +1,222 @@
+{
+  "batch_id": "1798190408709-a55b67ea",
+  "device_id": "laptop",
+  "created_at": "2026-12-25T09:20:08.709Z",
+  "changes": [
+    {
+      "sync_uuid": "763fdb1e-c768-479e-ae2d-fbfb00f371c4",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47633",
+        "supplier": {
+          "name": "GLOBAL PHARMA AND SPECIALITY",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "1580",
+        "bill_date": "2026-12-24",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 3505.16,
+        "discount_amount": 0,
+        "cgst": 87.63,
+        "sgst": 87.63,
+        "igst": 0,
+        "round_off": -0.42,
+        "net_amount": 3680,
+        "items": [
+          {
+            "item_sync_uuid": "900ed355-48f2-4a8c-a182-5237d086faab",
+            "item": {
+              "name": "OTRIVIN PEDIATRIC NASAL SPRAY",
+              "company": "GLA",
+              "pack": "10ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "PJ26008",
+            "expiry": "2028-01",
+            "qty": 6,
+            "free_qty": 0,
+            "mrp": 91.78,
+            "purchase_rate": 66.05,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 396.3,
+            "cgst": 9.91,
+            "sgst": 9.91,
+            "igst": 0,
+            "total_amount": 416.11
+          },
+          {
+            "item_sync_uuid": "477e7c22-6de0-4054-abdb-f84e87399128",
+            "item": {
+              "name": "MET XL 50 TAB",
+              "company": "AJA",
+              "pack": "20TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "GT16996",
+            "expiry": "2029-06",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 125.53,
+            "purchase_rate": 86.95,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 173.9,
+            "cgst": 4.35,
+            "sgst": 4.35,
+            "igst": 0,
+            "total_amount": 182.59
+          },
+          {
+            "item_sync_uuid": "7b245b78-2d5a-4bd0-a243-f0bb2f076ba1",
+            "item": {
+              "name": "K PIO M TAB",
+              "company": "BLUE CROSS LABORATORIES LTD",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "ZAGP2603",
+            "expiry": "2028-06",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 56.5,
+            "purchase_rate": 39.14,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 78.28,
+            "cgst": 1.96,
+            "sgst": 1.96,
+            "igst": 0,
+            "total_amount": 82.19
+          },
+          {
+            "item_sync_uuid": "3cc3fadd-7398-4916-9345-df29f8ca78a4",
+            "item": {
+              "name": "I KUL EYEDROP",
+              "company": "INTA",
+              "pack": "10ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "IAB128",
+            "expiry": "2028-04",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 80.12,
+            "purchase_rate": 55.49,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 55.49,
+            "cgst": 1.39,
+            "sgst": 1.39,
+            "igst": 0,
+            "total_amount": 58.26
+          },
+          {
+            "item_sync_uuid": "d6e23590-b031-4e9a-92ae-5de46b4a25d3",
+            "item": {
+              "name": "OTRIVIN ADULT FAST RELIEF",
+              "company": "GLA",
+              "pack": "10ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "PX6156",
+            "expiry": "2029-09",
+            "qty": 10,
+            "free_qty": 1,
+            "mrp": 132.86,
+            "purchase_rate": 105.44,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 1054.4,
+            "cgst": 26.36,
+            "sgst": 26.36,
+            "igst": 0,
+            "total_amount": 1107.12
+          },
+          {
+            "item_sync_uuid": "0107ab20-6466-406c-b765-2721c16236fb",
+            "item": {
+              "name": "OTRIVIN BABY SALINE",
+              "company": "GLA",
+              "pack": "10ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "PZ26007",
+            "expiry": "2028-03",
+            "qty": 10,
+            "free_qty": 1,
+            "mrp": 66.36,
+            "purchase_rate": 52.67,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 526.7,
+            "cgst": 13.17,
+            "sgst": 13.17,
+            "igst": 0,
+            "total_amount": 553.04
+          },
+          {
+            "item_sync_uuid": "973363d3-d069-4f27-a4c3-83598770c58a",
+            "item": {
+              "name": "METOSARTAN 25 TAB",
+              "company": "SUN",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "GTH2372A",
+            "expiry": "2028-06",
+            "qty": 6,
+            "free_qty": 0,
+            "mrp": 190,
+            "purchase_rate": 133.62,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 801.72,
+            "cgst": 20.04,
+            "sgst": 20.04,
+            "igst": 0,
+            "total_amount": 841.81
+          },
+          {
+            "item_sync_uuid": "8505efdd-6798-4baa-bc3f-10cc96b03dfa",
+            "item": {
+              "name": "NEO MERCAZOLE 10 TAB",
+              "company": "ABB",
+              "pack": "120TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "SSM0058",
+            "expiry": "2028-04",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 594.87,
+            "purchase_rate": 418.37,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 418.37,
+            "cgst": 10.46,
+            "sgst": 10.46,
+            "igst": 0,
+            "total_amount": 439.29
+          }
+        ]
+      },
+      "created_at": "2026-12-25 09:20:04"
+    }
+  ]
+}
