@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798213215635-32366a52",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T15:40:15.635Z",
+  "changes": [
+    {
+      "sync_uuid": "5756f584-a36c-4236-a0b0-f3c3ac6760f9",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321121",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 930,
+        "discount_amount": 186,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 744,
+        "payment_mode": "cash",
+        "paid_amount": 744,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "0821b020-4b78-4a11-a91c-c4a8d810bc2f",
+            "item": {
+              "name": "KNEE BRACE LARGE",
+              "company": "EURO ORTHOTICS INDIA",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 432
+            },
+            "batch_no": "MRP-465",
+            "expiry": "1000-01",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 465,
+            "sale_rate": 465,
+            "discount_percent": 20,
+            "gst_percent": 0,
+            "taxable_amount": 744,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 744
+          }
+        ]
+      },
+      "created_at": "2026-12-25 15:40:11"
+    }
+  ]
+}
