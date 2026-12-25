@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798209503054-cf6fafd8",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T14:38:23.054Z",
+  "changes": [
+    {
+      "sync_uuid": "2b4a6bac-025f-47f1-a520-90f15bca0da5",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321096",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 305.54,
+        "discount_amount": 61.11,
+        "cgst": 3.92,
+        "sgst": 3.92,
+        "igst": 0,
+        "round_off": -0.43,
+        "other_amount": 0,
+        "net_amount": 244,
+        "payment_mode": "cash",
+        "paid_amount": 244,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "17f6a676-1c8d-4aa1-8f5c-098f61c94246",
+            "item": {
+              "name": "R.K BLADS",
+              "company": "NEO VISION",
+              "pack": "5ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 100
+            },
+            "batch_no": "01250",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 100,
+            "sale_rate": 100,
+            "discount_percent": 20,
+            "gst_percent": 0,
+            "taxable_amount": 80,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 80
+          },
+          {
+            "item_sync_uuid": "2b5da098-71ff-4980-994c-87a2c63dd108",
+            "item": {
+              "name": "KIDRICH-D3 DROPS",
+              "company": "DR.REDDY'S  LABORATORIES LTD.",
+              "pack": "15ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 205.54
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-07",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 205.54,
+            "sale_rate": 195.75,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 156.6,
+            "cgst": 3.92,
+            "sgst": 3.92,
+            "igst": 0,
+            "total_amount": 164.43
+          }
+        ]
+      },
+      "created_at": "2026-12-25 14:38:19"
+    }
+  ]
+}
