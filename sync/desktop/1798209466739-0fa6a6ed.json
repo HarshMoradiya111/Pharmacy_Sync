@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798209466739-0fa6a6ed",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T14:37:46.739Z",
+  "changes": [
+    {
+      "sync_uuid": "5293b6da-2a51-4ee6-b48c-a967fd227b32",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321095",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 414.89,
+        "discount_amount": 82.98,
+        "cgst": 7.9,
+        "sgst": 7.9,
+        "igst": 0,
+        "round_off": 0.09,
+        "other_amount": 0,
+        "net_amount": 332,
+        "payment_mode": "cash",
+        "paid_amount": 332,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "53de6394-56ef-4fb5-b119-3ded6fa421e0",
+            "item": {
+              "name": "PRELIZIA MNT TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 206.25
+            },
+            "batch_no": "PFZAI02",
+            "expiry": "2028-04",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 206.25,
+            "sale_rate": 196.43,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 157.14,
+            "cgst": 3.93,
+            "sgst": 3.93,
+            "igst": 0,
+            "total_amount": 165
+          },
+          {
+            "item_sync_uuid": "ad2ad3a1-6289-4bac-9f31-5db070a536c5",
+            "item": {
+              "name": "HOMOCHECK CAP",
+              "company": "ALKEM LAB.LTD.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 145.35
+            },
+            "batch_no": "01250",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 128.5,
+            "sale_rate": 122.38,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 97.9,
+            "cgst": 2.45,
+            "sgst": 2.45,
+            "igst": 0,
+            "total_amount": 102.8
+          },
+          {
+            "item_sync_uuid": "c8af2727-12dd-461b-9179-7b7053682531",
+            "item": {
+              "name": "ATORVA 10MG TAB",
+              "company": "ZYDUS CADILA",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 80.14
+            },
+            "batch_no": "I403169",
+            "expiry": "2029-05",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 80.14,
+            "sale_rate": 76.32,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 61.06,
+            "cgst": 1.53,
+            "sgst": 1.53,
+            "igst": 0,
+            "total_amount": 64.11
+          }
+        ]
+      },
+      "created_at": "2026-12-25 14:37:44"
+    }
+  ]
+}
