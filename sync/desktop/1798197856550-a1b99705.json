@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798197856550-a1b99705",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T11:24:16.550Z",
+  "changes": [
+    {
+      "sync_uuid": "6fb1e227-5905-451b-a24e-0677e2d81357",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "OLD-INV-16222",
+        "customer": null,
+        "customer_name": "BABU BAHI BHADANI",
+        "customer_phone": "9825446601",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-09-09",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 503.64,
+        "discount_amount": 95.93,
+        "cgst": 9.71,
+        "sgst": 9.71,
+        "igst": 0,
+        "round_off": 0.29,
+        "other_amount": 0,
+        "net_amount": 408,
+        "payment_mode": "cash",
+        "paid_amount": 408,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "2471fd61-a509-432e-af81-50026ca38760",
+            "item": {
+              "name": "TELSART 40 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 91.5
+            },
+            "batch_no": "TLS4002",
+            "expiry": "2027-10",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 61,
+            "sale_rate": 61,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 139.43,
+            "cgst": 3.49,
+            "sgst": 3.49,
+            "igst": 0,
+            "total_amount": 146.4
+          },
+          {
+            "item_sync_uuid": "7a1227cb-b9a3-4cd9-9fcd-437f04a03fc2",
+            "item": {
+              "name": "VILDATOP M 50/500 TAB",
+              "company": "A ROY & CO.",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 82
+            },
+            "batch_no": "VIBS0048",
+            "expiry": "2027-05",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 80,
+            "sale_rate": 80,
+            "discount_percent": 18,
+            "gst_percent": 5,
+            "taxable_amount": 187.43,
+            "cgst": 4.69,
+            "sgst": 4.69,
+            "igst": 0,
+            "total_amount": 196.8
+          },
+          {
+            "item_sync_uuid": "6fa16668-e369-4dca-a67c-f83a01832568",
+            "item": {
+              "name": "GLIMISON-M1 TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "15TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 40.32
+            },
+            "batch_no": "241110954",
+            "expiry": "2029-05",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 40.32,
+            "sale_rate": 40.32,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 61.44,
+            "cgst": 1.54,
+            "sgst": 1.54,
+            "igst": 0,
+            "total_amount": 64.51
+          }
+        ]
+      },
+      "created_at": "2026-12-25 11:24:14"
+    }
+  ]
+}
