@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798216323077-47450611",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T16:32:03.077Z",
+  "changes": [
+    {
+      "sync_uuid": "3854c760-b354-4f4b-902a-a5f0a8b38055",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321137",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 73.03,
+        "discount_amount": 14.61,
+        "cgst": 1.39,
+        "sgst": 1.39,
+        "igst": 0,
+        "round_off": -0.42,
+        "other_amount": 0,
+        "net_amount": 58,
+        "payment_mode": "cash",
+        "paid_amount": 58,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "cf206ead-56ad-4686-bebc-a233ed216408",
+            "item": {
+              "name": "BETNOVATE-C CREAM",
+              "company": "GLAXO SMITHKLINE PHARMA",
+              "pack": "30GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 80.3
+            },
+            "batch_no": "Y58K",
+            "expiry": "2027-10",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 73.03,
+            "sale_rate": 69.55,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 55.64,
+            "cgst": 1.39,
+            "sgst": 1.39,
+            "igst": 0,
+            "total_amount": 58.42
+          }
+        ]
+      },
+      "created_at": "2026-12-25 16:32:00"
+    }
+  ]
+}
