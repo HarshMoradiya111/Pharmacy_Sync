@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798213507041-afaec2e0",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T15:45:07.041Z",
+  "changes": [
+    {
+      "sync_uuid": "5d5e76d1-76e0-4da9-866c-d8699c1562fe",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321122",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 215.73,
+        "discount_amount": 35.08,
+        "cgst": 4.3,
+        "sgst": 4.3,
+        "igst": 0,
+        "round_off": 0.35,
+        "other_amount": 0,
+        "net_amount": 181,
+        "payment_mode": "cash",
+        "paid_amount": 181,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "ee0e2b76-2c36-4dc4-a38c-abae53d0b3e8",
+            "item": {
+              "name": "AUGMENTIN-625 DUO TAB",
+              "company": "GLAXO SMITHKLINE PHARMA",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 196.65
+            },
+            "batch_no": "824D101",
+            "expiry": "2027-12",
+            "qty_packs": 0,
+            "units_sold": 6,
+            "mrp": 196.65,
+            "sale_rate": 187.29,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 89.9,
+            "cgst": 2.25,
+            "sgst": 2.25,
+            "igst": 0,
+            "total_amount": 94.39
+          },
+          {
+            "item_sync_uuid": "78a0356d-7976-445e-b76b-f3312d2f9bc4",
+            "item": {
+              "name": "NISE TAB",
+              "company": "DR.REDDY'S  LABORATORIES LTD.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 15,
+              "mrp": 147.98
+            },
+            "batch_no": "00",
+            "expiry": "2027-01",
+            "qty_packs": 0,
+            "units_sold": 6,
+            "mrp": 143.5,
+            "sale_rate": 136.67,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 43.73,
+            "cgst": 1.09,
+            "sgst": 1.09,
+            "igst": 0,
+            "total_amount": 45.92
+          },
+          {
+            "item_sync_uuid": "38b3c25e-1f10-4014-b178-c0936edbc595",
+            "item": {
+              "name": "WIKORYL TAB",
+              "company": "ALEMBIC LIMITED",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 15,
+              "mrp": 86.44
+            },
+            "batch_no": "2408000666",
+            "expiry": "2027-12",
+            "qty_packs": 0,
+            "units_sold": 7,
+            "mrp": 86.44,
+            "sale_rate": 82.32,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 38.42,
+            "cgst": 0.96,
+            "sgst": 0.96,
+            "igst": 0,
+            "total_amount": 40.34
+          }
+        ]
+      },
+      "created_at": "2026-12-25 15:45:03"
+    }
+  ]
+}
