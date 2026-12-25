@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798204515845-45b5ccd6",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T13:15:15.845Z",
+  "changes": [
+    {
+      "sync_uuid": "2fb99ab8-9941-418d-bb5f-a3bb5e5498d7",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321078",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 200,
+        "discount_amount": 10,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 190,
+        "payment_mode": "cash",
+        "paid_amount": 190,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "2ae33422-1074-403a-a5ef-c54cf894ad49",
+            "item": {
+              "name": "SENSODYNE FRESHMINT(130GM)",
+              "company": "GLAXO SMITHKLINE PHARMA",
+              "pack": "130GM",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 200
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 200,
+            "sale_rate": 200,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 190,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 190
+          }
+        ]
+      },
+      "created_at": "2026-12-25 13:15:13"
+    }
+  ]
+}
