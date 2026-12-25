@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798210890813-beddd215",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T15:01:30.813Z",
+  "changes": [
+    {
+      "sync_uuid": "bf468481-a46f-40fd-85f7-00d6c2fbcbed",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321105",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 70,
+        "discount_amount": 14,
+        "cgst": 1.33,
+        "sgst": 1.33,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 56,
+        "payment_mode": "cash",
+        "paid_amount": 56,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "1831002c-9bb8-435d-b7d2-3b15e0fc4151",
+            "item": {
+              "name": "SALINEST NASAL SPRAY",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 70
+            },
+            "batch_no": "OPENING",
+            "expiry": "2029-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 70,
+            "sale_rate": 66.67,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 53.33,
+            "cgst": 1.33,
+            "sgst": 1.33,
+            "igst": 0,
+            "total_amount": 56
+          }
+        ]
+      },
+      "created_at": "2026-12-25 15:01:28"
+    }
+  ]
+}
