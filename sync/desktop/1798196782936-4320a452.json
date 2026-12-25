@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798196782936-4320a452",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T11:06:22.936Z",
+  "changes": [
+    {
+      "sync_uuid": "9b33ab6a-e462-4b11-bb68-2dab873f86a6",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321057",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 317.55,
+        "discount_amount": 63.51,
+        "cgst": 6.05,
+        "sgst": 6.05,
+        "igst": 0,
+        "round_off": -0.04,
+        "other_amount": 0,
+        "net_amount": 254,
+        "payment_mode": "cash",
+        "paid_amount": 254,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "832d4fd6-c718-4cd5-a49b-c319229f1c17",
+            "item": {
+              "name": "CYCLOFEN 200 SR TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 105.85
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-05",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 105.85,
+            "sale_rate": 100.81,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 241.94,
+            "cgst": 6.05,
+            "sgst": 6.05,
+            "igst": 0,
+            "total_amount": 254.04
+          }
+        ]
+      },
+      "created_at": "2026-12-25 11:06:20"
+    }
+  ]
+}
