@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798190419519-d1c8ce3c",
+  "device_id": "laptop",
+  "created_at": "2026-12-25T09:20:19.519Z",
+  "changes": [
+    {
+      "sync_uuid": "39be0f7a-07f4-475d-bc17-5aaa6a200c5c",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47634",
+        "supplier": {
+          "name": "AMIDHARA MEDICAL AGENCIES",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "62399",
+        "bill_date": "2026-12-24",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 112.5,
+        "discount_amount": 2.25,
+        "cgst": 2.76,
+        "sgst": 2.76,
+        "igst": 0,
+        "round_off": 0.24,
+        "net_amount": 116,
+        "items": [
+          {
+            "item_sync_uuid": "f6292da1-4e11-4914-a4be-5891ea4d3229",
+            "item": {
+              "name": "AJAPRIDE M1 SR TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "1008268A7",
+            "expiry": "2028-07",
+            "qty": 5,
+            "free_qty": 0,
+            "mrp": 94.69,
+            "purchase_rate": 22.5,
+            "discount_percent": 2,
+            "gst_percent": 5,
+            "taxable_amount": 110.25,
+            "cgst": 2.76,
+            "sgst": 2.76,
+            "igst": 0,
+            "total_amount": 115.76
+          }
+        ]
+      },
+      "created_at": "2026-12-25 09:20:15"
+    }
+  ]
+}
