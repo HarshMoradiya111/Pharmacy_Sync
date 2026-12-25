@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798177630682-e902fcfb",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T05:47:10.682Z",
+  "changes": [
+    {
+      "sync_uuid": "de5e2c23-bd9a-42b8-9af0-05e8c54f9832",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321031",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 470,
+        "discount_amount": 23.5,
+        "cgst": 23.92,
+        "sgst": 23.92,
+        "igst": 0,
+        "round_off": 0.5,
+        "other_amount": 0,
+        "net_amount": 447,
+        "payment_mode": "cash",
+        "paid_amount": 447,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "c3f17290-fe39-4855-80f8-f83e8acb2141",
+            "item": {
+              "name": "GHAR SOAP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 199
+            },
+            "batch_no": "MRP-470",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 470,
+            "sale_rate": 419.64,
+            "discount_percent": 5,
+            "gst_percent": 12,
+            "taxable_amount": 398.66,
+            "cgst": 23.92,
+            "sgst": 23.92,
+            "igst": 0,
+            "total_amount": 446.5
+          }
+        ]
+      },
+      "created_at": "2026-12-25 05:47:08"
+    }
+  ]
+}
