@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798204831887-5d28ede2",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T13:20:31.887Z",
+  "changes": [
+    {
+      "sync_uuid": "203087c6-ad03-45b0-93ed-ec189d17b3c0",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321080",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 285.62,
+        "discount_amount": 19.62,
+        "cgst": 6.33,
+        "sgst": 6.33,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 266,
+        "payment_mode": "cash",
+        "paid_amount": 266,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "3d8f0a04-c383-46d0-b9e2-dd4e5696b44c",
+            "item": {
+              "name": "DEWFILL FASH MOISTU",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 250
+            },
+            "batch_no": "26B095",
+            "expiry": "2029-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 250,
+            "sale_rate": 238.1,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 226.19,
+            "cgst": 5.65,
+            "sgst": 5.65,
+            "igst": 0,
+            "total_amount": 237.5
+          },
+          {
+            "item_sync_uuid": "7cb59cbf-3da8-4b42-99fe-cbcd48faa5a5",
+            "item": {
+              "name": "COFSILS ORANGE         SB",
+              "company": "CARMINO COSMETICS",
+              "pack": "8 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 35
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 35.62,
+            "sale_rate": 33.92,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 27.14,
+            "cgst": 0.68,
+            "sgst": 0.68,
+            "igst": 0,
+            "total_amount": 28.5
+          }
+        ]
+      },
+      "created_at": "2026-12-25 13:20:28"
+    }
+  ]
+}
