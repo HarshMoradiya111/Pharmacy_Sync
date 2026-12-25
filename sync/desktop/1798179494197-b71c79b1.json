@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798179494197-b71c79b1",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T06:18:14.197Z",
+  "changes": [
+    {
+      "sync_uuid": "726ce4c1-5558-4d5f-b35f-98ea7fbf9367",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321039",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 53.54,
+        "discount_amount": 10.71,
+        "cgst": 1.02,
+        "sgst": 1.02,
+        "igst": 0,
+        "round_off": 0.17,
+        "other_amount": 0,
+        "net_amount": 43,
+        "payment_mode": "cash",
+        "paid_amount": 43,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "4eda264f-103d-401e-9e94-3fd7f5df1bea",
+            "item": {
+              "name": "UDP-5MG TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 26.77
+            },
+            "batch_no": "241211087",
+            "expiry": "2028-06",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 26.77,
+            "sale_rate": 25.5,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 40.79,
+            "cgst": 1.02,
+            "sgst": 1.02,
+            "igst": 0,
+            "total_amount": 42.83
+          }
+        ]
+      },
+      "created_at": "2026-12-25 06:18:11"
+    }
+  ]
+}
