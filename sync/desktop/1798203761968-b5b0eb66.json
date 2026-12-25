@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798203761968-b5b0eb66",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T13:02:41.969Z",
+  "changes": [
+    {
+      "sync_uuid": "37497c90-571d-414b-9042-797847cd1c3f",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321074",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 100,
+        "discount_amount": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 100,
+        "payment_mode": "cash",
+        "paid_amount": 100,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "bc8b98f6-8856-4fd7-a913-2ff747357fab",
+            "item": {
+              "name": "DOVE POUCH",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 16,
+              "mrp": 32
+            },
+            "batch_no": "123",
+            "expiry": "2027-01",
+            "qty_packs": 0,
+            "units_sold": 50,
+            "mrp": 32,
+            "sale_rate": 32,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 100,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 100
+          }
+        ]
+      },
+      "created_at": "2026-12-25 13:02:39"
+    }
+  ]
+}
