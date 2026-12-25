@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798214663643-1d587ad4",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T16:04:23.643Z",
+  "changes": [
+    {
+      "sync_uuid": "eee8a35c-d4a2-4ef8-a7f2-10ba7d9a0437",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321129",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 119.06,
+        "discount_amount": 23.81,
+        "cgst": 2.27,
+        "sgst": 2.27,
+        "igst": 0,
+        "round_off": -0.25,
+        "other_amount": 0,
+        "net_amount": 95,
+        "payment_mode": "cash",
+        "paid_amount": 95,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "ad377bb5-f560-485c-95bb-0dbf199ff558",
+            "item": {
+              "name": "DEEP RELIEF GEL",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 127
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-05",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 119.06,
+            "sale_rate": 113.39,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 90.71,
+            "cgst": 2.27,
+            "sgst": 2.27,
+            "igst": 0,
+            "total_amount": 95.25
+          }
+        ]
+      },
+      "created_at": "2026-12-25 16:04:20"
+    }
+  ]
+}
