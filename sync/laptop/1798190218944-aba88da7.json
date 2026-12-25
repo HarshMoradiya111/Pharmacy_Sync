@@ -1,0 +1,130 @@
+{
+  "batch_id": "1798190218944-aba88da7",
+  "device_id": "laptop",
+  "created_at": "2026-12-25T09:16:58.945Z",
+  "changes": [
+    {
+      "sync_uuid": "69ecb230-edbd-4345-a96b-3c504307b704",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47627",
+        "supplier": {
+          "name": "JMC PHARMA",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "A005991",
+        "bill_date": "2026-12-24",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 343.6,
+        "discount_amount": 6.87,
+        "cgst": 8.42,
+        "sgst": 8.42,
+        "igst": 0,
+        "round_off": 0.44,
+        "net_amount": 354,
+        "items": [
+          {
+            "item_sync_uuid": "6c462d3f-1225-47a7-baf5-34deb9827c24",
+            "item": {
+              "name": "PREGABANYL-M 75 SR TAB 1X10TAB",
+              "company": "LEEFO",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "8706005",
+            "expiry": "2028-08",
+            "qty": 4,
+            "free_qty": 0,
+            "mrp": 135,
+            "purchase_rate": 38.5,
+            "discount_percent": 2,
+            "gst_percent": 5,
+            "taxable_amount": 150.92,
+            "cgst": 3.77,
+            "sgst": 3.77,
+            "igst": 0,
+            "total_amount": 158.47
+          },
+          {
+            "item_sync_uuid": "695ffda6-608a-4ff5-88b5-6dd1053a7fa3",
+            "item": {
+              "name": "PREGABANYL-M CAP 1X10CAP",
+              "company": "LEEFO",
+              "pack": "10CAP",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "8728005",
+            "expiry": "2028-04",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 130,
+            "purchase_rate": 31.8,
+            "discount_percent": 2,
+            "gst_percent": 5,
+            "taxable_amount": 62.33,
+            "cgst": 1.56,
+            "sgst": 1.56,
+            "igst": 0,
+            "total_amount": 65.44
+          },
+          {
+            "item_sync_uuid": "c03730b7-b2d4-446e-88c1-44f4648c0898",
+            "item": {
+              "name": "PREGABANYL-NT TAB 1*10",
+              "company": "LEEFO",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "PGL601F",
+            "expiry": "2028-05",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 145,
+            "purchase_rate": 31.5,
+            "discount_percent": 2,
+            "gst_percent": 5,
+            "taxable_amount": 92.61,
+            "cgst": 2.32,
+            "sgst": 2.32,
+            "igst": 0,
+            "total_amount": 97.24
+          },
+          {
+            "item_sync_uuid": "c03730b7-b2d4-446e-88c1-44f4648c0898",
+            "item": {
+              "name": "PREGABANYL-NT TAB 1*10",
+              "company": "LEEFO",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "PGL602H",
+            "expiry": "2028-07",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 145,
+            "purchase_rate": 31.5,
+            "discount_percent": 2,
+            "gst_percent": 5,
+            "taxable_amount": 30.87,
+            "cgst": 0.77,
+            "sgst": 0.77,
+            "igst": 0,
+            "total_amount": 32.41
+          }
+        ]
+      },
+      "created_at": "2026-12-25 09:16:57"
+    }
+  ]
+}
