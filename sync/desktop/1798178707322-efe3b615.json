@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798178707322-efe3b615",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T06:05:07.322Z",
+  "changes": [
+    {
+      "sync_uuid": "2f44c0ba-29e5-4b48-800d-60732471b464",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321033",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 200,
+        "discount_amount": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 200,
+        "payment_mode": "cash",
+        "paid_amount": 200,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "90074f91-c355-44d2-aa5c-20908677630f",
+            "item": {
+              "name": "HOT AND COOL PACK",
+              "company": "ROMSON SURGICAL LTD",
+              "pack": "1PC",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 200
+            },
+            "batch_no": "MRP-200",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 200,
+            "sale_rate": 200,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 200,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 200
+          }
+        ]
+      },
+      "created_at": "2026-12-25 06:05:04"
+    }
+  ]
+}
