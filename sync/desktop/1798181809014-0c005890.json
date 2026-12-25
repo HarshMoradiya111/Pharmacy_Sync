@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798181809014-0c005890",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T06:56:49.014Z",
+  "changes": [
+    {
+      "sync_uuid": "aedb017e-62bc-426d-a47e-2d745e8d7995",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321046",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 475.32,
+        "discount_amount": 95.06,
+        "cgst": 9.05,
+        "sgst": 9.05,
+        "igst": 0,
+        "round_off": -0.26,
+        "other_amount": 0,
+        "net_amount": 380,
+        "payment_mode": "cash",
+        "paid_amount": 380,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "34e272f6-1d72-447f-97d3-a253a5d1fffc",
+            "item": {
+              "name": "SITASPEC D 100/10 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 158.44
+            },
+            "batch_no": "MT25329B",
+            "expiry": "2027-09",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 158.44,
+            "sale_rate": 150.9,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 362.15,
+            "cgst": 9.05,
+            "sgst": 9.05,
+            "igst": 0,
+            "total_amount": 380.26
+          }
+        ]
+      },
+      "created_at": "2026-12-25 06:56:46"
+    }
+  ]
+}
