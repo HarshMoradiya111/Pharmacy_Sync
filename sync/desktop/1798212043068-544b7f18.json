@@ -1,0 +1,133 @@
+{
+  "batch_id": "1798212043068-544b7f18",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T15:20:43.068Z",
+  "changes": [
+    {
+      "sync_uuid": "6c9a9c94-5b11-4e7e-84a5-96dd20809836",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321110",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": -50.81,
+        "discount_amount": -63.71,
+        "cgst": -3.13,
+        "sgst": -3.13,
+        "igst": 0,
+        "round_off": 0.1,
+        "other_amount": 0,
+        "net_amount": 13,
+        "payment_mode": "cash",
+        "paid_amount": 13,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "52ff9bb8-cc5d-4dbc-ab79-e857a4743f86",
+            "item": {
+              "name": "ELIQUIS-2.5MG TAB",
+              "company": "PFIZER LTD",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 3,
+              "mrp": 1223.43
+            },
+            "batch_no": "LN1370",
+            "expiry": "2028-02",
+            "qty_packs": -1,
+            "units_sold": -3,
+            "mrp": 407.81,
+            "sale_rate": 388.39,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": -310.71,
+            "cgst": -7.77,
+            "sgst": -7.77,
+            "igst": 0,
+            "total_amount": -326.25
+          },
+          {
+            "item_sync_uuid": "9c7ba210-0084-4a59-a5d5-038d5a70ab38",
+            "item": {
+              "name": "LIPSY LIPGAURD",
+              "company": "CURETE",
+              "pack": "1*10GM",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 64
+            },
+            "batch_no": "BCC6923",
+            "expiry": "2029-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 64,
+            "sale_rate": 54.24,
+            "discount_percent": 5,
+            "gst_percent": 18,
+            "taxable_amount": 51.53,
+            "cgst": 4.64,
+            "sgst": 4.64,
+            "igst": 0,
+            "total_amount": 60.8
+          },
+          {
+            "item_sync_uuid": "4b84d75d-62f7-48a5-9a94-e3c995789ff5",
+            "item": {
+              "name": "HIMALAYA BABY WASH",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 250
+            },
+            "batch_no": "MRP-220",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 220,
+            "sale_rate": 220,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 209,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 209
+          },
+          {
+            "item_sync_uuid": "4796035d-eaf8-4993-a757-958d95ae26bb",
+            "item": {
+              "name": "COLGATE ACT.SALT NEEM(200GM)",
+              "company": "COLGATE PALMOLIVE (INDIA) LTD.",
+              "pack": "200gm",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 73
+            },
+            "batch_no": "MRP-73",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 73,
+            "sale_rate": 73,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 69.35,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 69.35
+          }
+        ]
+      },
+      "created_at": "2026-12-25 15:20:40"
+    }
+  ]
+}
