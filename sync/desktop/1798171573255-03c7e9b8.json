@@ -1,0 +1,181 @@
+{
+  "batch_id": "1798171573255-03c7e9b8",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T04:06:13.255Z",
+  "changes": [
+    {
+      "sync_uuid": "66f2cc27-1fee-4a5b-9841-6b9fd8ff17b9",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321019",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-24",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 1219.37,
+        "discount_amount": 198.87,
+        "cgst": 17.51,
+        "sgst": 17.51,
+        "igst": 0,
+        "round_off": -0.5,
+        "other_amount": 0,
+        "net_amount": 1020,
+        "payment_mode": "cash",
+        "paid_amount": 1020,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "0089ec95-d4df-4e7b-8b74-ebfa05cfd844",
+            "item": {
+              "name": "TORVASON-10MG TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 26.09
+            },
+            "batch_no": "230830108",
+            "expiry": "2029-05",
+            "qty_packs": 6,
+            "units_sold": 6,
+            "mrp": 26.09,
+            "sale_rate": 24.85,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 119.27,
+            "cgst": 2.98,
+            "sgst": 2.98,
+            "igst": 0,
+            "total_amount": 125.23
+          },
+          {
+            "item_sync_uuid": "78d5e344-8928-4d86-90ea-3b5f30ed649a",
+            "item": {
+              "name": "TELMIRIDE-H TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 39.7
+            },
+            "batch_no": "260310272",
+            "expiry": "2028-05",
+            "qty_packs": 6,
+            "units_sold": 6,
+            "mrp": 39.7,
+            "sale_rate": 37.81,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 181.49,
+            "cgst": 4.54,
+            "sgst": 4.54,
+            "igst": 0,
+            "total_amount": 190.56
+          },
+          {
+            "item_sync_uuid": "5d1bd896-05d7-40d0-b205-30a2b2fb6a4d",
+            "item": {
+              "name": "DERIPHYLLIN RET 150MG TAB",
+              "company": "GERMAN REMEDIES LTD.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 30,
+              "mrp": 41.85
+            },
+            "batch_no": "I402953",
+            "expiry": "2027-05",
+            "qty_packs": 2,
+            "units_sold": 60,
+            "mrp": 41.85,
+            "sale_rate": 39.86,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 63.77,
+            "cgst": 1.59,
+            "sgst": 1.59,
+            "igst": 0,
+            "total_amount": 66.96
+          },
+          {
+            "item_sync_uuid": "74ad30ab-cd0d-4c87-807b-1d6302c0c126",
+            "item": {
+              "name": "ASTHALIN ROTACAPS",
+              "company": "CIPLA LTD",
+              "pack": "30 CAP",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 71.77
+            },
+            "batch_no": "SA31993",
+            "expiry": "2029-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 71.77,
+            "sale_rate": 68.35,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 54.68,
+            "cgst": 1.37,
+            "sgst": 1.37,
+            "igst": 0,
+            "total_amount": 57.42
+          },
+          {
+            "item_sync_uuid": "739d1015-c3ca-4442-ad33-9efc5378fb35",
+            "item": {
+              "name": "FORACORT 200 ROTACAP",
+              "company": "CIPLA LTD",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 369.16
+            },
+            "batch_no": "SA32561",
+            "expiry": "2028-02",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 369.16,
+            "sale_rate": 351.58,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 281.26,
+            "cgst": 7.03,
+            "sgst": 7.03,
+            "igst": 0,
+            "total_amount": 295.33
+          },
+          {
+            "item_sync_uuid": "e9d00a01-058a-443c-800c-6966b0c2d286",
+            "item": {
+              "name": "HARDE 45GM",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 300
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 300,
+            "sale_rate": 300,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 285,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 285
+          }
+        ]
+      },
+      "created_at": "2026-12-25 04:06:10"
+    }
+  ]
+}
