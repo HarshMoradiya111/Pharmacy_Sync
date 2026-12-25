@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798219671271-71f0165a",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T17:27:51.271Z",
+  "changes": [
+    {
+      "sync_uuid": "f0ac7d72-5475-49f4-a9f8-ad179d23b4fe",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321146",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 255.65,
+        "discount_amount": 51.13,
+        "cgst": 4.87,
+        "sgst": 4.87,
+        "igst": 0,
+        "round_off": 0.48,
+        "other_amount": 0,
+        "net_amount": 205,
+        "payment_mode": "cash",
+        "paid_amount": 205,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "9fa6b028-ced8-4657-86ba-fd3bbb056432",
+            "item": {
+              "name": "BUDECORT 0.5 RESPULES",
+              "company": "CIPLA LTD",
+              "pack": "2 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 25.42
+            },
+            "batch_no": "T0305151",
+            "expiry": "2027-02",
+            "qty_packs": 5,
+            "units_sold": 5,
+            "mrp": 25.42,
+            "sale_rate": 24.21,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 96.84,
+            "cgst": 2.42,
+            "sgst": 2.42,
+            "igst": 0,
+            "total_amount": 101.68
+          },
+          {
+            "item_sync_uuid": "5ab2a4ea-c820-4d81-af74-4514fae0833f",
+            "item": {
+              "name": "DUOLIN RESPULES",
+              "company": "CIPLA LTD",
+              "pack": "2 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 28.28
+            },
+            "batch_no": "SN21769",
+            "expiry": "2027-05",
+            "qty_packs": 5,
+            "units_sold": 5,
+            "mrp": 25.71,
+            "sale_rate": 24.49,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 97.94,
+            "cgst": 2.45,
+            "sgst": 2.45,
+            "igst": 0,
+            "total_amount": 102.84
+          }
+        ]
+      },
+      "created_at": "2026-12-25 17:27:48"
+    }
+  ]
+}
