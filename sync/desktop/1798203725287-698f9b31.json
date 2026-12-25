@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798203725287-698f9b31",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T13:02:05.287Z",
+  "changes": [
+    {
+      "sync_uuid": "ead344b0-3efd-4668-b47e-499adfa5ddad",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321073",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 145,
+        "discount_amount": 0,
+        "cgst": 0.76,
+        "sgst": 0.76,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 145,
+        "payment_mode": "cash",
+        "paid_amount": 145,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "165e0e0a-7c5e-4513-b1eb-5a83e74c606f",
+            "item": {
+              "name": "GARNIER COLOR NATURAL",
+              "company": "GARNIER LAB.",
+              "pack": "1PC",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 35
+            },
+            "batch_no": "125",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 35,
+            "sale_rate": 35,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 35,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 35
+          },
+          {
+            "item_sync_uuid": "28df7876-fd12-4845-870e-90d344539bf2",
+            "item": {
+              "name": "MG-5 HAIR WAX",
+              "company": "A ROY & CO.",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 100
+            },
+            "batch_no": "123 (100)",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 100,
+            "sale_rate": 100,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 100,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 100
+          },
+          {
+            "item_sync_uuid": "a12a9828-6669-4924-98c6-5a4b4fb3f2ba",
+            "item": {
+              "name": "HAIR DYE BRUSH",
+              "company": "GENARAL PRODUCT",
+              "pack": "1",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 20
+            },
+            "batch_no": "123 (10)",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 10,
+            "sale_rate": 8.47,
+            "discount_percent": 0,
+            "gst_percent": 18,
+            "taxable_amount": 8.47,
+            "cgst": 0.76,
+            "sgst": 0.76,
+            "igst": 0,
+            "total_amount": 10
+          }
+        ]
+      },
+      "created_at": "2026-12-25 13:02:02"
+    }
+  ]
+}
