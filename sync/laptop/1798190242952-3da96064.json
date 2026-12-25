@@ -1,0 +1,153 @@
+{
+  "batch_id": "1798190242952-3da96064",
+  "device_id": "laptop",
+  "created_at": "2026-12-25T09:17:22.952Z",
+  "changes": [
+    {
+      "sync_uuid": "b2f43445-ebf3-433c-8f0b-f46683c9739f",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47628",
+        "supplier": {
+          "name": "BALAJI SALES",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "A/8257",
+        "bill_date": "2026-12-24",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 3009.74,
+        "discount_amount": 320.95,
+        "cgst": 67.22,
+        "sgst": 67.22,
+        "igst": 0,
+        "round_off": -0.23,
+        "net_amount": 2823,
+        "items": [
+          {
+            "item_sync_uuid": "dbffcbde-947f-4619-8941-61898b2cd69e",
+            "item": {
+              "name": "TOUCHCARE HEATING PA",
+              "company": "49",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "1700",
+            "expiry": "2000-01",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 1700,
+            "purchase_rate": 810,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 810,
+            "cgst": 20.25,
+            "sgst": 20.25,
+            "igst": 0,
+            "total_amount": 850.5
+          },
+          {
+            "item_sync_uuid": "b1b46836-19b8-4096-8103-647867e9ab27",
+            "item": {
+              "name": "MC SHAMPOO 300ML",
+              "company": "MC",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "2627",
+            "expiry": "2000-01",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 399,
+            "purchase_rate": 379.99,
+            "discount_percent": 30,
+            "gst_percent": 5,
+            "taxable_amount": 531.99,
+            "cgst": 13.3,
+            "sgst": 13.3,
+            "igst": 0,
+            "total_amount": 558.59
+          },
+          {
+            "item_sync_uuid": "0df6a107-e804-4b77-99c5-0f00ab1f38c4",
+            "item": {
+              "name": "CH SHAMPOO 100ML",
+              "company": "49",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "169",
+            "expiry": "2000-01",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 169,
+            "purchase_rate": 160.96,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 128.77,
+            "cgst": 3.22,
+            "sgst": 3.22,
+            "igst": 0,
+            "total_amount": 135.21
+          },
+          {
+            "item_sync_uuid": "c6c34861-bcea-4ec4-bc7a-25e9d972835e",
+            "item": {
+              "name": "CH SHAMPOO 200ML",
+              "company": "49",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "319",
+            "expiry": "2000-01",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 319,
+            "purchase_rate": 303.8,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 243.04,
+            "cgst": 6.08,
+            "sgst": 6.08,
+            "igst": 0,
+            "total_amount": 255.19
+          },
+          {
+            "item_sync_uuid": "33cb9fb8-0eb6-4f5f-9339-c5ef02bceada",
+            "item": {
+              "name": "TARA-W.F.I. 10ML",
+              "company": "49",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "T2203L6",
+            "expiry": "2031-10",
+            "qty": 500,
+            "free_qty": 0,
+            "mrp": 2.6,
+            "purchase_rate": 1.95,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 975,
+            "cgst": 24.38,
+            "sgst": 24.38,
+            "igst": 0,
+            "total_amount": 1023.75
+          }
+        ]
+      },
+      "created_at": "2026-12-25 09:17:19"
+    }
+  ]
+}
