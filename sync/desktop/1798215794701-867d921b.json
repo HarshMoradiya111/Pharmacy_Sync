@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798215794701-867d921b",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T16:23:14.701Z",
+  "changes": [
+    {
+      "sync_uuid": "44331c6d-4212-4a6f-af4c-d2b3d927c7a5",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321134",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 134.65,
+        "discount_amount": 26.93,
+        "cgst": 2.56,
+        "sgst": 2.56,
+        "igst": 0,
+        "round_off": 0.28,
+        "other_amount": 0,
+        "net_amount": 108,
+        "payment_mode": "cash",
+        "paid_amount": 108,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "3c047222-a968-4d85-9911-6f84f56d2a77",
+            "item": {
+              "name": "FLUSID CREAM",
+              "company": "CIPLA LTD",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 138.84
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 134.65,
+            "sale_rate": 128.24,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 102.59,
+            "cgst": 2.56,
+            "sgst": 2.56,
+            "igst": 0,
+            "total_amount": 107.72
+          }
+        ]
+      },
+      "created_at": "2026-12-25 16:23:12"
+    }
+  ]
+}
