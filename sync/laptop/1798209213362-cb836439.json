@@ -1,0 +1,84 @@
+{
+  "batch_id": "1798209213362-cb836439",
+  "device_id": "laptop",
+  "created_at": "2026-12-25T14:33:33.363Z",
+  "changes": [
+    {
+      "sync_uuid": "559705d0-c0f7-4622-ab45-4635a4f50783",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47644",
+        "supplier": {
+          "name": "AAYUSH PHARMA",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "DB-T/115531",
+        "bill_date": "2026-12-25",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 932.38,
+        "discount_amount": 65.27,
+        "cgst": 21.68,
+        "sgst": 21.68,
+        "igst": 0,
+        "round_off": -0.47,
+        "net_amount": 910,
+        "items": [
+          {
+            "item_sync_uuid": "d9197e29-190e-46e1-b2be-776a2c758e6e",
+            "item": {
+              "name": "MESACOL OD TAB",
+              "company": "SUN",
+              "pack": "1*15",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "GKH1486A",
+            "expiry": "2028-08",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 571.88,
+            "purchase_rate": 435.72,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 405.22,
+            "cgst": 10.13,
+            "sgst": 10.13,
+            "igst": 0,
+            "total_amount": 425.48
+          },
+          {
+            "item_sync_uuid": "a4423251-ac6e-4869-a128-d9bc4b7e80ff",
+            "item": {
+              "name": "TELSAR BETA 25 TAB",
+              "company": "TORR",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "2PT1N002",
+            "expiry": "2028-03",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 325.92,
+            "purchase_rate": 248.33,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 461.89,
+            "cgst": 11.55,
+            "sgst": 11.55,
+            "igst": 0,
+            "total_amount": 484.99
+          }
+        ]
+      },
+      "created_at": "2026-12-25 14:33:29"
+    }
+  ]
+}
