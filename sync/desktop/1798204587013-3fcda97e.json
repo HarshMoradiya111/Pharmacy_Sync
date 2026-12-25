@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798204587013-3fcda97e",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T13:16:27.013Z",
+  "changes": [
+    {
+      "sync_uuid": "ece90ba7-380f-4e60-91c2-9cd8cee5fb37",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321079",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "9824241671",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 837.02,
+        "discount_amount": 167.4,
+        "cgst": 15.94,
+        "sgst": 15.94,
+        "igst": 0,
+        "round_off": 0.39,
+        "other_amount": 0,
+        "net_amount": 670,
+        "payment_mode": "cash",
+        "paid_amount": 670,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "50c0cbff-d590-46ee-b4f9-5b6db572d724",
+            "item": {
+              "name": "ZIFI-200MG TAB",
+              "company": "FDC LTD.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 105.11
+            },
+            "batch_no": "0126B043 (104.47)",
+            "expiry": "2027-07",
+            "qty_packs": 0,
+            "units_sold": 14,
+            "mrp": 104.47,
+            "sale_rate": 99.5,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 111.43,
+            "cgst": 2.79,
+            "sgst": 2.79,
+            "igst": 0,
+            "total_amount": 117.01
+          },
+          {
+            "item_sync_uuid": "edf1f611-3965-4de0-9c8e-74863ae4a95a",
+            "item": {
+              "name": "OMEE-D CAP",
+              "company": "ALKEM GENERIC",
+              "pack": "10CAP",
+              "gst_percent": 5,
+              "units_per_pack": 20,
+              "mrp": 237
+            },
+            "batch_no": "OMDC18018S",
+            "expiry": "2027-11",
+            "qty_packs": 0,
+            "units_sold": 30,
+            "mrp": 237,
+            "sale_rate": 225.71,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 270.86,
+            "cgst": 6.77,
+            "sgst": 6.77,
+            "igst": 0,
+            "total_amount": 284.4
+          },
+          {
+            "item_sync_uuid": "a437e325-c86d-480c-8d7f-0c2ca3b4674d",
+            "item": {
+              "name": "TRAMACAD-P TAB. (1X15)",
+              "company": "",
+              "pack": "1X15T",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 167.63
+            },
+            "batch_no": "JKLB26002",
+            "expiry": "2028-06",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 167.63,
+            "sale_rate": 159.65,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 255.44,
+            "cgst": 6.39,
+            "sgst": 6.39,
+            "igst": 0,
+            "total_amount": 268.21
+          }
+        ]
+      },
+      "created_at": "2026-12-25 13:16:24"
+    }
+  ]
+}
