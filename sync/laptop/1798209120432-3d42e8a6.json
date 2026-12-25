@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798209120432-3d42e8a6",
+  "device_id": "laptop",
+  "created_at": "2026-12-25T14:32:00.432Z",
+  "changes": [
+    {
+      "sync_uuid": "c0f1a5d2-3545-4501-bf85-8cf82c0e8b69",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47641",
+        "supplier": {
+          "name": "AAYUSH PHARMA",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "DB-T/115420",
+        "bill_date": "2026-12-25",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 236.52,
+        "discount_amount": 18.92,
+        "cgst": 5.44,
+        "sgst": 5.44,
+        "igst": 0,
+        "round_off": -0.48,
+        "net_amount": 228,
+        "items": [
+          {
+            "item_sync_uuid": "4acfbefa-d77f-430a-8ee7-b5d157a5c549",
+            "item": {
+              "name": "GLUCOTIM LA EYE DROP",
+              "company": "CENT",
+              "pack": "1*5ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "CB025",
+            "expiry": "2028-07",
+            "qty": 4,
+            "free_qty": 0,
+            "mrp": 72.03,
+            "purchase_rate": 59.13,
+            "discount_percent": 8,
+            "gst_percent": 5,
+            "taxable_amount": 217.6,
+            "cgst": 5.44,
+            "sgst": 5.44,
+            "igst": 0,
+            "total_amount": 228.48
+          }
+        ]
+      },
+      "created_at": "2026-12-25 14:31:57"
+    }
+  ]
+}
