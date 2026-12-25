@@ -1,0 +1,153 @@
+{
+  "batch_id": "1798190387051-c5f5ac83",
+  "device_id": "laptop",
+  "created_at": "2026-12-25T09:19:47.052Z",
+  "changes": [
+    {
+      "sync_uuid": "b5fa15fc-4bdf-4c7a-a31e-7f7d3a9d8f84",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47632",
+        "supplier": {
+          "name": "RUDRAKSH PHARMA",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "15836",
+        "bill_date": "2026-12-24",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 1207.98,
+        "discount_amount": 0,
+        "cgst": 78.95,
+        "sgst": 78.95,
+        "igst": 0,
+        "round_off": 0.12,
+        "net_amount": 1366,
+        "items": [
+          {
+            "item_sync_uuid": "0c067fe1-134f-4a10-9e47-580dd64ede58",
+            "item": {
+              "name": "ATOVAZION GOLD 20 CAP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "SC26-368",
+            "expiry": "2028-08",
+            "qty": 6,
+            "free_qty": 0,
+            "mrp": 80,
+            "purchase_rate": 38.95,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 233.7,
+            "cgst": 5.84,
+            "sgst": 5.84,
+            "igst": 0,
+            "total_amount": 245.39
+          },
+          {
+            "item_sync_uuid": "0306f1be-4111-4d41-bf57-a582f422d28a",
+            "item": {
+              "name": "NEBICIA AM TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "MT-260750",
+            "expiry": "2028-05",
+            "qty": 6,
+            "free_qty": 0,
+            "mrp": 70.31,
+            "purchase_rate": 23.1,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 138.6,
+            "cgst": 3.47,
+            "sgst": 3.47,
+            "igst": 0,
+            "total_amount": 145.53
+          },
+          {
+            "item_sync_uuid": "610c314f-42a8-41fa-aae6-9fb058ec0f39",
+            "item": {
+              "name": "BISODAY AM-5 TAB",
+              "company": "DAXIA HE",
+              "pack": "1*10 T",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "63122",
+            "expiry": "2028-06",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 65.63,
+            "purchase_rate": 15.4,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 46.2,
+            "cgst": 1.16,
+            "sgst": 1.16,
+            "igst": 0,
+            "total_amount": 48.51
+          },
+          {
+            "item_sync_uuid": "43748a14-3dde-4f8a-851e-a2106c182821",
+            "item": {
+              "name": "FESTIVE-DEE DROPS",
+              "company": "LABORATE",
+              "pack": "1*10 M",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "PCNOL106",
+            "expiry": "2027-07",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 69.3,
+            "purchase_rate": 13.16,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 39.48,
+            "cgst": 0.99,
+            "sgst": 0.99,
+            "igst": 0,
+            "total_amount": 41.45
+          },
+          {
+            "item_sync_uuid": "17786168-2383-475c-933c-31a0eadba7f5",
+            "item": {
+              "name": "SHILLS HAIR REMOVEL SPRAY",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "SP-IRS50376",
+            "expiry": "2029-01",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 499,
+            "purchase_rate": 250,
+            "discount_percent": 0,
+            "gst_percent": 18,
+            "taxable_amount": 750,
+            "cgst": 67.5,
+            "sgst": 67.5,
+            "igst": 0,
+            "total_amount": 885
+          }
+        ]
+      },
+      "created_at": "2026-12-25 09:19:43"
+    }
+  ]
+}
