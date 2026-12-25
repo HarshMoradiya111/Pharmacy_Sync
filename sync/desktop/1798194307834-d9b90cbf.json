@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798194307834-d9b90cbf",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T10:25:07.834Z",
+  "changes": [
+    {
+      "sync_uuid": "42240f68-26fe-49e4-aa1c-f0f2d4641543",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321052",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 110,
+        "discount_amount": 22,
+        "cgst": 2.1,
+        "sgst": 2.1,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 88,
+        "payment_mode": "cash",
+        "paid_amount": 88,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "d6fc4c88-451b-42e2-ae26-38ff8dde3205",
+            "item": {
+              "name": "C-FRESH LM TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 110
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-10",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 110,
+            "sale_rate": 104.76,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 83.81,
+            "cgst": 2.1,
+            "sgst": 2.1,
+            "igst": 0,
+            "total_amount": 88
+          }
+        ]
+      },
+      "created_at": "2026-12-25 10:25:04"
+    }
+  ]
+}
