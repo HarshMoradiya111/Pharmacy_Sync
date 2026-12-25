@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798221115759-0f738e8c",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T17:51:55.759Z",
+  "changes": [
+    {
+      "sync_uuid": "561060fa-e6fc-41ff-88ac-0b6f9145f5d8",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321152",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 56,
+        "discount_amount": 11.2,
+        "cgst": 1.07,
+        "sgst": 1.07,
+        "igst": 0,
+        "round_off": 0.2,
+        "other_amount": 0,
+        "net_amount": 45,
+        "payment_mode": "cash",
+        "paid_amount": 45,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "bddf198a-f223-4c9d-aeb8-33bd3ab6fa60",
+            "item": {
+              "name": "LEVOCET-M TAB",
+              "company": "LYKA HETERO HEALTHCARE LIMITED",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 112
+            },
+            "batch_no": "OPENING",
+            "expiry": "2029-04",
+            "qty_packs": 0,
+            "units_sold": 5,
+            "mrp": 112,
+            "sale_rate": 106.67,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 42.67,
+            "cgst": 1.07,
+            "sgst": 1.07,
+            "igst": 0,
+            "total_amount": 44.8
+          }
+        ]
+      },
+      "created_at": "2026-12-25 17:51:53"
+    }
+  ]
+}
