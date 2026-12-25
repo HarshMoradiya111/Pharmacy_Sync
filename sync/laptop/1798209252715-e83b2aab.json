@@ -1,0 +1,268 @@
+{
+  "batch_id": "1798209252715-e83b2aab",
+  "device_id": "laptop",
+  "created_at": "2026-12-25T14:34:12.715Z",
+  "changes": [
+    {
+      "sync_uuid": "50364b56-307e-46ae-98cd-946a9053d65f",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47646",
+        "supplier": {
+          "name": "MARUTI PHARMA DISTRIBUTORS",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "DB-T/27860",
+        "bill_date": "2026-12-25",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 3109.44,
+        "discount_amount": 148.98,
+        "cgst": 98.03,
+        "sgst": 98.03,
+        "igst": 0,
+        "round_off": 0.48,
+        "net_amount": 3157,
+        "items": [
+          {
+            "item_sync_uuid": "daa53ad7-4b7e-4621-b641-74afbdffe2ca",
+            "item": {
+              "name": "THYRONORM 75",
+              "company": "ABB",
+              "pack": "1*10",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "TMF26114",
+            "expiry": "2028-06",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 185.16,
+            "purchase_rate": 141.07,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 131.2,
+            "cgst": 3.28,
+            "sgst": 3.28,
+            "igst": 0,
+            "total_amount": 137.75
+          },
+          {
+            "item_sync_uuid": "d693cf9d-3da8-4936-b55c-e5f9e1421ddb",
+            "item": {
+              "name": "BIMAT LS",
+              "company": "AJA",
+              "pack": "3ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "GT06876",
+            "expiry": "2028-04",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 297.18,
+            "purchase_rate": 205.84,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 617.52,
+            "cgst": 15.44,
+            "sgst": 15.44,
+            "igst": 0,
+            "total_amount": 648.4
+          },
+          {
+            "item_sync_uuid": "49ad1721-4263-49bc-b378-ac9b4cc8c06a",
+            "item": {
+              "name": "BRO ZEDEX SYP",
+              "company": "DR.R",
+              "pack": "100",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "d260393",
+            "expiry": "2028-04",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 195.16,
+            "purchase_rate": 148.71,
+            "discount_percent": 8,
+            "gst_percent": 5,
+            "taxable_amount": 136.81,
+            "cgst": 3.42,
+            "sgst": 3.42,
+            "igst": 0,
+            "total_amount": 143.65
+          },
+          {
+            "item_sync_uuid": "dcab0aa7-6fb9-4376-a32d-d9225c8e229f",
+            "item": {
+              "name": "VANTEJ PASTE 100GM",
+              "company": "DR.R",
+              "pack": "100G",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "BBV26132",
+            "expiry": "2028-05",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 387,
+            "purchase_rate": 294.91,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 548.53,
+            "cgst": 13.71,
+            "sgst": 13.71,
+            "igst": 0,
+            "total_amount": 575.96
+          },
+          {
+            "item_sync_uuid": "34e272f6-1d72-447f-97d3-a253a5d1fffc",
+            "item": {
+              "name": "SITASPEC D 100/10 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "MT260181B",
+            "expiry": "2028-05",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 174.25,
+            "purchase_rate": 132.76,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 370.4,
+            "cgst": 9.26,
+            "sgst": 9.26,
+            "igst": 0,
+            "total_amount": 388.92
+          },
+          {
+            "item_sync_uuid": "ccc07970-6d03-453a-887b-98fcd91f0157",
+            "item": {
+              "name": "DEMELAN CREAM 20G",
+              "company": "ERIS",
+              "pack": "20G",
+              "gst_percent": 18,
+              "units_per_pack": 1
+            },
+            "batch_no": "D26G3004",
+            "expiry": "2028-04",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 599,
+            "purchase_rate": 406.1,
+            "discount_percent": 9,
+            "gst_percent": 18,
+            "taxable_amount": 369.55,
+            "cgst": 33.26,
+            "sgst": 33.26,
+            "igst": 0,
+            "total_amount": 436.07
+          },
+          {
+            "item_sync_uuid": "a2f52c88-604b-4150-b134-bd9c790ccc0d",
+            "item": {
+              "name": "TELSART 40",
+              "company": "FINE",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "GH10163",
+            "expiry": "2028-06",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 91.5,
+            "purchase_rate": 63.39,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 126.78,
+            "cgst": 3.17,
+            "sgst": 3.17,
+            "igst": 0,
+            "total_amount": 133.12
+          },
+          {
+            "item_sync_uuid": "bb18709b-d8b7-4ff1-a9f1-2f7b4cd877ef",
+            "item": {
+              "name": "VILDATOP M 50/500",
+              "company": "FINE",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "VDTMJ2602",
+            "expiry": "2027-11",
+            "qty": 6,
+            "free_qty": 0,
+            "mrp": 82,
+            "purchase_rate": 56.8,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 340.8,
+            "cgst": 8.52,
+            "sgst": 8.52,
+            "igst": 0,
+            "total_amount": 357.84
+          },
+          {
+            "item_sync_uuid": "aeb1d435-389d-4289-a03e-52c4df029b68",
+            "item": {
+              "name": "UNICONTIN E 400",
+              "company": "MOD",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "H01426",
+            "expiry": "2029-06",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 293.7,
+            "purchase_rate": 223.79,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 208.12,
+            "cgst": 5.2,
+            "sgst": 5.2,
+            "igst": 0,
+            "total_amount": 218.53
+          },
+          {
+            "item_sync_uuid": "73b23e16-d66a-46fe-997e-8bc4d3813ea7",
+            "item": {
+              "name": "TENEFIT M TAB CD05%",
+              "company": "SYS",
+              "pack": "1*15",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "PC260005",
+            "expiry": "2028-04",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 153,
+            "purchase_rate": 116.57,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 110.74,
+            "cgst": 2.77,
+            "sgst": 2.77,
+            "igst": 0,
+            "total_amount": 116.28
+          }
+        ]
+      },
+      "created_at": "2026-12-25 14:34:11"
+    }
+  ]
+}
