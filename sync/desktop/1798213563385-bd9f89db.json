@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798213563385-bd9f89db",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T15:46:03.385Z",
+  "changes": [
+    {
+      "sync_uuid": "3b9885f2-2485-4e7e-92b5-a664e4668fc3",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321123",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 262.45,
+        "discount_amount": 42.49,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0.04,
+        "other_amount": 0,
+        "net_amount": 220,
+        "payment_mode": "cash",
+        "paid_amount": 220,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "b71fbf4e-b791-4acb-8016-96ad907d486e",
+            "item": {
+              "name": "LOVAX OD-600MG TAB",
+              "company": "LUPIN LTD.",
+              "pack": "10TAB",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 212.45
+            },
+            "batch_no": "OPENING",
+            "expiry": "2029-04",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 212.45,
+            "sale_rate": 212.45,
+            "discount_percent": 20,
+            "gst_percent": 0,
+            "taxable_amount": 169.96,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 169.96
+          },
+          {
+            "item_sync_uuid": "ddba11fe-5374-4a77-a4b9-a5016867ef02",
+            "item": {
+              "name": "BABY NAIL KATER",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 250
+            },
+            "batch_no": "123",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 50,
+            "sale_rate": 50,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 50,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 50
+          }
+        ]
+      },
+      "created_at": "2026-12-25 15:46:00"
+    }
+  ]
+}
