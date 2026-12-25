@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798206375455-407bf4e4",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T13:46:15.456Z",
+  "changes": [
+    {
+      "sync_uuid": "0bf61cca-25c6-4560-99dd-f17c40ef29ea",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321086",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 242.37,
+        "discount_amount": 48.47,
+        "cgst": 4.62,
+        "sgst": 4.62,
+        "igst": 0,
+        "round_off": 0.1,
+        "other_amount": 0,
+        "net_amount": 194,
+        "payment_mode": "cash",
+        "paid_amount": 194,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "a1cb8652-f051-4c08-be42-a87073a3caf6",
+            "item": {
+              "name": "NUCOXIA-60MG TAB",
+              "company": "ZYDUS CADILA",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 15,
+              "mrp": 276.22
+            },
+            "batch_no": "IA00221A",
+            "expiry": "2027-04",
+            "qty_packs": 0,
+            "units_sold": 9,
+            "mrp": 267.85,
+            "sale_rate": 267.85,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 122.45,
+            "cgst": 3.06,
+            "sgst": 3.06,
+            "igst": 0,
+            "total_amount": 128.57
+          },
+          {
+            "item_sync_uuid": "dae535f4-3fbd-466d-b23d-4539d21e3cbd",
+            "item": {
+              "name": "RABEKIND 20MG TAB",
+              "company": "MANKIND PHARMACEUTICALS",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 89.82
+            },
+            "batch_no": "H25X001",
+            "expiry": "2027-11",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 81.66,
+            "sale_rate": 77.77,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 62.22,
+            "cgst": 1.56,
+            "sgst": 1.56,
+            "igst": 0,
+            "total_amount": 65.33
+          }
+        ]
+      },
+      "created_at": "2026-12-25 13:46:12"
+    }
+  ]
+}
