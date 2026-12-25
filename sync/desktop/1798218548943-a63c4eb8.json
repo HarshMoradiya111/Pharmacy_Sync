@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798218548943-a63c4eb8",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T17:09:08.943Z",
+  "changes": [
+    {
+      "sync_uuid": "13a0206c-b636-4216-926c-24f262737b50",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321143",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 126.51,
+        "discount_amount": 15.09,
+        "cgst": 2.65,
+        "sgst": 2.65,
+        "igst": 0,
+        "round_off": -0.43,
+        "other_amount": 0,
+        "net_amount": 111,
+        "payment_mode": "cash",
+        "paid_amount": 111,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "dab980cc-c099-493b-abdf-dd659dd8a8c9",
+            "item": {
+              "name": "ZERODOL SP CD 6%",
+              "company": "IPCA",
+              "pack": "10*1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 150.85
+            },
+            "batch_no": "FND0726059",
+            "expiry": "2029-01",
+            "qty_packs": 0.5,
+            "units_sold": 0.5,
+            "mrp": 150.85,
+            "sale_rate": 143.67,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 57.47,
+            "cgst": 1.44,
+            "sgst": 1.44,
+            "igst": 0,
+            "total_amount": 60.34
+          },
+          {
+            "item_sync_uuid": "50c0cbff-d590-46ee-b4f9-5b6db572d724",
+            "item": {
+              "name": "ZIFI-200MG TAB",
+              "company": "FDC LTD.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 105.11
+            },
+            "batch_no": "0126B043 (104.46)",
+            "expiry": "2027-07",
+            "qty_packs": 0,
+            "units_sold": 4,
+            "mrp": 104.46,
+            "sale_rate": 99.49,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 39.79,
+            "cgst": 0.99,
+            "sgst": 0.99,
+            "igst": 0,
+            "total_amount": 41.78
+          },
+          {
+            "item_sync_uuid": "028b28f8-b3cf-49b7-9492-c05870031cac",
+            "item": {
+              "name": "RANTAC-150MG TAB",
+              "company": "UNIQUE PHARMA.LAB.LTD.",
+              "pack": "20TAB",
+              "gst_percent": 5,
+              "units_per_pack": 30,
+              "mrp": 55.81
+            },
+            "batch_no": "BR323096",
+            "expiry": "2028-11",
+            "qty_packs": 0,
+            "units_sold": 5,
+            "mrp": 55.81,
+            "sale_rate": 53.15,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 8.86,
+            "cgst": 0.22,
+            "sgst": 0.22,
+            "igst": 0,
+            "total_amount": 9.3
+          }
+        ]
+      },
+      "created_at": "2026-12-25 17:09:06"
+    }
+  ]
+}
