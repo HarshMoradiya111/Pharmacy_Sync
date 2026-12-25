@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798210808211-427a2714",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T15:00:08.212Z",
+  "changes": [
+    {
+      "sync_uuid": "8064de2b-caf3-455b-957a-771480614260",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321104",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 235,
+        "discount_amount": 47,
+        "cgst": 4.48,
+        "sgst": 4.48,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 188,
+        "payment_mode": "cash",
+        "paid_amount": 188,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "b95904b9-3995-45ca-b4d3-b2c715b66f23",
+            "item": {
+              "name": "MUHEAL CREAM",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 235
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-09",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 235,
+            "sale_rate": 223.81,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 179.05,
+            "cgst": 4.48,
+            "sgst": 4.48,
+            "igst": 0,
+            "total_amount": 188
+          }
+        ]
+      },
+      "created_at": "2026-12-25 15:00:05"
+    }
+  ]
+}
