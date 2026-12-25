@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798218010436-99b9ad82",
+  "device_id": "desktop",
+  "created_at": "2026-12-25T17:00:10.436Z",
+  "changes": [
+    {
+      "sync_uuid": "07238ac5-c270-4422-a7c5-e4ca1d2f16c7",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321142",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-25",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 49.1,
+        "discount_amount": 9.82,
+        "cgst": 0.94,
+        "sgst": 0.94,
+        "igst": 0,
+        "round_off": -0.28,
+        "other_amount": 0,
+        "net_amount": 39,
+        "payment_mode": "cash",
+        "paid_amount": 39,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "d6fb9a8e-1e93-4b16-80eb-6e9ea5c09633",
+            "item": {
+              "name": "L DIO 1 M TAB",
+              "company": "UNISO",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 49.1
+            },
+            "batch_no": "260610741",
+            "expiry": "2028-05",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 49.1,
+            "sale_rate": 46.76,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 37.41,
+            "cgst": 0.94,
+            "sgst": 0.94,
+            "igst": 0,
+            "total_amount": 39.28
+          }
+        ]
+      },
+      "created_at": "2026-12-25 17:00:07"
+    }
+  ]
+}
