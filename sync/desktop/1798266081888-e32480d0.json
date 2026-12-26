@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798266081888-e32480d0",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T06:21:21.888Z",
+  "changes": [
+    {
+      "sync_uuid": "2d9863fa-2a03-4f38-b3f3-5c2785dc997a",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321171",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 93,
+        "discount_amount": 4.65,
+        "cgst": 2.1,
+        "sgst": 2.1,
+        "igst": 0,
+        "round_off": -0.35,
+        "other_amount": 0,
+        "net_amount": 88,
+        "payment_mode": "cash",
+        "paid_amount": 88,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "2ddf77a3-5035-4a1d-9c6c-dc3d15a3b39f",
+            "item": {
+              "name": "WOWPER M-10",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 99
+            },
+            "batch_no": "MRP-93",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 93,
+            "sale_rate": 88.57,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 84.14,
+            "cgst": 2.1,
+            "sgst": 2.1,
+            "igst": 0,
+            "total_amount": 88.35
+          }
+        ]
+      },
+      "created_at": "2026-12-26 06:21:19"
+    }
+  ]
+}
