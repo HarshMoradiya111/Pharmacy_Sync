@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798308300526-c90a9821",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T18:05:00.526Z",
+  "changes": [
+    {
+      "sync_uuid": "86225692-52a1-4307-b75c-e294b0b5bf20",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321283",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 140,
+        "discount_amount": 7,
+        "cgst": 7.13,
+        "sgst": 7.13,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 133,
+        "payment_mode": "cash",
+        "paid_amount": 133,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "5364a8da-f76b-4d6e-9ee8-b99eb3663b4e",
+            "item": {
+              "name": "KAPOOR 40GM (SHREENATHJI)",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 140
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 140,
+            "sale_rate": 125,
+            "discount_percent": 5,
+            "gst_percent": 12,
+            "taxable_amount": 118.75,
+            "cgst": 7.13,
+            "sgst": 7.13,
+            "igst": 0,
+            "total_amount": 133
+          }
+        ]
+      },
+      "created_at": "2026-12-26 18:04:56"
+    }
+  ]
+}
