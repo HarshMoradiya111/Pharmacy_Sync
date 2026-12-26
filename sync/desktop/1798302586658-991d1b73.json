@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798302586658-991d1b73",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T16:29:46.658Z",
+  "changes": [
+    {
+      "sync_uuid": "3dec6f44-2d4a-4e0a-8416-dcb41128c524",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321258",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 186,
+        "discount_amount": 31.2,
+        "cgst": 9.52,
+        "sgst": 9.52,
+        "igst": 0,
+        "round_off": 0.2,
+        "other_amount": 0,
+        "net_amount": 155,
+        "payment_mode": "cash",
+        "paid_amount": 155,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "1ab87b1c-7f03-48e1-802d-ea113ef3ae15",
+            "item": {
+              "name": "SHY-XT TOOTHPASTE",
+              "company": "GROUP PHARMA.",
+              "pack": "70GM",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 156
+            },
+            "batch_no": "BXT25020",
+            "expiry": "2028-07",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 156,
+            "sale_rate": 132.2,
+            "discount_percent": 20,
+            "gst_percent": 18,
+            "taxable_amount": 105.76,
+            "cgst": 9.52,
+            "sgst": 9.52,
+            "igst": 0,
+            "total_amount": 124.8
+          },
+          {
+            "item_sync_uuid": "4320118b-348d-4ace-8815-8390b6e4ffec",
+            "item": {
+              "name": "DOVE SHAMPOO PUCH 5",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 16,
+              "mrp": 80
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 0,
+            "units_sold": 6,
+            "mrp": 80,
+            "sale_rate": 80,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 30,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 30
+          }
+        ]
+      },
+      "created_at": "2026-12-26 16:29:43"
+    }
+  ]
+}
