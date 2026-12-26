@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798300266152-69e8d9d8",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T15:51:06.152Z",
+  "changes": [
+    {
+      "sync_uuid": "1ce62ddf-ee66-4401-892d-651526b07437",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321245",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 482.6,
+        "discount_amount": 96.52,
+        "cgst": 9.19,
+        "sgst": 9.19,
+        "igst": 0,
+        "round_off": -0.08,
+        "other_amount": 0,
+        "net_amount": 386,
+        "payment_mode": "cash",
+        "paid_amount": 386,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "f6100f3a-875b-40f8-a5b7-4a04d2acbcb4",
+            "item": {
+              "name": "DAPAVEL 10MG",
+              "company": "INTA",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 241.3
+            },
+            "batch_no": "K2601695",
+            "expiry": "2028-06",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 241.3,
+            "sale_rate": 229.81,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 367.7,
+            "cgst": 9.19,
+            "sgst": 9.19,
+            "igst": 0,
+            "total_amount": 386.08
+          }
+        ]
+      },
+      "created_at": "2026-12-26 15:51:03"
+    }
+  ]
+}
