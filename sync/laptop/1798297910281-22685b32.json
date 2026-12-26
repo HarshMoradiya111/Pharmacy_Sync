@@ -1,0 +1,84 @@
+{
+  "batch_id": "1798297910281-22685b32",
+  "device_id": "laptop",
+  "created_at": "2026-12-26T15:11:50.281Z",
+  "changes": [
+    {
+      "sync_uuid": "35088167-904a-44b0-949d-c7a85635c5de",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47659",
+        "supplier": {
+          "name": "AAYUSH PHARMA",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "DB-T/116043",
+        "bill_date": "2026-12-26",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 722.34,
+        "discount_amount": 55.25,
+        "cgst": 16.68,
+        "sgst": 16.68,
+        "igst": 0,
+        "round_off": -0.45,
+        "net_amount": 700,
+        "items": [
+          {
+            "item_sync_uuid": "3a6fc6fb-76fb-43d4-8bd6-e4742cd8bf75",
+            "item": {
+              "name": "RECLIMET PG 60 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "09172603",
+            "expiry": "2028-07",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 153.64,
+            "purchase_rate": 117.06,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 213.05,
+            "cgst": 5.33,
+            "sgst": 5.33,
+            "igst": 0,
+            "total_amount": 223.7
+          },
+          {
+            "item_sync_uuid": "1971a8fe-41b5-4d2e-826e-4d222113faa7",
+            "item": {
+              "name": "NEBICARD H TAB",
+              "company": "TORRENT PHARMACEUTICALS",
+              "pack": "1*10",
+              "gst_percent": 12,
+              "units_per_pack": 10
+            },
+            "batch_no": "D63226001A",
+            "expiry": "2028-05",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 320.4,
+            "purchase_rate": 244.11,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 454.04,
+            "cgst": 11.35,
+            "sgst": 11.35,
+            "igst": 0,
+            "total_amount": 476.75
+          }
+        ]
+      },
+      "created_at": "2026-12-26 15:11:46"
+    }
+  ]
+}
