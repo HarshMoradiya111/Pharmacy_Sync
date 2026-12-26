@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798287167471-61db4f54",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T12:12:47.471Z",
+  "changes": [
+    {
+      "sync_uuid": "1720837f-358c-4a56-9a15-e7816b75f300",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321197",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 298.77,
+        "discount_amount": 59.75,
+        "cgst": 5.69,
+        "sgst": 5.69,
+        "igst": 0,
+        "round_off": -0.02,
+        "other_amount": 0,
+        "net_amount": 239,
+        "payment_mode": "cash",
+        "paid_amount": 239,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "ead8dc19-f4ca-49ec-9c16-440a826309cb",
+            "item": {
+              "name": "SUPRADYN TAB",
+              "company": "NICHOLAS PIRAMAL INDIA LIMITED",
+              "pack": "15TAB",
+              "gst_percent": 5,
+              "units_per_pack": 15,
+              "mrp": 75
+            },
+            "batch_no": "MH0869",
+            "expiry": "2027-10",
+            "qty_packs": 2,
+            "units_sold": 30,
+            "mrp": 75,
+            "sale_rate": 71.43,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 114.29,
+            "cgst": 2.86,
+            "sgst": 2.86,
+            "igst": 0,
+            "total_amount": 120
+          },
+          {
+            "item_sync_uuid": "7d9b86a7-6abb-44e4-8d0e-89d6df9d873c",
+            "item": {
+              "name": "VOGLYSON-GM 2",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 49.59
+            },
+            "batch_no": "240710573",
+            "expiry": "2028-05",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 49.59,
+            "sale_rate": 47.23,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 113.35,
+            "cgst": 2.83,
+            "sgst": 2.83,
+            "igst": 0,
+            "total_amount": 119.02
+          }
+        ]
+      },
+      "created_at": "2026-12-26 12:12:46"
+    }
+  ]
+}
