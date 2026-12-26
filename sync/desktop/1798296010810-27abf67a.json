@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798296010810-27abf67a",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T14:40:10.810Z",
+  "changes": [
+    {
+      "sync_uuid": "32d55d3a-6d00-4c75-b02e-9ffe6c6e88be",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321227",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 50,
+        "discount_amount": 10,
+        "cgst": 0.95,
+        "sgst": 0.95,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 40,
+        "payment_mode": "cash",
+        "paid_amount": 40,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "d90e2903-6314-4632-bac3-90d4b0469e12",
+            "item": {
+              "name": "DOLOFRESH TAB.",
+              "company": "SMA",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 50
+            },
+            "batch_no": "T032633",
+            "expiry": "2028-02",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 50,
+            "sale_rate": 47.62,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 38.1,
+            "cgst": 0.95,
+            "sgst": 0.95,
+            "igst": 0,
+            "total_amount": 40
+          }
+        ]
+      },
+      "created_at": "2026-12-26 14:40:08"
+    }
+  ]
+}
