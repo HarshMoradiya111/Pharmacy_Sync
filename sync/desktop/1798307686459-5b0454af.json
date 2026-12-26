@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798307686459-5b0454af",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T17:54:46.459Z",
+  "changes": [
+    {
+      "sync_uuid": "724a6bda-d6c0-4b22-9434-318bb3b7d575",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321280",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 35.62,
+        "discount_amount": 7.12,
+        "cgst": 0.68,
+        "sgst": 0.68,
+        "igst": 0,
+        "round_off": -0.5,
+        "other_amount": 0,
+        "net_amount": 28,
+        "payment_mode": "cash",
+        "paid_amount": 28,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "7cb59cbf-3da8-4b42-99fe-cbcd48faa5a5",
+            "item": {
+              "name": "COFSILS ORANGE         SB",
+              "company": "CARMINO COSMETICS",
+              "pack": "8 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 35
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 35.62,
+            "sale_rate": 33.92,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 27.14,
+            "cgst": 0.68,
+            "sgst": 0.68,
+            "igst": 0,
+            "total_amount": 28.5
+          }
+        ]
+      },
+      "created_at": "2026-12-26 17:54:43"
+    }
+  ]
+}
