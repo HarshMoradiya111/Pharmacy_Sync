@@ -1,0 +1,84 @@
+{
+  "batch_id": "1798298017455-8dd1c5d2",
+  "device_id": "laptop",
+  "created_at": "2026-12-26T15:13:37.455Z",
+  "changes": [
+    {
+      "sync_uuid": "2736200a-0e46-43f0-89cd-4f6a22bf8d08",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47665",
+        "supplier": {
+          "name": "GLOBAL PHARMA AND SPECIALITY",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "1610",
+        "bill_date": "2026-12-26",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 1124.37,
+        "discount_amount": 62.31,
+        "cgst": 73.13,
+        "sgst": 73.13,
+        "igst": 0,
+        "round_off": -0.32,
+        "net_amount": 1208,
+        "items": [
+          {
+            "item_sync_uuid": "84a40faf-e2d4-4156-bc23-927541d69a7a",
+            "item": {
+              "name": "CORTEL 3D TAB",
+              "company": "COR",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "2260407",
+            "expiry": "2028-03",
+            "qty": 5,
+            "free_qty": 0,
+            "mrp": 99.75,
+            "purchase_rate": 69.09,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 345.45,
+            "cgst": 8.64,
+            "sgst": 8.64,
+            "igst": 0,
+            "total_amount": 362.72
+          },
+          {
+            "item_sync_uuid": "b397a812-25fa-4947-bb1b-e97ef7f59f0f",
+            "item": {
+              "name": "NICOTEX 4 MINT 15TAB",
+              "company": "CIPL",
+              "pack": "15TAB",
+              "gst_percent": 18,
+              "units_per_pack": 1
+            },
+            "batch_no": "6M90816",
+            "expiry": "2028-08",
+            "qty": 6,
+            "free_qty": 0,
+            "mrp": 191.48,
+            "purchase_rate": 129.82,
+            "discount_percent": 8,
+            "gst_percent": 18,
+            "taxable_amount": 716.61,
+            "cgst": 64.49,
+            "sgst": 64.49,
+            "igst": 0,
+            "total_amount": 845.6
+          }
+        ]
+      },
+      "created_at": "2026-12-26 15:13:34"
+    }
+  ]
+}
