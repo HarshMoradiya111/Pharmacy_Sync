@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798297898315-30e5a734",
+  "device_id": "laptop",
+  "created_at": "2026-12-26T15:11:38.315Z",
+  "changes": [
+    {
+      "sync_uuid": "ce066e0c-1b83-4fe3-9142-4e2d00af4c0e",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47658",
+        "supplier": {
+          "name": "AARCHI DISTRIBUTOR",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "T-134279",
+        "bill_date": "2026-12-26",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 588.95,
+        "discount_amount": 29.45,
+        "cgst": 13.99,
+        "sgst": 13.99,
+        "igst": 0,
+        "round_off": -0.48,
+        "net_amount": 587,
+        "items": [
+          {
+            "item_sync_uuid": "c1e99411-a068-4fa5-995d-7f11964a2a2b",
+            "item": {
+              "name": "LIPICURE AS 40 CAP",
+              "company": "INTA",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "INP26SA07",
+            "expiry": "2028-07",
+            "qty": 5,
+            "free_qty": 0,
+            "mrp": 154.6,
+            "purchase_rate": 117.79,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 559.5,
+            "cgst": 13.99,
+            "sgst": 13.99,
+            "igst": 0,
+            "total_amount": 587.48
+          }
+        ]
+      },
+      "created_at": "2026-12-26 15:11:36"
+    }
+  ]
+}
