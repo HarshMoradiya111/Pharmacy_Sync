@@ -1,0 +1,181 @@
+{
+  "batch_id": "1798302059539-395ca285",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T16:20:59.539Z",
+  "changes": [
+    {
+      "sync_uuid": "5d4e8b60-d8de-404d-9689-0f2f5f5f7fea",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "OLD-INV-12633",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "9537547120",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-08-07",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 12816.02,
+        "discount_amount": 2563.2,
+        "cgst": 244.11,
+        "sgst": 244.11,
+        "igst": 0,
+        "round_off": 0.18,
+        "other_amount": 0,
+        "net_amount": 10253,
+        "payment_mode": "cash",
+        "paid_amount": 10253,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "db1acd7e-2e55-4630-b424-789d4801c97f",
+            "item": {
+              "name": "SITASPEC M 100/500 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 135.46
+            },
+            "batch_no": "CMT242441",
+            "expiry": "2028-05",
+            "qty_packs": 5,
+            "units_sold": 5,
+            "mrp": 135.46,
+            "sale_rate": 135.46,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 516.04,
+            "cgst": 12.9,
+            "sgst": 12.9,
+            "igst": 0,
+            "total_amount": 541.84
+          },
+          {
+            "item_sync_uuid": "4b462313-3b66-4afb-b5bc-d5b1db4f68a8",
+            "item": {
+              "name": "ECOSPRIN-AV 75/20 CAP",
+              "company": "USV LTD.",
+              "pack": "10CAP",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 66.8
+            },
+            "batch_no": "28028207",
+            "expiry": "2027-10",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 66.8,
+            "sale_rate": 66.8,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 101.79,
+            "cgst": 2.54,
+            "sgst": 2.54,
+            "igst": 0,
+            "total_amount": 106.88
+          },
+          {
+            "item_sync_uuid": "653aa237-7e20-413d-8e66-cd78b8509952",
+            "item": {
+              "name": "CORTEL-TRIO TAB",
+              "company": "CORONA REMEDIES",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 149.06
+            },
+            "batch_no": "02240251",
+            "expiry": "2028-01",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 149.06,
+            "sale_rate": 149.06,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 227.14,
+            "cgst": 5.68,
+            "sgst": 5.68,
+            "igst": 0,
+            "total_amount": 238.5
+          },
+          {
+            "item_sync_uuid": "dcc4865a-f340-4b1e-90db-b3a89d59c650",
+            "item": {
+              "name": "VOGLYSON-M 0.3MG TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 88.2
+            },
+            "batch_no": "241010848",
+            "expiry": "2028-04",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 88.2,
+            "sale_rate": 88.2,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 201.6,
+            "cgst": 5.04,
+            "sgst": 5.04,
+            "igst": 0,
+            "total_amount": 211.68
+          },
+          {
+            "item_sync_uuid": "ea7627bf-cf40-4581-933d-a0475ff4e7f8",
+            "item": {
+              "name": "GERIPAN ES CAP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 110
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-05",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 110,
+            "sale_rate": 110,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 167.62,
+            "cgst": 4.19,
+            "sgst": 4.19,
+            "igst": 0,
+            "total_amount": 176
+          },
+          {
+            "item_sync_uuid": "83b6db42-3161-43ea-b95d-232a6be1ad2f",
+            "item": {
+              "name": "TRIGLYNASE-2 TAB",
+              "company": "USV LTD.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 102.4
+            },
+            "batch_no": "4176",
+            "expiry": "2027-08",
+            "qty_packs": 120,
+            "units_sold": 1200,
+            "mrp": 93.52,
+            "sale_rate": 93.52,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 8550.4,
+            "cgst": 213.76,
+            "sgst": 213.76,
+            "igst": 0,
+            "total_amount": 8977.92
+          }
+        ]
+      },
+      "created_at": "2026-12-26 16:20:57"
+    }
+  ]
+}
