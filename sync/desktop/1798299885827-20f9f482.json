@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798299885827-20f9f482",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T15:44:45.827Z",
+  "changes": [
+    {
+      "sync_uuid": "9eaca12d-1f28-40c0-bbb9-85191d10346f",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321244",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 177.8,
+        "discount_amount": 35.56,
+        "cgst": 3.39,
+        "sgst": 3.39,
+        "igst": 0,
+        "round_off": -0.24,
+        "other_amount": 0,
+        "net_amount": 142,
+        "payment_mode": "cash",
+        "paid_amount": 142,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "14bcbed5-e5bd-4e14-8b1a-b76d769089c0",
+            "item": {
+              "name": "OMEZ-SACHET",
+              "company": "DR.REDDY'S  LABORATORIES LTD.",
+              "pack": "9GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 17.78
+            },
+            "batch_no": "V2400683",
+            "expiry": "2028-08",
+            "qty_packs": 10,
+            "units_sold": 10,
+            "mrp": 17.78,
+            "sale_rate": 16.93,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 135.47,
+            "cgst": 3.39,
+            "sgst": 3.39,
+            "igst": 0,
+            "total_amount": 142.24
+          }
+        ]
+      },
+      "created_at": "2026-12-26 15:44:43"
+    }
+  ]
+}
