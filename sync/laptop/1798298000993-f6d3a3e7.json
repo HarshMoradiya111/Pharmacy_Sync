@@ -1,0 +1,84 @@
+{
+  "batch_id": "1798298000993-f6d3a3e7",
+  "device_id": "laptop",
+  "created_at": "2026-12-26T15:13:20.993Z",
+  "changes": [
+    {
+      "sync_uuid": "b295f97b-a164-489c-8c8e-91c9f00116e1",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47663",
+        "supplier": {
+          "name": "GLOBAL PHARMA AND SPECIALITY",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "1595",
+        "bill_date": "2026-12-25",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 405.6,
+        "discount_amount": 0,
+        "cgst": 10.14,
+        "sgst": 10.14,
+        "igst": 0,
+        "round_off": 0.12,
+        "net_amount": 426,
+        "items": [
+          {
+            "item_sync_uuid": "6f4273f4-7d36-493e-bb6c-65c5f5af7180",
+            "item": {
+              "name": "NUTRIFACTS COMPLETE DROP",
+              "company": "BAXI",
+              "pack": "30ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "1F26001",
+            "expiry": "2027-11",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 120,
+            "purchase_rate": 83.12,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 166.24,
+            "cgst": 4.16,
+            "sgst": 4.16,
+            "igst": 0,
+            "total_amount": 174.55
+          },
+          {
+            "item_sync_uuid": "0e5630c2-62ac-4283-b0c0-8f8c8a20b656",
+            "item": {
+              "name": "TIOVA ROTACAPS",
+              "company": "CIPLA LTD",
+              "pack": "15 CAPS",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "68A2361",
+            "expiry": "2028-02",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 345.55,
+            "purchase_rate": 239.36,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 239.36,
+            "cgst": 5.98,
+            "sgst": 5.98,
+            "igst": 0,
+            "total_amount": 251.33
+          }
+        ]
+      },
+      "created_at": "2026-12-26 15:13:17"
+    }
+  ]
+}
