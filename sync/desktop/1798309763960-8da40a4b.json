@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798309763960-8da40a4b",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T18:29:23.960Z",
+  "changes": [
+    {
+      "sync_uuid": "f42b92d1-f522-4f33-9f6b-50c0cd619a16",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321288",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 337.8,
+        "discount_amount": 67.56,
+        "cgst": 9.7,
+        "sgst": 9.7,
+        "igst": 0,
+        "round_off": -0.24,
+        "other_amount": 0,
+        "net_amount": 270,
+        "payment_mode": "cash",
+        "paid_amount": 270,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "4ee8f654-3316-41dc-bfd1-8b1c30d45594",
+            "item": {
+              "name": "GLIMISON MP1",
+              "company": "UNIS",
+              "pack": "1*15",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 68.55
+            },
+            "batch_no": "260310283",
+            "expiry": "2028-02",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 68.55,
+            "sale_rate": 61.21,
+            "discount_percent": 20,
+            "gst_percent": 12,
+            "taxable_amount": 97.93,
+            "cgst": 5.88,
+            "sgst": 5.88,
+            "igst": 0,
+            "total_amount": 109.68
+          },
+          {
+            "item_sync_uuid": "ec909586-b5cf-48f0-ab77-5d8fd0cff507",
+            "item": {
+              "name": "TENLISON M 500 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 66.9
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-07",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 66.9,
+            "sale_rate": 63.71,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 152.91,
+            "cgst": 3.82,
+            "sgst": 3.82,
+            "igst": 0,
+            "total_amount": 160.56
+          }
+        ]
+      },
+      "created_at": "2026-12-26 18:29:20"
+    }
+  ]
+}
