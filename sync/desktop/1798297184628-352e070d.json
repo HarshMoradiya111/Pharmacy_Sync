@@ -1,0 +1,133 @@
+{
+  "batch_id": "1798297184628-352e070d",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T14:59:44.628Z",
+  "changes": [
+    {
+      "sync_uuid": "93a59293-abda-40a9-b286-ce71e3cb7e9a",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321232",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 1811,
+        "discount_amount": 101.05,
+        "cgst": 46.52,
+        "sgst": 46.52,
+        "igst": 0,
+        "round_off": 0.05,
+        "other_amount": 0,
+        "net_amount": 1710,
+        "payment_mode": "cash",
+        "paid_amount": 1710,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "1f6ecb46-b56f-44a8-9cef-60370d36e9d8",
+            "item": {
+              "name": "DOVE SOAP 265",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 249
+            },
+            "batch_no": "MRP-272",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 272,
+            "sale_rate": 272,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 258.4,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 258.4
+          },
+          {
+            "item_sync_uuid": "c3f17290-fe39-4855-80f8-f83e8acb2141",
+            "item": {
+              "name": "GHAR SOAP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 199
+            },
+            "batch_no": "MRP-470",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 470,
+            "sale_rate": 419.64,
+            "discount_percent": 5,
+            "gst_percent": 12,
+            "taxable_amount": 398.66,
+            "cgst": 23.92,
+            "sgst": 23.92,
+            "igst": 0,
+            "total_amount": 446.5
+          },
+          {
+            "item_sync_uuid": "1cfc0244-0ccb-49bd-88cd-0dc4d6400f91",
+            "item": {
+              "name": "WOWPER DYPER",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 937
+            },
+            "batch_no": "0001",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 999,
+            "sale_rate": 951.43,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 903.86,
+            "cgst": 22.6,
+            "sgst": 22.6,
+            "igst": 0,
+            "total_amount": 949.05
+          },
+          {
+            "item_sync_uuid": "97154dc8-2104-4166-bb48-9a641eb59c0f",
+            "item": {
+              "name": "XYLONE ADULT NASAL DROP",
+              "company": "WEST-COST PHARMA.",
+              "pack": "1*10ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 65.45
+            },
+            "batch_no": "MRP-70",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 70,
+            "sale_rate": 70,
+            "discount_percent": 20,
+            "gst_percent": 0,
+            "taxable_amount": 56,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 56
+          }
+        ]
+      },
+      "created_at": "2026-12-26 14:59:41"
+    }
+  ]
+}
