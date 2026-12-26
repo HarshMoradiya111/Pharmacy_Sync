@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798305383367-94d6dc7a",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T17:16:23.367Z",
+  "changes": [
+    {
+      "sync_uuid": "a43be689-6374-48d7-ac96-81506c29693c",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321273",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 209,
+        "discount_amount": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": -10,
+        "net_amount": 199,
+        "payment_mode": "cash",
+        "paid_amount": 199,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "b5c4a2fd-96db-4a80-af17-8afb127a71fd",
+            "item": {
+              "name": "WHISPER CHOICE 8*60 8PADS",
+              "company": "",
+              "pack": "8PADS",
+              "gst_percent": 0,
+              "units_per_pack": 8,
+              "mrp": 150
+            },
+            "batch_no": "OPENING",
+            "expiry": "2029-01",
+            "qty_packs": 1,
+            "units_sold": 8,
+            "mrp": 150,
+            "sale_rate": 150,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 150,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 150
+          },
+          {
+            "item_sync_uuid": "f70ed529-bc8a-49ca-a343-20ca0d7c3141",
+            "item": {
+              "name": "NIVEA ROLL ON FRE.ACTIVE",
+              "company": "NIVEA INDIA PVT. LTD.",
+              "pack": "50ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 59
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 59,
+            "sale_rate": 59,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 59,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 59
+          }
+        ]
+      },
+      "created_at": "2026-12-26 17:16:20"
+    }
+  ]
+}
