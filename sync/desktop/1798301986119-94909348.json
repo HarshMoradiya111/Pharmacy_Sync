@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798301986119-94909348",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T16:19:46.119Z",
+  "changes": [
+    {
+      "sync_uuid": "0556a01c-a24b-4a30-8ce0-0886e0482993",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321254",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 653.44,
+        "discount_amount": 130.69,
+        "cgst": 16.13,
+        "sgst": 16.13,
+        "igst": 0,
+        "round_off": 0.25,
+        "other_amount": 0,
+        "net_amount": 523,
+        "payment_mode": "cash",
+        "paid_amount": 523,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "3f53f4da-e429-4b31-98e7-56aae15bf853",
+            "item": {
+              "name": "GLUBREAK M 50/500 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 154.69
+            },
+            "batch_no": "LGP11/120/03",
+            "expiry": "2027-10",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 154.69,
+            "sale_rate": 138.12,
+            "discount_percent": 20,
+            "gst_percent": 12,
+            "taxable_amount": 110.49,
+            "cgst": 6.63,
+            "sgst": 6.63,
+            "igst": 0,
+            "total_amount": 123.75
+          },
+          {
+            "item_sync_uuid": "84a40faf-e2d4-4156-bc23-927541d69a7a",
+            "item": {
+              "name": "CORTEL 3D TAB",
+              "company": "COR",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 99.75
+            },
+            "batch_no": "2260407",
+            "expiry": "2028-03",
+            "qty_packs": 5,
+            "units_sold": 5,
+            "mrp": 99.75,
+            "sale_rate": 95,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 380,
+            "cgst": 9.5,
+            "sgst": 9.5,
+            "igst": 0,
+            "total_amount": 399
+          }
+        ]
+      },
+      "created_at": "2026-12-26 16:19:43"
+    }
+  ]
+}
