@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798289548838-daebe8eb",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T12:52:28.838Z",
+  "changes": [
+    {
+      "sync_uuid": "3f2b6d24-90ed-4bc0-a51b-55edecc70b36",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321207",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 126.04,
+        "discount_amount": 25.21,
+        "cgst": 2.4,
+        "sgst": 2.4,
+        "igst": 0,
+        "round_off": 0.17,
+        "other_amount": 0,
+        "net_amount": 101,
+        "payment_mode": "cash",
+        "paid_amount": 101,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "7c8979e0-ca63-450f-851e-d50576718ea3",
+            "item": {
+              "name": "COSVATE GM CREAM",
+              "company": "CFL PHARMA.LTD.",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 44.15
+            },
+            "batch_no": "CL4031",
+            "expiry": "2028-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 83.86,
+            "sale_rate": 79.87,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 63.89,
+            "cgst": 1.6,
+            "sgst": 1.6,
+            "igst": 0,
+            "total_amount": 67.09
+          },
+          {
+            "item_sync_uuid": "ae3dc81c-d805-4444-848e-dc1d88defefc",
+            "item": {
+              "name": "C-UDP 5MG TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 21.09
+            },
+            "batch_no": "231210945",
+            "expiry": "2028-11",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 21.09,
+            "sale_rate": 20.09,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 32.14,
+            "cgst": 0.8,
+            "sgst": 0.8,
+            "igst": 0,
+            "total_amount": 33.74
+          }
+        ]
+      },
+      "created_at": "2026-12-26 12:52:25"
+    }
+  ]
+}
