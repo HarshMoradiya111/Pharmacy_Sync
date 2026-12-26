@@ -1,0 +1,153 @@
+{
+  "batch_id": "1798298288034-94e12cff",
+  "device_id": "laptop",
+  "created_at": "2026-12-26T15:18:08.034Z",
+  "changes": [
+    {
+      "sync_uuid": "4c7ffb7f-1bc3-4994-bbb9-2dc3f1bdaaba",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47670",
+        "supplier": {
+          "name": "REBORN PHARMA",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "A11075",
+        "bill_date": "2026-12-26",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 1445.06,
+        "discount_amount": 0,
+        "cgst": 36.13,
+        "sgst": 36.13,
+        "igst": 0,
+        "round_off": -0.31,
+        "net_amount": 1517,
+        "items": [
+          {
+            "item_sync_uuid": "8552bfbc-bea4-46da-9ed6-0f5ec9b3fbf6",
+            "item": {
+              "name": "NOCKTUM 250MG TAB",
+              "company": "TORRE",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "14AEZ004",
+            "expiry": "2028-06",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 530.6,
+            "purchase_rate": 87.01,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 261.03,
+            "cgst": 6.53,
+            "sgst": 6.53,
+            "igst": 0,
+            "total_amount": 274.08
+          },
+          {
+            "item_sync_uuid": "b3af91c1-9081-4f74-a558-f51b614d1037",
+            "item": {
+              "name": "NOCKTUM 500MG TAB",
+              "company": "TORRE",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "13AEZ011",
+            "expiry": "2028-06",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 552.96,
+            "purchase_rate": 156.37,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 469.11,
+            "cgst": 11.73,
+            "sgst": 11.73,
+            "igst": 0,
+            "total_amount": 492.57
+          },
+          {
+            "item_sync_uuid": "1e9c1667-3da7-48c1-8ddc-0ae8f19a1859",
+            "item": {
+              "name": "CLINSOL 15GM GEL",
+              "company": "LEEFO",
+              "pack": "15GM",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "DLPA6043",
+            "expiry": "2028-06",
+            "qty": 5,
+            "free_qty": 0,
+            "mrp": 99,
+            "purchase_rate": 37.59,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 187.95,
+            "cgst": 4.7,
+            "sgst": 4.7,
+            "igst": 0,
+            "total_amount": 197.35
+          },
+          {
+            "item_sync_uuid": "3c64dc61-a790-49bf-86fa-2be56c925028",
+            "item": {
+              "name": "PREGABANYL-NTM TAB",
+              "company": "LEEFO",
+              "pack": "1X10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "PRE601H",
+            "expiry": "2028-07",
+            "qty": 10,
+            "free_qty": 0,
+            "mrp": 180,
+            "purchase_rate": 45.86,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 458.6,
+            "cgst": 11.47,
+            "sgst": 11.47,
+            "igst": 0,
+            "total_amount": 481.53
+          },
+          {
+            "item_sync_uuid": "a79e06b1-ec06-449f-b974-cdec7fcd081a",
+            "item": {
+              "name": "SOLIMED EAR DROPS 5ML",
+              "company": "MEDIT",
+              "pack": "1*5ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "GE25F-008C",
+            "expiry": "2027-05",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 65,
+            "purchase_rate": 22.79,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 68.37,
+            "cgst": 1.71,
+            "sgst": 1.71,
+            "igst": 0,
+            "total_amount": 71.79
+          }
+        ]
+      },
+      "created_at": "2026-12-26 15:18:04"
+    }
+  ]
+}
