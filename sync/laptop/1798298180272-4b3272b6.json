@@ -1,0 +1,130 @@
+{
+  "batch_id": "1798298180272-4b3272b6",
+  "device_id": "laptop",
+  "created_at": "2026-12-26T15:16:20.272Z",
+  "changes": [
+    {
+      "sync_uuid": "3634e410-4f63-4e29-bca9-86b534f3b489",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47667",
+        "supplier": {
+          "name": "MARUTI PHARMA DISTRIBUTORS",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "DB-T/27876",
+        "bill_date": "2026-12-26",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 949.44,
+        "discount_amount": 47.62,
+        "cgst": 22.55,
+        "sgst": 22.55,
+        "igst": 0,
+        "round_off": 0.08,
+        "net_amount": 947,
+        "items": [
+          {
+            "item_sync_uuid": "bc6b9d6a-c25e-4cb6-825c-015f636110a2",
+            "item": {
+              "name": "GLYNASE MF CD6%",
+              "company": "USV",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "04012241",
+            "expiry": "2028-02",
+            "qty": 20,
+            "free_qty": 0,
+            "mrp": 22.75,
+            "purchase_rate": 17.34,
+            "discount_percent": 6,
+            "gst_percent": 5,
+            "taxable_amount": 325.99,
+            "cgst": 8.15,
+            "sgst": 8.15,
+            "igst": 0,
+            "total_amount": 342.29
+          },
+          {
+            "item_sync_uuid": "4c0ba91f-5a1a-497e-9307-ec9ce7bbba30",
+            "item": {
+              "name": "MEFTAL P SYP",
+              "company": "BLU",
+              "pack": "60M",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "PZ2657",
+            "expiry": "2028-07",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 34.9,
+            "purchase_rate": 22.16,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 66.48,
+            "cgst": 1.66,
+            "sgst": 1.66,
+            "igst": 0,
+            "total_amount": 69.8
+          },
+          {
+            "item_sync_uuid": "4ee8f654-3316-41dc-bfd1-8b1c30d45594",
+            "item": {
+              "name": "GLIMISON MP1",
+              "company": "UNIS",
+              "pack": "1*15",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "260310284",
+            "expiry": "2028-02",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 68.55,
+            "purchase_rate": 52.24,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 148.88,
+            "cgst": 3.72,
+            "sgst": 3.72,
+            "igst": 0,
+            "total_amount": 156.33
+          },
+          {
+            "item_sync_uuid": "e60f7ed5-ea7a-4bcd-ab4a-985d69e65057",
+            "item": {
+              "name": "ROSUSON 10",
+              "company": "UNIS",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "260911006",
+            "expiry": "2029-08",
+            "qty": 12,
+            "free_qty": 0,
+            "mrp": 41.5,
+            "purchase_rate": 31.62,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 360.47,
+            "cgst": 9.01,
+            "sgst": 9.01,
+            "igst": 0,
+            "total_amount": 378.49
+          }
+        ]
+      },
+      "created_at": "2026-12-26 15:16:16"
+    }
+  ]
+}
