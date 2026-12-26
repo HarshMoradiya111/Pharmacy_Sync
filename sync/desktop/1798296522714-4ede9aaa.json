@@ -1,0 +1,133 @@
+{
+  "batch_id": "1798296522714-4ede9aaa",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T14:48:42.715Z",
+  "changes": [
+    {
+      "sync_uuid": "e197d514-b222-4a01-ad23-6b4c4d701e13",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321231",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 1941.04,
+        "discount_amount": 388.21,
+        "cgst": 36.97,
+        "sgst": 36.97,
+        "igst": 0,
+        "round_off": 0.17,
+        "other_amount": 0,
+        "net_amount": 1553,
+        "payment_mode": "cash",
+        "paid_amount": 1553,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "c9b95138-152b-4c9d-8815-a0d7c151007a",
+            "item": {
+              "name": "CILACAR-T TAB",
+              "company": "UNIQUE PHARMA.LAB.LTD.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 292.31
+            },
+            "batch_no": "A4T24018",
+            "expiry": "2027-10",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 292.31,
+            "sale_rate": 278.39,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 445.42,
+            "cgst": 11.14,
+            "sgst": 11.14,
+            "igst": 0,
+            "total_amount": 467.7
+          },
+          {
+            "item_sync_uuid": "19104c61-345e-48f5-998d-9b2bf3abebb9",
+            "item": {
+              "name": "DYTOR-10MG TAB",
+              "company": "CIPLA LTD",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 15,
+              "mrp": 116.51
+            },
+            "batch_no": "4SN1900",
+            "expiry": "2028-03",
+            "qty_packs": 2,
+            "units_sold": 30,
+            "mrp": 116.51,
+            "sale_rate": 110.96,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 177.54,
+            "cgst": 4.44,
+            "sgst": 4.44,
+            "igst": 0,
+            "total_amount": 186.42
+          },
+          {
+            "item_sync_uuid": "d80389a1-e612-4d9f-87db-5ec8dcc57ca4",
+            "item": {
+              "name": "DAPARYL 10 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 241.3
+            },
+            "batch_no": "K2301454",
+            "expiry": "2028-01",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 241.3,
+            "sale_rate": 229.81,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 367.7,
+            "cgst": 9.19,
+            "sgst": 9.19,
+            "igst": 0,
+            "total_amount": 386.08
+          },
+          {
+            "item_sync_uuid": "34a49a23-490b-4016-bab2-6cd2c47a3216",
+            "item": {
+              "name": "NEBICARD-H TAB",
+              "company": "TORRENT PHARMACEUTICALS LTD",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 320.4
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-01",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 320.4,
+            "sale_rate": 305.14,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 488.23,
+            "cgst": 12.21,
+            "sgst": 12.21,
+            "igst": 0,
+            "total_amount": 512.64
+          }
+        ]
+      },
+      "created_at": "2026-12-26 14:48:40"
+    }
+  ]
+}
