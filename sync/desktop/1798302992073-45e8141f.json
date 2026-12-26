@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798302992073-45e8141f",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T16:36:32.073Z",
+  "changes": [
+    {
+      "sync_uuid": "08c9deda-6569-4c0c-bd40-b2ebecab1367",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321261",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 146,
+        "discount_amount": 29.2,
+        "cgst": 2.78,
+        "sgst": 2.78,
+        "igst": 0,
+        "round_off": 0.2,
+        "other_amount": 0,
+        "net_amount": 117,
+        "payment_mode": "cash",
+        "paid_amount": 117,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "0cfc5e40-e65e-4986-b608-ccdf12309952",
+            "item": {
+              "name": "GLODENT PASTE 70GM",
+              "company": "GRO",
+              "pack": "70GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 146
+            },
+            "batch_no": "BGL26014",
+            "expiry": "2029-05",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 146,
+            "sale_rate": 139.05,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 111.24,
+            "cgst": 2.78,
+            "sgst": 2.78,
+            "igst": 0,
+            "total_amount": 116.8
+          }
+        ]
+      },
+      "created_at": "2026-12-26 16:36:29"
+    }
+  ]
+}
