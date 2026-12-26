@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798297240777-fa703cd2",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T15:00:40.777Z",
+  "changes": [
+    {
+      "sync_uuid": "f07e3d47-c7ff-4cfc-9634-bdb3efce8501",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321236",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 2268.5,
+        "discount_amount": 453.7,
+        "cgst": 43.21,
+        "sgst": 43.21,
+        "igst": 0,
+        "round_off": 0.2,
+        "other_amount": 0,
+        "net_amount": 1815,
+        "payment_mode": "cash",
+        "paid_amount": 1815,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "74ff8c0c-7f35-41d8-8650-4608e1dbc648",
+            "item": {
+              "name": "CILNIKEM BETA 5 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 226.85
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-01",
+            "qty_packs": 10,
+            "units_sold": 10,
+            "mrp": 226.85,
+            "sale_rate": 216.05,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 1728.38,
+            "cgst": 43.21,
+            "sgst": 43.21,
+            "igst": 0,
+            "total_amount": 1814.8
+          }
+        ]
+      },
+      "created_at": "2026-12-26 15:00:38"
+    }
+  ]
+}
