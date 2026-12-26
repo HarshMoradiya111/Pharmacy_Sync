@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798297232540-2fe4447e",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T15:00:32.540Z",
+  "changes": [
+    {
+      "sync_uuid": "7a0af04e-aa92-4fae-8e97-faf2ff41d5d8",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321210",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 42,
+        "discount_amount": 8.4,
+        "cgst": 0.8,
+        "sgst": 0.8,
+        "igst": 0,
+        "round_off": 0.4,
+        "other_amount": 0,
+        "net_amount": 34,
+        "payment_mode": "cash",
+        "paid_amount": 34,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "ed4a9127-8dcf-447f-8a19-220cd2bc7892",
+            "item": {
+              "name": "OTROY SYP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 42
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-03",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 42,
+            "sale_rate": 40,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 32,
+            "cgst": 0.8,
+            "sgst": 0.8,
+            "igst": 0,
+            "total_amount": 33.6
+          }
+        ]
+      },
+      "created_at": "2026-12-26 15:00:30"
+    }
+  ]
+}
