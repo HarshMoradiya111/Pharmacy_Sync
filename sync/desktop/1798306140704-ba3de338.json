@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798306140704-ba3de338",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T17:29:00.704Z",
+  "changes": [
+    {
+      "sync_uuid": "ebb6d4c0-65aa-46dd-bc8b-787588941c52",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321276",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 186,
+        "discount_amount": 9.3,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0.3,
+        "other_amount": 0,
+        "net_amount": 177,
+        "payment_mode": "cash",
+        "paid_amount": 177,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "84f56f8c-d6ca-45a8-b6ac-266890e5eca2",
+            "item": {
+              "name": "MOOV SPRAY 50 GM",
+              "company": "PARAS PHARMA",
+              "pack": "50 GM",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 186
+            },
+            "batch_no": "MRP-186",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 186,
+            "sale_rate": 186,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 176.7,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 176.7
+          }
+        ]
+      },
+      "created_at": "2026-12-26 17:28:57"
+    }
+  ]
+}
