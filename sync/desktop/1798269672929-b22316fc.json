@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798269672929-b22316fc",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T07:21:12.929Z",
+  "changes": [
+    {
+      "sync_uuid": "87f5fe6b-c1da-4744-928d-fc2b64274c35",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321179",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 140,
+        "discount_amount": 7,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 133,
+        "payment_mode": "cash",
+        "paid_amount": 133,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "eb3c9b59-f8c3-4565-8435-74f839d11d1f",
+            "item": {
+              "name": "PEARS BODY WASH",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 210
+            },
+            "batch_no": "123",
+            "expiry": "2028-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 140,
+            "sale_rate": 140,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 133,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 133
+          }
+        ]
+      },
+      "created_at": "2026-12-26 07:21:12"
+    }
+  ]
+}
