@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798301743364-ad0db3bd",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T16:15:43.364Z",
+  "changes": [
+    {
+      "sync_uuid": "dc6350b8-da5e-490f-9d6b-bc8a3ed46f5b",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321253",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 99.23,
+        "discount_amount": 11.49,
+        "cgst": 2.09,
+        "sgst": 2.09,
+        "igst": 0,
+        "round_off": 0.26,
+        "other_amount": 0,
+        "net_amount": 88,
+        "payment_mode": "cash",
+        "paid_amount": 88,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "50c0cbff-d590-46ee-b4f9-5b6db572d724",
+            "item": {
+              "name": "ZIFI-200MG TAB",
+              "company": "FDC LTD.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 105.11
+            },
+            "batch_no": "0126B043 (104.46)",
+            "expiry": "2027-07",
+            "qty_packs": 0,
+            "units_sold": 4,
+            "mrp": 104.46,
+            "sale_rate": 104.46,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 39.79,
+            "cgst": 0.99,
+            "sgst": 0.99,
+            "igst": 0,
+            "total_amount": 41.78
+          },
+          {
+            "item_sync_uuid": "cb53923d-adc5-4c16-b4b5-cab864f7e5ab",
+            "item": {
+              "name": "COMBIFLAM TAB",
+              "company": "AVENTIS PHARMA LTD.",
+              "pack": "20TAB",
+              "gst_percent": 5,
+              "units_per_pack": 20,
+              "mrp": 57.45
+            },
+            "batch_no": "4NG472",
+            "expiry": "2027-02",
+            "qty_packs": 1,
+            "units_sold": 20,
+            "mrp": 57.45,
+            "sale_rate": 54.71,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 43.77,
+            "cgst": 1.09,
+            "sgst": 1.09,
+            "igst": 0,
+            "total_amount": 45.96
+          }
+        ]
+      },
+      "created_at": "2026-12-26 16:15:40"
+    }
+  ]
+}
