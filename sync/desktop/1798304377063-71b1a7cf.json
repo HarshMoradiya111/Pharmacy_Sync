@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798304377063-71b1a7cf",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T16:59:37.063Z",
+  "changes": [
+    {
+      "sync_uuid": "564afc7a-7426-4147-9155-54bb0df74dc5",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321262",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "9979142180",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 2477.2,
+        "discount_amount": 495.44,
+        "cgst": 47.18,
+        "sgst": 47.18,
+        "igst": 0,
+        "round_off": 0.24,
+        "other_amount": 0,
+        "net_amount": 1982,
+        "payment_mode": "cash",
+        "paid_amount": 1982,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "8037257d-6409-4612-8553-5d6ae0028023",
+            "item": {
+              "name": "RYZODEG-PENFIL",
+              "company": "NOVO NORDISK INDIA PVT. LTD.",
+              "pack": "5PCS",
+              "gst_percent": 5,
+              "units_per_pack": 5,
+              "mrp": 6193
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-04",
+            "qty_packs": 0,
+            "units_sold": 2,
+            "mrp": 6193,
+            "sale_rate": 5898.1,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 1887.39,
+            "cgst": 47.18,
+            "sgst": 47.18,
+            "igst": 0,
+            "total_amount": 1981.76
+          }
+        ]
+      },
+      "created_at": "2026-12-26 16:59:34"
+    }
+  ]
+}
