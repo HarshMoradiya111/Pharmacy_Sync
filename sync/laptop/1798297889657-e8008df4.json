@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798297889657-e8008df4",
+  "device_id": "laptop",
+  "created_at": "2026-12-26T15:11:29.658Z",
+  "changes": [
+    {
+      "sync_uuid": "a97625c2-0e0b-441b-b932-80b8e8b1d069",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47657",
+        "supplier": {
+          "name": "AARCHI DISTRIBUTOR",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "T-134155",
+        "bill_date": "2026-12-26",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 1728.4,
+        "discount_amount": 86.42,
+        "cgst": 41.05,
+        "sgst": 41.05,
+        "igst": 0,
+        "round_off": -0.08,
+        "net_amount": 1724,
+        "items": [
+          {
+            "item_sync_uuid": "a2c16558-ae21-4e59-9f25-78af1850af9e",
+            "item": {
+              "name": "CILNIKEM BETA 5 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "26S2GTB352",
+            "expiry": "2028-04",
+            "qty": 10,
+            "free_qty": 0,
+            "mrp": 226.85,
+            "purchase_rate": 172.84,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 1641.98,
+            "cgst": 41.05,
+            "sgst": 41.05,
+            "igst": 0,
+            "total_amount": 1724.08
+          }
+        ]
+      },
+      "created_at": "2026-12-26 15:11:26"
+    }
+  ]
+}
