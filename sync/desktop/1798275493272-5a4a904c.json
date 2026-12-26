@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798275493272-5a4a904c",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T08:58:13.272Z",
+  "changes": [
+    {
+      "sync_uuid": "b9e5af16-8644-4304-b003-e49198c64687",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321183",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 45.25,
+        "discount_amount": 9.05,
+        "cgst": 0.86,
+        "sgst": 0.86,
+        "igst": 0,
+        "round_off": -0.2,
+        "other_amount": 0,
+        "net_amount": 36,
+        "payment_mode": "cash",
+        "paid_amount": 36,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "dab980cc-c099-493b-abdf-dd659dd8a8c9",
+            "item": {
+              "name": "ZERODOL SP CD 6%",
+              "company": "IPCA",
+              "pack": "10*1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 150.85
+            },
+            "batch_no": "FND0726059",
+            "expiry": "2029-01",
+            "qty_packs": 0,
+            "units_sold": 0.3,
+            "mrp": 150.85,
+            "sale_rate": 143.67,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 34.48,
+            "cgst": 0.86,
+            "sgst": 0.86,
+            "igst": 0,
+            "total_amount": 36.2
+          }
+        ]
+      },
+      "created_at": "2026-12-26 08:58:10"
+    }
+  ]
+}
