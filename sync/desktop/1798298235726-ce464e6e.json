@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798298235726-ce464e6e",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T15:17:15.727Z",
+  "changes": [
+    {
+      "sync_uuid": "ebe866fb-bfd3-4506-a894-273da8a499c1",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321240",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 61.79,
+        "discount_amount": 0,
+        "cgst": 1.47,
+        "sgst": 1.47,
+        "igst": 0,
+        "round_off": 0.21,
+        "other_amount": 0,
+        "net_amount": 62,
+        "payment_mode": "cash",
+        "paid_amount": 62,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "364aa9c4-7c50-4cea-8b1b-8095e3ca98af",
+            "item": {
+              "name": "*&ULTRACET TAB",
+              "company": "J&J PHARMACEUTICALS",
+              "pack": "15TAB",
+              "gst_percent": 5,
+              "units_per_pack": 15,
+              "mrp": 325.1
+            },
+            "batch_no": "J11703",
+            "expiry": "2027-08",
+            "qty_packs": 0,
+            "units_sold": 2,
+            "mrp": 315.4,
+            "sale_rate": 300.38,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 40.05,
+            "cgst": 1,
+            "sgst": 1,
+            "igst": 0,
+            "total_amount": 42.05
+          },
+          {
+            "item_sync_uuid": "c3e6ed11-f97c-452e-b679-2af28ea4b708",
+            "item": {
+              "name": "PANTOSEC 40 TAB",
+              "company": "CIPLA GENERIC",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 15,
+              "mrp": 236.86
+            },
+            "batch_no": "AFB8E42",
+            "expiry": "2027-01",
+            "qty_packs": 0,
+            "units_sold": 2,
+            "mrp": 148.04,
+            "sale_rate": 140.99,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 18.8,
+            "cgst": 0.47,
+            "sgst": 0.47,
+            "igst": 0,
+            "total_amount": 19.74
+          }
+        ]
+      },
+      "created_at": "2026-12-26 15:17:11"
+    }
+  ]
+}
