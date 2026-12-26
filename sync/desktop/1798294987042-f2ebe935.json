@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798294987042-f2ebe935",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T14:23:07.042Z",
+  "changes": [
+    {
+      "sync_uuid": "1def5b1a-4ae0-4452-94d4-a0b9e35c8c68",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321222",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 109.52,
+        "discount_amount": 21.9,
+        "cgst": 2.09,
+        "sgst": 2.09,
+        "igst": 0,
+        "round_off": 0.38,
+        "other_amount": 0,
+        "net_amount": 88,
+        "payment_mode": "cash",
+        "paid_amount": 92,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "af7ddf48-0702-4141-9c07-3f8422121573",
+            "item": {
+              "name": "CRAPE-KING(8CMX4M)",
+              "company": "SURGICAL",
+              "pack": "8X4M",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 115
+            },
+            "batch_no": "STORE",
+            "expiry": "2029-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 109.52,
+            "sale_rate": 109.52,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 83.44,
+            "cgst": 2.09,
+            "sgst": 2.09,
+            "igst": 0,
+            "total_amount": 87.62
+          }
+        ]
+      },
+      "created_at": "2026-12-26 14:23:03"
+    }
+  ]
+}
