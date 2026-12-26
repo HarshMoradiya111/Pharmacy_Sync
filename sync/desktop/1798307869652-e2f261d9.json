@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798307869652-e2f261d9",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T17:57:49.652Z",
+  "changes": [
+    {
+      "sync_uuid": "d99b6dd2-6f9b-49fa-af97-6f10c8dcc221",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321281",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 140.63,
+        "discount_amount": 28.13,
+        "cgst": 2.68,
+        "sgst": 2.68,
+        "igst": 0,
+        "round_off": 0.5,
+        "other_amount": 0,
+        "net_amount": 113,
+        "payment_mode": "cash",
+        "paid_amount": 113,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "09565010-2147-4ce9-b814-ca6fcaefe6ad",
+            "item": {
+              "name": "TODDRUB OINT",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 140.63
+            },
+            "batch_no": "EV411",
+            "expiry": "2027-11",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 140.63,
+            "sale_rate": 133.93,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 107.15,
+            "cgst": 2.68,
+            "sgst": 2.68,
+            "igst": 0,
+            "total_amount": 112.5
+          }
+        ]
+      },
+      "created_at": "2026-12-26 17:57:47"
+    }
+  ]
+}
