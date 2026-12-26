@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798265649772-9b9f2567",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T06:14:09.772Z",
+  "changes": [
+    {
+      "sync_uuid": "11d5a7c7-ba38-44dd-81f1-f64ee861320b",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321169",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 217.84,
+        "discount_amount": 43.57,
+        "cgst": 4.15,
+        "sgst": 4.15,
+        "igst": 0,
+        "round_off": -0.27,
+        "other_amount": 0,
+        "net_amount": 174,
+        "payment_mode": "cash",
+        "paid_amount": 174,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "ce6dd43d-ebf2-4953-8e71-51b38759a52e",
+            "item": {
+              "name": "LIVOGEN-Z TAB",
+              "company": "MERCK INDIA LTD.",
+              "pack": "15TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 108.92
+            },
+            "batch_no": "4255C84207",
+            "expiry": "2028-02",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 108.92,
+            "sale_rate": 103.73,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 165.97,
+            "cgst": 4.15,
+            "sgst": 4.15,
+            "igst": 0,
+            "total_amount": 174.27
+          }
+        ]
+      },
+      "created_at": "2026-12-26 06:14:06"
+    }
+  ]
+}
