@@ -1,0 +1,157 @@
+{
+  "batch_id": "1798275936978-61420ec5",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T09:05:36.978Z",
+  "changes": [
+    {
+      "sync_uuid": "1b8c06a6-e540-40dd-9435-dc2ae3578a05",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321184",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 1994.22,
+        "discount_amount": 442.34,
+        "cgst": 39.11,
+        "sgst": 39.11,
+        "igst": 0,
+        "round_off": 0.12,
+        "other_amount": 0,
+        "net_amount": 1552,
+        "payment_mode": "cash",
+        "paid_amount": 1552,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "d8b626d0-0b52-4fbf-a13d-211eebd1ae40",
+            "item": {
+              "name": "PANTOLYX DSR CAP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 12,
+              "units_per_pack": 10,
+              "mrp": 145
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-09",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 145,
+            "sale_rate": 129.46,
+            "discount_percent": 50,
+            "gst_percent": 12,
+            "taxable_amount": 64.73,
+            "cgst": 3.88,
+            "sgst": 3.88,
+            "igst": 0,
+            "total_amount": 72.5
+          },
+          {
+            "item_sync_uuid": "1ff58e97-92de-446b-b40a-c3e41e230f30",
+            "item": {
+              "name": "AMLODAC-AT TAB",
+              "company": "ZYDUS MEDICA",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 264.41
+            },
+            "batch_no": "I404321",
+            "expiry": "2027-04",
+            "qty_packs": 4,
+            "units_sold": 4,
+            "mrp": 256.4,
+            "sale_rate": 244.19,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 781.41,
+            "cgst": 19.54,
+            "sgst": 19.54,
+            "igst": 0,
+            "total_amount": 820.48
+          },
+          {
+            "item_sync_uuid": "e11176c6-03c3-44d4-8ab2-a2a568563d23",
+            "item": {
+              "name": "TELMIKAA CT TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 130.4
+            },
+            "batch_no": "TA224001",
+            "expiry": "2027-10",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 130.4,
+            "sale_rate": 124.19,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 198.7,
+            "cgst": 4.97,
+            "sgst": 4.97,
+            "igst": 0,
+            "total_amount": 208.64
+          },
+          {
+            "item_sync_uuid": "21721979-4112-4807-84ac-dc58e84c68ef",
+            "item": {
+              "name": "TELMIRIDE MT 25 TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 47.4
+            },
+            "batch_no": "240610508",
+            "expiry": "2027-08",
+            "qty_packs": 6,
+            "units_sold": 60,
+            "mrp": 47.4,
+            "sale_rate": 45.14,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 216.69,
+            "cgst": 5.42,
+            "sgst": 5.42,
+            "igst": 0,
+            "total_amount": 227.52
+          },
+          {
+            "item_sync_uuid": "bdfda00b-7a99-471e-a189-b3392c98b579",
+            "item": {
+              "name": "ROSLAREN A 20 CAP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 139.21
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-11",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 139.21,
+            "sale_rate": 132.58,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 212.13,
+            "cgst": 5.3,
+            "sgst": 5.3,
+            "igst": 0,
+            "total_amount": 222.74
+          }
+        ]
+      },
+      "created_at": "2026-12-26 09:05:34"
+    }
+  ]
+}
