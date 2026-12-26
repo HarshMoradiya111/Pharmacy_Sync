@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798287127151-497de4c2",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T12:12:07.151Z",
+  "changes": [
+    {
+      "sync_uuid": "0a5c5dd7-e305-4d92-a8f4-ef4af50db789",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321196",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 116.71,
+        "discount_amount": 23.34,
+        "cgst": 2.22,
+        "sgst": 2.22,
+        "igst": 0,
+        "round_off": -0.37,
+        "other_amount": 0,
+        "net_amount": 93,
+        "payment_mode": "cash",
+        "paid_amount": 93,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "b801fd00-f6bb-4dd7-8ced-27ff77a1031b",
+            "item": {
+              "name": "DOLOGEL-CT CREAM",
+              "company": "DR.REDDY'S  LABORATORIES LTD.",
+              "pack": "10 GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 116.71
+            },
+            "batch_no": "V230340",
+            "expiry": "2028-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 116.71,
+            "sale_rate": 111.15,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 88.92,
+            "cgst": 2.22,
+            "sgst": 2.22,
+            "igst": 0,
+            "total_amount": 93.37
+          }
+        ]
+      },
+      "created_at": "2026-12-26 12:12:04"
+    }
+  ]
+}
