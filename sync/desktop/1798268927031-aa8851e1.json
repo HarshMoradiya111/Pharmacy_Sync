@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798268927031-aa8851e1",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T07:08:47.031Z",
+  "changes": [
+    {
+      "sync_uuid": "b9f89482-ad27-4cc0-82d5-c300668732ec",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321175",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 199.22,
+        "discount_amount": 39.84,
+        "cgst": 3.79,
+        "sgst": 3.79,
+        "igst": 0,
+        "round_off": -0.38,
+        "other_amount": 0,
+        "net_amount": 159,
+        "payment_mode": "cash",
+        "paid_amount": 159,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "0107ab20-6466-406c-b765-2721c16236fb",
+            "item": {
+              "name": "OTRIVIN BABY SALINE",
+              "company": "GLA",
+              "pack": "10ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 66.36
+            },
+            "batch_no": "PZ26007",
+            "expiry": "2028-03",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 66.36,
+            "sale_rate": 63.2,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 50.56,
+            "cgst": 1.26,
+            "sgst": 1.26,
+            "igst": 0,
+            "total_amount": 53.09
+          },
+          {
+            "item_sync_uuid": "ed67f350-8a3d-45d6-8b2f-140a6f62fa26",
+            "item": {
+              "name": "OTRIVIN ADULT (FAST RELIFE)",
+              "company": "GLA",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 132.86
+            },
+            "batch_no": "PX26152",
+            "expiry": "2029-09",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 132.86,
+            "sale_rate": 126.53,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 101.23,
+            "cgst": 2.53,
+            "sgst": 2.53,
+            "igst": 0,
+            "total_amount": 106.29
+          }
+        ]
+      },
+      "created_at": "2026-12-26 07:08:44"
+    }
+  ]
+}
