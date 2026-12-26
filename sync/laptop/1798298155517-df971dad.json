@@ -1,0 +1,153 @@
+{
+  "batch_id": "1798298155517-df971dad",
+  "device_id": "laptop",
+  "created_at": "2026-12-26T15:15:55.517Z",
+  "changes": [
+    {
+      "sync_uuid": "b269d7ae-06fa-4c96-b980-1d9149a191a9",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47666",
+        "supplier": {
+          "name": "GURUKRUPA MEDICAL AGENCIES",
+          "type": "supplier",
+          "phone": "9824114701,9824115900",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "348336",
+        "bill_date": "2026-12-26",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 2021.06,
+        "discount_amount": 0,
+        "cgst": 50.53,
+        "sgst": 50.53,
+        "igst": 0,
+        "round_off": -0.11,
+        "net_amount": 2122,
+        "items": [
+          {
+            "item_sync_uuid": "30f5cd56-1a3f-4046-a2e8-fb711d47a19b",
+            "item": {
+              "name": "DVENIZEP-LS TAB.",
+              "company": "SUN [S",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "FHD0746",
+            "expiry": "2028-09",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 152.81,
+            "purchase_rate": 114.09,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 342.27,
+            "cgst": 8.56,
+            "sgst": 8.56,
+            "igst": 0,
+            "total_amount": 359.38
+          },
+          {
+            "item_sync_uuid": "12e1428f-faaf-402f-8a4d-26eb4cb4f59c",
+            "item": {
+              "name": "NIRTEL-40 TAB.",
+              "company": "NIRVA",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "NTA260601",
+            "expiry": "2028-05",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 41.5,
+            "purchase_rate": 30.99,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 61.98,
+            "cgst": 1.55,
+            "sgst": 1.55,
+            "igst": 0,
+            "total_amount": 65.08
+          },
+          {
+            "item_sync_uuid": "54423db2-c650-49b9-9129-eef00672912b",
+            "item": {
+              "name": "SITASPEC-M 100/500 TAB.",
+              "company": "SPECT",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "MHT260430A",
+            "expiry": "2028-08",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 135.46,
+            "purchase_rate": 101.15,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 303.45,
+            "cgst": 7.59,
+            "sgst": 7.59,
+            "igst": 0,
+            "total_amount": 318.62
+          },
+          {
+            "item_sync_uuid": "1ccdf704-6f38-4744-8de2-16cd31752d46",
+            "item": {
+              "name": "ROSEPIL-A75 CAP.",
+              "company": "SPECT",
+              "pack": "10CAP",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "MC260383",
+            "expiry": "2028-07",
+            "qty": 6,
+            "free_qty": 0,
+            "mrp": 62.89,
+            "purchase_rate": 46.96,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 281.76,
+            "cgst": 7.04,
+            "sgst": 7.04,
+            "igst": 0,
+            "total_amount": 295.85
+          },
+          {
+            "item_sync_uuid": "678dd971-613e-4ee4-aead-44ef043b738e",
+            "item": {
+              "name": "SITASPEC-MP 500 TAB.",
+              "company": "SPECT",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "MHT260455D",
+            "expiry": "2028-08",
+            "qty": 10,
+            "free_qty": 0,
+            "mrp": 138.15,
+            "purchase_rate": 103.16,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 1031.6,
+            "cgst": 25.79,
+            "sgst": 25.79,
+            "igst": 0,
+            "total_amount": 1083.18
+          }
+        ]
+      },
+      "created_at": "2026-12-26 15:15:52"
+    }
+  ]
+}
