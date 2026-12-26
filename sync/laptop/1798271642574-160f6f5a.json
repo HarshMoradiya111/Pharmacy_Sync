@@ -1,0 +1,245 @@
+{
+  "batch_id": "1798271642574-160f6f5a",
+  "device_id": "laptop",
+  "created_at": "2026-12-26T07:54:02.575Z",
+  "changes": [
+    {
+      "sync_uuid": "bc826885-c415-48c3-a1b2-7fa1fd7bf0e4",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47653",
+        "supplier": {
+          "name": "SWASTIK MEDICAL AGENCY",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "26/SZ-005945",
+        "bill_date": "2026-12-26",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 4096.54,
+        "discount_amount": 330.3,
+        "cgst": 94.16,
+        "sgst": 94.16,
+        "igst": 0,
+        "round_off": 0.45,
+        "net_amount": 3955,
+        "items": [
+          {
+            "item_sync_uuid": "38b3c25e-1f10-4014-b178-c0936edbc595",
+            "item": {
+              "name": "WIKORYL TAB",
+              "company": "ALEMBIC LIMITED",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 15
+            },
+            "batch_no": "2613000013",
+            "expiry": "2027-12",
+            "qty": 5,
+            "free_qty": 1,
+            "mrp": 86.44,
+            "purchase_rate": 65.86,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 329.3,
+            "cgst": 8.23,
+            "sgst": 8.23,
+            "igst": 0,
+            "total_amount": 345.76
+          },
+          {
+            "item_sync_uuid": "b6362d90-3f22-425c-b891-138aeb137915",
+            "item": {
+              "name": "NODON 5 TAB",
+              "company": "CADILA",
+              "pack": "1X10-TAE",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "JKEK25003",
+            "expiry": "2027-09",
+            "qty": 5,
+            "free_qty": 0,
+            "mrp": 284.06,
+            "purchase_rate": 216.43,
+            "discount_percent": 10,
+            "gst_percent": 5,
+            "taxable_amount": 973.94,
+            "cgst": 24.35,
+            "sgst": 24.35,
+            "igst": 0,
+            "total_amount": 1022.63
+          },
+          {
+            "item_sync_uuid": "b6362d90-3f22-425c-b891-138aeb137915",
+            "item": {
+              "name": "NODON 5 TAB",
+              "company": "CADILA",
+              "pack": "1X10-TAE",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "JKEK26001",
+            "expiry": "2028-04",
+            "qty": 4,
+            "free_qty": 0,
+            "mrp": 284.06,
+            "purchase_rate": 216.43,
+            "discount_percent": 10,
+            "gst_percent": 5,
+            "taxable_amount": 779.15,
+            "cgst": 19.48,
+            "sgst": 19.48,
+            "igst": 0,
+            "total_amount": 818.11
+          },
+          {
+            "item_sync_uuid": "e92d0400-a1a0-4d73-9e88-8c7da760e914",
+            "item": {
+              "name": "BUDECORT 0.5 MG RESPULES",
+              "company": "CIPLA",
+              "pack": "1X2ML-B",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "6T00305",
+            "expiry": "2028-06",
+            "qty": 30,
+            "free_qty": 10,
+            "mrp": 25.58,
+            "purchase_rate": 19.49,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 543.77,
+            "cgst": 13.59,
+            "sgst": 13.59,
+            "igst": 0,
+            "total_amount": 570.96
+          },
+          {
+            "item_sync_uuid": "79b17fdd-a8c5-47e8-a4c1-c3d04cf66df8",
+            "item": {
+              "name": "CANDID POW 120GM",
+              "company": "GLANM",
+              "pack": "1PCS-PAC",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "71260211",
+            "expiry": "2030-04",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 178,
+            "purchase_rate": 135.62,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 123.41,
+            "cgst": 3.09,
+            "sgst": 3.09,
+            "igst": 0,
+            "total_amount": 129.58
+          },
+          {
+            "item_sync_uuid": "6d78db1a-01b4-456e-8a11-84d22ca06e27",
+            "item": {
+              "name": "CANDID POW 60GM",
+              "company": "GLANM",
+              "pack": "60 GM",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "62260117",
+            "expiry": "2030-04",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 106.5,
+            "purchase_rate": 81.14,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 73.84,
+            "cgst": 1.85,
+            "sgst": 1.85,
+            "igst": 0,
+            "total_amount": 77.53
+          },
+          {
+            "item_sync_uuid": "be4ec5d0-0731-4d9e-b9d4-19dff34d8580",
+            "item": {
+              "name": "BETNOVATE C",
+              "company": "GLAXO",
+              "pack": "1*30gm",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "CP6S",
+            "expiry": "2028-08",
+            "qty": 5,
+            "free_qty": 0,
+            "mrp": 80.3,
+            "purchase_rate": 61.18,
+            "discount_percent": 6,
+            "gst_percent": 5,
+            "taxable_amount": 287.55,
+            "cgst": 7.19,
+            "sgst": 7.19,
+            "igst": 0,
+            "total_amount": 301.92
+          },
+          {
+            "item_sync_uuid": "0ff16e0d-4327-4573-90d0-183ef13c973e",
+            "item": {
+              "name": "LANOL ER TAB",
+              "company": "HETERO HEALTHCARE LTD.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10
+            },
+            "batch_no": "HTR0126052",
+            "expiry": "2028-10",
+            "qty": 5,
+            "free_qty": 1,
+            "mrp": 21.4,
+            "purchase_rate": 16.35,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 81.75,
+            "cgst": 2.04,
+            "sgst": 2.04,
+            "igst": 0,
+            "total_amount": 85.84
+          },
+          {
+            "item_sync_uuid": "0913e025-36c4-4830-aeca-74bd4d7481f5",
+            "item": {
+              "name": "TRIBET 2 MG TAB",
+              "company": "NICHOL",
+              "pack": "1X10-TAE",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "AJM0137",
+            "expiry": "2028-05",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 413.58,
+            "purchase_rate": 315.13,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 573.54,
+            "cgst": 14.34,
+            "sgst": 14.34,
+            "igst": 0,
+            "total_amount": 602.21
+          }
+        ]
+      },
+      "created_at": "2026-12-26 07:53:58"
+    }
+  ]
+}
