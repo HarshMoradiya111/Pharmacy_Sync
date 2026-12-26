@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798304386142-40e424c8",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T16:59:46.142Z",
+  "changes": [
+    {
+      "sync_uuid": "e70d3c5a-6219-43f7-a4ee-374e32135e9e",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321268",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 575,
+        "discount_amount": 115,
+        "cgst": 35.08,
+        "sgst": 35.08,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 460,
+        "payment_mode": "cash",
+        "paid_amount": 460,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "b563c2d5-e748-4415-955c-80ad72874d26",
+            "item": {
+              "name": "MOIZ CREAM",
+              "company": "GLOWDERMA LAB.PVT.LTD.",
+              "pack": "50 GM",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 575
+            },
+            "batch_no": "S25045XL",
+            "expiry": "2028-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 575,
+            "sale_rate": 487.29,
+            "discount_percent": 20,
+            "gst_percent": 18,
+            "taxable_amount": 389.83,
+            "cgst": 35.08,
+            "sgst": 35.08,
+            "igst": 0,
+            "total_amount": 460
+          }
+        ]
+      },
+      "created_at": "2026-12-26 16:59:43"
+    }
+  ]
+}
