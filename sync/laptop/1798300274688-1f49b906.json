@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798300274688-1f49b906",
+  "device_id": "laptop",
+  "created_at": "2026-12-26T15:51:14.688Z",
+  "changes": [
+    {
+      "sync_uuid": "201691a9-c5e9-4477-ba37-0b3c0273afc1",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47673",
+        "supplier": {
+          "name": "A.M. MEDICALS",
+          "type": "supplier",
+          "phone": "9825456675,9879579720",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "111264",
+        "bill_date": "2026-12-26",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 269.88,
+        "discount_amount": 0,
+        "cgst": 6.75,
+        "sgst": 6.75,
+        "igst": 0,
+        "round_off": -0.37,
+        "net_amount": 283,
+        "items": [
+          {
+            "item_sync_uuid": "3df83105-bef2-42ec-8add-c6db6192f15b",
+            "item": {
+              "name": "SHAMSHAMANI VATI(ZANDU)",
+              "company": "EMAMI",
+              "pack": "70TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "ET0004",
+            "expiry": "2029-02",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 136,
+            "purchase_rate": 89.96,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 269.88,
+            "cgst": 6.75,
+            "sgst": 6.75,
+            "igst": 0,
+            "total_amount": 283.37
+          }
+        ]
+      },
+      "created_at": "2026-12-26 15:51:12"
+    }
+  ]
+}
