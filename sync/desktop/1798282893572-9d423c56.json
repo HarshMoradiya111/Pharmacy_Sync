@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798282893572-9d423c56",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T11:01:33.572Z",
+  "changes": [
+    {
+      "sync_uuid": "ce5b26e5-9c8f-4b78-ac77-74d02f638498",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321191",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 216.63,
+        "discount_amount": 43.33,
+        "cgst": 4.13,
+        "sgst": 4.13,
+        "igst": 0,
+        "round_off": -0.3,
+        "other_amount": 0,
+        "net_amount": 173,
+        "payment_mode": "cash",
+        "paid_amount": 173,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "501a441e-bdb9-48da-91a9-92f0a32cd5cf",
+            "item": {
+              "name": "THYRONORM 125 TAB",
+              "company": "ABBOTT LABORATORIES",
+              "pack": "1*100",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 217.98
+            },
+            "batch_no": "EBRI5021",
+            "expiry": "2027-09",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 216.63,
+            "sale_rate": 206.31,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 165.05,
+            "cgst": 4.13,
+            "sgst": 4.13,
+            "igst": 0,
+            "total_amount": 173.3
+          }
+        ]
+      },
+      "created_at": "2026-12-26 11:01:31"
+    }
+  ]
+}
