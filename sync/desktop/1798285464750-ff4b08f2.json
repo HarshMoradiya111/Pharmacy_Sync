@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798285464750-ff4b08f2",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T11:44:24.750Z",
+  "changes": [
+    {
+      "sync_uuid": "b332f408-c8b3-4b0d-b67d-eae8cd36a167",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321194",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 30,
+        "discount_amount": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 30,
+        "payment_mode": "cash",
+        "paid_amount": 30,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "3999b36d-5a78-4169-912d-289a8cebb569",
+            "item": {
+              "name": "HONEY NIPPLE",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 30
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 30,
+            "sale_rate": 30,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 30,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 30
+          }
+        ]
+      },
+      "created_at": "2026-12-26 11:44:21"
+    }
+  ]
+}
