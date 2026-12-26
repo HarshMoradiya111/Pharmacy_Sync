@@ -1,0 +1,181 @@
+{
+  "batch_id": "1798282805561-bb1e1687",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T11:00:05.561Z",
+  "changes": [
+    {
+      "sync_uuid": "d6bcfdd7-7e20-497c-9e6b-3ccc8eb51e8e",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321190",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "9924867658",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": -678.58,
+        "discount_amount": -135.72,
+        "cgst": -12.93,
+        "sgst": -12.93,
+        "igst": 0,
+        "round_off": -0.14,
+        "other_amount": 0,
+        "net_amount": -543,
+        "payment_mode": "cash",
+        "paid_amount": -543,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "6c19bf81-3467-4b00-a7bb-6196af7bd41c",
+            "item": {
+              "name": "GB-29 TOTAL TAB",
+              "company": "CORONA REMEDIES",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 294.33
+            },
+            "batch_no": "01250409",
+            "expiry": "2028-04",
+            "qty_packs": -2,
+            "units_sold": -2,
+            "mrp": 294.33,
+            "sale_rate": 280.31,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": -448.5,
+            "cgst": -11.21,
+            "sgst": -11.21,
+            "igst": 0,
+            "total_amount": -470.93
+          },
+          {
+            "item_sync_uuid": "87443940-72d6-4a6f-9cea-71080311055f",
+            "item": {
+              "name": "NERIMOL T TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 79.69
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-06",
+            "qty_packs": -1,
+            "units_sold": -1,
+            "mrp": 79.69,
+            "sale_rate": 75.9,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": -60.72,
+            "cgst": -1.52,
+            "sgst": -1.52,
+            "igst": 0,
+            "total_amount": -63.75
+          },
+          {
+            "item_sync_uuid": "d901e4f6-00df-409c-bf72-f2fd69a6ecb6",
+            "item": {
+              "name": "VELOZ-20MG TAB",
+              "company": "TORRENT PHARMACEUTICALS LTD",
+              "pack": "15 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 229.73
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-01",
+            "qty_packs": -2,
+            "units_sold": -2,
+            "mrp": 209.05,
+            "sale_rate": 199.1,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": -318.55,
+            "cgst": -7.96,
+            "sgst": -7.96,
+            "igst": 0,
+            "total_amount": -334.48
+          },
+          {
+            "item_sync_uuid": "26e11c65-98cd-46d2-80fc-295c5bf9684d",
+            "item": {
+              "name": "MPROL-25MG TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 17.85
+            },
+            "batch_no": "220910703",
+            "expiry": "2028-11",
+            "qty_packs": 10,
+            "units_sold": 10,
+            "mrp": 17.85,
+            "sale_rate": 17,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 136,
+            "cgst": 3.4,
+            "sgst": 3.4,
+            "igst": 0,
+            "total_amount": 142.8
+          },
+          {
+            "item_sync_uuid": "53d74f59-5613-4234-bc96-2a052032e4ae",
+            "item": {
+              "name": "PROLOMET XL 25MG TAB",
+              "company": "SUN PHARMA",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 68.03
+            },
+            "batch_no": "55",
+            "expiry": "2027-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 68.03,
+            "sale_rate": 64.79,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 51.83,
+            "cgst": 1.3,
+            "sgst": 1.3,
+            "igst": 0,
+            "total_amount": 54.42
+          },
+          {
+            "item_sync_uuid": "3b83c4f2-a2a2-49fb-ba20-0612aac758a5",
+            "item": {
+              "name": "DEPLATT CV CAP",
+              "company": "A. SAJ AGRICARE PVT. LTD.",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 161.34
+            },
+            "batch_no": "TRP24B016",
+            "expiry": "2028-02",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 161.34,
+            "sale_rate": 153.66,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 122.93,
+            "cgst": 3.07,
+            "sgst": 3.07,
+            "igst": 0,
+            "total_amount": 129.07
+          }
+        ]
+      },
+      "created_at": "2026-12-26 11:00:03"
+    }
+  ]
+}
