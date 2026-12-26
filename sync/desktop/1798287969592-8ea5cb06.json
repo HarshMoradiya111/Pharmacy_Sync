@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798287969592-8ea5cb06",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T12:26:09.592Z",
+  "changes": [
+    {
+      "sync_uuid": "59b2e762-4f88-40b9-9346-adbd3b386cc1",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321199",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 753,
+        "discount_amount": 150.6,
+        "cgst": 18.99,
+        "sgst": 18.99,
+        "igst": 0,
+        "round_off": -0.4,
+        "other_amount": 0,
+        "net_amount": 602,
+        "payment_mode": "cash",
+        "paid_amount": 602,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "4bd88bad-6510-4e39-a00d-4e024b40502f",
+            "item": {
+              "name": "CYCLOPAM TAB",
+              "company": "INDOCO REMEDIES LTD.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 62.5
+            },
+            "batch_no": "23400332 (62.5)",
+            "expiry": "2027-12",
+            "qty_packs": 5,
+            "units_sold": 50,
+            "mrp": 62.5,
+            "sale_rate": 59.52,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 238.1,
+            "cgst": 5.95,
+            "sgst": 5.95,
+            "igst": 0,
+            "total_amount": 250
+          },
+          {
+            "item_sync_uuid": "d6fb9a8e-1e93-4b16-80eb-6e9ea5c09633",
+            "item": {
+              "name": "L DIO 1 M TAB",
+              "company": "UNISO",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 49.1
+            },
+            "batch_no": "260610741",
+            "expiry": "2028-05",
+            "qty_packs": 5,
+            "units_sold": 5,
+            "mrp": 49.1,
+            "sale_rate": 46.76,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 187.05,
+            "cgst": 4.68,
+            "sgst": 4.68,
+            "igst": 0,
+            "total_amount": 196.4
+          },
+          {
+            "item_sync_uuid": "00f9a166-d926-414b-abcc-81f5101a41ff",
+            "item": {
+              "name": "NIMRELIEF P TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 12,
+              "units_per_pack": 10,
+              "mrp": 65
+            },
+            "batch_no": "OPENING",
+            "expiry": "2026-12",
+            "qty_packs": 3,
+            "units_sold": 30,
+            "mrp": 65,
+            "sale_rate": 58.04,
+            "discount_percent": 20,
+            "gst_percent": 12,
+            "taxable_amount": 139.29,
+            "cgst": 8.36,
+            "sgst": 8.36,
+            "igst": 0,
+            "total_amount": 156
+          }
+        ]
+      },
+      "created_at": "2026-12-26 12:26:06"
+    }
+  ]
+}
