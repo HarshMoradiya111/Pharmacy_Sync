@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798290704545-8bc223f3",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T13:11:44.545Z",
+  "changes": [
+    {
+      "sync_uuid": "b1cca4c5-fca4-4747-8a4a-a1aac15ed7c6",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321209",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 74.95,
+        "discount_amount": 14.99,
+        "cgst": 1.43,
+        "sgst": 1.43,
+        "igst": 0,
+        "round_off": 0.04,
+        "other_amount": 0,
+        "net_amount": 60,
+        "payment_mode": "cash",
+        "paid_amount": 60,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "60541a41-c4b6-4f86-8c58-90f51aa95f70",
+            "item": {
+              "name": "NOSICOLD AF SYP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 74.95
+            },
+            "batch_no": "S25I044",
+            "expiry": "2027-08",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 74.95,
+            "sale_rate": 71.38,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 57.1,
+            "cgst": 1.43,
+            "sgst": 1.43,
+            "igst": 0,
+            "total_amount": 59.96
+          }
+        ]
+      },
+      "created_at": "2026-12-26 13:11:41"
+    }
+  ]
+}
