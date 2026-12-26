@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798290378375-0d41b384",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T13:06:18.375Z",
+  "changes": [
+    {
+      "sync_uuid": "b102e29e-af69-4b27-8f19-2ba5aa5d4263",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321208",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 154,
+        "discount_amount": 30.8,
+        "cgst": 2.93,
+        "sgst": 2.93,
+        "igst": 0,
+        "round_off": -0.2,
+        "other_amount": 0,
+        "net_amount": 123,
+        "payment_mode": "cash",
+        "paid_amount": 123,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "0c7e708a-9202-4df6-b81b-d9227942c7b7",
+            "item": {
+              "name": "SOFTEE CREAM 20GM",
+              "company": "LEOLIFE SCIENCES PVT. LTD.",
+              "pack": "20GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 154
+            },
+            "batch_no": "B458",
+            "expiry": "2028-07",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 154,
+            "sale_rate": 146.67,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 117.33,
+            "cgst": 2.93,
+            "sgst": 2.93,
+            "igst": 0,
+            "total_amount": 123.2
+          }
+        ]
+      },
+      "created_at": "2026-12-26 13:06:15"
+    }
+  ]
+}
