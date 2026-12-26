@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798288243070-e30e8bcd",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T12:30:43.070Z",
+  "changes": [
+    {
+      "sync_uuid": "1da5ad6b-f6d8-494d-89d1-baaf9357a0c4",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321201",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 180,
+        "discount_amount": 28.8,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": -0.2,
+        "other_amount": 0,
+        "net_amount": 151,
+        "payment_mode": "cash",
+        "paid_amount": 151,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "7790cddd-2fb0-4733-8d33-04d796d957c7",
+            "item": {
+              "name": "VIBHU 180",
+              "company": "GENARAL PRODUCT",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 180
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 180,
+            "sale_rate": 180,
+            "discount_percent": 16,
+            "gst_percent": 0,
+            "taxable_amount": 151.2,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 151.2
+          }
+        ]
+      },
+      "created_at": "2026-12-26 12:30:40"
+    }
+  ]
+}
