@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798305297669-f728a3ca",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T17:14:57.669Z",
+  "changes": [
+    {
+      "sync_uuid": "3a7eab98-85d5-476e-855e-2da5aca182ea",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321272",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 168.44,
+        "discount_amount": 33.69,
+        "cgst": 3.21,
+        "sgst": 3.21,
+        "igst": 0,
+        "round_off": 0.25,
+        "other_amount": 0,
+        "net_amount": 135,
+        "payment_mode": "cash",
+        "paid_amount": 135,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "65833fb2-421c-481b-8daa-9d4e22489365",
+            "item": {
+              "name": "D-SOURCE DROP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 98.44
+            },
+            "batch_no": "SL 16028",
+            "expiry": "2027-10",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 98.44,
+            "sale_rate": 93.75,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 75,
+            "cgst": 1.88,
+            "sgst": 1.88,
+            "igst": 0,
+            "total_amount": 78.75
+          },
+          {
+            "item_sync_uuid": "1831002c-9bb8-435d-b7d2-3b15e0fc4151",
+            "item": {
+              "name": "SALINEST NASAL SPRAY",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 70
+            },
+            "batch_no": "OPENING",
+            "expiry": "2029-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 70,
+            "sale_rate": 66.67,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 53.33,
+            "cgst": 1.33,
+            "sgst": 1.33,
+            "igst": 0,
+            "total_amount": 56
+          }
+        ]
+      },
+      "created_at": "2026-12-26 17:14:54"
+    }
+  ]
+}
