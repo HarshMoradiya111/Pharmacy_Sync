@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798301027906-642ddf6f",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T16:03:47.906Z",
+  "changes": [
+    {
+      "sync_uuid": "1f49572c-fbd4-48c6-8c44-d6a7512de159",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321249",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 80,
+        "discount_amount": 4,
+        "cgst": 1.81,
+        "sgst": 1.81,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 76,
+        "payment_mode": "cash",
+        "paid_amount": 76,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "518714cd-2ac5-4c2e-a7f2-6e4662ed3f2c",
+            "item": {
+              "name": "BALA AUSHADH",
+              "company": "GAYATRI AYURVEDIC PHARMACY",
+              "pack": "100 ML.",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 80
+            },
+            "batch_no": "458",
+            "expiry": "2031-04",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 80,
+            "sale_rate": 76.19,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 72.38,
+            "cgst": 1.81,
+            "sgst": 1.81,
+            "igst": 0,
+            "total_amount": 76
+          }
+        ]
+      },
+      "created_at": "2026-12-26 16:03:45"
+    }
+  ]
+}
