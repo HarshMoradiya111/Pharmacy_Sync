@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798303443466-0c81bdc7",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T16:44:03.466Z",
+  "changes": [
+    {
+      "sync_uuid": "bb780e29-3479-487b-89b4-5c5eb5c92c46",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321264",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 330.62,
+        "discount_amount": 66.12,
+        "cgst": 6.3,
+        "sgst": 6.3,
+        "igst": 0,
+        "round_off": -0.5,
+        "other_amount": 0,
+        "net_amount": 264,
+        "payment_mode": "cash",
+        "paid_amount": 264,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "6c11f1a6-ab3c-40b4-8201-ee5a82fd8427",
+            "item": {
+              "name": "*&FRISIUM 10MG TAB",
+              "company": "AVENTIS PHARMA LTD.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 157.66
+            },
+            "batch_no": "5NG002",
+            "expiry": "2027-12",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 165.31,
+            "sale_rate": 157.44,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 251.9,
+            "cgst": 6.3,
+            "sgst": 6.3,
+            "igst": 0,
+            "total_amount": 264.5
+          }
+        ]
+      },
+      "created_at": "2026-12-26 16:44:00"
+    }
+  ]
+}
