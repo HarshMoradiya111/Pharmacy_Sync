@@ -1,0 +1,107 @@
+{
+  "batch_id": "1798298190315-f70fdaae",
+  "device_id": "laptop",
+  "created_at": "2026-12-26T15:16:30.316Z",
+  "changes": [
+    {
+      "sync_uuid": "be88c362-de16-4441-9b0b-4c11c8bbed7a",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47668",
+        "supplier": {
+          "name": "MARUTI PHARMA DISTRIBUTORS",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "DB-T/28003",
+        "bill_date": "2026-12-26",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 1046.3,
+        "discount_amount": 59.67,
+        "cgst": 24.67,
+        "sgst": 24.67,
+        "igst": 0,
+        "round_off": 0.04,
+        "net_amount": 1036,
+        "items": [
+          {
+            "item_sync_uuid": "f6100f3a-875b-40f8-a5b7-4a04d2acbcb4",
+            "item": {
+              "name": "DAPAVEL 10MG",
+              "company": "INTA",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "K2601695",
+            "expiry": "2028-06",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 241.3,
+            "purchase_rate": 183.85,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 341.96,
+            "cgst": 8.55,
+            "sgst": 8.55,
+            "igst": 0,
+            "total_amount": 359.06
+          },
+          {
+            "item_sync_uuid": "c52db3a4-ff79-4e2c-9b83-cba4a6423a7c",
+            "item": {
+              "name": "CILACAR T",
+              "company": "J.B.",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "A4T26019",
+            "expiry": "2028-06",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 292.31,
+            "purchase_rate": 222.73,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 423.19,
+            "cgst": 10.58,
+            "sgst": 10.58,
+            "igst": 0,
+            "total_amount": 444.35
+          },
+          {
+            "item_sync_uuid": "73b23e16-d66a-46fe-997e-8bc4d3813ea7",
+            "item": {
+              "name": "TENEFIT M TAB CD05%",
+              "company": "SYS",
+              "pack": "1*15",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "PC260005",
+            "expiry": "2028-04",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 153,
+            "purchase_rate": 116.57,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 221.48,
+            "cgst": 5.54,
+            "sgst": 5.54,
+            "igst": 0,
+            "total_amount": 232.56
+          }
+        ]
+      },
+      "created_at": "2026-12-26 15:16:26"
+    }
+  ]
+}
