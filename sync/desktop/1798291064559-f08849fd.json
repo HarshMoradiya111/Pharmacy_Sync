@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798291064559-f08849fd",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T13:17:44.559Z",
+  "changes": [
+    {
+      "sync_uuid": "a3c0455a-4e6d-4fe1-bdf1-244dd7071a76",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321211",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 138.03,
+        "discount_amount": 21.71,
+        "cgst": 2.77,
+        "sgst": 2.77,
+        "igst": 0,
+        "round_off": -0.32,
+        "other_amount": 0,
+        "net_amount": 116,
+        "payment_mode": "cash",
+        "paid_amount": 116,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "28691464-3da7-4b24-97f8-6a923c3104cd",
+            "item": {
+              "name": "KOFLET-H LOZENGES",
+              "company": "HIMALAYA DRUG CO.",
+              "pack": "6TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 28
+            },
+            "batch_no": "682200149",
+            "expiry": "2028-04",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 28,
+            "sale_rate": 26.67,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 21.33,
+            "cgst": 0.53,
+            "sgst": 0.53,
+            "igst": 0,
+            "total_amount": 22.4
+          },
+          {
+            "item_sync_uuid": "462be2db-a7b8-4acf-abdd-78bdd881d180",
+            "item": {
+              "name": "AZICIP-500MG TAB",
+              "company": "CIPLA LTD",
+              "pack": "3TAB",
+              "gst_percent": 5,
+              "units_per_pack": 3,
+              "mrp": 75.53
+            },
+            "batch_no": "01250",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 3,
+            "mrp": 80.57,
+            "sale_rate": 76.73,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 61.39,
+            "cgst": 1.53,
+            "sgst": 1.53,
+            "igst": 0,
+            "total_amount": 64.46
+          },
+          {
+            "item_sync_uuid": "d6fb9a8e-1e93-4b16-80eb-6e9ea5c09633",
+            "item": {
+              "name": "L DIO 1 M TAB",
+              "company": "UNISO",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 49.1
+            },
+            "batch_no": "260610741",
+            "expiry": "2028-05",
+            "qty_packs": 0.6,
+            "units_sold": 0.6,
+            "mrp": 49.1,
+            "sale_rate": 46.76,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 28.06,
+            "cgst": 0.7,
+            "sgst": 0.7,
+            "igst": 0,
+            "total_amount": 29.46
+          }
+        ]
+      },
+      "created_at": "2026-12-26 13:17:41"
+    }
+  ]
+}
