@@ -1,0 +1,107 @@
+{
+  "batch_id": "1798297823952-8963e54a",
+  "device_id": "laptop",
+  "created_at": "2026-12-26T15:10:23.952Z",
+  "changes": [
+    {
+      "sync_uuid": "e0e86162-b7ea-460c-9598-51af50186ff8",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47656",
+        "supplier": {
+          "name": "AARCHI DISTRIBUTOR",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "T-133918",
+        "bill_date": "2026-12-26",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 308.29,
+        "discount_amount": 15.41,
+        "cgst": 7.32,
+        "sgst": 7.32,
+        "igst": 0,
+        "round_off": 0.48,
+        "net_amount": 308,
+        "items": [
+          {
+            "item_sync_uuid": "40d36c72-2ab4-46b8-b90e-ddb822245921",
+            "item": {
+              "name": "RESPICURE LS JUNIOR SYP",
+              "company": "CORO",
+              "pack": "60ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "L0896005",
+            "expiry": "2028-08",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 117.67,
+            "purchase_rate": 89.65,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 85.17,
+            "cgst": 2.13,
+            "sgst": 2.13,
+            "igst": 0,
+            "total_amount": 89.43
+          },
+          {
+            "item_sync_uuid": "40d36c72-2ab4-46b8-b90e-ddb822245921",
+            "item": {
+              "name": "RESPICURE LS JUNIOR SYP",
+              "company": "CORO",
+              "pack": "60ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "L0896001A",
+            "expiry": "2028-01",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 106.97,
+            "purchase_rate": 81.5,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 77.42,
+            "cgst": 1.94,
+            "sgst": 1.94,
+            "igst": 0,
+            "total_amount": 81.3
+          },
+          {
+            "item_sync_uuid": "0af5996f-e0c5-4800-aa99-387ce359dd95",
+            "item": {
+              "name": "NOSICOLD CT DROPS",
+              "company": "BJHE",
+              "pack": "10 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "L26124A",
+            "expiry": "2028-08",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 90,
+            "purchase_rate": 68.57,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 130.28,
+            "cgst": 3.26,
+            "sgst": 3.26,
+            "igst": 0,
+            "total_amount": 136.8
+          }
+        ]
+      },
+      "created_at": "2026-12-26 15:10:20"
+    }
+  ]
+}
