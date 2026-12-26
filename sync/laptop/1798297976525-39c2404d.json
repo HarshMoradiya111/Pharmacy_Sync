@@ -1,0 +1,107 @@
+{
+  "batch_id": "1798297976525-39c2404d",
+  "device_id": "laptop",
+  "created_at": "2026-12-26T15:12:56.525Z",
+  "changes": [
+    {
+      "sync_uuid": "6c8124f4-7d45-478e-8cac-fab38ade5a56",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47661",
+        "supplier": {
+          "name": "BHARAT MEDICAL AGENCY",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "T-124190",
+        "bill_date": "2026-12-26",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 1646.73,
+        "discount_amount": 0,
+        "cgst": 41.17,
+        "sgst": 41.17,
+        "igst": 0,
+        "round_off": -0.07,
+        "net_amount": 1729,
+        "items": [
+          {
+            "item_sync_uuid": "47151671-b174-4f0f-8832-50839d56d01f",
+            "item": {
+              "name": "TELMIRIDE H TAB",
+              "company": "UNISO",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "261011149",
+            "expiry": "2028-09",
+            "qty": 30,
+            "free_qty": 0,
+            "mrp": 39.7,
+            "purchase_rate": 29.64,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 889.2,
+            "cgst": 22.23,
+            "sgst": 22.23,
+            "igst": 0,
+            "total_amount": 933.66
+          },
+          {
+            "item_sync_uuid": "3077606a-0d32-4f21-9106-6375375e3dfe",
+            "item": {
+              "name": "L DIO 1 M KID TAB",
+              "company": "UNISO",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "260510563",
+            "expiry": "2028-04",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 35.5,
+            "purchase_rate": 26.51,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 79.53,
+            "cgst": 1.99,
+            "sgst": 1.99,
+            "igst": 0,
+            "total_amount": 83.51
+          },
+          {
+            "item_sync_uuid": "8d650cac-a178-4371-9078-a0e3007eed92",
+            "item": {
+              "name": "GLIMISON MP2 TAB",
+              "company": "UNISO",
+              "pack": "1*15",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "260911100",
+            "expiry": "2028-08",
+            "qty": 10,
+            "free_qty": 0,
+            "mrp": 90.8,
+            "purchase_rate": 67.8,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 678,
+            "cgst": 16.95,
+            "sgst": 16.95,
+            "igst": 0,
+            "total_amount": 711.9
+          }
+        ]
+      },
+      "created_at": "2026-12-26 15:12:52"
+    }
+  ]
+}
