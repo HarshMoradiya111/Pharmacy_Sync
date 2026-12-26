@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798291997044-6a7a8f7a",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T13:33:17.044Z",
+  "changes": [
+    {
+      "sync_uuid": "31d060d8-0411-41d3-80ec-84a5000436cc",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321215",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 347.6,
+        "discount_amount": 69.52,
+        "cgst": 6.62,
+        "sgst": 6.62,
+        "igst": 0,
+        "round_off": -0.08,
+        "other_amount": 0,
+        "net_amount": 278,
+        "payment_mode": "cash",
+        "paid_amount": 278,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "7840ddbc-73f0-47d0-9629-b8b85d1ea277",
+            "item": {
+              "name": "HEADSET-TAB",
+              "company": "LUPIN LTD.",
+              "pack": "2TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 173.8
+            },
+            "batch_no": "UB02307",
+            "expiry": "2029-06",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 173.8,
+            "sale_rate": 165.52,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 264.84,
+            "cgst": 6.62,
+            "sgst": 6.62,
+            "igst": 0,
+            "total_amount": 278.08
+          }
+        ]
+      },
+      "created_at": "2026-12-26 13:33:14"
+    }
+  ]
+}
