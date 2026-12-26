@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798308266857-676fd725",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T18:04:26.857Z",
+  "changes": [
+    {
+      "sync_uuid": "32fb46b3-864b-4e60-a4f5-58647fa32fe7",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321282",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 50,
+        "discount_amount": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 50,
+        "payment_mode": "cash",
+        "paid_amount": 50,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "6dbd5aab-9c44-457d-99c8-8c680ef4e841",
+            "item": {
+              "name": "STAYFREE ADV ALL NT 7P",
+              "company": "JOHNSON N JOHNSON",
+              "pack": "7PCS",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 50
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 50,
+            "sale_rate": 50,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 50,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 50
+          }
+        ]
+      },
+      "created_at": "2026-12-26 18:04:23"
+    }
+  ]
+}
