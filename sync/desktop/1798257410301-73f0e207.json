@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798257410301-73f0e207",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T03:56:50.301Z",
+  "changes": [
+    {
+      "sync_uuid": "ff6af3bb-f99e-4156-bb98-6082e77d4d34",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321157",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 44.5,
+        "discount_amount": 8.9,
+        "cgst": 0.85,
+        "sgst": 0.85,
+        "igst": 0,
+        "round_off": 0.4,
+        "other_amount": 0,
+        "net_amount": 36,
+        "payment_mode": "cash",
+        "paid_amount": 36,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "666f53ac-c324-4f7d-bfe1-31fb08ad624d",
+            "item": {
+              "name": "ESOMEFOL DSR",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 89
+            },
+            "batch_no": "123",
+            "expiry": "2027-12",
+            "qty_packs": 0,
+            "units_sold": 5,
+            "mrp": 89,
+            "sale_rate": 84.76,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 33.9,
+            "cgst": 0.85,
+            "sgst": 0.85,
+            "igst": 0,
+            "total_amount": 35.6
+          }
+        ]
+      },
+      "created_at": "2026-12-26 03:56:46"
+    }
+  ]
+}
