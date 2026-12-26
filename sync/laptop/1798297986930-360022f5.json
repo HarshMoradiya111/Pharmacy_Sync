@@ -1,0 +1,84 @@
+{
+  "batch_id": "1798297986930-360022f5",
+  "device_id": "laptop",
+  "created_at": "2026-12-26T15:13:06.930Z",
+  "changes": [
+    {
+      "sync_uuid": "5a6a5898-8573-43e4-a616-5050e9485c68",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47662",
+        "supplier": {
+          "name": "BLISS MEDICAL AGENCY",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "BMA044196",
+        "bill_date": "2026-12-26",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 439.4,
+        "discount_amount": 21.97,
+        "cgst": 10.44,
+        "sgst": 10.44,
+        "igst": 0,
+        "round_off": -0.3,
+        "net_amount": 438,
+        "items": [
+          {
+            "item_sync_uuid": "5f8c82ee-21af-41bb-9312-591413ce738d",
+            "item": {
+              "name": "ASTHAKIND-DX 100ML SYP",
+              "company": "MA",
+              "pack": "100ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "V22Z122",
+            "expiry": "2028-05",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 113.43,
+            "purchase_rate": 87.28,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 248.75,
+            "cgst": 6.22,
+            "sgst": 6.22,
+            "igst": 0,
+            "total_amount": 261.19
+          },
+          {
+            "item_sync_uuid": "de48e5ef-d271-4aad-834f-066fe96d96a6",
+            "item": {
+              "name": "COSCOPIN PD SYP.60ML",
+              "company": "BIOL",
+              "pack": "1*60M",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "D3802626",
+            "expiry": "2028-11",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 115.37,
+            "purchase_rate": 88.78,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 168.68,
+            "cgst": 4.22,
+            "sgst": 4.22,
+            "igst": 0,
+            "total_amount": 177.12
+          }
+        ]
+      },
+      "created_at": "2026-12-26 15:13:03"
+    }
+  ]
+}
