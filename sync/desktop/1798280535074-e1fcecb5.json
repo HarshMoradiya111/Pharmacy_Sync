@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798280535074-e1fcecb5",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T10:22:15.074Z",
+  "changes": [
+    {
+      "sync_uuid": "b298a2f6-1998-4f65-8b17-a148593e5e17",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321188",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 228.68,
+        "discount_amount": 31.74,
+        "cgst": 3.02,
+        "sgst": 3.02,
+        "igst": 0,
+        "round_off": 0.06,
+        "other_amount": 0,
+        "net_amount": 197,
+        "payment_mode": "cash",
+        "paid_amount": 197,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "f03efe15-a580-419b-a689-6d3ab0b9b529",
+            "item": {
+              "name": "*&CODISTAR SYRUP 100ML",
+              "company": "MANKIND PHARMACEUTICALS",
+              "pack": "100 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 174.54
+            },
+            "batch_no": "Y9ALX029",
+            "expiry": "2027-04",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 158.68,
+            "sale_rate": 151.12,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 120.9,
+            "cgst": 3.02,
+            "sgst": 3.02,
+            "igst": 0,
+            "total_amount": 126.94
+          },
+          {
+            "item_sync_uuid": "c6aa3342-22d9-431f-b7fa-c1068be19f6f",
+            "item": {
+              "name": "COLGATE STRO.TEETH(150G)",
+              "company": "COLGATE PALMOLIVE (INDIA) LTD.",
+              "pack": "150GM",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 70
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 70,
+            "sale_rate": 70,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 70,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 70
+          }
+        ]
+      },
+      "created_at": "2026-12-26 10:22:14"
+    }
+  ]
+}
