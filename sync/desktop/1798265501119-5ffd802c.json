@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798265501119-5ffd802c",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T06:11:41.119Z",
+  "changes": [
+    {
+      "sync_uuid": "17e690d3-ea53-4a47-836e-2000b35441ef",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321168",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 209.94,
+        "discount_amount": 41.99,
+        "cgst": 2.75,
+        "sgst": 2.75,
+        "igst": 0,
+        "round_off": 0.05,
+        "other_amount": 0,
+        "net_amount": 168,
+        "payment_mode": "cash",
+        "paid_amount": 168,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "01651e7d-be12-45c7-8bd1-1eca0dc61e76",
+            "item": {
+              "name": "PHENSEDYL-DX 100ML SYP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 144.49
+            },
+            "batch_no": "ALD0024",
+            "expiry": "2027-08",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 144.49,
+            "sale_rate": 137.61,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 110.09,
+            "cgst": 2.75,
+            "sgst": 2.75,
+            "igst": 0,
+            "total_amount": 115.59
+          },
+          {
+            "item_sync_uuid": "97154dc8-2104-4166-bb48-9a641eb59c0f",
+            "item": {
+              "name": "XYLONE ADULT NASAL DROP",
+              "company": "WEST-COST PHARMA.",
+              "pack": "1*10ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 65.45
+            },
+            "batch_no": "MRP-65.45",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 65.45,
+            "sale_rate": 65.45,
+            "discount_percent": 20,
+            "gst_percent": 0,
+            "taxable_amount": 52.36,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 52.36
+          }
+        ]
+      },
+      "created_at": "2026-12-26 06:11:40"
+    }
+  ]
+}
