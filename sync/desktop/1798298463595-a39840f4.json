@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798298463595-a39840f4",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T15:21:03.595Z",
+  "changes": [
+    {
+      "sync_uuid": "9c05b1ae-2198-4b04-9218-c23693769cad",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321241",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 199.75,
+        "discount_amount": 39.95,
+        "cgst": 3.8,
+        "sgst": 3.8,
+        "igst": 0,
+        "round_off": 0.2,
+        "other_amount": 0,
+        "net_amount": 160,
+        "payment_mode": "cash",
+        "paid_amount": 160,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "3e989ab0-debb-4898-865f-0be099a8af45",
+            "item": {
+              "name": "ECOSPRIN GOLD 20 CAP",
+              "company": "USV",
+              "pack": "1*15",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 199.75
+            },
+            "batch_no": "EGTC26058",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 199.75,
+            "sale_rate": 190.24,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 152.19,
+            "cgst": 3.8,
+            "sgst": 3.8,
+            "igst": 0,
+            "total_amount": 159.8
+          }
+        ]
+      },
+      "created_at": "2026-12-26 15:21:01"
+    }
+  ]
+}
