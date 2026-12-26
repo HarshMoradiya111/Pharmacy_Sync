@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798288717275-9aa3aff1",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T12:38:37.276Z",
+  "changes": [
+    {
+      "sync_uuid": "8e6b499e-19be-447d-8b01-d124a396d45b",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321206",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 85,
+        "discount_amount": 4.25,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0.25,
+        "other_amount": 0,
+        "net_amount": 81,
+        "payment_mode": "cash",
+        "paid_amount": 81,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "c83d283a-6121-4192-b958-c8d2ce4363f0",
+            "item": {
+              "name": "BOROLINE CREAM(20G)",
+              "company": "G.D.PHARMACEUTICALS LTD.",
+              "pack": "20GM",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 45
+            },
+            "batch_no": "MRP-85",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 85,
+            "sale_rate": 85,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 80.75,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 80.75
+          }
+        ]
+      },
+      "created_at": "2026-12-26 12:38:33"
+    }
+  ]
+}
