@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798302855327-c53643c7",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T16:34:15.327Z",
+  "changes": [
+    {
+      "sync_uuid": "e8e7184a-8ea5-4688-93d8-1869689a048b",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321260",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 41,
+        "discount_amount": 8.2,
+        "cgst": 0.78,
+        "sgst": 0.78,
+        "igst": 0,
+        "round_off": 0.2,
+        "other_amount": 0,
+        "net_amount": 33,
+        "payment_mode": "cash",
+        "paid_amount": 33,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "3022a76e-3933-4416-a62c-24dcefe4a836",
+            "item": {
+              "name": "TELMIRIDE-AM TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 41
+            },
+            "batch_no": "240610557",
+            "expiry": "2028-08",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 41,
+            "sale_rate": 39.05,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 31.24,
+            "cgst": 0.78,
+            "sgst": 0.78,
+            "igst": 0,
+            "total_amount": 32.8
+          }
+        ]
+      },
+      "created_at": "2026-12-26 16:34:12"
+    }
+  ]
+}
