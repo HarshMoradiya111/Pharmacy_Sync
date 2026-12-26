@@ -1,0 +1,222 @@
+{
+  "batch_id": "1798271992791-0eef5493",
+  "device_id": "laptop",
+  "created_at": "2026-12-26T07:59:52.791Z",
+  "changes": [
+    {
+      "sync_uuid": "0baa99ca-3dbb-4bae-8fad-a7338349264b",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47655",
+        "supplier": {
+          "name": "HAREKRISHNA MEDICAL",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "96996",
+        "bill_date": "2026-12-26",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 4878.61,
+        "discount_amount": 303.71,
+        "cgst": 114.37,
+        "sgst": 114.37,
+        "igst": 0,
+        "round_off": 0.36,
+        "net_amount": 4804,
+        "items": [
+          {
+            "item_sync_uuid": "c044f65e-854c-441e-bbaa-ec849ad807d5",
+            "item": {
+              "name": "DGSON VM 500 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "MCUA2608",
+            "expiry": "2027-11",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 92.7,
+            "purchase_rate": 70.63,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 201.3,
+            "cgst": 5.03,
+            "sgst": 5.03,
+            "igst": 0,
+            "total_amount": 211.36
+          },
+          {
+            "item_sync_uuid": "62f29569-4097-48ef-97a5-023d0820c767",
+            "item": {
+              "name": "ROSUSON GOLD 10 CAP",
+              "company": "UNI",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "260911044",
+            "expiry": "2028-02",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 84.8,
+            "purchase_rate": 64.61,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 184.14,
+            "cgst": 4.6,
+            "sgst": 4.6,
+            "igst": 0,
+            "total_amount": 193.35
+          },
+          {
+            "item_sync_uuid": "8ef6738c-c0ac-45b3-a685-38ee0518aa3a",
+            "item": {
+              "name": "ASTHAKIND DX SYP 60ML",
+              "company": "MA",
+              "pack": "60ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "V32Z014",
+            "expiry": "2028-05",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 87.83,
+            "purchase_rate": 51.48,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 143.63,
+            "cgst": 3.59,
+            "sgst": 3.59,
+            "igst": 0,
+            "total_amount": 150.81
+          },
+          {
+            "item_sync_uuid": "40a4e8d1-78f0-4bf7-a156-372a44dc382a",
+            "item": {
+              "name": "ASTHAKIND SYP 100ML",
+              "company": "MA",
+              "pack": "1*100",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "A3AIZ023",
+            "expiry": "2028-03",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 113.43,
+            "purchase_rate": 66.48,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 185.48,
+            "cgst": 4.64,
+            "sgst": 4.64,
+            "igst": 0,
+            "total_amount": 194.75
+          },
+          {
+            "item_sync_uuid": "212f3ff2-6943-42c6-8b1b-029b4ce2a93e",
+            "item": {
+              "name": "ACBRO N TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "H8W01ABA",
+            "expiry": "2027-11",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 179,
+            "purchase_rate": 136.38,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 248.21,
+            "cgst": 6.21,
+            "sgst": 6.21,
+            "igst": 0,
+            "total_amount": 260.62
+          },
+          {
+            "item_sync_uuid": "0cfc5e40-e65e-4986-b608-ccdf12309952",
+            "item": {
+              "name": "GLODENT PASTE 70GM",
+              "company": "GRO",
+              "pack": "70GM",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "BGL26014",
+            "expiry": "2029-05",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 146,
+            "purchase_rate": 111.63,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 103.82,
+            "cgst": 2.6,
+            "sgst": 2.6,
+            "igst": 0,
+            "total_amount": 109.01
+          },
+          {
+            "item_sync_uuid": "f2717d9a-95e5-466b-a26a-d3259ddfc70f",
+            "item": {
+              "name": "HOMOCHEK CAP",
+              "company": "ALK",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "26510499",
+            "expiry": "2028-08",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 145.35,
+            "purchase_rate": 110.74,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 205.98,
+            "cgst": 5.15,
+            "sgst": 5.15,
+            "igst": 0,
+            "total_amount": 216.28
+          },
+          {
+            "item_sync_uuid": "d3e3b44c-0bdd-4686-92b8-865e909e66ac",
+            "item": {
+              "name": "AXCER 90 (BOTTLE)",
+              "company": "SUN",
+              "pack": "180",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "GTH2500CA",
+            "expiry": "2029-07",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 4611,
+            "purchase_rate": 3513.14,
+            "discount_percent": 6,
+            "gst_percent": 5,
+            "taxable_amount": 3302.35,
+            "cgst": 82.56,
+            "sgst": 82.56,
+            "igst": 0,
+            "total_amount": 3467.47
+          }
+        ]
+      },
+      "created_at": "2026-12-26 07:59:52"
+    }
+  ]
+}
