@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798259085604-4f1d92f4",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T04:24:45.604Z",
+  "changes": [
+    {
+      "sync_uuid": "459a4808-ba2f-4fe6-b158-66095a279444",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321158",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 460.28,
+        "discount_amount": 92.06,
+        "cgst": 8.77,
+        "sgst": 8.77,
+        "igst": 0,
+        "round_off": -0.22,
+        "other_amount": 0,
+        "net_amount": 368,
+        "payment_mode": "cash",
+        "paid_amount": 368,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "73b23e16-d66a-46fe-997e-8bc4d3813ea7",
+            "item": {
+              "name": "TENEFIT M TAB CD05%",
+              "company": "SYS",
+              "pack": "1*15",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 153
+            },
+            "batch_no": "PC260005",
+            "expiry": "2028-04",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 153,
+            "sale_rate": 145.71,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 116.57,
+            "cgst": 2.91,
+            "sgst": 2.91,
+            "igst": 0,
+            "total_amount": 122.4
+          },
+          {
+            "item_sync_uuid": "3a6fc6fb-76fb-43d4-8bd6-e4742cd8bf75",
+            "item": {
+              "name": "RECLIMET PG 60 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 153.64
+            },
+            "batch_no": "A09172402",
+            "expiry": "2028-01",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 153.64,
+            "sale_rate": 146.32,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 234.12,
+            "cgst": 5.85,
+            "sgst": 5.85,
+            "igst": 0,
+            "total_amount": 245.82
+          }
+        ]
+      },
+      "created_at": "2026-12-26 04:24:42"
+    }
+  ]
+}
