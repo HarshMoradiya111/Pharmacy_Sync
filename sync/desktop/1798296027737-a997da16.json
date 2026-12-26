@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798296027737-a997da16",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T14:40:27.737Z",
+  "changes": [
+    {
+      "sync_uuid": "2a4b7c1c-37e6-4657-bd5a-acb7900369ee",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321228",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 359.75,
+        "discount_amount": 71.95,
+        "cgst": 6.85,
+        "sgst": 6.85,
+        "igst": 0,
+        "round_off": 0.2,
+        "other_amount": 0,
+        "net_amount": 288,
+        "payment_mode": "cash",
+        "paid_amount": 288,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "19bf196d-c81d-453d-a26d-8c59e22247b8",
+            "item": {
+              "name": "GLUCONORM-G2 TAB",
+              "company": "LUPIN PINNACLE(2)",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 359.75
+            },
+            "batch_no": "UB00439",
+            "expiry": "2028-04",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 359.75,
+            "sale_rate": 342.62,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 274.1,
+            "cgst": 6.85,
+            "sgst": 6.85,
+            "igst": 0,
+            "total_amount": 287.8
+          }
+        ]
+      },
+      "created_at": "2026-12-26 14:40:24"
+    }
+  ]
+}
