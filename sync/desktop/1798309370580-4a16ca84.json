@@ -1,0 +1,133 @@
+{
+  "batch_id": "1798309370580-4a16ca84",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T18:22:50.581Z",
+  "changes": [
+    {
+      "sync_uuid": "ec6b5f0d-c601-4ccf-97c8-ec7ce0a66b91",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "OLD-INV-1665",
+        "customer": null,
+        "customer_name": "JAYDEEP MANSUK BHAI SAVALIYA",
+        "customer_phone": "7624044397",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-04-17",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 1552.7,
+        "discount_amount": 310.54,
+        "cgst": 29.58,
+        "sgst": 29.58,
+        "igst": 0,
+        "round_off": -0.16,
+        "other_amount": 0,
+        "net_amount": 1242,
+        "payment_mode": "cash",
+        "paid_amount": 1242,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "601c7ac8-3df0-4bdc-a3cd-359f83170293",
+            "item": {
+              "name": "GLIMISON-MP1 TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "15TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 68.55
+            },
+            "batch_no": "251011043",
+            "expiry": "2027-09",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 62.44,
+            "sale_rate": 62.44,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 95.15,
+            "cgst": 2.38,
+            "sgst": 2.38,
+            "igst": 0,
+            "total_amount": 99.9
+          },
+          {
+            "item_sync_uuid": "6519894c-3ece-4fbb-a933-66eb2141af39",
+            "item": {
+              "name": "ROSUSON-10MG TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 41.5
+            },
+            "batch_no": "240610483",
+            "expiry": "2027-09",
+            "qty_packs": 30,
+            "units_sold": 300,
+            "mrp": 41.5,
+            "sale_rate": 41.5,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 948.57,
+            "cgst": 23.71,
+            "sgst": 23.71,
+            "igst": 0,
+            "total_amount": 996
+          },
+          {
+            "item_sync_uuid": "ec909586-b5cf-48f0-ab77-5d8fd0cff507",
+            "item": {
+              "name": "TENLISON M 500 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 66.9
+            },
+            "batch_no": "25019190",
+            "expiry": "2027-08",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 60.94,
+            "sale_rate": 60.94,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 92.86,
+            "cgst": 2.32,
+            "sgst": 2.32,
+            "igst": 0,
+            "total_amount": 97.5
+          },
+          {
+            "item_sync_uuid": "ec909586-b5cf-48f0-ab77-5d8fd0cff507",
+            "item": {
+              "name": "TENLISON M 500 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 66.9
+            },
+            "batch_no": "25019190",
+            "expiry": "2027-08",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 60.94,
+            "sale_rate": 66.9,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 46.43,
+            "cgst": 1.16,
+            "sgst": 1.16,
+            "igst": 0,
+            "total_amount": 48.75
+          }
+        ]
+      },
+      "created_at": "2026-12-26 18:22:47"
+    }
+  ]
+}
