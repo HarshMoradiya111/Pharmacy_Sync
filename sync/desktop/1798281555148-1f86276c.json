@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798281555148-1f86276c",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T10:39:15.148Z",
+  "changes": [
+    {
+      "sync_uuid": "1a703d22-e73a-47cb-a6ac-02961e80f272",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321189",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 320,
+        "discount_amount": 64,
+        "cgst": 6.1,
+        "sgst": 6.1,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 256,
+        "payment_mode": "cash",
+        "paid_amount": 256,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "36b816ad-8abd-460b-baf1-fcad60350182",
+            "item": {
+              "name": "BECMOR-LOTION",
+              "company": "ARMO",
+              "pack": "50ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 160
+            },
+            "batch_no": "26E327",
+            "expiry": "2028-07",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 160,
+            "sale_rate": 152.38,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 243.81,
+            "cgst": 6.1,
+            "sgst": 6.1,
+            "igst": 0,
+            "total_amount": 256
+          }
+        ]
+      },
+      "created_at": "2026-12-26 10:39:14"
+    }
+  ]
+}
