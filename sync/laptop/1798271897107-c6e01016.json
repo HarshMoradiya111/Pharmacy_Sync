@@ -1,0 +1,176 @@
+{
+  "batch_id": "1798271897107-c6e01016",
+  "device_id": "laptop",
+  "created_at": "2026-12-26T07:58:17.107Z",
+  "changes": [
+    {
+      "sync_uuid": "e6760036-fdcc-456e-8833-c51072bd8422",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47654",
+        "supplier": {
+          "name": "AAYUSH PHARMA",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "DB-T/11556",
+        "bill_date": "2026-12-26",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 3227.64,
+        "discount_amount": 250.7,
+        "cgst": 74.42,
+        "sgst": 74.42,
+        "igst": 0,
+        "round_off": 0.21,
+        "net_amount": 3126,
+        "items": [
+          {
+            "item_sync_uuid": "c1e99411-a068-4fa5-995d-7f11964a2a2b",
+            "item": {
+              "name": "LIPICURE AS 40 CAP",
+              "company": "INTA",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "INP26",
+            "expiry": "2028-08",
+            "qty": 6,
+            "free_qty": 0,
+            "mrp": 154.6,
+            "purchase_rate": 117.79,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 643.13,
+            "cgst": 16.08,
+            "sgst": 16.08,
+            "igst": 0,
+            "total_amount": 675.29
+          },
+          {
+            "item_sync_uuid": "88b4a2c8-2f14-47cd-8088-856abb6c62be",
+            "item": {
+              "name": "RABEKIND 20 TAB",
+              "company": "MANK",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "H25Z6",
+            "expiry": "2027-12",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 81.66,
+            "purchase_rate": 62.22,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 113.24,
+            "cgst": 2.83,
+            "sgst": 2.83,
+            "igst": 0,
+            "total_amount": 118.9
+          },
+          {
+            "item_sync_uuid": "2b63fd87-e0f3-46d0-b4cc-b82704f1fae6",
+            "item": {
+              "name": "SITAPRIDE DM 500 TAB",
+              "company": "MICR",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "SDFS",
+            "expiry": "2027-08",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 222.1,
+            "purchase_rate": 169.22,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 307.98,
+            "cgst": 7.7,
+            "sgst": 7.7,
+            "igst": 0,
+            "total_amount": 323.38
+          },
+          {
+            "item_sync_uuid": "312cd837-7cb6-4f3e-831e-28f5c24790bd",
+            "item": {
+              "name": "NEBASULF POWDER",
+              "company": "PFIZER LTD.",
+              "pack": "10 GM",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "EM523",
+            "expiry": "2027-06",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 95.79,
+            "purchase_rate": 68.42,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 62.26,
+            "cgst": 1.56,
+            "sgst": 1.56,
+            "igst": 0,
+            "total_amount": 65.38
+          },
+          {
+            "item_sync_uuid": "a26119b6-6734-42fb-b967-78426663ec42",
+            "item": {
+              "name": "PHLOGAM TAB",
+              "company": "MUCOS PHARMA",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10
+            },
+            "batch_no": "CGC02",
+            "expiry": "2028-09",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 264.84,
+            "purchase_rate": 201.78,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 562.97,
+            "cgst": 14.07,
+            "sgst": 14.07,
+            "igst": 0,
+            "total_amount": 591.11
+          },
+          {
+            "item_sync_uuid": "5566b87b-898c-49bc-b050-728abbedb7fc",
+            "item": {
+              "name": "TELSAR AM TAB",
+              "company": "TORR",
+              "pack": "1*15",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "2ML3",
+            "expiry": "2028-03",
+            "qty": 6,
+            "free_qty": 0,
+            "mrp": 302.8,
+            "purchase_rate": 230.71,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 1287.36,
+            "cgst": 32.18,
+            "sgst": 32.18,
+            "igst": 0,
+            "total_amount": 1351.73
+          }
+        ]
+      },
+      "created_at": "2026-12-26 07:58:13"
+    }
+  ]
+}
