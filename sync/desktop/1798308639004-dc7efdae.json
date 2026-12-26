@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798308639004-dc7efdae",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T18:10:39.004Z",
+  "changes": [
+    {
+      "sync_uuid": "74973018-75fd-4a7e-8cb6-e9b2f367decd",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321285",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 225,
+        "discount_amount": 11.25,
+        "cgst": 11.45,
+        "sgst": 11.45,
+        "igst": 0,
+        "round_off": 0.25,
+        "other_amount": 0,
+        "net_amount": 214,
+        "payment_mode": "cash",
+        "paid_amount": 214,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "f0d34922-1a99-435d-95d5-06952d3ef418",
+            "item": {
+              "name": "BE HAIR WAX 50GM(BLUE)",
+              "company": "",
+              "pack": "0",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 225
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 225,
+            "sale_rate": 200.89,
+            "discount_percent": 5,
+            "gst_percent": 12,
+            "taxable_amount": 190.85,
+            "cgst": 11.45,
+            "sgst": 11.45,
+            "igst": 0,
+            "total_amount": 213.75
+          }
+        ]
+      },
+      "created_at": "2026-12-26 18:10:35"
+    }
+  ]
+}
