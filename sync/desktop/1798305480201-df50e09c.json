@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798305480201-df50e09c",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T17:18:00.202Z",
+  "changes": [
+    {
+      "sync_uuid": "c9c7a958-9d99-47ca-a8a9-d7e56a40f2f4",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321274",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 51,
+        "discount_amount": 10.2,
+        "cgst": 0.97,
+        "sgst": 0.97,
+        "igst": 0,
+        "round_off": 0.2,
+        "other_amount": 0,
+        "net_amount": 41,
+        "payment_mode": "cash",
+        "paid_amount": 41,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "aa860f6c-6813-499a-b016-de32f26ff0b4",
+            "item": {
+              "name": "CYRA-D CAP",
+              "company": "SYSTOPIC LAB.PVT.LTD.",
+              "pack": "10CAP",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 51
+            },
+            "batch_no": "3CD0701",
+            "expiry": "2028-02",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 51,
+            "sale_rate": 51,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 38.86,
+            "cgst": 0.97,
+            "sgst": 0.97,
+            "igst": 0,
+            "total_amount": 40.8
+          }
+        ]
+      },
+      "created_at": "2026-12-26 17:17:57"
+    }
+  ]
+}
