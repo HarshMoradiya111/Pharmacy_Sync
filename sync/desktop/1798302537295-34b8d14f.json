@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798302537295-34b8d14f",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T16:28:57.295Z",
+  "changes": [
+    {
+      "sync_uuid": "7c88afd1-9f27-49f0-a394-c564dc7d4452",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321257",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 120,
+        "discount_amount": 6,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 114,
+        "payment_mode": "cash",
+        "paid_amount": 114,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "4dc0133d-a326-4123-b3a8-a228c0c5dea0",
+            "item": {
+              "name": "VIVEL SOAP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 120
+            },
+            "batch_no": "123 (120)",
+            "expiry": "2029-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 120,
+            "sale_rate": 120,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 114,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 114
+          }
+        ]
+      },
+      "created_at": "2026-12-26 16:28:54"
+    }
+  ]
+}
