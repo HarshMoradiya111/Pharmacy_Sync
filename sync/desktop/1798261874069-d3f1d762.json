@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798261874069-d3f1d762",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T05:11:14.069Z",
+  "changes": [
+    {
+      "sync_uuid": "5d2e6e88-2955-4d40-8cbb-200f3977f599",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321160",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 182,
+        "discount_amount": 24.6,
+        "cgst": 5.5,
+        "sgst": 5.5,
+        "igst": 0,
+        "round_off": -0.4,
+        "other_amount": 0,
+        "net_amount": 157,
+        "payment_mode": "cash",
+        "paid_amount": 157,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "3022a76e-3933-4416-a62c-24dcefe4a836",
+            "item": {
+              "name": "TELMIRIDE-AM TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 41
+            },
+            "batch_no": "240610557",
+            "expiry": "2028-08",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 41,
+            "sale_rate": 39.05,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 93.71,
+            "cgst": 2.34,
+            "sgst": 2.34,
+            "igst": 0,
+            "total_amount": 98.4
+          },
+          {
+            "item_sync_uuid": "0bdf77e2-a035-47ca-a16c-9858eb6e26d5",
+            "item": {
+              "name": "EV SCRUB (S) 25 G",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 59
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 59,
+            "sale_rate": 52.68,
+            "discount_percent": 0,
+            "gst_percent": 12,
+            "taxable_amount": 52.68,
+            "cgst": 3.16,
+            "sgst": 3.16,
+            "igst": 0,
+            "total_amount": 59
+          }
+        ]
+      },
+      "created_at": "2026-12-26 05:11:11"
+    }
+  ]
+}
