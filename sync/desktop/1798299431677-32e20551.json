@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798299431677-32e20551",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T15:37:11.678Z",
+  "changes": [
+    {
+      "sync_uuid": "b83c6de9-35c4-42aa-9ab0-db88930ecc31",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321242",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 237.82,
+        "discount_amount": 47.56,
+        "cgst": 4.53,
+        "sgst": 4.53,
+        "igst": 0,
+        "round_off": -0.26,
+        "other_amount": 0,
+        "net_amount": 190,
+        "payment_mode": "cash",
+        "paid_amount": 190,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "722345f8-2ad8-4ed6-a8ad-48ab93f0d081",
+            "item": {
+              "name": "ITRALASE 200 CAP",
+              "company": "CIPLA LTD",
+              "pack": "7CAP",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 237.82
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-02",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 237.82,
+            "sale_rate": 226.5,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 181.2,
+            "cgst": 4.53,
+            "sgst": 4.53,
+            "igst": 0,
+            "total_amount": 190.26
+          }
+        ]
+      },
+      "created_at": "2026-12-26 15:37:08"
+    }
+  ]
+}
