@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798266446052-47ef7250",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T06:27:26.052Z",
+  "changes": [
+    {
+      "sync_uuid": "f290126c-a60e-411e-ba27-1b9aa6a03c4c",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321172",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 299,
+        "discount_amount": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 299,
+        "payment_mode": "cash",
+        "paid_amount": 299,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "ed06ed28-b380-4f27-93a8-5b8e7b47c355",
+            "item": {
+              "name": "WAX POWDER",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 299
+            },
+            "batch_no": "01020",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 299,
+            "sale_rate": 299,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 299,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 299
+          }
+        ]
+      },
+      "created_at": "2026-12-26 06:27:23"
+    }
+  ]
+}
