@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798257328397-b58bd7f6",
+  "device_id": "desktop",
+  "created_at": "2026-12-26T03:55:28.398Z",
+  "changes": [
+    {
+      "sync_uuid": "73db69cd-537a-4f1b-9b41-c52d0f2a9d98",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321156",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-26",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 749,
+        "discount_amount": 74.9,
+        "cgst": 16.05,
+        "sgst": 16.05,
+        "igst": 0,
+        "round_off": -0.1,
+        "other_amount": 0,
+        "net_amount": 674,
+        "payment_mode": "cash",
+        "paid_amount": 674,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "dcccdb7d-1879-402c-a667-8b0d82351e19",
+            "item": {
+              "name": "GALACT GRANULES",
+              "company": "EMCURE PHARMA.LTD.",
+              "pack": "200 GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 749
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 749,
+            "sale_rate": 713.33,
+            "discount_percent": 10,
+            "gst_percent": 5,
+            "taxable_amount": 642,
+            "cgst": 16.05,
+            "sgst": 16.05,
+            "igst": 0,
+            "total_amount": 674.1
+          }
+        ]
+      },
+      "created_at": "2026-12-26 03:55:25"
+    }
+  ]
+}
