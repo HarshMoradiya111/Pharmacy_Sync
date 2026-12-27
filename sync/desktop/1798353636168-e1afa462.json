@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798353636168-e1afa462",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T06:40:36.168Z",
+  "changes": [
+    {
+      "sync_uuid": "341e8124-7113-40e3-bfd8-13f1b581f78d",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321311",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 155,
+        "discount_amount": 7.75,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": -0.25,
+        "other_amount": 0,
+        "net_amount": 147,
+        "payment_mode": "cash",
+        "paid_amount": 147,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "b9604800-d411-47cb-8ece-b949e2937be8",
+            "item": {
+              "name": "LIFEBOY S0AP 125 GM",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "5",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 155
+            },
+            "batch_no": "MRP-155",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 155,
+            "sale_rate": 155,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 147.25,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 147.25
+          }
+        ]
+      },
+      "created_at": "2026-12-27 06:40:33"
+    }
+  ]
+}
