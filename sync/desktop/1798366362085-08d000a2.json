@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798366362085-08d000a2",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T10:12:42.085Z",
+  "changes": [
+    {
+      "sync_uuid": "e45e6f02-4d1c-4727-baef-e5edf51b088a",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321335",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 115,
+        "discount_amount": 23,
+        "cgst": 2.19,
+        "sgst": 2.19,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 92,
+        "payment_mode": "cash",
+        "paid_amount": 92,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "5e6f2e24-7731-494b-98d7-be0e8b59fa34",
+            "item": {
+              "name": "SITASON DM 500 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 115
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-05",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 115,
+            "sale_rate": 109.52,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 87.62,
+            "cgst": 2.19,
+            "sgst": 2.19,
+            "igst": 0,
+            "total_amount": 92
+          }
+        ]
+      },
+      "created_at": "2026-12-27 10:12:39"
+    }
+  ]
+}
