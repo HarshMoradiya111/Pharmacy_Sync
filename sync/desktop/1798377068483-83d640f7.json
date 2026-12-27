@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798377068483-83d640f7",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T13:11:08.483Z",
+  "changes": [
+    {
+      "sync_uuid": "f01e830f-b001-444f-8879-833efaa76855",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321372",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 85,
+        "discount_amount": 4.25,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0.25,
+        "other_amount": 0,
+        "net_amount": 81,
+        "payment_mode": "cash",
+        "paid_amount": 81,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "b2e24247-4b1b-450a-8262-b2c6e385d3b0",
+            "item": {
+              "name": "NIVEA BO.LOT.EX.WHT.CELL.RE(75ML)",
+              "company": "NIVEA INDIA PVT. LTD.",
+              "pack": "75ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 115
+            },
+            "batch_no": "123",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 85,
+            "sale_rate": 85,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 80.75,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 80.75
+          }
+        ]
+      },
+      "created_at": "2026-12-27 13:11:06"
+    }
+  ]
+}
