@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798376544922-f609d48e",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T13:02:24.922Z",
+  "changes": [
+    {
+      "sync_uuid": "17e0553c-9c43-48fa-92e4-fbd3c1a9dca4",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321369",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 178.12,
+        "discount_amount": 35.62,
+        "cgst": 3.39,
+        "sgst": 3.39,
+        "igst": 0,
+        "round_off": -0.5,
+        "other_amount": 0,
+        "net_amount": 142,
+        "payment_mode": "cash",
+        "paid_amount": 142,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "1abb5031-f545-4a10-977e-391e2ce7e092",
+            "item": {
+              "name": "WORMIPAR SYP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 95
+            },
+            "batch_no": "W 04",
+            "expiry": "2027-04",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 89.06,
+            "sale_rate": 84.82,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 135.71,
+            "cgst": 3.39,
+            "sgst": 3.39,
+            "igst": 0,
+            "total_amount": 142.5
+          }
+        ]
+      },
+      "created_at": "2026-12-27 13:02:22"
+    }
+  ]
+}
