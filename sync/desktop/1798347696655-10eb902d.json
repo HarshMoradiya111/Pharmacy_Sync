@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798347696655-10eb902d",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T05:01:36.656Z",
+  "changes": [
+    {
+      "sync_uuid": "5d999273-a87b-4e85-b32f-f7dfd1060034",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321294",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 81.85,
+        "discount_amount": 5.94,
+        "cgst": 1.81,
+        "sgst": 1.81,
+        "igst": 0,
+        "round_off": 0.09,
+        "other_amount": 0,
+        "net_amount": 76,
+        "payment_mode": "cash",
+        "paid_amount": 76,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "8c06a79d-0234-490c-ab74-c98ee7152f18",
+            "item": {
+              "name": "OPOX 200 TAB",
+              "company": "HETERO",
+              "pack": "1X10-TAE",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 148.5
+            },
+            "batch_no": "HH2602066",
+            "expiry": "2028-01",
+            "qty_packs": 0,
+            "units_sold": 0.4,
+            "mrp": 148.5,
+            "sale_rate": 141.43,
+            "discount_percent": 10,
+            "gst_percent": 5,
+            "taxable_amount": 50.91,
+            "cgst": 1.27,
+            "sgst": 1.27,
+            "igst": 0,
+            "total_amount": 53.46
+          },
+          {
+            "item_sync_uuid": "38b3c25e-1f10-4014-b178-c0936edbc595",
+            "item": {
+              "name": "WIKORYL TAB",
+              "company": "ALEMBIC LIMITED",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 15,
+              "mrp": 86.44
+            },
+            "batch_no": "2508000227",
+            "expiry": "2027-01",
+            "qty_packs": 0,
+            "units_sold": 4,
+            "mrp": 84.2,
+            "sale_rate": 80.19,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 21.38,
+            "cgst": 0.53,
+            "sgst": 0.53,
+            "igst": 0,
+            "total_amount": 22.45
+          }
+        ]
+      },
+      "created_at": "2026-12-27 05:01:34"
+    }
+  ]
+}
