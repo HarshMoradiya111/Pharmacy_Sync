@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798392080616-73bd06b7",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T17:21:20.616Z",
+  "changes": [
+    {
+      "sync_uuid": "9cdfc5d2-83eb-40dc-b3fd-fa5bd93620f4",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321426",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 113.43,
+        "discount_amount": 22.69,
+        "cgst": 2.16,
+        "sgst": 2.16,
+        "igst": 0,
+        "round_off": 0.26,
+        "other_amount": 0,
+        "net_amount": 91,
+        "payment_mode": "cash",
+        "paid_amount": 91,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "5f8c82ee-21af-41bb-9312-591413ce738d",
+            "item": {
+              "name": "ASTHAKIND-DX 100ML SYP",
+              "company": "MA",
+              "pack": "100ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 113.43
+            },
+            "batch_no": "V22Z122",
+            "expiry": "2028-05",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 113.43,
+            "sale_rate": 108.03,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 86.42,
+            "cgst": 2.16,
+            "sgst": 2.16,
+            "igst": 0,
+            "total_amount": 90.74
+          }
+        ]
+      },
+      "created_at": "2026-12-27 17:21:18"
+    }
+  ]
+}
