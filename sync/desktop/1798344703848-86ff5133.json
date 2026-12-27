@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798344703848-86ff5133",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T04:11:43.849Z",
+  "changes": [
+    {
+      "sync_uuid": "16f9fe84-0764-4726-94a9-1fc03229ade5",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321292",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 232.32,
+        "discount_amount": 46.46,
+        "cgst": 4.43,
+        "sgst": 4.43,
+        "igst": 0,
+        "round_off": 0.14,
+        "other_amount": 0,
+        "net_amount": 186,
+        "payment_mode": "cash",
+        "paid_amount": 186,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "bd6f30ba-20ef-4137-988d-012daaff2c71",
+            "item": {
+              "name": "ATEN 50MG TAB",
+              "company": "ZYDUS CADILA",
+              "pack": "14 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 38.72
+            },
+            "batch_no": "I302010",
+            "expiry": "2029-03",
+            "qty_packs": 6,
+            "units_sold": 6,
+            "mrp": 38.72,
+            "sale_rate": 36.88,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 177.01,
+            "cgst": 4.43,
+            "sgst": 4.43,
+            "igst": 0,
+            "total_amount": 185.86
+          }
+        ]
+      },
+      "created_at": "2026-12-27 04:11:41"
+    }
+  ]
+}
