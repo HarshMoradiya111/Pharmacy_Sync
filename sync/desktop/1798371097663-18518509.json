@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798371097663-18518509",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T11:31:37.663Z",
+  "changes": [
+    {
+      "sync_uuid": "e3d0e96d-ede8-445c-b88b-d308fd604828",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321344",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 60,
+        "discount_amount": 3,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 57,
+        "payment_mode": "cash",
+        "paid_amount": 57,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "4b2ea153-b083-4c32-862c-250fac98fbc6",
+            "item": {
+              "name": "MEGHA MEHNDI",
+              "company": "GENERAL",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 60
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 60,
+            "sale_rate": 60,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 57,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 57
+          }
+        ]
+      },
+      "created_at": "2026-12-27 11:31:35"
+    }
+  ]
+}
