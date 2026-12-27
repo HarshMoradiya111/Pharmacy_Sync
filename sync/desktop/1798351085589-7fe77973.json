@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798351085589-7fe77973",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T05:58:05.589Z",
+  "changes": [
+    {
+      "sync_uuid": "360c5b11-1ba5-4e25-8cb2-d89f19340ff5",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321302",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 75.53,
+        "discount_amount": 15.11,
+        "cgst": 1.44,
+        "sgst": 1.44,
+        "igst": 0,
+        "round_off": -0.42,
+        "other_amount": 0,
+        "net_amount": 60,
+        "payment_mode": "cash",
+        "paid_amount": 60,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "462be2db-a7b8-4acf-abdd-78bdd881d180",
+            "item": {
+              "name": "AZICIP-500MG TAB",
+              "company": "CIPLA LTD",
+              "pack": "3TAB",
+              "gst_percent": 5,
+              "units_per_pack": 3,
+              "mrp": 75.53
+            },
+            "batch_no": "0730056",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 3,
+            "mrp": 75.53,
+            "sale_rate": 71.93,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 57.55,
+            "cgst": 1.44,
+            "sgst": 1.44,
+            "igst": 0,
+            "total_amount": 60.42
+          }
+        ]
+      },
+      "created_at": "2026-12-27 05:58:03"
+    }
+  ]
+}
