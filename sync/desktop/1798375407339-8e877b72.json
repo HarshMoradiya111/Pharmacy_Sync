@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798375407339-8e877b72",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T12:43:27.339Z",
+  "changes": [
+    {
+      "sync_uuid": "816bc801-00a3-4bca-b108-6f615d186a6e",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321363",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 190,
+        "discount_amount": 9.5,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0.5,
+        "other_amount": 0,
+        "net_amount": 181,
+        "payment_mode": "cash",
+        "paid_amount": 181,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "d320a941-a074-4899-a734-5a29671bf4e0",
+            "item": {
+              "name": "VASELIN BODY LOTION 100ML",
+              "company": "HINDUSTAN UNILEVER LTD.",
+              "pack": "100 ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 190
+            },
+            "batch_no": "MRP-190",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 190,
+            "sale_rate": 190,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 180.5,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 180.5
+          }
+        ]
+      },
+      "created_at": "2026-12-27 12:43:21"
+    }
+  ]
+}
