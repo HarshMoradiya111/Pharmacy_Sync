@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798375748396-6332b101",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T12:49:08.396Z",
+  "changes": [
+    {
+      "sync_uuid": "b455a730-3fd8-4b0e-89ef-db5540d316af",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321365",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 14.06,
+        "discount_amount": 2.81,
+        "cgst": 0.27,
+        "sgst": 0.27,
+        "igst": 0,
+        "round_off": -0.25,
+        "other_amount": 0,
+        "net_amount": 11,
+        "payment_mode": "cash",
+        "paid_amount": 11,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "0a0ddad9-9756-4512-9cbe-bd4829be121b",
+            "item": {
+              "name": "STEMETIL-MD TAB",
+              "company": "NICHOLAS PIRAMAL INDIA LIMITED",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 15,
+              "mrp": 195.91
+            },
+            "batch_no": "123 (70.31)",
+            "expiry": "1000-01",
+            "qty_packs": 0,
+            "units_sold": 3,
+            "mrp": 70.31,
+            "sale_rate": 66.96,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 10.71,
+            "cgst": 0.27,
+            "sgst": 0.27,
+            "igst": 0,
+            "total_amount": 11.25
+          }
+        ]
+      },
+      "created_at": "2026-12-27 12:49:06"
+    }
+  ]
+}
