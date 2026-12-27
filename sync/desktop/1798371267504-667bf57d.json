@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798371267504-667bf57d",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T11:34:27.504Z",
+  "changes": [
+    {
+      "sync_uuid": "5f110dbf-dacc-4b49-8114-eb99f88ce1b5",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321347",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 145.31,
+        "discount_amount": 7.27,
+        "cgst": 3.29,
+        "sgst": 3.29,
+        "igst": 0,
+        "round_off": -0.04,
+        "other_amount": 0,
+        "net_amount": 138,
+        "payment_mode": "cash",
+        "paid_amount": 138,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "236e210f-8181-4d1a-aa93-806008264c19",
+            "item": {
+              "name": "AMOL-VEDIC ISABGOL",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 145.31
+            },
+            "batch_no": "UGP-2540",
+            "expiry": "2027-11",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 145.31,
+            "sale_rate": 138.39,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 131.47,
+            "cgst": 3.29,
+            "sgst": 3.29,
+            "igst": 0,
+            "total_amount": 138.04
+          }
+        ]
+      },
+      "created_at": "2026-12-27 11:34:24"
+    }
+  ]
+}
