@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798342410791-0ffae087",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T03:33:30.792Z",
+  "changes": [
+    {
+      "sync_uuid": "69a7c4be-c6b4-4873-b8e2-3cdcb1ebb6d2",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321290",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 190.31,
+        "discount_amount": 38.06,
+        "cgst": 3.62,
+        "sgst": 3.62,
+        "igst": 0,
+        "round_off": -0.25,
+        "other_amount": 0,
+        "net_amount": 152,
+        "payment_mode": "cash",
+        "paid_amount": 152,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "97c95ccb-25fb-4f0a-89f2-5cbc949ed1de",
+            "item": {
+              "name": "ATEN AM TAB",
+              "company": "ZYDUS CADILA",
+              "pack": "14 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 14,
+              "mrp": 190.31
+            },
+            "batch_no": "I302866",
+            "expiry": "2027-11",
+            "qty_packs": 1,
+            "units_sold": 14,
+            "mrp": 190.31,
+            "sale_rate": 181.25,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 145,
+            "cgst": 3.62,
+            "sgst": 3.62,
+            "igst": 0,
+            "total_amount": 152.25
+          }
+        ]
+      },
+      "created_at": "2026-12-27 03:33:27"
+    }
+  ]
+}
