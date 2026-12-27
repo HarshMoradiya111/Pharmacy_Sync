@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798385310083-5ccd2a7e",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T15:28:30.083Z",
+  "changes": [
+    {
+      "sync_uuid": "cd234f63-ff3b-4e78-bc36-606689c57558",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321409",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 126.5,
+        "discount_amount": 25.3,
+        "cgst": 2.41,
+        "sgst": 2.41,
+        "igst": 0,
+        "round_off": -0.2,
+        "other_amount": 0,
+        "net_amount": 101,
+        "payment_mode": "cash",
+        "paid_amount": 101,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "c059601e-6f3d-4aa9-8b82-87606a27682b",
+            "item": {
+              "name": "DYNAPAR TAB",
+              "company": "TROIKAA LABORATORIES.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 15,
+              "mrp": 126.5
+            },
+            "batch_no": "D150H210",
+            "expiry": "2028-06",
+            "qty_packs": 1,
+            "units_sold": 15,
+            "mrp": 126.5,
+            "sale_rate": 120.48,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 96.38,
+            "cgst": 2.41,
+            "sgst": 2.41,
+            "igst": 0,
+            "total_amount": 101.2
+          }
+        ]
+      },
+      "created_at": "2026-12-27 15:28:27"
+    }
+  ]
+}
