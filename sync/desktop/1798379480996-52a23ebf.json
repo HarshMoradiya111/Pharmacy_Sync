@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798379480996-52a23ebf",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T13:51:20.996Z",
+  "changes": [
+    {
+      "sync_uuid": "6bbfc889-98ef-4a5c-98a4-4301285dd926",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321384",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 339.85,
+        "discount_amount": 67.97,
+        "cgst": 6.47,
+        "sgst": 6.47,
+        "igst": 0,
+        "round_off": 0.12,
+        "other_amount": 0,
+        "net_amount": 272,
+        "payment_mode": "cash",
+        "paid_amount": 272,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "0bd0694b-15a7-43f6-b6af-0b1c69d942c1",
+            "item": {
+              "name": "TELMIRIDE-TRIO 12.5 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 67.97
+            },
+            "batch_no": "240710595",
+            "expiry": "2028-04",
+            "qty_packs": 5,
+            "units_sold": 5,
+            "mrp": 67.97,
+            "sale_rate": 64.73,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 258.93,
+            "cgst": 6.47,
+            "sgst": 6.47,
+            "igst": 0,
+            "total_amount": 271.88
+          }
+        ]
+      },
+      "created_at": "2026-12-27 13:51:17"
+    }
+  ]
+}
