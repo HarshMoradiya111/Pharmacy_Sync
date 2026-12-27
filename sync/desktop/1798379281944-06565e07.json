@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798379281944-06565e07",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T13:48:01.944Z",
+  "changes": [
+    {
+      "sync_uuid": "5c22f29f-de6c-4ab0-9c74-9d47d8f92847",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321383",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 272.63,
+        "discount_amount": 54.53,
+        "cgst": 5.19,
+        "sgst": 5.19,
+        "igst": 0,
+        "round_off": -0.1,
+        "other_amount": 0,
+        "net_amount": 218,
+        "payment_mode": "cash",
+        "paid_amount": 218,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "eb08d3d6-2e7f-4fbd-9295-a7978ea45940",
+            "item": {
+              "name": "DANFREE SHAMPOO",
+              "company": "ALBATROSS PHARMA",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 272.63
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 272.63,
+            "sale_rate": 259.65,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 207.72,
+            "cgst": 5.19,
+            "sgst": 5.19,
+            "igst": 0,
+            "total_amount": 218.1
+          }
+        ]
+      },
+      "created_at": "2026-12-27 13:47:59"
+    }
+  ]
+}
