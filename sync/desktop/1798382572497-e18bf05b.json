@@ -1,0 +1,133 @@
+{
+  "batch_id": "1798382572497-e18bf05b",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T14:42:52.497Z",
+  "changes": [
+    {
+      "sync_uuid": "f514d273-01a2-422d-bca4-1e99e6974f7f",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321396",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 1276.42,
+        "discount_amount": 174.56,
+        "cgst": 16.28,
+        "sgst": 16.28,
+        "igst": 0,
+        "round_off": 0.14,
+        "other_amount": 0,
+        "net_amount": 1102,
+        "payment_mode": "cash",
+        "paid_amount": 1102,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "317c9418-fbc5-4a0c-85a2-7ff382ab2dd0",
+            "item": {
+              "name": "TAH-40MG TAB",
+              "company": "INTAS PHRMACEUTICALS LTD",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 315.94
+            },
+            "batch_no": "N2504012",
+            "expiry": "2028-11",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 315.94,
+            "sale_rate": 300.9,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 481.43,
+            "cgst": 12.04,
+            "sgst": 12.04,
+            "igst": 0,
+            "total_amount": 505.5
+          },
+          {
+            "item_sync_uuid": "f03efe15-a580-419b-a689-6d3ab0b9b529",
+            "item": {
+              "name": "*&CODISTAR SYRUP 100ML",
+              "company": "MANKIND PHARMACEUTICALS",
+              "pack": "100 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 174.54
+            },
+            "batch_no": "Y9ALX029",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 174.54,
+            "sale_rate": 166.23,
+            "discount_percent": 15,
+            "gst_percent": 5,
+            "taxable_amount": 141.29,
+            "cgst": 3.53,
+            "sgst": 3.53,
+            "igst": 0,
+            "total_amount": 148.36
+          },
+          {
+            "item_sync_uuid": "c9068c2f-4216-4bdf-80e8-0bebebf8d1e1",
+            "item": {
+              "name": "COLGATE VISIBLE PURPLE 440",
+              "company": "",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 440
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 440,
+            "sale_rate": 440,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 418,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 418
+          },
+          {
+            "item_sync_uuid": "7aca114a-5c31-4858-863d-97c63d832552",
+            "item": {
+              "name": "NIDHI VATI",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 25
+            },
+            "batch_no": "123",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 30,
+            "sale_rate": 28.57,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 28.57,
+            "cgst": 0.71,
+            "sgst": 0.71,
+            "igst": 0,
+            "total_amount": 30
+          }
+        ]
+      },
+      "created_at": "2026-12-27 14:42:49"
+    }
+  ]
+}
