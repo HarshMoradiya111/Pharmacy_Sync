@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798386426895-4e340c93",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T15:47:06.895Z",
+  "changes": [
+    {
+      "sync_uuid": "e22e00b6-4ed5-4d8b-ace5-bc53636c89ed",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321414",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 160,
+        "discount_amount": 16,
+        "cgst": 3.43,
+        "sgst": 3.43,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 144,
+        "payment_mode": "cash",
+        "paid_amount": 144,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "66f8bae9-4a0e-4718-8501-dc34639b1743",
+            "item": {
+              "name": "PRO KF PASTE 125GM",
+              "company": "DOL",
+              "pack": "125GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 160
+            },
+            "batch_no": "T066",
+            "expiry": "2028-07",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 160,
+            "sale_rate": 152.38,
+            "discount_percent": 10,
+            "gst_percent": 5,
+            "taxable_amount": 137.14,
+            "cgst": 3.43,
+            "sgst": 3.43,
+            "igst": 0,
+            "total_amount": 144
+          }
+        ]
+      },
+      "created_at": "2026-12-27 15:47:04"
+    }
+  ]
+}
