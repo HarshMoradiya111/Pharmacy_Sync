@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798348961828-814ab739",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T05:22:41.828Z",
+  "changes": [
+    {
+      "sync_uuid": "36345eb8-32b9-4930-b188-3b001fccc1e7",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321296",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 32.47,
+        "discount_amount": 0,
+        "cgst": 0.77,
+        "sgst": 0.77,
+        "igst": 0,
+        "round_off": -0.47,
+        "other_amount": 0,
+        "net_amount": 32,
+        "payment_mode": "cash",
+        "paid_amount": 32,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "0d06dbea-4a69-4769-ac86-0735f27f1ecd",
+            "item": {
+              "name": "FOLVITE-TAB",
+              "company": "WYETH LIMITED",
+              "pack": "45 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 45,
+              "mrp": 73.05
+            },
+            "batch_no": "LY0835",
+            "expiry": "2027-02",
+            "qty_packs": 0,
+            "units_sold": 20,
+            "mrp": 73.05,
+            "sale_rate": 69.57,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 30.92,
+            "cgst": 0.77,
+            "sgst": 0.77,
+            "igst": 0,
+            "total_amount": 32.47
+          }
+        ]
+      },
+      "created_at": "2026-12-27 05:22:39"
+    }
+  ]
+}
