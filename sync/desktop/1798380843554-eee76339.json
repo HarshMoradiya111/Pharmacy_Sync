@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798380843554-eee76339",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T14:14:03.554Z",
+  "changes": [
+    {
+      "sync_uuid": "07fe5ce8-f18d-4aab-b80a-b760b8991926",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321391",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 366.92,
+        "discount_amount": 73.38,
+        "cgst": 6.99,
+        "sgst": 6.99,
+        "igst": 0,
+        "round_off": 0.46,
+        "other_amount": 0,
+        "net_amount": 294,
+        "payment_mode": "cash",
+        "paid_amount": 294,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "59a53d4e-e489-4af3-80c6-059b3593d198",
+            "item": {
+              "name": "SOBISIS TAB",
+              "company": "LA RENON HEALTHCARE PVT. LTD.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 136.87
+            },
+            "batch_no": "D224460",
+            "expiry": "2027-04",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 136.87,
+            "sale_rate": 130.35,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 104.28,
+            "cgst": 2.61,
+            "sgst": 2.61,
+            "igst": 0,
+            "total_amount": 109.5
+          },
+          {
+            "item_sync_uuid": "e409669d-5f36-4c1f-b01e-01e4f501ab47",
+            "item": {
+              "name": "DYTOR-20MG TAB",
+              "company": "CIPLA LTD",
+              "pack": "1O TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 230.05
+            },
+            "batch_no": "000",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 230.05,
+            "sale_rate": 219.1,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 175.28,
+            "cgst": 4.38,
+            "sgst": 4.38,
+            "igst": 0,
+            "total_amount": 184.04
+          }
+        ]
+      },
+      "created_at": "2026-12-27 14:14:01"
+    }
+  ]
+}
