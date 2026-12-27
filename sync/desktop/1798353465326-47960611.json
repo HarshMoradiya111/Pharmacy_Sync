@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798353465326-47960611",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T06:37:45.327Z",
+  "changes": [
+    {
+      "sync_uuid": "4a576fcc-bb68-47c5-aab6-42ad423efd2f",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321309",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 1357.13,
+        "discount_amount": 156.53,
+        "cgst": 82.84,
+        "sgst": 82.84,
+        "igst": 0,
+        "round_off": 0.4,
+        "other_amount": 0,
+        "net_amount": 1201,
+        "payment_mode": "cash",
+        "paid_amount": 1201,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "0af8752c-cfa0-49b3-8efe-1cd202258039",
+            "item": {
+              "name": "AZEE-500MG TAB",
+              "company": "PROTEC (CIPLA)",
+              "pack": "3 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 5,
+              "mrp": 125.88
+            },
+            "batch_no": "5SN2016",
+            "expiry": "2029-08",
+            "qty_packs": 1,
+            "units_sold": 5,
+            "mrp": 126.71,
+            "sale_rate": 120.68,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 96.54,
+            "cgst": 2.41,
+            "sgst": 2.41,
+            "igst": 0,
+            "total_amount": 101.37
+          },
+          {
+            "item_sync_uuid": "855d63bf-386f-414a-b5e0-8ee8a19d5e30",
+            "item": {
+              "name": "MONTAIR-LC TAB",
+              "company": "CIPLA LTD",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 15,
+              "mrp": 419.79
+            },
+            "batch_no": "AFB21M09",
+            "expiry": "2027-04",
+            "qty_packs": 0,
+            "units_sold": 3,
+            "mrp": 407.08,
+            "sale_rate": 387.7,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 62.03,
+            "cgst": 1.55,
+            "sgst": 1.55,
+            "igst": 0,
+            "total_amount": 65.13
+          },
+          {
+            "item_sync_uuid": "93505c47-6698-45be-947b-34f331f2494b",
+            "item": {
+              "name": "CETAPHIL CLEAN LOT(250ML)",
+              "company": "GALDERMA INDIA LAB.",
+              "pack": "250ML",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 1149
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 1149,
+            "sale_rate": 973.73,
+            "discount_percent": 10,
+            "gst_percent": 18,
+            "taxable_amount": 876.36,
+            "cgst": 78.87,
+            "sgst": 78.87,
+            "igst": 0,
+            "total_amount": 1034.1
+          }
+        ]
+      },
+      "created_at": "2026-12-27 06:37:42"
+    }
+  ]
+}
