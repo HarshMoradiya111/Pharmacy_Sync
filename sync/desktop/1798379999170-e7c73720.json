@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798379999170-e7c73720",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T13:59:59.170Z",
+  "changes": [
+    {
+      "sync_uuid": "a2b04883-9e06-4fdb-92bf-287fb57a9c49",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321387",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 242,
+        "discount_amount": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 242,
+        "payment_mode": "cash",
+        "paid_amount": 242,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "bc8b98f6-8856-4fd7-a913-2ff747357fab",
+            "item": {
+              "name": "DOVE POUCH",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 16,
+              "mrp": 32
+            },
+            "batch_no": "123",
+            "expiry": "2027-01",
+            "qty_packs": 0,
+            "units_sold": 96,
+            "mrp": 32,
+            "sale_rate": 32,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 192,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 192
+          },
+          {
+            "item_sync_uuid": "21de70a3-2142-4652-922a-d7d3ff2dfcb7",
+            "item": {
+              "name": "LOTUS BRUS",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 50
+            },
+            "batch_no": "123",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 50,
+            "sale_rate": 50,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 50,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 50
+          }
+        ]
+      },
+      "created_at": "2026-12-27 13:59:56"
+    }
+  ]
+}
