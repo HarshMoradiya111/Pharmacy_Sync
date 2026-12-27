@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798361625455-c446948d",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T08:53:45.455Z",
+  "changes": [
+    {
+      "sync_uuid": "54615693-69c8-4b7c-9b1b-d3f4ef65fae6",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321331",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 79,
+        "discount_amount": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 79,
+        "payment_mode": "cash",
+        "paid_amount": 79,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "bd89a51c-5052-4c7d-b982-c2c64dbb8562",
+            "item": {
+              "name": "COLIN-CLEANER 250ML",
+              "company": "RECKITT BENCKISER (INDIA) LTD.",
+              "pack": "250ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 120
+            },
+            "batch_no": "MRP-79",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 79,
+            "sale_rate": 79,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 79,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 79
+          }
+        ]
+      },
+      "created_at": "2026-12-27 08:53:42"
+    }
+  ]
+}
