@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798379930869-2f5beecc",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T13:58:50.870Z",
+  "changes": [
+    {
+      "sync_uuid": "6a732b59-5b44-4dec-ab91-1378072dc6c4",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321386",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 48,
+        "discount_amount": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 48,
+        "payment_mode": "cash",
+        "paid_amount": 48,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "ef2ef442-f2f5-4d0d-a6dd-b367f02c7de2",
+            "item": {
+              "name": "JOHNSON BABY SOAP 75GM",
+              "company": "J&J COSMETICS",
+              "pack": "75GM",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 48
+            },
+            "batch_no": "MRP-48",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 48,
+            "sale_rate": 48,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 48,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 48
+          }
+        ]
+      },
+      "created_at": "2026-12-27 13:58:47"
+    }
+  ]
+}
