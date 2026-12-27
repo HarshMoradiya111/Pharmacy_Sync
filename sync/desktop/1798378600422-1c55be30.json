@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798378600422-1c55be30",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T13:36:40.422Z",
+  "changes": [
+    {
+      "sync_uuid": "72e2b4da-ea0a-4a08-a4bb-0d5e66e9b0aa",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321380",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 364,
+        "discount_amount": 72.8,
+        "cgst": 6.93,
+        "sgst": 6.93,
+        "igst": 0,
+        "round_off": -0.2,
+        "other_amount": 0,
+        "net_amount": 291,
+        "payment_mode": "cash",
+        "paid_amount": 291,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "a4275834-e835-4af3-8c56-899d5335df61",
+            "item": {
+              "name": "MELACARE-FORTE CREAM",
+              "company": "AJANTA PHARMA PVT.LTD",
+              "pack": "15GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 364
+            },
+            "batch_no": "B952",
+            "expiry": "2027-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 364,
+            "sale_rate": 346.67,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 277.33,
+            "cgst": 6.93,
+            "sgst": 6.93,
+            "igst": 0,
+            "total_amount": 291.2
+          }
+        ]
+      },
+      "created_at": "2026-12-27 13:36:37"
+    }
+  ]
+}
