@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798380194186-b1fad9ac",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T14:03:14.186Z",
+  "changes": [
+    {
+      "sync_uuid": "6a732b59-5b44-4dec-ab91-1378072dc6c4",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321386",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 250.28,
+        "discount_amount": 38.81,
+        "cgst": 10.58,
+        "sgst": 10.58,
+        "igst": 0,
+        "round_off": -0.47,
+        "other_amount": 0,
+        "net_amount": 211,
+        "payment_mode": "cash",
+        "paid_amount": 211,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "d7134f84-145a-4e83-9158-2fb1770d61d2",
+            "item": {
+              "name": "D3LYX SACHET",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 38
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-05",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 38,
+            "sale_rate": 33.93,
+            "discount_percent": 20,
+            "gst_percent": 12,
+            "taxable_amount": 54.29,
+            "cgst": 3.26,
+            "sgst": 3.26,
+            "igst": 0,
+            "total_amount": 60.8
+          },
+          {
+            "item_sync_uuid": "f9261f13-cfbf-4cce-9332-598996186fb3",
+            "item": {
+              "name": "ARKAMIN TAB",
+              "company": "UNICHEM LAB.LTD.",
+              "pack": "30TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 99.28
+            },
+            "batch_no": "8NY2M013",
+            "expiry": "2028-04",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 99.28,
+            "sale_rate": 94.55,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 75.64,
+            "cgst": 1.89,
+            "sgst": 1.89,
+            "igst": 0,
+            "total_amount": 79.42
+          },
+          {
+            "item_sync_uuid": "f424913a-5429-4345-a3f5-b508a4f90b5c",
+            "item": {
+              "name": "KESAR BABY SOAP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "75 GM",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 72
+            },
+            "batch_no": "34011190 (75)",
+            "expiry": "2028-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 75,
+            "sale_rate": 63.56,
+            "discount_percent": 5,
+            "gst_percent": 18,
+            "taxable_amount": 60.38,
+            "cgst": 5.43,
+            "sgst": 5.43,
+            "igst": 0,
+            "total_amount": 71.25
+          }
+        ]
+      },
+      "created_at": "2026-12-27 14:03:11"
+    }
+  ]
+}
