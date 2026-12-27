@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798385053727-484f71b9",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T15:24:13.727Z",
+  "changes": [
+    {
+      "sync_uuid": "2cb4d1ce-dfac-48a7-b4fe-69fa46d4984d",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321406",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 23.98,
+        "discount_amount": 4.8,
+        "cgst": 0.46,
+        "sgst": 0.46,
+        "igst": 0,
+        "round_off": -0.18,
+        "other_amount": 0,
+        "net_amount": 19,
+        "payment_mode": "cash",
+        "paid_amount": 19,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "d8985918-0b39-4bc3-b787-a2009cb5a3b2",
+            "item": {
+              "name": "OTI EAR DROP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 25
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-05",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 23.98,
+            "sale_rate": 22.84,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 18.27,
+            "cgst": 0.46,
+            "sgst": 0.46,
+            "igst": 0,
+            "total_amount": 19.18
+          }
+        ]
+      },
+      "created_at": "2026-12-27 15:24:11"
+    }
+  ]
+}
