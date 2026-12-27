@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798360000794-46a60d73",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T08:26:40.794Z",
+  "changes": [
+    {
+      "sync_uuid": "24d685ec-c758-4bd7-a79e-f67f787e4aeb",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321330",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 205,
+        "discount_amount": 41,
+        "cgst": 3.9,
+        "sgst": 3.9,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 164,
+        "payment_mode": "cash",
+        "paid_amount": 164,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "6f6de510-5b5e-460f-944e-60ab35f7ed88",
+            "item": {
+              "name": "ZYDIP-LOTION",
+              "company": "KLM PHARMA. LTD.",
+              "pack": "50ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 205
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 205,
+            "sale_rate": 195.24,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 156.19,
+            "cgst": 3.9,
+            "sgst": 3.9,
+            "igst": 0,
+            "total_amount": 164
+          }
+        ]
+      },
+      "created_at": "2026-12-27 08:26:38"
+    }
+  ]
+}
