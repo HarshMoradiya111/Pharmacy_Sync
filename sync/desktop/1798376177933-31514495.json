@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798376177933-31514495",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T12:56:17.933Z",
+  "changes": [
+    {
+      "sync_uuid": "0f18f425-b6a1-4ebd-8a06-d1b7633c6044",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321368",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 250.32,
+        "discount_amount": 50.06,
+        "cgst": 4.77,
+        "sgst": 4.77,
+        "igst": 0,
+        "round_off": -0.26,
+        "other_amount": 0,
+        "net_amount": 200,
+        "payment_mode": "cash",
+        "paid_amount": 200,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "a26355f6-bb4f-4c17-9f42-61abf97bf766",
+            "item": {
+              "name": "ROSION A 10/75 TAB",
+              "company": "NEXIO",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 83.44
+            },
+            "batch_no": "DC0296",
+            "expiry": "2028-01",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 83.44,
+            "sale_rate": 79.47,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 190.72,
+            "cgst": 4.77,
+            "sgst": 4.77,
+            "igst": 0,
+            "total_amount": 200.26
+          }
+        ]
+      },
+      "created_at": "2026-12-27 12:56:16"
+    }
+  ]
+}
