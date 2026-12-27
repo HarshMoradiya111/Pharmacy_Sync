@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798393050165-49ccdc8d",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T17:37:30.165Z",
+  "changes": [
+    {
+      "sync_uuid": "cddcd88f-e0f5-4777-a318-a52ede36e917",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321428",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 708,
+        "discount_amount": 55.35,
+        "cgst": 8.55,
+        "sgst": 8.55,
+        "igst": 0,
+        "round_off": 0.35,
+        "other_amount": 0,
+        "net_amount": 653,
+        "payment_mode": "cash",
+        "paid_amount": 653,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "52e69561-cb31-41a1-b444-451dbadc0e1c",
+            "item": {
+              "name": "WOWPAD XL",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 399
+            },
+            "batch_no": "000",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 399,
+            "sale_rate": 380,
+            "discount_percent": 10,
+            "gst_percent": 5,
+            "taxable_amount": 342,
+            "cgst": 8.55,
+            "sgst": 8.55,
+            "igst": 0,
+            "total_amount": 359.1
+          },
+          {
+            "item_sync_uuid": "1d96497a-711b-4d16-8a89-badee90b2037",
+            "item": {
+              "name": "DOVE SHAMPOO 340ML",
+              "company": "HINDUSTAN UNILEVER LTD.",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 189
+            },
+            "batch_no": "MRP-189",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 189,
+            "sale_rate": 189,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 179.55,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 179.55
+          },
+          {
+            "item_sync_uuid": "6e7d4b60-4acb-469c-9e48-c3a18a244d6b",
+            "item": {
+              "name": "DOVE CONDITIONER",
+              "company": "DOVE",
+              "pack": "100 ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 120
+            },
+            "batch_no": "MRP-120",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 120,
+            "sale_rate": 120,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 114,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 114
+          }
+        ]
+      },
+      "created_at": "2026-12-27 17:37:27"
+    }
+  ]
+}
