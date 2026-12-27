@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798378412303-5ae2b102",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T13:33:32.304Z",
+  "changes": [
+    {
+      "sync_uuid": "a5f579fb-4d6d-46c9-8384-578e94f2967a",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321379",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 153.35,
+        "discount_amount": 30.67,
+        "cgst": 2.92,
+        "sgst": 2.92,
+        "igst": 0,
+        "round_off": 0.32,
+        "other_amount": 0,
+        "net_amount": 123,
+        "payment_mode": "cash",
+        "paid_amount": 123,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "0a94fb61-f973-412b-98a8-e6202cc137f2",
+            "item": {
+              "name": "THERMOKIND-F GEL 50GM",
+              "company": "MANKIND PHARMACEUTICALS",
+              "pack": "50 GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 99.82
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-03",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 99.82,
+            "sale_rate": 95.07,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 76.05,
+            "cgst": 1.9,
+            "sgst": 1.9,
+            "igst": 0,
+            "total_amount": 79.86
+          },
+          {
+            "item_sync_uuid": "be9dcee8-367f-4620-8ccd-aa505131d0c7",
+            "item": {
+              "name": "SOFRAMYCIN CREAM 30GM",
+              "company": "AVENTIS PHARMA LTD.",
+              "pack": "30GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 53.53
+            },
+            "batch_no": "3CH74",
+            "expiry": "2028-11",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 53.53,
+            "sale_rate": 50.98,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 40.78,
+            "cgst": 1.02,
+            "sgst": 1.02,
+            "igst": 0,
+            "total_amount": 42.82
+          }
+        ]
+      },
+      "created_at": "2026-12-27 13:33:29"
+    }
+  ]
+}
