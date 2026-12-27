@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798372946467-4683f0bd",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T12:02:26.468Z",
+  "changes": [
+    {
+      "sync_uuid": "28cc31dc-53e3-471f-b8ac-c0565a2fe7f2",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321356",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 124,
+        "discount_amount": 6.2,
+        "cgst": 8.98,
+        "sgst": 8.98,
+        "igst": 0,
+        "round_off": 0.2,
+        "other_amount": 0,
+        "net_amount": 118,
+        "payment_mode": "cash",
+        "paid_amount": 118,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "7f62e6d1-1437-4f40-b947-545077bda1ba",
+            "item": {
+              "name": "SENSODYNE SOFT BRUSH(2+1)",
+              "company": "GLAXO SMITHKLINE PHARMA",
+              "pack": "2+1",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 62
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 62,
+            "sale_rate": 52.54,
+            "discount_percent": 5,
+            "gst_percent": 18,
+            "taxable_amount": 99.83,
+            "cgst": 8.98,
+            "sgst": 8.98,
+            "igst": 0,
+            "total_amount": 117.8
+          }
+        ]
+      },
+      "created_at": "2026-12-27 12:02:23"
+    }
+  ]
+}
