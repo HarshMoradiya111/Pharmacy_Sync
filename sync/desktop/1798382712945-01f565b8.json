@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798382712945-01f565b8",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T14:45:12.945Z",
+  "changes": [
+    {
+      "sync_uuid": "46d10f03-7dd0-4995-bd32-a46765b01441",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321397",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 176.4,
+        "discount_amount": 35.28,
+        "cgst": 3.36,
+        "sgst": 3.36,
+        "igst": 0,
+        "round_off": -0.12,
+        "other_amount": 0,
+        "net_amount": 141,
+        "payment_mode": "cash",
+        "paid_amount": 141,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "dcc4865a-f340-4b1e-90db-b3a89d59c650",
+            "item": {
+              "name": "VOGLYSON-M 0.3MG TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 88.2
+            },
+            "batch_no": "241010848",
+            "expiry": "2028-06",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 88.2,
+            "sale_rate": 84,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 134.4,
+            "cgst": 3.36,
+            "sgst": 3.36,
+            "igst": 0,
+            "total_amount": 141.12
+          }
+        ]
+      },
+      "created_at": "2026-12-27 14:45:10"
+    }
+  ]
+}
