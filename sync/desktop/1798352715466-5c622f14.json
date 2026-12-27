@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798352715466-5c622f14",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T06:25:15.466Z",
+  "changes": [
+    {
+      "sync_uuid": "c61a6526-a443-49b8-a39d-e618fee18ffd",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321305",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 174.23,
+        "discount_amount": 34.85,
+        "cgst": 3.32,
+        "sgst": 3.32,
+        "igst": 0,
+        "round_off": -0.38,
+        "other_amount": 0,
+        "net_amount": 139,
+        "payment_mode": "cash",
+        "paid_amount": 139,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "e33a9bd8-9cd5-4490-860e-fdcf8012510d",
+            "item": {
+              "name": "LOBATE GM NEO CREAM",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 174.23
+            },
+            "batch_no": "NE091",
+            "expiry": "2028-04",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 174.23,
+            "sale_rate": 165.93,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 132.75,
+            "cgst": 3.32,
+            "sgst": 3.32,
+            "igst": 0,
+            "total_amount": 139.38
+          }
+        ]
+      },
+      "created_at": "2026-12-27 06:25:12"
+    }
+  ]
+}
