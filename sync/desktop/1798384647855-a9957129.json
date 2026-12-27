@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798384647855-a9957129",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T15:17:27.855Z",
+  "changes": [
+    {
+      "sync_uuid": "b6bf004d-db10-476e-953b-6384318b3a07",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321403",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 1236,
+        "discount_amount": 119.85,
+        "cgst": 24.5,
+        "sgst": 24.5,
+        "igst": 0,
+        "round_off": -0.15,
+        "other_amount": 0,
+        "net_amount": 1116,
+        "payment_mode": "cash",
+        "paid_amount": 1116,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "0d29c00a-2305-403c-a672-be23ac806f7f",
+            "item": {
+              "name": "BEARDO CREAM",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 350
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 350,
+            "sale_rate": 333.33,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 316.67,
+            "cgst": 7.92,
+            "sgst": 7.92,
+            "igst": 0,
+            "total_amount": 332.5
+          },
+          {
+            "item_sync_uuid": "ddd62fa1-dafe-4cdf-96ba-722c49da6644",
+            "item": {
+              "name": "HAIR REMOVAL SPRAY",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 245
+            },
+            "batch_no": "01522",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 499,
+            "sale_rate": 499,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 474.05,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 474.05
+          },
+          {
+            "item_sync_uuid": "dcab0aa7-6fb9-4376-a32d-d9225c8e229f",
+            "item": {
+              "name": "VANTEJ PASTE 100GM",
+              "company": "DR.R",
+              "pack": "100G",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 387
+            },
+            "batch_no": "BBV26132",
+            "expiry": "2028-05",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 387,
+            "sale_rate": 345.54,
+            "discount_percent": 20,
+            "gst_percent": 12,
+            "taxable_amount": 276.43,
+            "cgst": 16.59,
+            "sgst": 16.59,
+            "igst": 0,
+            "total_amount": 309.6
+          }
+        ]
+      },
+      "created_at": "2026-12-27 15:17:24"
+    }
+  ]
+}
