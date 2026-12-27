@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798359796945-5c865ed5",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T08:23:16.946Z",
+  "changes": [
+    {
+      "sync_uuid": "093b2a71-b2b9-4c76-bdfc-cb2493e84440",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321328",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 98.52,
+        "discount_amount": 19.7,
+        "cgst": 1.88,
+        "sgst": 1.88,
+        "igst": 0,
+        "round_off": 0.18,
+        "other_amount": 0,
+        "net_amount": 79,
+        "payment_mode": "cash",
+        "paid_amount": 79,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "795b9787-9666-4be2-8aab-058abacc723d",
+            "item": {
+              "name": "EVION-400MG CAP",
+              "company": "MERCK INDIA LTD.",
+              "pack": "10 CAP",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 98.52
+            },
+            "batch_no": "4064C5990",
+            "expiry": "2028-09",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 98.52,
+            "sale_rate": 93.83,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 75.06,
+            "cgst": 1.88,
+            "sgst": 1.88,
+            "igst": 0,
+            "total_amount": 78.82
+          }
+        ]
+      },
+      "created_at": "2026-12-27 08:23:14"
+    }
+  ]
+}
