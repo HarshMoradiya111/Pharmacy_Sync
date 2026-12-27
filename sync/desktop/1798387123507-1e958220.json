@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798387123507-1e958220",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T15:58:43.507Z",
+  "changes": [
+    {
+      "sync_uuid": "5e6b78c4-9ab4-49c3-a003-93612d8cdd9a",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321417",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "9979142180",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 137.13,
+        "discount_amount": 28.1,
+        "cgst": 4.26,
+        "sgst": 4.26,
+        "igst": 0,
+        "round_off": -0.03,
+        "other_amount": 0,
+        "net_amount": 109,
+        "payment_mode": "cash",
+        "paid_amount": 109,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "3f09415a-7cc7-44bc-9747-349c93ce1fa9",
+            "item": {
+              "name": "NICIP PLUS TAB",
+              "company": "CIPLA GENERIC",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 67.13
+            },
+            "batch_no": "L780370",
+            "expiry": "2029-02",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 67.13,
+            "sale_rate": 63.93,
+            "discount_percent": 21,
+            "gst_percent": 5,
+            "taxable_amount": 50.51,
+            "cgst": 1.26,
+            "sgst": 1.26,
+            "igst": 0,
+            "total_amount": 53.03
+          },
+          {
+            "item_sync_uuid": "f767abf7-ad7e-49a1-a507-60a73c939dca",
+            "item": {
+              "name": "GLUSENS TRIO 2.2 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 65.63
+            },
+            "batch_no": "462TGS001",
+            "expiry": "2027-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 70,
+            "sale_rate": 62.5,
+            "discount_percent": 20,
+            "gst_percent": 12,
+            "taxable_amount": 50,
+            "cgst": 3,
+            "sgst": 3,
+            "igst": 0,
+            "total_amount": 56
+          }
+        ]
+      },
+      "created_at": "2026-12-27 15:58:41"
+    }
+  ]
+}
