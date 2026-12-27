@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798354163490-f3b9e192",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T06:49:23.490Z",
+  "changes": [
+    {
+      "sync_uuid": "ea018420-759b-4fe5-a92d-9e6d6f26af07",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321315",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 125,
+        "discount_amount": 6.25,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0.25,
+        "other_amount": 0,
+        "net_amount": 119,
+        "payment_mode": "cash",
+        "paid_amount": 119,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "dddf6d10-4c92-4db0-b822-a948d9ac39bc",
+            "item": {
+              "name": "VASELIN 100 GM",
+              "company": "GENARAL PRODUCT",
+              "pack": "100",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 125
+            },
+            "batch_no": "01250",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 125,
+            "sale_rate": 125,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 118.75,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 118.75
+          }
+        ]
+      },
+      "created_at": "2026-12-27 06:49:20"
+    }
+  ]
+}
