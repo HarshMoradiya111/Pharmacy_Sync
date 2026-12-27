@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798343599563-72801d5b",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T03:53:19.564Z",
+  "changes": [
+    {
+      "sync_uuid": "b016f64d-c53c-4ee9-8178-bcfaef6294f8",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321291",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 790.66,
+        "discount_amount": 158.13,
+        "cgst": 15.06,
+        "sgst": 15.06,
+        "igst": 0,
+        "round_off": 0.47,
+        "other_amount": 0,
+        "net_amount": 633,
+        "payment_mode": "cash",
+        "paid_amount": 633,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "10b073c6-5861-4da5-92eb-abba5eaa0561",
+            "item": {
+              "name": "AZTOR-20MG TAB",
+              "company": "SUN PHARMA",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 214.5
+            },
+            "batch_no": "3",
+            "expiry": "2027-04",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 214.5,
+            "sale_rate": 204.29,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 326.86,
+            "cgst": 8.17,
+            "sgst": 8.17,
+            "igst": 0,
+            "total_amount": 343.2
+          },
+          {
+            "item_sync_uuid": "48476865-32d0-4d24-8d89-21bacf115c54",
+            "item": {
+              "name": "CLOPIVAS-AP-75 TAB",
+              "company": "CIPLA LTD",
+              "pack": "15TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 117.51
+            },
+            "batch_no": "6EC0122",
+            "expiry": "2027-03",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 113.96,
+            "sale_rate": 108.53,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 173.65,
+            "cgst": 4.34,
+            "sgst": 4.34,
+            "igst": 0,
+            "total_amount": 182.34
+          },
+          {
+            "item_sync_uuid": "246353ac-9cb7-4d3b-b5a3-5cfb5536fc82",
+            "item": {
+              "name": "TELMA-20MG TAB",
+              "company": "GLENMARK PHARMA.LTD.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 61.79
+            },
+            "batch_no": "5432",
+            "expiry": "2027-09",
+            "qty_packs": 2.2,
+            "units_sold": 2.2,
+            "mrp": 60.79,
+            "sale_rate": 57.9,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 101.9,
+            "cgst": 2.55,
+            "sgst": 2.55,
+            "igst": 0,
+            "total_amount": 106.99
+          }
+        ]
+      },
+      "created_at": "2026-12-27 03:53:17"
+    }
+  ]
+}
