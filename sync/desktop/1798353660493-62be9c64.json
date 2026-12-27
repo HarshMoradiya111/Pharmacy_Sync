@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798353660493-62be9c64",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T06:41:00.493Z",
+  "changes": [
+    {
+      "sync_uuid": "6cf6240b-00cd-4d90-8247-3da3a09dd8df",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321313",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 66.41,
+        "discount_amount": 3.32,
+        "cgst": 6.9,
+        "sgst": 6.9,
+        "igst": 0,
+        "round_off": -0.09,
+        "other_amount": 0,
+        "net_amount": 63,
+        "payment_mode": "cash",
+        "paid_amount": 81,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "af261808-6538-41ec-9533-fc7049e32709",
+            "item": {
+              "name": "NIVEA WH.EV.TONE 75ML",
+              "company": "NIVEA INDIA PVT. LTD.",
+              "pack": "75ML",
+              "gst_percent": 28,
+              "units_per_pack": 1,
+              "mrp": 85
+            },
+            "batch_no": "STORE",
+            "expiry": "2029-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 66.41,
+            "sale_rate": 66.41,
+            "discount_percent": 5,
+            "gst_percent": 28,
+            "taxable_amount": 49.29,
+            "cgst": 6.9,
+            "sgst": 6.9,
+            "igst": 0,
+            "total_amount": 63.09
+          }
+        ]
+      },
+      "created_at": "2026-12-27 06:40:59"
+    }
+  ]
+}
