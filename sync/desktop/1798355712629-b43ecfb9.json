@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798355712629-b43ecfb9",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T07:15:12.629Z",
+  "changes": [
+    {
+      "sync_uuid": "2619537b-b82b-46fb-b4e7-a3be2e90945d",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321320",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 12.1,
+        "discount_amount": 2.42,
+        "cgst": 0.23,
+        "sgst": 0.23,
+        "igst": 0,
+        "round_off": 0.32,
+        "other_amount": 0,
+        "net_amount": 10,
+        "payment_mode": "cash",
+        "paid_amount": 10,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "2d0190cf-0edc-4307-bf74-f0e04f5b4892",
+            "item": {
+              "name": "FORSON TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 12.17
+            },
+            "batch_no": "230830104",
+            "expiry": "2028-11",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 12.1,
+            "sale_rate": 11.52,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 9.22,
+            "cgst": 0.23,
+            "sgst": 0.23,
+            "igst": 0,
+            "total_amount": 9.68
+          }
+        ]
+      },
+      "created_at": "2026-12-27 07:15:09"
+    }
+  ]
+}
