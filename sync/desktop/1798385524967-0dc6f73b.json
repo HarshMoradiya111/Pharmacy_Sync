@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798385524967-0dc6f73b",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T15:32:04.967Z",
+  "changes": [
+    {
+      "sync_uuid": "93400b96-5ebf-4eee-8b8e-2375ca683213",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321410",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 328.84,
+        "discount_amount": 30.17,
+        "cgst": 8.9,
+        "sgst": 8.9,
+        "igst": 0,
+        "round_off": 0.33,
+        "other_amount": 0,
+        "net_amount": 299,
+        "payment_mode": "cash",
+        "paid_amount": 299,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "45c4d05a-3810-4e3d-b005-ddc33c159d94",
+            "item": {
+              "name": "RABISOS DSR CAP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 12,
+              "units_per_pack": 10,
+              "mrp": 100
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-06",
+            "qty_packs": 0,
+            "units_sold": 6,
+            "mrp": 100,
+            "sale_rate": 89.29,
+            "discount_percent": 0,
+            "gst_percent": 12,
+            "taxable_amount": 53.57,
+            "cgst": 3.21,
+            "sgst": 3.21,
+            "igst": 0,
+            "total_amount": 60
+          },
+          {
+            "item_sync_uuid": "dab980cc-c099-493b-abdf-dd659dd8a8c9",
+            "item": {
+              "name": "ZERODOL SP CD 6%",
+              "company": "IPCA",
+              "pack": "10*1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 150.85
+            },
+            "batch_no": "FND0726059",
+            "expiry": "2029-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 150.85,
+            "sale_rate": 143.67,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 114.93,
+            "cgst": 2.87,
+            "sgst": 2.87,
+            "igst": 0,
+            "total_amount": 120.68
+          },
+          {
+            "item_sync_uuid": "ee0e2b76-2c36-4dc4-a38c-abae53d0b3e8",
+            "item": {
+              "name": "AUGMENTIN-625 DUO TAB",
+              "company": "GLAXO SMITHKLINE PHARMA",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 196.65
+            },
+            "batch_no": "824D101",
+            "expiry": "2027-12",
+            "qty_packs": 0,
+            "units_sold": 6,
+            "mrp": 196.65,
+            "sale_rate": 187.29,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 112.37,
+            "cgst": 2.81,
+            "sgst": 2.81,
+            "igst": 0,
+            "total_amount": 117.99
+          }
+        ]
+      },
+      "created_at": "2026-12-27 15:32:02"
+    }
+  ]
+}
