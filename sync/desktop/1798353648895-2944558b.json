@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798353648895-2944558b",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T06:40:48.895Z",
+  "changes": [
+    {
+      "sync_uuid": "ae0565fd-11e9-41c7-9320-f9144d389009",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321312",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 40,
+        "discount_amount": 2,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 38,
+        "payment_mode": "cash",
+        "paid_amount": 38,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "5762939c-b9a5-4448-a00d-de1e08bc2569",
+            "item": {
+              "name": "TLISMI MOTI",
+              "company": "S.ABDUR RASHEED",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 10,
+              "mrp": 40
+            },
+            "batch_no": "OPENING",
+            "expiry": "2099-12",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 40,
+            "sale_rate": 40,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 38,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 38
+          }
+        ]
+      },
+      "created_at": "2026-12-27 06:40:46"
+    }
+  ]
+}
