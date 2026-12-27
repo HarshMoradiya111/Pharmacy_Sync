@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798393268941-1ea9736d",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T17:41:08.942Z",
+  "changes": [
+    {
+      "sync_uuid": "684035a1-a442-430a-b723-ad7fa7ae6540",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321429",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 75,
+        "discount_amount": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 75,
+        "payment_mode": "cash",
+        "paid_amount": 75,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "02563d03-7634-4d69-8c9c-d02280a49b4d",
+            "item": {
+              "name": "HIT BLACK SPRAY 125 ML",
+              "company": "HIT",
+              "pack": "125 ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 75
+            },
+            "batch_no": "MRP-75",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 75,
+            "sale_rate": 75,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 75,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 75
+          }
+        ]
+      },
+      "created_at": "2026-12-27 17:41:05"
+    }
+  ]
+}
