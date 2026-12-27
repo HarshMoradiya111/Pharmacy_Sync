@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798349286573-de1809cd",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T05:28:06.573Z",
+  "changes": [
+    {
+      "sync_uuid": "bcb7ecba-0baa-4b10-b10d-3ed268d514b8",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321297",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 307.5,
+        "discount_amount": 61.5,
+        "cgst": 5.86,
+        "sgst": 5.86,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 246,
+        "payment_mode": "cash",
+        "paid_amount": 246,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "cb3ec4cd-a303-480f-89d2-fe74f01e5daa",
+            "item": {
+              "name": "TELSAR-BETA25 CAP",
+              "company": "UNICHEM LAB.LTD.",
+              "pack": "10CAP",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 325.92
+            },
+            "batch_no": "2RN9M004",
+            "expiry": "2027-08",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 307.5,
+            "sale_rate": 292.86,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 234.29,
+            "cgst": 5.86,
+            "sgst": 5.86,
+            "igst": 0,
+            "total_amount": 246
+          }
+        ]
+      },
+      "created_at": "2026-12-27 05:28:03"
+    }
+  ]
+}
