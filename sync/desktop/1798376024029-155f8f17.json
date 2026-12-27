@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798376024029-155f8f17",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T12:53:44.029Z",
+  "changes": [
+    {
+      "sync_uuid": "4c0e4d8e-5a25-4b5d-b9b4-1012d7bc65bb",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321367",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 30.84,
+        "discount_amount": 6.17,
+        "cgst": 0.59,
+        "sgst": 0.59,
+        "igst": 0,
+        "round_off": 0.33,
+        "other_amount": 0,
+        "net_amount": 25,
+        "payment_mode": "cash",
+        "paid_amount": 25,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "c7f027fe-a99a-4457-9bbb-1293c83a1043",
+            "item": {
+              "name": "DAN P TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 30.84
+            },
+            "batch_no": "221130369",
+            "expiry": "2028-10",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 30.84,
+            "sale_rate": 29.37,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 23.5,
+            "cgst": 0.59,
+            "sgst": 0.59,
+            "igst": 0,
+            "total_amount": 24.67
+          }
+        ]
+      },
+      "created_at": "2026-12-27 12:53:41"
+    }
+  ]
+}
