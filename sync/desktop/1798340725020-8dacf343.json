@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798340725020-8dacf343",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T03:05:25.020Z",
+  "changes": [
+    {
+      "sync_uuid": "1aaf1238-bb09-4d15-b3b7-381ac8f770a1",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321289",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 52,
+        "discount_amount": 0,
+        "cgst": 2.29,
+        "sgst": 2.29,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 52,
+        "payment_mode": "cash",
+        "paid_amount": 52,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "7447b8b3-a991-4ae5-bd35-25974535f399",
+            "item": {
+              "name": "STREAX HAIR COLOUR (COPPER BROWN)",
+              "company": "HYGIENIC RESEARCH INST.",
+              "pack": "1*1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 22
+            },
+            "batch_no": "MRP-22",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 22,
+            "sale_rate": 22,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 22,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 22
+          },
+          {
+            "item_sync_uuid": "ad823e12-3b07-4560-8206-9c07d0c6f39d",
+            "item": {
+              "name": "EVER YUTH PUCH",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 15
+            },
+            "batch_no": "213",
+            "expiry": "2027-01",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 15,
+            "sale_rate": 12.71,
+            "discount_percent": 0,
+            "gst_percent": 18,
+            "taxable_amount": 25.42,
+            "cgst": 2.29,
+            "sgst": 2.29,
+            "igst": 0,
+            "total_amount": 30
+          }
+        ]
+      },
+      "created_at": "2026-12-27 03:05:21"
+    }
+  ]
+}
