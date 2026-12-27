@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798353476110-a96e49e9",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T06:37:56.110Z",
+  "changes": [
+    {
+      "sync_uuid": "4323fc9d-4b26-41bc-975e-f94ea2dc4027",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321310",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 204.89,
+        "discount_amount": 40.98,
+        "cgst": 3.9,
+        "sgst": 3.9,
+        "igst": 0,
+        "round_off": 0.09,
+        "other_amount": 0,
+        "net_amount": 164,
+        "payment_mode": "cash",
+        "paid_amount": 164,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "41cfb8e8-8485-4bdd-a03f-4c774142bd10",
+            "item": {
+              "name": "GABATOR NT 100MG TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 204.89
+            },
+            "batch_no": "25S2GTC638",
+            "expiry": "2027-04",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 204.89,
+            "sale_rate": 195.13,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 156.11,
+            "cgst": 3.9,
+            "sgst": 3.9,
+            "igst": 0,
+            "total_amount": 163.91
+          }
+        ]
+      },
+      "created_at": "2026-12-27 06:37:53"
+    }
+  ]
+}
