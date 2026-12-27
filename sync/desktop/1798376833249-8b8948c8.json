@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798376833249-8b8948c8",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T13:07:13.249Z",
+  "changes": [
+    {
+      "sync_uuid": "cb2545cd-0b74-4eaf-8aca-3e269365aff2",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321370",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 45,
+        "discount_amount": 9,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 36,
+        "payment_mode": "cash",
+        "paid_amount": 36,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "66b17d34-a830-40a8-90d4-5156d734e899",
+            "item": {
+              "name": "DEEMOL 500 TAB",
+              "company": "SUNNY DRUGS & PHARMACEUTICALS LTD.",
+              "pack": "10 TAB",
+              "gst_percent": 0,
+              "units_per_pack": 10,
+              "mrp": 45
+            },
+            "batch_no": "B24-097",
+            "expiry": "2027-02",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 45,
+            "sale_rate": 45,
+            "discount_percent": 20,
+            "gst_percent": 0,
+            "taxable_amount": 36,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 36
+          }
+        ]
+      },
+      "created_at": "2026-12-27 13:07:10"
+    }
+  ]
+}
