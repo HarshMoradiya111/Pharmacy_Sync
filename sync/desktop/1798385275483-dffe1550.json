@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798385275483-dffe1550",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T15:27:55.483Z",
+  "changes": [
+    {
+      "sync_uuid": "d21b6637-c43c-497d-bda4-4adb05c7ca15",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321408",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 335,
+        "discount_amount": 34.75,
+        "cgst": 5.14,
+        "sgst": 5.14,
+        "igst": 0,
+        "round_off": -0.25,
+        "other_amount": 0,
+        "net_amount": 300,
+        "payment_mode": "cash",
+        "paid_amount": 300,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "995cb932-f4ef-4005-9164-4d45d4d08e5c",
+            "item": {
+              "name": "HIMALAYA BABY POW-200GM",
+              "company": "HIMALAYA DRUG CO.",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 135
+            },
+            "batch_no": "MRP-215",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 215,
+            "sale_rate": 215,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 204.25,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 204.25
+          },
+          {
+            "item_sync_uuid": "13921dc7-ae12-49b1-b10d-9bebfe659e43",
+            "item": {
+              "name": "GEEKOF LS 100ML",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 120
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-08",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 120,
+            "sale_rate": 107.14,
+            "discount_percent": 20,
+            "gst_percent": 12,
+            "taxable_amount": 85.71,
+            "cgst": 5.14,
+            "sgst": 5.14,
+            "igst": 0,
+            "total_amount": 96
+          }
+        ]
+      },
+      "created_at": "2026-12-27 15:27:52"
+    }
+  ]
+}
