@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798359692102-5b94b11c",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T08:21:32.102Z",
+  "changes": [
+    {
+      "sync_uuid": "9bf73669-973b-4fd5-a3c7-590a76920d0a",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321327",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 229,
+        "discount_amount": 11.45,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0.45,
+        "other_amount": 0,
+        "net_amount": 218,
+        "payment_mode": "cash",
+        "paid_amount": 218,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "e3102d84-8802-4860-a4d1-a432709f70a5",
+            "item": {
+              "name": "GARNIER SUN MOISTURISER 50 ML",
+              "company": "ELITE PHARMA.",
+              "pack": "50 ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 229
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 229,
+            "sale_rate": 229,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 217.55,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 217.55
+          }
+        ]
+      },
+      "created_at": "2026-12-27 08:21:31"
+    }
+  ]
+}
