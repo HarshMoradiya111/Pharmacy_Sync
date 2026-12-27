@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798384457727-f4fe6ede",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T15:14:17.727Z",
+  "changes": [
+    {
+      "sync_uuid": "ef5158c7-7053-4774-8452-cef648f6fcec",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321402",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 529.68,
+        "discount_amount": 105.94,
+        "cgst": 10.09,
+        "sgst": 10.09,
+        "igst": 0,
+        "round_off": 0.26,
+        "other_amount": 0,
+        "net_amount": 424,
+        "payment_mode": "cash",
+        "paid_amount": 424,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "a26119b6-6734-42fb-b967-78426663ec42",
+            "item": {
+              "name": "PHLOGAM TAB",
+              "company": "MUCOS PHARMA",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 264.84
+            },
+            "batch_no": "CGC02",
+            "expiry": "2028-09",
+            "qty_packs": 2,
+            "units_sold": 20,
+            "mrp": 264.84,
+            "sale_rate": 252.23,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 403.57,
+            "cgst": 10.09,
+            "sgst": 10.09,
+            "igst": 0,
+            "total_amount": 423.74
+          }
+        ]
+      },
+      "created_at": "2026-12-27 15:14:14"
+    }
+  ]
+}
