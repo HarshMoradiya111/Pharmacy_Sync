@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798378010970-1e8c4a46",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T13:26:50.970Z",
+  "changes": [
+    {
+      "sync_uuid": "5917c0e4-4131-4a4e-9cb0-27d8313bfeb8",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321376",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 70,
+        "discount_amount": 14,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 56,
+        "payment_mode": "cash",
+        "paid_amount": 56,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "97154dc8-2104-4166-bb48-9a641eb59c0f",
+            "item": {
+              "name": "XYLONE ADULT NASAL DROP",
+              "company": "WEST-COST PHARMA.",
+              "pack": "1*10ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 65.45
+            },
+            "batch_no": "MRP-70",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 70,
+            "sale_rate": 70,
+            "discount_percent": 20,
+            "gst_percent": 0,
+            "taxable_amount": 56,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 56
+          }
+        ]
+      },
+      "created_at": "2026-12-27 13:26:48"
+    }
+  ]
+}
