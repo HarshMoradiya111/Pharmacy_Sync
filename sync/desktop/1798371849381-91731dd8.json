@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798371849381-91731dd8",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T11:44:09.381Z",
+  "changes": [
+    {
+      "sync_uuid": "5dc14f83-66aa-48ce-ab16-ebda9ee58e94",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321350",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 262.5,
+        "discount_amount": 52.5,
+        "cgst": 5,
+        "sgst": 5,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 210,
+        "payment_mode": "cash",
+        "paid_amount": 210,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "d1badb32-c86c-4314-a631-90838a182568",
+            "item": {
+              "name": "SOMPRAZ-D 40MG CAP",
+              "company": "NATCO PHARMA LTD.",
+              "pack": "10CAP",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 262.5
+            },
+            "batch_no": "GTF3715A",
+            "expiry": "2027-08",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 262.5,
+            "sale_rate": 250,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 200,
+            "cgst": 5,
+            "sgst": 5,
+            "igst": 0,
+            "total_amount": 210
+          }
+        ]
+      },
+      "created_at": "2026-12-27 11:44:05"
+    }
+  ]
+}
