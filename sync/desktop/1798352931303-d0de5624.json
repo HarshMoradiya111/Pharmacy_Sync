@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798352931303-d0de5624",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T06:28:51.303Z",
+  "changes": [
+    {
+      "sync_uuid": "81a3483c-2449-42a7-a7b6-61e3cd2529f0",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321308",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 484,
+        "discount_amount": 48.4,
+        "cgst": 10.37,
+        "sgst": 10.37,
+        "igst": 0,
+        "round_off": 0.4,
+        "other_amount": 0,
+        "net_amount": 436,
+        "payment_mode": "cash",
+        "paid_amount": 436,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "aa661715-7752-4c6d-ba1e-715a944f3c21",
+            "item": {
+              "name": "BA ANTI HAIRFALL SHAMPOO",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 484
+            },
+            "batch_no": "123",
+            "expiry": "2029-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 484,
+            "sale_rate": 460.95,
+            "discount_percent": 10,
+            "gst_percent": 5,
+            "taxable_amount": 414.86,
+            "cgst": 10.37,
+            "sgst": 10.37,
+            "igst": 0,
+            "total_amount": 435.6
+          }
+        ]
+      },
+      "created_at": "2026-12-27 06:28:48"
+    }
+  ]
+}
