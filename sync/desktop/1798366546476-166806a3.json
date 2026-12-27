@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798366546476-166806a3",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T10:15:46.476Z",
+  "changes": [
+    {
+      "sync_uuid": "2ffecaf0-c062-4d20-9201-97b01dda40dc",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321336",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 32,
+        "discount_amount": 6.4,
+        "cgst": 0.61,
+        "sgst": 0.61,
+        "igst": 0,
+        "round_off": 0.4,
+        "other_amount": 0,
+        "net_amount": 26,
+        "payment_mode": "cash",
+        "paid_amount": 26,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "f6d0bb3d-9cae-4daf-bdad-3ba6dd8588f1",
+            "item": {
+              "name": "LEVOZET-M TAB",
+              "company": "CADILA GENERIC",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 75
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-01",
+            "qty_packs": 0,
+            "units_sold": 4,
+            "mrp": 80,
+            "sale_rate": 76.19,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 24.38,
+            "cgst": 0.61,
+            "sgst": 0.61,
+            "igst": 0,
+            "total_amount": 25.6
+          }
+        ]
+      },
+      "created_at": "2026-12-27 10:15:44"
+    }
+  ]
+}
