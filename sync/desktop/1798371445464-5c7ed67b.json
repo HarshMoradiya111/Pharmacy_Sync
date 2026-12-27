@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798371445464-5c7ed67b",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T11:37:25.464Z",
+  "changes": [
+    {
+      "sync_uuid": "429d993b-009d-411d-a1a6-5c96224d5c2e",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321349",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 45,
+        "discount_amount": 9,
+        "cgst": 0.86,
+        "sgst": 0.86,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 36,
+        "payment_mode": "cash",
+        "paid_amount": 36,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "fe988cbf-6364-4b22-8da6-75ce677f163c",
+            "item": {
+              "name": "GEEKOF TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 90
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-05",
+            "qty_packs": 0,
+            "units_sold": 5,
+            "mrp": 90,
+            "sale_rate": 85.71,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 34.29,
+            "cgst": 0.86,
+            "sgst": 0.86,
+            "igst": 0,
+            "total_amount": 36
+          }
+        ]
+      },
+      "created_at": "2026-12-27 11:37:22"
+    }
+  ]
+}
