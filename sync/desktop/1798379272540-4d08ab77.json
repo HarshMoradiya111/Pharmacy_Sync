@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798379272540-4d08ab77",
+  "device_id": "desktop",
+  "created_at": "2026-12-27T13:47:52.541Z",
+  "changes": [
+    {
+      "sync_uuid": "a5f579fb-4d6d-46c9-8384-578e94f2967a",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321379",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-27",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 53.53,
+        "discount_amount": 10.71,
+        "cgst": 1.02,
+        "sgst": 1.02,
+        "igst": 0,
+        "round_off": 0.18,
+        "other_amount": 0,
+        "net_amount": 43,
+        "payment_mode": "cash",
+        "paid_amount": 43,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "be9dcee8-367f-4620-8ccd-aa505131d0c7",
+            "item": {
+              "name": "SOFRAMYCIN CREAM 30GM",
+              "company": "AVENTIS PHARMA LTD.",
+              "pack": "30GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 53.53
+            },
+            "batch_no": "3CH74",
+            "expiry": "2028-11",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 53.53,
+            "sale_rate": 50.98,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 40.78,
+            "cgst": 1.02,
+            "sgst": 1.02,
+            "igst": 0,
+            "total_amount": 42.82
+          }
+        ]
+      },
+      "created_at": "2026-12-27 13:47:50"
+    }
+  ]
+}
