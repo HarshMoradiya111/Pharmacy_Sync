@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798470735553-3c9ce91b",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T15:12:15.553Z",
+  "changes": [
+    {
+      "sync_uuid": "f6abd911-5ac4-4be4-9a4d-8f78c2112b88",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321533",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 617.04,
+        "discount_amount": 123.41,
+        "cgst": 11.75,
+        "sgst": 11.75,
+        "igst": 0,
+        "round_off": 0.37,
+        "other_amount": 0,
+        "net_amount": 494,
+        "payment_mode": "cash",
+        "paid_amount": 494,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "e642617b-6d3e-4d9c-bb81-42a5cb580118",
+            "item": {
+              "name": "TORVASON-EZ TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 102.84
+            },
+            "batch_no": "220910785",
+            "expiry": "2028-08",
+            "qty_packs": 6,
+            "units_sold": 60,
+            "mrp": 102.84,
+            "sale_rate": 97.94,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 470.13,
+            "cgst": 11.75,
+            "sgst": 11.75,
+            "igst": 0,
+            "total_amount": 493.63
+          }
+        ]
+      },
+      "created_at": "2026-12-28 15:12:12"
+    }
+  ]
+}
