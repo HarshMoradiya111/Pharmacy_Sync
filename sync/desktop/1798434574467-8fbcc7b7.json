@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798434574467-8fbcc7b7",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T05:09:34.467Z",
+  "changes": [
+    {
+      "sync_uuid": "81a81078-a428-4f83-81ac-801297edf130",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321444",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 60,
+        "discount_amount": 0,
+        "cgst": 3.21,
+        "sgst": 3.21,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 60,
+        "payment_mode": "cash",
+        "paid_amount": 60,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "12152482-6fc8-4c70-8a17-45b6cecf3e0c",
+            "item": {
+              "name": "JHRAN OIL",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 60
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 60,
+            "sale_rate": 53.57,
+            "discount_percent": 0,
+            "gst_percent": 12,
+            "taxable_amount": 53.57,
+            "cgst": 3.21,
+            "sgst": 3.21,
+            "igst": 0,
+            "total_amount": 60
+          }
+        ]
+      },
+      "created_at": "2026-12-28 05:09:31"
+    }
+  ]
+}
