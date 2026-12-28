@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798460527557-a8a19c56",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T12:22:07.558Z",
+  "changes": [
+    {
+      "sync_uuid": "4514e258-9585-4b88-a465-5e64e2f76fd2",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321492",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 752.25,
+        "discount_amount": 9.5,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0.25,
+        "other_amount": 0,
+        "net_amount": 743,
+        "payment_mode": "cash",
+        "paid_amount": 743,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "d1e9323d-37f4-45f5-b0ab-93edd406366a",
+            "item": {
+              "name": "GILLETE MACH-3 COMBO",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 16,
+              "mrp": 2249
+            },
+            "batch_no": "MRP-2249",
+            "expiry": "1000-01",
+            "qty_packs": 0,
+            "units_sold": 4,
+            "mrp": 2249,
+            "sale_rate": 2249,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 562.25,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 562.25
+          },
+          {
+            "item_sync_uuid": "dc41fab3-ce65-46f4-b70b-18501ffe9808",
+            "item": {
+              "name": "RAZOR 40",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 190
+            },
+            "batch_no": "MRP-190",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 190,
+            "sale_rate": 190,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 180.5,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 180.5
+          }
+        ]
+      },
+      "created_at": "2026-12-28 12:22:04"
+    }
+  ]
+}
