@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798432835328-582f2c6b",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T04:40:35.329Z",
+  "changes": [
+    {
+      "sync_uuid": "a99c9c74-8a31-4949-bfea-a4817ee189fb",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321442",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 814,
+        "discount_amount": 40.7,
+        "cgst": 9.03,
+        "sgst": 9.03,
+        "igst": 0,
+        "round_off": -0.3,
+        "other_amount": 0,
+        "net_amount": 773,
+        "payment_mode": "cash",
+        "paid_amount": 773,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "661b97ca-f879-4902-bb89-5034a1b63be5",
+            "item": {
+              "name": "VASLINE LOTION 80ML",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "80 ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 415
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 415,
+            "sale_rate": 415,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 394.25,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 394.25
+          },
+          {
+            "item_sync_uuid": "1a28f3bf-9ec4-407c-9c2f-7f847475923c",
+            "item": {
+              "name": "7-SOFT PED",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 399
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 399,
+            "sale_rate": 380,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 361,
+            "cgst": 9.03,
+            "sgst": 9.03,
+            "igst": 0,
+            "total_amount": 379.05
+          }
+        ]
+      },
+      "created_at": "2026-12-28 04:40:33"
+    }
+  ]
+}
