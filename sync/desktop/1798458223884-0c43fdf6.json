@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798458223884-0c43fdf6",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T11:43:43.884Z",
+  "changes": [
+    {
+      "sync_uuid": "377e842f-cd79-4f87-a95e-b7720737ccfe",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321482",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 206.39,
+        "discount_amount": 41.28,
+        "cgst": 3.93,
+        "sgst": 3.93,
+        "igst": 0,
+        "round_off": -0.11,
+        "other_amount": 0,
+        "net_amount": 165,
+        "payment_mode": "cash",
+        "paid_amount": 165,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "95ab06a5-44a0-4867-8412-72ee778c4fb0",
+            "item": {
+              "name": "OFLOX OZ TAB",
+              "company": "PROTEC (CIPLA)",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 206.39
+            },
+            "batch_no": "5SA0156",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 206.39,
+            "sale_rate": 196.56,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 157.25,
+            "cgst": 3.93,
+            "sgst": 3.93,
+            "igst": 0,
+            "total_amount": 165.11
+          }
+        ]
+      },
+      "created_at": "2026-12-28 11:43:41"
+    }
+  ]
+}
