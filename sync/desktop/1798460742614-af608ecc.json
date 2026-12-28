@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798460742614-af608ecc",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T12:25:42.614Z",
+  "changes": [
+    {
+      "sync_uuid": "d8014d8e-934d-4e21-86f8-241f98074e21",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321493",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 543.43,
+        "discount_amount": 95.94,
+        "cgst": 10.65,
+        "sgst": 10.65,
+        "igst": 0,
+        "round_off": -0.49,
+        "other_amount": 0,
+        "net_amount": 447,
+        "payment_mode": "cash",
+        "paid_amount": 447,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "e3eae8f0-9c72-47f5-ad66-4c7690600b07",
+            "item": {
+              "name": "D-VENIZEP LS TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 152.81
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-01",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 152.81,
+            "sale_rate": 145.53,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 349.28,
+            "cgst": 8.73,
+            "sgst": 8.73,
+            "igst": 0,
+            "total_amount": 366.74
+          },
+          {
+            "item_sync_uuid": "ca5296c3-f7fc-428f-954d-7b61170d9fb9",
+            "item": {
+              "name": "MEGLO CREAME 50GM",
+              "company": "LEFORD",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 85
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 85,
+            "sale_rate": 80.95,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 76.9,
+            "cgst": 1.92,
+            "sgst": 1.92,
+            "igst": 0,
+            "total_amount": 80.75
+          }
+        ]
+      },
+      "created_at": "2026-12-28 12:25:40"
+    }
+  ]
+}
