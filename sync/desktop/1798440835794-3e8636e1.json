@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798440835794-3e8636e1",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T06:53:55.794Z",
+  "changes": [
+    {
+      "sync_uuid": "c340405a-d19f-4ad7-bcdb-db8cc48ce666",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321459",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 90,
+        "discount_amount": 4.5,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0.5,
+        "other_amount": 0,
+        "net_amount": 86,
+        "payment_mode": "cash",
+        "paid_amount": 86,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "5e53ee23-8b98-44b6-8fe2-c9bad23267c1",
+            "item": {
+              "name": "CASTOR HAIR OIL SWASTIK 100ML",
+              "company": "SWASTIC LTD",
+              "pack": "1*100ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 90
+            },
+            "batch_no": "MRP-90",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 90,
+            "sale_rate": 90,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 85.5,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 85.5
+          }
+        ]
+      },
+      "created_at": "2026-12-28 06:53:54"
+    }
+  ]
+}
