@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798469206539-4d719d36",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T14:46:46.539Z",
+  "changes": [
+    {
+      "sync_uuid": "5165d193-e5b1-40ae-9601-93d95dfbfb3c",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321526",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 277.5,
+        "discount_amount": 55.5,
+        "cgst": 5.29,
+        "sgst": 5.29,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 222,
+        "payment_mode": "cash",
+        "paid_amount": 222,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "909f1440-113d-4def-9192-d6f4705340c4",
+            "item": {
+              "name": "REVELOL 25 H TAB",
+              "company": "IPCA L",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 92.5
+            },
+            "batch_no": "BR20626004AK",
+            "expiry": "2028-02",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 92.5,
+            "sale_rate": 88.1,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 211.43,
+            "cgst": 5.29,
+            "sgst": 5.29,
+            "igst": 0,
+            "total_amount": 222
+          }
+        ]
+      },
+      "created_at": "2026-12-28 14:46:44"
+    }
+  ]
+}
