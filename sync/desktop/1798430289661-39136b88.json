@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798430289661-39136b88",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T03:58:09.661Z",
+  "changes": [
+    {
+      "sync_uuid": "4e779e23-a821-4d6b-be7b-2207acf9beb5",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321439",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 222.6,
+        "discount_amount": 44.52,
+        "cgst": 4.24,
+        "sgst": 4.24,
+        "igst": 0,
+        "round_off": -0.08,
+        "other_amount": 0,
+        "net_amount": 178,
+        "payment_mode": "cash",
+        "paid_amount": 178,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "8d650cac-a178-4371-9078-a0e3007eed92",
+            "item": {
+              "name": "GLIMISON MP2 TAB",
+              "company": "UNISO",
+              "pack": "1*15",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 90.8
+            },
+            "batch_no": "260911100",
+            "expiry": "2028-08",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 90.8,
+            "sale_rate": 86.48,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 138.36,
+            "cgst": 3.46,
+            "sgst": 3.46,
+            "igst": 0,
+            "total_amount": 145.28
+          },
+          {
+            "item_sync_uuid": "3022a76e-3933-4416-a62c-24dcefe4a836",
+            "item": {
+              "name": "TELMIRIDE-AM TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 41
+            },
+            "batch_no": "240610557",
+            "expiry": "2028-08",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 41,
+            "sale_rate": 39.05,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 31.24,
+            "cgst": 0.78,
+            "sgst": 0.78,
+            "igst": 0,
+            "total_amount": 32.8
+          }
+        ]
+      },
+      "created_at": "2026-12-28 03:58:07"
+    }
+  ]
+}
