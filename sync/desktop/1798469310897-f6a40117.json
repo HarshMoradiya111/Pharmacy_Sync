@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798469310897-f6a40117",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T14:48:30.897Z",
+  "changes": [
+    {
+      "sync_uuid": "ed6edeec-0f87-4b37-9180-00c424d5b935",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321528",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 66.36,
+        "discount_amount": 13.27,
+        "cgst": 1.26,
+        "sgst": 1.26,
+        "igst": 0,
+        "round_off": -0.09,
+        "other_amount": 0,
+        "net_amount": 53,
+        "payment_mode": "cash",
+        "paid_amount": 53,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "0107ab20-6466-406c-b765-2721c16236fb",
+            "item": {
+              "name": "OTRIVIN BABY SALINE",
+              "company": "GLA",
+              "pack": "10ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 66.36
+            },
+            "batch_no": "PZ26007",
+            "expiry": "2028-03",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 66.36,
+            "sale_rate": 63.2,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 50.56,
+            "cgst": 1.26,
+            "sgst": 1.26,
+            "igst": 0,
+            "total_amount": 53.09
+          }
+        ]
+      },
+      "created_at": "2026-12-28 14:48:28"
+    }
+  ]
+}
