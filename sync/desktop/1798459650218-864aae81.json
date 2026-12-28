@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798459650218-864aae81",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T12:07:30.218Z",
+  "changes": [
+    {
+      "sync_uuid": "d229b6c7-adb7-4603-82ca-ef2d2da4eb40",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321488",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 170,
+        "discount_amount": 5.5,
+        "cgst": 4.58,
+        "sgst": 4.58,
+        "igst": 0,
+        "round_off": 0.5,
+        "other_amount": 0,
+        "net_amount": 165,
+        "payment_mode": "cash",
+        "paid_amount": 165,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "a7d7c2cb-7a6f-49a5-b7f7-c912bd34a3c5",
+            "item": {
+              "name": "VASELINE BODY LOTION",
+              "company": "HINDUSTAN UNILEVER LTD.",
+              "pack": "25 ML",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 60
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 60,
+            "sale_rate": 50.85,
+            "discount_percent": 0,
+            "gst_percent": 18,
+            "taxable_amount": 50.85,
+            "cgst": 4.58,
+            "sgst": 4.58,
+            "igst": 0,
+            "total_amount": 60
+          },
+          {
+            "item_sync_uuid": "162d4046-08ab-4d67-a3ff-f642f269e998",
+            "item": {
+              "name": "SOMVA-34",
+              "company": "SHETH BROTHERS",
+              "pack": "25 GM",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 110
+            },
+            "batch_no": "591",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 110,
+            "sale_rate": 110,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 104.5,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 104.5
+          }
+        ]
+      },
+      "created_at": "2026-12-28 12:07:27"
+    }
+  ]
+}
