@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798459660066-ab65a29d",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T12:07:40.066Z",
+  "changes": [
+    {
+      "sync_uuid": "9d890752-256d-4532-9bf9-f44a7dd4d2fb",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321489",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 60,
+        "discount_amount": 12,
+        "cgst": 3.66,
+        "sgst": 3.66,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 48,
+        "payment_mode": "cash",
+        "paid_amount": 48,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "52853752-20bf-463a-b5d1-2fc05d573a5e",
+            "item": {
+              "name": "FIXON POWDER 40GM",
+              "company": "IPCA LAB.LTD.",
+              "pack": "40GM",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 60
+            },
+            "batch_no": "OPENING",
+            "expiry": "2031-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 60,
+            "sale_rate": 50.85,
+            "discount_percent": 20,
+            "gst_percent": 18,
+            "taxable_amount": 40.68,
+            "cgst": 3.66,
+            "sgst": 3.66,
+            "igst": 0,
+            "total_amount": 48
+          }
+        ]
+      },
+      "created_at": "2026-12-28 12:07:37"
+    }
+  ]
+}
