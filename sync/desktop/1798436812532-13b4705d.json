@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798436812532-13b4705d",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T05:46:52.532Z",
+  "changes": [
+    {
+      "sync_uuid": "a6e0da69-7c25-4f83-a38a-d3d67b0f5b24",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321450",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 395,
+        "discount_amount": 19.75,
+        "cgst": 22.64,
+        "sgst": 22.64,
+        "igst": 0,
+        "round_off": -0.25,
+        "other_amount": 0,
+        "net_amount": 375,
+        "payment_mode": "cash",
+        "paid_amount": 375,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "74059e28-da1c-404a-adac-96800ae17c5b",
+            "item": {
+              "name": "HARDE TAB",
+              "company": "BAPS SWAMINARAYAN HERBAL CARE",
+              "pack": "100 GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 120
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 120,
+            "sale_rate": 114.29,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 108.57,
+            "cgst": 2.71,
+            "sgst": 2.71,
+            "igst": 0,
+            "total_amount": 114
+          },
+          {
+            "item_sync_uuid": "6816079f-9462-45ea-9631-e16776176567",
+            "item": {
+              "name": "NIVEA SHOW.GEL COOL KICK",
+              "company": "NIVEA INDIA PVT. LTD.",
+              "pack": "250ML",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 275
+            },
+            "batch_no": "MRP-275",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 275,
+            "sale_rate": 233.05,
+            "discount_percent": 5,
+            "gst_percent": 18,
+            "taxable_amount": 221.4,
+            "cgst": 19.93,
+            "sgst": 19.93,
+            "igst": 0,
+            "total_amount": 261.25
+          }
+        ]
+      },
+      "created_at": "2026-12-28 05:46:50"
+    }
+  ]
+}
