@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798461250654-54bf2c87",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T12:34:10.654Z",
+  "changes": [
+    {
+      "sync_uuid": "ac5e44b2-323a-4cf5-b6bd-e690573be42b",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321496",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 198.14,
+        "discount_amount": 39.63,
+        "cgst": 3.77,
+        "sgst": 3.77,
+        "igst": 0,
+        "round_off": 0.49,
+        "other_amount": 0,
+        "net_amount": 159,
+        "payment_mode": "cash",
+        "paid_amount": 159,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "71e7fc5f-2038-499f-a38b-c5c882f1f146",
+            "item": {
+              "name": "DUPHALAC 150ML SYP",
+              "company": "ABB",
+              "pack": "150",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 198.14
+            },
+            "batch_no": "923144D7",
+            "expiry": "2028-07",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 198.14,
+            "sale_rate": 188.7,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 150.96,
+            "cgst": 3.77,
+            "sgst": 3.77,
+            "igst": 0,
+            "total_amount": 158.51
+          }
+        ]
+      },
+      "created_at": "2026-12-28 12:34:08"
+    }
+  ]
+}
