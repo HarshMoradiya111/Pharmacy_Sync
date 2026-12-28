@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798475960115-e1a2934e",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T16:39:20.115Z",
+  "changes": [
+    {
+      "sync_uuid": "36a391f5-367a-4182-a30e-f4e54627a99d",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321564",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 122.24,
+        "discount_amount": 23.6,
+        "cgst": 2.35,
+        "sgst": 2.35,
+        "igst": 0,
+        "round_off": 0.35,
+        "other_amount": 0,
+        "net_amount": 99,
+        "payment_mode": "cash",
+        "paid_amount": 99,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "ee0e2b76-2c36-4dc4-a38c-abae53d0b3e8",
+            "item": {
+              "name": "AUGMENTIN-625 DUO TAB",
+              "company": "GLAXO SMITHKLINE PHARMA",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 196.65
+            },
+            "batch_no": "824D101",
+            "expiry": "2028-01",
+            "qty_packs": 0,
+            "units_sold": 6,
+            "mrp": 196.65,
+            "sale_rate": 187.29,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 89.9,
+            "cgst": 2.25,
+            "sgst": 2.25,
+            "igst": 0,
+            "total_amount": 94.39
+          },
+          {
+            "item_sync_uuid": "d491c31e-9013-463d-8080-a4eafc6162f0",
+            "item": {
+              "name": "METROGYL 400MG TAB",
+              "company": "UNIQUE PHARMA.LAB.LTD.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 30,
+              "mrp": 32.76
+            },
+            "batch_no": "GM823010",
+            "expiry": "2027-03",
+            "qty_packs": 0,
+            "units_sold": 5,
+            "mrp": 25.53,
+            "sale_rate": 24.31,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 4.05,
+            "cgst": 0.1,
+            "sgst": 0.1,
+            "igst": 0,
+            "total_amount": 4.25
+          }
+        ]
+      },
+      "created_at": "2026-12-28 16:39:17"
+    }
+  ]
+}
