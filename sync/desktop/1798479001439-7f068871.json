@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798479001439-7f068871",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T17:30:01.439Z",
+  "changes": [
+    {
+      "sync_uuid": "922b6a6b-c47a-4465-976e-20e1bf5c82b4",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321572",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 140,
+        "discount_amount": 14,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 126,
+        "payment_mode": "cash",
+        "paid_amount": 126,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "205b2928-2485-47d8-9998-44d453f95881",
+            "item": {
+              "name": "NIVEA CREAM 15ML",
+              "company": "NIVEA INDIA PVT. LTD.",
+              "pack": "15ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 110
+            },
+            "batch_no": "MRP-140",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 140,
+            "sale_rate": 140,
+            "discount_percent": 10,
+            "gst_percent": 0,
+            "taxable_amount": 126,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 126
+          }
+        ]
+      },
+      "created_at": "2026-12-28 17:29:58"
+    }
+  ]
+}
