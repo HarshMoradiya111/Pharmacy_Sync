@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798460308382-7c71b35a",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T12:18:28.382Z",
+  "changes": [
+    {
+      "sync_uuid": "bcb6975c-304b-4a74-ad73-78c204c3ba36",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321491",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "9913359836",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 290,
+        "discount_amount": 46,
+        "cgst": 4.38,
+        "sgst": 4.38,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 244,
+        "payment_mode": "cash",
+        "paid_amount": 244,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "8e2092a0-857c-4cc1-864c-9fcdb3c3bb3d",
+            "item": {
+              "name": "ANXIT 0.5 TAB (NRX)",
+              "company": "MIC",
+              "pack": "15 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 57.5
+            },
+            "batch_no": "AXBS0114",
+            "expiry": "2029-07",
+            "qty_packs": 4,
+            "units_sold": 4,
+            "mrp": 57.5,
+            "sale_rate": 54.76,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 175.24,
+            "cgst": 4.38,
+            "sgst": 4.38,
+            "igst": 0,
+            "total_amount": 184
+          },
+          {
+            "item_sync_uuid": "9d1f0bd3-4b9b-42f3-8467-24f3832dbb74",
+            "item": {
+              "name": "PATANJALI PAST",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 60
+            },
+            "batch_no": "123 (60)",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 60,
+            "sale_rate": 60,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 60,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 60
+          }
+        ]
+      },
+      "created_at": "2026-12-28 12:18:26"
+    }
+  ]
+}
