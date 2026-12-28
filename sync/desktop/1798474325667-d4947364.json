@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798474325667-d4947364",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T16:12:05.667Z",
+  "changes": [
+    {
+      "sync_uuid": "7de79a7f-b444-40e3-a316-6348a8ac3a88",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321557",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 110,
+        "discount_amount": 22,
+        "cgst": 4.71,
+        "sgst": 4.71,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 88,
+        "payment_mode": "cash",
+        "paid_amount": 88,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "10da0ba9-1130-4fdd-a296-a6cae4560146",
+            "item": {
+              "name": "GEEKOF T SYP 100ML",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 110
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 110,
+            "sale_rate": 98.21,
+            "discount_percent": 20,
+            "gst_percent": 12,
+            "taxable_amount": 78.57,
+            "cgst": 4.71,
+            "sgst": 4.71,
+            "igst": 0,
+            "total_amount": 88
+          }
+        ]
+      },
+      "created_at": "2026-12-28 16:12:03"
+    }
+  ]
+}
