@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798440391279-3dec7920",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T06:46:31.279Z",
+  "changes": [
+    {
+      "sync_uuid": "9d2b6ead-ec83-4a47-a0f0-b3f6ab96243b",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321456",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 42.84,
+        "discount_amount": 8.57,
+        "cgst": 0.82,
+        "sgst": 0.82,
+        "igst": 0,
+        "round_off": -0.27,
+        "other_amount": 0,
+        "net_amount": 34,
+        "payment_mode": "cash",
+        "paid_amount": 34,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "d24d9169-9589-4e13-be34-fbdfd7770567",
+            "item": {
+              "name": "CALPOL-250 SYRUP",
+              "company": "GLAXO SMITHKLINE PHARMA",
+              "pack": "60 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 42.84
+            },
+            "batch_no": "NA536",
+            "expiry": "2028-02",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 42.84,
+            "sale_rate": 40.8,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 32.64,
+            "cgst": 0.82,
+            "sgst": 0.82,
+            "igst": 0,
+            "total_amount": 34.27
+          }
+        ]
+      },
+      "created_at": "2026-12-28 06:46:28"
+    }
+  ]
+}
