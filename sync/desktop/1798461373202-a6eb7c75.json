@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798461373202-a6eb7c75",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T12:36:13.202Z",
+  "changes": [
+    {
+      "sync_uuid": "c12d143c-d70c-4fac-9d9b-8ff7b72c2b2d",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321497",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 67,
+        "discount_amount": 13.4,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0.4,
+        "other_amount": 0,
+        "net_amount": 54,
+        "payment_mode": "cash",
+        "paid_amount": 54,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "fedc7ee4-71b5-4844-86f4-cd3ae3a23af2",
+            "item": {
+              "name": "UNWANTED TAB",
+              "company": "MANKIND PHARMACEUTICALS",
+              "pack": "1TAB",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 67
+            },
+            "batch_no": "123 (67)",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 67,
+            "sale_rate": 67,
+            "discount_percent": 20,
+            "gst_percent": 0,
+            "taxable_amount": 53.6,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 53.6
+          }
+        ]
+      },
+      "created_at": "2026-12-28 12:36:10"
+    }
+  ]
+}
