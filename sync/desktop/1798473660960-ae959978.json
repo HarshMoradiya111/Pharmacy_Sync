@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798473660960-ae959978",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T16:01:00.960Z",
+  "changes": [
+    {
+      "sync_uuid": "b551ac84-9bd0-432a-b881-fcf015eddef3",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321548",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 34,
+        "discount_amount": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 34,
+        "payment_mode": "cash",
+        "paid_amount": 34,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "f0a7a17f-85c6-41be-895c-0c2f0fba633d",
+            "item": {
+              "name": "ODOMOS CREAM",
+              "company": "BALSAM PHARMA",
+              "pack": "12G",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 34
+            },
+            "batch_no": "123",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 34,
+            "sale_rate": 34,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 34,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 34
+          }
+        ]
+      },
+      "created_at": "2026-12-28 16:00:58"
+    }
+  ]
+}
