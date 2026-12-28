@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798475997818-f1d9a8db",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T16:39:57.819Z",
+  "changes": [
+    {
+      "sync_uuid": "d713d485-f6b9-42de-aad5-011887bb90c0",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321565",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 89,
+        "discount_amount": 17.8,
+        "cgst": 1.7,
+        "sgst": 1.7,
+        "igst": 0,
+        "round_off": -0.2,
+        "other_amount": 0,
+        "net_amount": 71,
+        "payment_mode": "cash",
+        "paid_amount": 71,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "5ef56954-6d18-4bff-b1d1-7309f8c4f698",
+            "item": {
+              "name": "COLDTREAT FORTE SYP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 89
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-05",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 89,
+            "sale_rate": 84.76,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 67.81,
+            "cgst": 1.7,
+            "sgst": 1.7,
+            "igst": 0,
+            "total_amount": 71.2
+          }
+        ]
+      },
+      "created_at": "2026-12-28 16:39:55"
+    }
+  ]
+}
