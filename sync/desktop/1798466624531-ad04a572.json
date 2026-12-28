@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798466624531-ad04a572",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T14:03:44.531Z",
+  "changes": [
+    {
+      "sync_uuid": "7427bc6e-771e-460c-82b8-ca809637cab9",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321520",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 73,
+        "discount_amount": 3.65,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": -0.35,
+        "other_amount": 0,
+        "net_amount": 69,
+        "payment_mode": "cash",
+        "paid_amount": 69,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "4796035d-eaf8-4993-a757-958d95ae26bb",
+            "item": {
+              "name": "COLGATE ACT.SALT NEEM(200GM)",
+              "company": "COLGATE PALMOLIVE (INDIA) LTD.",
+              "pack": "200gm",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 73
+            },
+            "batch_no": "MRP-73",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 73,
+            "sale_rate": 73,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 69.35,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 69.35
+          }
+        ]
+      },
+      "created_at": "2026-12-28 14:03:42"
+    }
+  ]
+}
