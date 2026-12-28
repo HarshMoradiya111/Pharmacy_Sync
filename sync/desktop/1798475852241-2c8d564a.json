@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798475852241-2c8d564a",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T16:37:32.241Z",
+  "changes": [
+    {
+      "sync_uuid": "fc089758-1505-4ea4-a99b-add7302c9de4",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321563",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 165,
+        "discount_amount": 33,
+        "cgst": 7.07,
+        "sgst": 7.07,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 132,
+        "payment_mode": "cash",
+        "paid_amount": 132,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "c808c11c-184e-45c4-a220-7817ad72bbd5",
+            "item": {
+              "name": "ETOTREAT TH TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 12,
+              "units_per_pack": 10,
+              "mrp": 165
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-08",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 165,
+            "sale_rate": 147.32,
+            "discount_percent": 20,
+            "gst_percent": 12,
+            "taxable_amount": 117.86,
+            "cgst": 7.07,
+            "sgst": 7.07,
+            "igst": 0,
+            "total_amount": 132
+          }
+        ]
+      },
+      "created_at": "2026-12-28 16:37:29"
+    }
+  ]
+}
