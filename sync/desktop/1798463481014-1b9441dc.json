@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798463481014-1b9441dc",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T13:11:21.014Z",
+  "changes": [
+    {
+      "sync_uuid": "3e899404-ae5e-4b6f-9fdf-6e1600f0bac2",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321505",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 145,
+        "discount_amount": 7.25,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0.25,
+        "other_amount": 0,
+        "net_amount": 138,
+        "payment_mode": "cash",
+        "paid_amount": 138,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "de76d6bb-8fa0-4c0b-a14a-7ae3dd85a60f",
+            "item": {
+              "name": "NENO JELLY 100ML",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 145
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 145,
+            "sale_rate": 145,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 137.75,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 137.75
+          }
+        ]
+      },
+      "created_at": "2026-12-28 13:11:18"
+    }
+  ]
+}
