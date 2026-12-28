@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798439911582-58f62373",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T06:38:31.582Z",
+  "changes": [
+    {
+      "sync_uuid": "ac592f3a-2a81-445d-aabb-07936ebc0a7b",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321454",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 149,
+        "discount_amount": 7.45,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0.45,
+        "other_amount": 0,
+        "net_amount": 142,
+        "payment_mode": "cash",
+        "paid_amount": 142,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "6cbd94bb-c116-4350-bcca-6add90a9b693",
+            "item": {
+              "name": "COCKSEAL GEL",
+              "company": "DAN LABORATOREIS",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 150
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 149,
+            "sale_rate": 149,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 141.55,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 141.55
+          }
+        ]
+      },
+      "created_at": "2026-12-28 06:38:28"
+    }
+  ]
+}
