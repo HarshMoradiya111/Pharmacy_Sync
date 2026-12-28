@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798474098448-584b59dd",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T16:08:18.448Z",
+  "changes": [
+    {
+      "sync_uuid": "0e503299-4fba-4131-847c-9128cd931f05",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321554",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 150,
+        "discount_amount": 7.5,
+        "cgst": 3.39,
+        "sgst": 3.39,
+        "igst": 0,
+        "round_off": 0.5,
+        "other_amount": 0,
+        "net_amount": 143,
+        "payment_mode": "cash",
+        "paid_amount": 143,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "29fd2715-2c53-47c7-ac0f-05428a2fba64",
+            "item": {
+              "name": "VICCO PASTE 200GM",
+              "company": "VICCO LABORATORIES",
+              "pack": "200gm",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 150
+            },
+            "batch_no": "1252032",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 150,
+            "sale_rate": 142.86,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 135.71,
+            "cgst": 3.39,
+            "sgst": 3.39,
+            "igst": 0,
+            "total_amount": 142.5
+          }
+        ]
+      },
+      "created_at": "2026-12-28 16:08:14"
+    }
+  ]
+}
