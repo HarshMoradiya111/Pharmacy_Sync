@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798473170013-51ca7675",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T15:52:50.014Z",
+  "changes": [
+    {
+      "sync_uuid": "f6abd911-5ac4-4be4-9a4d-8f78c2112b88",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321533",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "9638450501",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 1335.33,
+        "discount_amount": 231.15,
+        "cgst": 26.29,
+        "sgst": 26.29,
+        "igst": 0,
+        "round_off": -0.18,
+        "other_amount": 0,
+        "net_amount": 1104,
+        "payment_mode": "cash",
+        "paid_amount": 1104,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "e642617b-6d3e-4d9c-bb81-42a5cb580118",
+            "item": {
+              "name": "TORVASON-EZ TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 102.84
+            },
+            "batch_no": "220910785",
+            "expiry": "2028-08",
+            "qty_packs": 6,
+            "units_sold": 60,
+            "mrp": 102.84,
+            "sale_rate": 97.94,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 470.13,
+            "cgst": 11.75,
+            "sgst": 11.75,
+            "igst": 0,
+            "total_amount": 493.63
+          },
+          {
+            "item_sync_uuid": "d802e04a-9ee3-4854-8a09-76e9f0bc5834",
+            "item": {
+              "name": "mymi od tab",
+              "company": "",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 251.4
+            },
+            "batch_no": "STORE",
+            "expiry": "2029-12",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 239.43,
+            "sale_rate": 239.43,
+            "discount_percent": 15,
+            "gst_percent": 5,
+            "taxable_amount": 581.47,
+            "cgst": 14.54,
+            "sgst": 14.54,
+            "igst": 0,
+            "total_amount": 610.55
+          }
+        ]
+      },
+      "created_at": "2026-12-28 15:52:47"
+    }
+  ]
+}
