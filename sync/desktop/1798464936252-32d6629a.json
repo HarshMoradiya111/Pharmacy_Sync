@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798464936252-32d6629a",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T13:35:36.252Z",
+  "changes": [
+    {
+      "sync_uuid": "f180b175-777b-476d-92a6-00bb73a058f7",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321511",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 209,
+        "discount_amount": 10.45,
+        "cgst": 5.55,
+        "sgst": 5.55,
+        "igst": 0,
+        "round_off": 0.45,
+        "other_amount": 0,
+        "net_amount": 199,
+        "payment_mode": "cash",
+        "paid_amount": 199,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "dffa50d1-1c8c-47d0-805c-2386a1536cd4",
+            "item": {
+              "name": "VICKS 25 G",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 109
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 109,
+            "sale_rate": 97.32,
+            "discount_percent": 5,
+            "gst_percent": 12,
+            "taxable_amount": 92.46,
+            "cgst": 5.55,
+            "sgst": 5.55,
+            "igst": 0,
+            "total_amount": 103.55
+          },
+          {
+            "item_sync_uuid": "8061ae36-f521-43c0-b673-ff2df5c43407",
+            "item": {
+              "name": "MILK BOTTAL",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 70
+            },
+            "batch_no": "012520 (100)",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 100,
+            "sale_rate": 100,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 95,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 95
+          }
+        ]
+      },
+      "created_at": "2026-12-28 13:35:33"
+    }
+  ]
+}
