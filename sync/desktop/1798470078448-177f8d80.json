@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798470078448-177f8d80",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T15:01:18.448Z",
+  "changes": [
+    {
+      "sync_uuid": "07181ff1-02a6-4d5b-97ec-7ebfb0b60ef7",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321530",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 190,
+        "discount_amount": 9.5,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0.5,
+        "other_amount": 0,
+        "net_amount": 181,
+        "payment_mode": "cash",
+        "paid_amount": 181,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "c3dff35f-e6dc-49ef-be79-65b4ebd7ccd0",
+            "item": {
+              "name": "SANTOOR  SOAP.",
+              "company": "WIPRO LTD.",
+              "pack": "45GM",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 190
+            },
+            "batch_no": "142",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 190,
+            "sale_rate": 190,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 180.5,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 180.5
+          }
+        ]
+      },
+      "created_at": "2026-12-28 15:01:16"
+    }
+  ]
+}
