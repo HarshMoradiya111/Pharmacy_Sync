@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798449542288-8b27e2d9",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T09:19:02.288Z",
+  "changes": [
+    {
+      "sync_uuid": "51d3bcdf-9abc-4a4b-8d06-aae896da3bba",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321470",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 798,
+        "discount_amount": 79.8,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": -0.2,
+        "other_amount": 0,
+        "net_amount": 718,
+        "payment_mode": "cash",
+        "paid_amount": 718,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "2f3be884-cdc8-4fb6-b3bd-10f510399f16",
+            "item": {
+              "name": "MOTHERCARE BABY LOTION",
+              "company": "COMMON PRODUCT",
+              "pack": "1PC",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 399
+            },
+            "batch_no": "1235",
+            "expiry": "2029-01",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 399,
+            "sale_rate": 399,
+            "discount_percent": 10,
+            "gst_percent": 0,
+            "taxable_amount": 718.2,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 718.2
+          }
+        ]
+      },
+      "created_at": "2026-12-28 09:18:59"
+    }
+  ]
+}
