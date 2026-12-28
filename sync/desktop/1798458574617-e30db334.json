@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798458574617-e30db334",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T11:49:34.617Z",
+  "changes": [
+    {
+      "sync_uuid": "ae591f2c-55f5-4d6e-b331-d5b040eb931c",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321484",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 48.9,
+        "discount_amount": 9.78,
+        "cgst": 0.93,
+        "sgst": 0.93,
+        "igst": 0,
+        "round_off": -0.12,
+        "other_amount": 0,
+        "net_amount": 39,
+        "payment_mode": "cash",
+        "paid_amount": 39,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "8d3f93a7-d1a0-48cd-a97f-ba4346aeb578",
+            "item": {
+              "name": "GLIMISON-M1 FORTE TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 48.9
+            },
+            "batch_no": "946",
+            "expiry": "2029-07",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 48.9,
+            "sale_rate": 46.57,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 37.26,
+            "cgst": 0.93,
+            "sgst": 0.93,
+            "igst": 0,
+            "total_amount": 39.12
+          }
+        ]
+      },
+      "created_at": "2026-12-28 11:49:31"
+    }
+  ]
+}
