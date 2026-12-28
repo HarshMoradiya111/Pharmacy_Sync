@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798471234997-e4ceed3f",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T15:20:34.997Z",
+  "changes": [
+    {
+      "sync_uuid": "7416c270-702d-43c4-b3ad-eed19c05d7c2",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321537",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 2110.3,
+        "discount_amount": 343.31,
+        "cgst": 31.88,
+        "sgst": 31.88,
+        "igst": 0,
+        "round_off": 0.01,
+        "other_amount": 0,
+        "net_amount": 1767,
+        "payment_mode": "cash",
+        "paid_amount": 1767,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "5736f34f-0bff-4348-8e41-1f37fddc8be9",
+            "item": {
+              "name": "BTN-FORTE TAB",
+              "company": "LIVA HEALTHCARE LTD.",
+              "pack": "10TAB",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 267.65
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-06",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 267.65,
+            "sale_rate": 267.65,
+            "discount_percent": 20,
+            "gst_percent": 0,
+            "taxable_amount": 428.24,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 428.24
+          },
+          {
+            "item_sync_uuid": "8aed6755-767a-424d-91e0-4a15c4cbec99",
+            "item": {
+              "name": "CELEVIDA GLP POWDER",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 1575
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-09",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 1575,
+            "sale_rate": 1500,
+            "discount_percent": 15,
+            "gst_percent": 5,
+            "taxable_amount": 1275,
+            "cgst": 31.88,
+            "sgst": 31.88,
+            "igst": 0,
+            "total_amount": 1338.75
+          }
+        ]
+      },
+      "created_at": "2026-12-28 15:20:33"
+    }
+  ]
+}
