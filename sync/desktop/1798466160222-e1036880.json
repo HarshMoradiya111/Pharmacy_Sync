@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798466160222-e1036880",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T13:56:00.223Z",
+  "changes": [
+    {
+      "sync_uuid": "0e574095-5606-4da9-b5db-709c91ece9b0",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321518",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 355,
+        "discount_amount": 17.75,
+        "cgst": 18.07,
+        "sgst": 18.07,
+        "igst": 0,
+        "round_off": -0.25,
+        "other_amount": 0,
+        "net_amount": 337,
+        "payment_mode": "cash",
+        "paid_amount": 337,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "a3dddc3d-7058-468d-b7f7-54b48aebad7d",
+            "item": {
+              "name": "PLIX SHAMPOO",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 355
+            },
+            "batch_no": "0122",
+            "expiry": "2029-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 355,
+            "sale_rate": 316.96,
+            "discount_percent": 5,
+            "gst_percent": 12,
+            "taxable_amount": 301.12,
+            "cgst": 18.07,
+            "sgst": 18.07,
+            "igst": 0,
+            "total_amount": 337.25
+          }
+        ]
+      },
+      "created_at": "2026-12-28 13:55:57"
+    }
+  ]
+}
