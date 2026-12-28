@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798468290415-0ea6368c",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T14:31:30.415Z",
+  "changes": [
+    {
+      "sync_uuid": "baf97436-1390-4032-874a-db23172fe638",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321523",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 178.66,
+        "discount_amount": 35.73,
+        "cgst": 3.4,
+        "sgst": 3.4,
+        "igst": 0,
+        "round_off": 0.07,
+        "other_amount": 0,
+        "net_amount": 143,
+        "payment_mode": "cash",
+        "paid_amount": 143,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "ee0e2b76-2c36-4dc4-a38c-abae53d0b3e8",
+            "item": {
+              "name": "AUGMENTIN-625 DUO TAB",
+              "company": "GLAXO SMITHKLINE PHARMA",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 196.65
+            },
+            "batch_no": "824D101",
+            "expiry": "2027-12",
+            "qty_packs": 0,
+            "units_sold": 4,
+            "mrp": 196.65,
+            "sale_rate": 187.29,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 59.93,
+            "cgst": 1.5,
+            "sgst": 1.5,
+            "igst": 0,
+            "total_amount": 62.93
+          },
+          {
+            "item_sync_uuid": "fb981fa0-a551-44e9-bff5-324489511dce",
+            "item": {
+              "name": "CADISON XT TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 100
+            },
+            "batch_no": "240510458",
+            "expiry": "2027-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 100,
+            "sale_rate": 95.24,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 76.19,
+            "cgst": 1.9,
+            "sgst": 1.9,
+            "igst": 0,
+            "total_amount": 80
+          }
+        ]
+      },
+      "created_at": "2026-12-28 14:31:27"
+    }
+  ]
+}
