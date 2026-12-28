@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798432695098-2f2b1f3a",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T04:38:15.098Z",
+  "changes": [
+    {
+      "sync_uuid": "cc600220-4ba0-45fb-b0c1-512c54cad2ef",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321441",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 1285.3,
+        "discount_amount": 257.06,
+        "cgst": 24.48,
+        "sgst": 24.48,
+        "igst": 0,
+        "round_off": -0.24,
+        "other_amount": 0,
+        "net_amount": 1028,
+        "payment_mode": "cash",
+        "paid_amount": 1028,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "3da1f944-948c-4a45-8efa-51f0d3051c61",
+            "item": {
+              "name": "BRILINTA-90MG TAB",
+              "company": "ASTRAZENECA  PHARMA INDIA LTD.",
+              "pack": "14TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 609.25
+            },
+            "batch_no": "BN2420",
+            "expiry": "2029-04",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 609.25,
+            "sale_rate": 580.24,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 928.38,
+            "cgst": 23.21,
+            "sgst": 23.21,
+            "igst": 0,
+            "total_amount": 974.8
+          },
+          {
+            "item_sync_uuid": "4b462313-3b66-4afb-b5bc-d5b1db4f68a8",
+            "item": {
+              "name": "ECOSPRIN-AV 75/20 CAP",
+              "company": "USV LTD.",
+              "pack": "10CAP",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 66.8
+            },
+            "batch_no": "APG23054",
+            "expiry": "2027-02",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 66.8,
+            "sale_rate": 63.62,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 50.9,
+            "cgst": 1.27,
+            "sgst": 1.27,
+            "igst": 0,
+            "total_amount": 53.44
+          }
+        ]
+      },
+      "created_at": "2026-12-28 04:38:12"
+    }
+  ]
+}
