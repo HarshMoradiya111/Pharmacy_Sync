@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798470915142-648c9f4f",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T15:15:15.142Z",
+  "changes": [
+    {
+      "sync_uuid": "ee20800d-2964-412c-b4ff-beb5554d7307",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321535",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 75.9,
+        "discount_amount": 15.18,
+        "cgst": 1.45,
+        "sgst": 1.45,
+        "igst": 0,
+        "round_off": 0.28,
+        "other_amount": 0,
+        "net_amount": 61,
+        "payment_mode": "cash",
+        "paid_amount": 61,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "98d11401-08c4-4df7-8d59-e3dad6fb101b",
+            "item": {
+              "name": "FOOTCARE CREAM 25GM",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 75.9
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 75.9,
+            "sale_rate": 72.29,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 57.83,
+            "cgst": 1.45,
+            "sgst": 1.45,
+            "igst": 0,
+            "total_amount": 60.72
+          }
+        ]
+      },
+      "created_at": "2026-12-28 15:15:12"
+    }
+  ]
+}
