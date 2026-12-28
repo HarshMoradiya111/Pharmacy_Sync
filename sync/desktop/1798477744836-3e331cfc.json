@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798477744836-3e331cfc",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T17:09:04.836Z",
+  "changes": [
+    {
+      "sync_uuid": "87d81779-3e87-480f-bd93-03f71362c3ec",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321570",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 60,
+        "discount_amount": 0,
+        "cgst": 1.43,
+        "sgst": 1.43,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 60,
+        "payment_mode": "cash",
+        "paid_amount": 60,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "1a1e6d62-3957-4ffa-bf71-1c0a530be1f9",
+            "item": {
+              "name": "CTZ TAB",
+              "company": "SYNCOM HEALTHCARE LIMITED",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 20,
+              "mrp": 39.3
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-12",
+            "qty_packs": 3,
+            "units_sold": 60,
+            "mrp": 20,
+            "sale_rate": 19.05,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 57.14,
+            "cgst": 1.43,
+            "sgst": 1.43,
+            "igst": 0,
+            "total_amount": 60
+          }
+        ]
+      },
+      "created_at": "2026-12-28 17:09:02"
+    }
+  ]
+}
