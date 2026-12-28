@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798440820044-2f5a916a",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T06:53:40.045Z",
+  "changes": [
+    {
+      "sync_uuid": "6817428f-4fcc-4d53-8d3a-45b9fcc01a19",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321458",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 264.12,
+        "discount_amount": 52.82,
+        "cgst": 5.03,
+        "sgst": 5.03,
+        "igst": 0,
+        "round_off": -0.3,
+        "other_amount": 0,
+        "net_amount": 211,
+        "payment_mode": "cash",
+        "paid_amount": 211,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "54385020-9424-4b85-89e1-64f3953a7b58",
+            "item": {
+              "name": "CALCIGEN D3 SOFTGEL CAP",
+              "company": "CADILA GENERIC",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 4,
+              "mrp": 132
+            },
+            "batch_no": "MRP-264.12",
+            "expiry": "2028-04",
+            "qty_packs": 1,
+            "units_sold": 4,
+            "mrp": 264.12,
+            "sale_rate": 251.54,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 201.23,
+            "cgst": 5.03,
+            "sgst": 5.03,
+            "igst": 0,
+            "total_amount": 211.3
+          }
+        ]
+      },
+      "created_at": "2026-12-28 06:53:37"
+    }
+  ]
+}
