@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798454512422-3d8e941b",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T10:41:52.422Z",
+  "changes": [
+    {
+      "sync_uuid": "78c06374-01ea-41a7-8dea-fb6d458ccb0e",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321475",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 440,
+        "discount_amount": 88,
+        "cgst": 8.38,
+        "sgst": 8.38,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 352,
+        "payment_mode": "cash",
+        "paid_amount": 352,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "86772088-c750-4038-be19-c2e162589245",
+            "item": {
+              "name": "PIOPLUS 2 MG TAB",
+              "company": "SYSTOPIC LAB.PVT.LTD.",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 117
+            },
+            "batch_no": "PP880724",
+            "expiry": "2028-06",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 117,
+            "sale_rate": 111.43,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 178.29,
+            "cgst": 4.46,
+            "sgst": 4.46,
+            "igst": 0,
+            "total_amount": 187.2
+          },
+          {
+            "item_sync_uuid": "0a1c7c1b-364c-4133-adbb-cab6bc77ba29",
+            "item": {
+              "name": "RABICOR  DSR CAP",
+              "company": "A.S. ATTARWALA & SONS",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 113
+            },
+            "batch_no": "123",
+            "expiry": "2027-01",
+            "qty_packs": 2,
+            "units_sold": 20,
+            "mrp": 103,
+            "sale_rate": 98.1,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 156.95,
+            "cgst": 3.92,
+            "sgst": 3.92,
+            "igst": 0,
+            "total_amount": 164.8
+          }
+        ]
+      },
+      "created_at": "2026-12-28 10:41:49"
+    }
+  ]
+}
