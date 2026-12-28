@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798465777212-e6162092",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T13:49:37.212Z",
+  "changes": [
+    {
+      "sync_uuid": "36a91f2c-cce5-4b24-b3ad-0b4fc3b6ee99",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321516",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 60.34,
+        "discount_amount": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": -0.34,
+        "other_amount": 0,
+        "net_amount": 60,
+        "payment_mode": "cash",
+        "paid_amount": 60,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "9fbf543a-cb49-4582-93c7-2abaca35b40e",
+            "item": {
+              "name": "ZERODOL-SP TAB",
+              "company": "IPCA LAB.LTD.",
+              "pack": "10TAB",
+              "gst_percent": 0,
+              "units_per_pack": 10,
+              "mrp": 139.69
+            },
+            "batch_no": "FND0726021BH",
+            "expiry": "2029-01",
+            "qty_packs": 0,
+            "units_sold": 4,
+            "mrp": 150.85,
+            "sale_rate": 150.85,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 60.34,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 60.34
+          }
+        ]
+      },
+      "created_at": "2026-12-28 13:49:34"
+    }
+  ]
+}
