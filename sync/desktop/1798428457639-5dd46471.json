@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798428457639-5dd46471",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T03:27:37.639Z",
+  "changes": [
+    {
+      "sync_uuid": "ad2656cc-2376-41f2-a2b4-eb8b007d2881",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321437",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 136.87,
+        "discount_amount": 27.37,
+        "cgst": 2.61,
+        "sgst": 2.61,
+        "igst": 0,
+        "round_off": -0.5,
+        "other_amount": 0,
+        "net_amount": 109,
+        "payment_mode": "cash",
+        "paid_amount": 109,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "59a53d4e-e489-4af3-80c6-059b3593d198",
+            "item": {
+              "name": "SOBISIS TAB",
+              "company": "LA RENON HEALTHCARE PVT. LTD.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 136.87
+            },
+            "batch_no": "D224460",
+            "expiry": "2027-04",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 136.87,
+            "sale_rate": 130.35,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 104.28,
+            "cgst": 2.61,
+            "sgst": 2.61,
+            "igst": 0,
+            "total_amount": 109.5
+          }
+        ]
+      },
+      "created_at": "2026-12-28 03:27:34"
+    }
+  ]
+}
