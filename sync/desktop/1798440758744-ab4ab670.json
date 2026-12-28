@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798440758744-ab4ab670",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T06:52:38.744Z",
+  "changes": [
+    {
+      "sync_uuid": "c0d32e82-3ff1-4b94-bce0-030343a855a8",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321457",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 106.97,
+        "discount_amount": 16.11,
+        "cgst": 2.16,
+        "sgst": 2.16,
+        "igst": 0,
+        "round_off": 0.14,
+        "other_amount": 0,
+        "net_amount": 91,
+        "payment_mode": "cash",
+        "paid_amount": 91,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "462be2db-a7b8-4acf-abdd-78bdd881d180",
+            "item": {
+              "name": "AZICIP-500MG TAB",
+              "company": "CIPLA LTD",
+              "pack": "3TAB",
+              "gst_percent": 5,
+              "units_per_pack": 3,
+              "mrp": 75.53
+            },
+            "batch_no": "01250",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 3,
+            "mrp": 80.57,
+            "sale_rate": 76.73,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 61.39,
+            "cgst": 1.53,
+            "sgst": 1.53,
+            "igst": 0,
+            "total_amount": 64.46
+          },
+          {
+            "item_sync_uuid": "a61a00ad-efda-4f41-8445-b6f19e19d5d0",
+            "item": {
+              "name": "DIOMINIC-DCA TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 44
+            },
+            "batch_no": "241010875",
+            "expiry": "2028-02",
+            "qty_packs": 0,
+            "units_sold": 6,
+            "mrp": 44,
+            "sale_rate": 41.9,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 25.14,
+            "cgst": 0.63,
+            "sgst": 0.63,
+            "igst": 0,
+            "total_amount": 26.4
+          }
+        ]
+      },
+      "created_at": "2026-12-28 06:52:36"
+    }
+  ]
+}
