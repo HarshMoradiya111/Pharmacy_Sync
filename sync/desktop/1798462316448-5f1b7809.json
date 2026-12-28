@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798462316448-5f1b7809",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T12:51:56.448Z",
+  "changes": [
+    {
+      "sync_uuid": "4cc5acfe-c9ce-4dbe-9a80-b9af12a258db",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321500",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 170,
+        "discount_amount": 8.5,
+        "cgst": 3.85,
+        "sgst": 3.85,
+        "igst": 0,
+        "round_off": 0.5,
+        "other_amount": 0,
+        "net_amount": 162,
+        "payment_mode": "cash",
+        "paid_amount": 162,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "d800a0eb-0b29-48c1-b464-b8d036c03c4f",
+            "item": {
+              "name": "MENTHODEX PAIN BALM",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 170
+            },
+            "batch_no": "MRP-170",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 170,
+            "sale_rate": 161.9,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 153.81,
+            "cgst": 3.85,
+            "sgst": 3.85,
+            "igst": 0,
+            "total_amount": 161.5
+          }
+        ]
+      },
+      "created_at": "2026-12-28 12:51:53"
+    }
+  ]
+}
