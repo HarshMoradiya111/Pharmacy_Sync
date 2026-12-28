@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798464484790-968f2f58",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T13:28:04.790Z",
+  "changes": [
+    {
+      "sync_uuid": "5c134201-fb56-4503-afee-47deeb4738cf",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321509",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 184.57,
+        "discount_amount": 36.91,
+        "cgst": 3.52,
+        "sgst": 3.52,
+        "igst": 0,
+        "round_off": 0.34,
+        "other_amount": 0,
+        "net_amount": 148,
+        "payment_mode": "cash",
+        "paid_amount": 148,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "22d927e9-20fa-455a-9249-b4e8b8571ea9",
+            "item": {
+              "name": "FORACORT 200 ROTACAPS",
+              "company": "CIPLA",
+              "pack": "1X30-CAP",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 184.57
+            },
+            "batch_no": "6BA1649",
+            "expiry": "2028-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 184.57,
+            "sale_rate": 175.78,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 140.62,
+            "cgst": 3.52,
+            "sgst": 3.52,
+            "igst": 0,
+            "total_amount": 147.66
+          }
+        ]
+      },
+      "created_at": "2026-12-28 13:28:02"
+    }
+  ]
+}
