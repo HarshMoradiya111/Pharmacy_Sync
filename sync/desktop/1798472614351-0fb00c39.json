@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798472614351-0fb00c39",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T15:43:34.351Z",
+  "changes": [
+    {
+      "sync_uuid": "d6b468e2-1c11-4328-8e5f-78bc1d66ed05",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321544",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 828.93,
+        "discount_amount": 165.79,
+        "cgst": 15.79,
+        "sgst": 15.79,
+        "igst": 0,
+        "round_off": -0.14,
+        "other_amount": 0,
+        "net_amount": 663,
+        "payment_mode": "cash",
+        "paid_amount": 663,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "461d8f0c-5dc3-49e0-a692-7c8cf3ecec6d",
+            "item": {
+              "name": "BISOBIS A 5 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 68.63
+            },
+            "batch_no": "01231270",
+            "expiry": "2028-04",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 68.63,
+            "sale_rate": 65.36,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 156.87,
+            "cgst": 3.92,
+            "sgst": 3.92,
+            "igst": 0,
+            "total_amount": 164.71
+          },
+          {
+            "item_sync_uuid": "e30fab2e-47de-46ef-b6b6-9bd8feec130f",
+            "item": {
+              "name": "LIPVAS-20 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 134.18
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-09",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 134.18,
+            "sale_rate": 127.79,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 306.7,
+            "cgst": 7.67,
+            "sgst": 7.67,
+            "igst": 0,
+            "total_amount": 322.03
+          },
+          {
+            "item_sync_uuid": "24a440f9-2b38-4291-a494-b1b8b818d4c5",
+            "item": {
+              "name": "DEPLATT-A 75 TAB",
+              "company": "TORRENT PHARMACEUTICALS LTD",
+              "pack": "15TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 121.12
+            },
+            "batch_no": "2X83L004",
+            "expiry": "2027-02",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 110.25,
+            "sale_rate": 105,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 168,
+            "cgst": 4.2,
+            "sgst": 4.2,
+            "igst": 0,
+            "total_amount": 176.4
+          }
+        ]
+      },
+      "created_at": "2026-12-28 15:43:31"
+    }
+  ]
+}
