@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798471023794-1efe3647",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T15:17:03.794Z",
+  "changes": [
+    {
+      "sync_uuid": "e612d6aa-bbaf-442d-81e1-248d5e5bfbe0",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321536",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 200,
+        "discount_amount": 40,
+        "cgst": 12.2,
+        "sgst": 12.2,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 160,
+        "payment_mode": "cash",
+        "paid_amount": 160,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "b3f9f8f5-3d9e-42f5-ab81-214c531586d3",
+            "item": {
+              "name": "CALMIN LOTION 100ML",
+              "company": "WILL I",
+              "pack": "100ML",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 200
+            },
+            "batch_no": "C-607",
+            "expiry": "2029-07",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 200,
+            "sale_rate": 169.49,
+            "discount_percent": 20,
+            "gst_percent": 18,
+            "taxable_amount": 135.59,
+            "cgst": 12.2,
+            "sgst": 12.2,
+            "igst": 0,
+            "total_amount": 160
+          }
+        ]
+      },
+      "created_at": "2026-12-28 15:17:01"
+    }
+  ]
+}
