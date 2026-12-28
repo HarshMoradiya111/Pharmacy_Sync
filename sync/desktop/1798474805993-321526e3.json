@@ -1,0 +1,133 @@
+{
+  "batch_id": "1798474805993-321526e3",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T16:20:05.993Z",
+  "changes": [
+    {
+      "sync_uuid": "3a663aaa-e4ec-47b4-825a-8ed1b12fe57e",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321560",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 537.57,
+        "discount_amount": 107.51,
+        "cgst": 17.6,
+        "sgst": 17.6,
+        "igst": 0,
+        "round_off": -0.06,
+        "other_amount": 0,
+        "net_amount": 430,
+        "payment_mode": "cash",
+        "paid_amount": 430,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "c0f2383c-d5c2-40f2-9391-6dacdaa53ced",
+            "item": {
+              "name": "GUDLAX-PLUS SYP",
+              "company": "MANKIND PHARMACEUTICALS",
+              "pack": "110ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 192.83
+            },
+            "batch_no": "G5AIW054",
+            "expiry": "2027-10",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 106.7,
+            "sale_rate": 101.62,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 81.3,
+            "cgst": 2.03,
+            "sgst": 2.03,
+            "igst": 0,
+            "total_amount": 85.36
+          },
+          {
+            "item_sync_uuid": "b39e14ea-c90d-40f8-a88e-26f57171ff99",
+            "item": {
+              "name": "AQUAZIDE-12.5MG TAB",
+              "company": "SUN PHARMA",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 11.1
+            },
+            "batch_no": "GTE0824A",
+            "expiry": "2027-03",
+            "qty_packs": 4,
+            "units_sold": 4,
+            "mrp": 11.1,
+            "sale_rate": 10.57,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 33.83,
+            "cgst": 0.85,
+            "sgst": 0.85,
+            "igst": 0,
+            "total_amount": 35.52
+          },
+          {
+            "item_sync_uuid": "8c62d2e9-733d-4598-b2d1-0d4a7b7d3bf2",
+            "item": {
+              "name": "RABIVER DSR",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 12,
+              "units_per_pack": 10,
+              "mrp": 103
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-06",
+            "qty_packs": 3,
+            "units_sold": 30,
+            "mrp": 103,
+            "sale_rate": 91.96,
+            "discount_percent": 20,
+            "gst_percent": 12,
+            "taxable_amount": 220.71,
+            "cgst": 13.24,
+            "sgst": 13.24,
+            "igst": 0,
+            "total_amount": 247.2
+          },
+          {
+            "item_sync_uuid": "bb676b67-15f0-469d-a2c6-ad89f9d35676",
+            "item": {
+              "name": "WARF-5MG TAB",
+              "company": "CIPLA LTD",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 81.98
+            },
+            "batch_no": "4SB1050",
+            "expiry": "2028-09",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 77.47,
+            "sale_rate": 73.78,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 59.02,
+            "cgst": 1.48,
+            "sgst": 1.48,
+            "igst": 0,
+            "total_amount": 61.98
+          }
+        ]
+      },
+      "created_at": "2026-12-28 16:20:05"
+    }
+  ]
+}
