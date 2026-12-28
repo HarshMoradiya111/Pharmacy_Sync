@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798441368906-1073285a",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T07:02:48.906Z",
+  "changes": [
+    {
+      "sync_uuid": "d8a92762-4e1d-40d9-9954-619503d9294f",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321461",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 52.38,
+        "discount_amount": 0,
+        "cgst": 1.25,
+        "sgst": 1.25,
+        "igst": 0,
+        "round_off": -0.38,
+        "other_amount": 0,
+        "net_amount": 52,
+        "payment_mode": "cash",
+        "paid_amount": 52,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "70af3bb9-d3a9-4688-b909-4125e7e76c23",
+            "item": {
+              "name": "PAN-D CAP",
+              "company": "ALKEM LAB.LTD.",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 15,
+              "mrp": 261.9
+            },
+            "batch_no": "24443572",
+            "expiry": "2028-02",
+            "qty_packs": 0,
+            "units_sold": 3,
+            "mrp": 261.9,
+            "sale_rate": 249.43,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 49.89,
+            "cgst": 1.25,
+            "sgst": 1.25,
+            "igst": 0,
+            "total_amount": 52.38
+          }
+        ]
+      },
+      "created_at": "2026-12-28 07:02:45"
+    }
+  ]
+}
