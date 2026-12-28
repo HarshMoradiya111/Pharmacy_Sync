@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798463991058-e52d454b",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T13:19:51.058Z",
+  "changes": [
+    {
+      "sync_uuid": "2fef99ef-799a-483f-bb7d-c1ecdc625034",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321507",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 293.6,
+        "discount_amount": 58.72,
+        "cgst": 5.59,
+        "sgst": 5.59,
+        "igst": 0,
+        "round_off": 0.12,
+        "other_amount": 0,
+        "net_amount": 235,
+        "payment_mode": "cash",
+        "paid_amount": 235,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "ed67f350-8a3d-45d6-8b2f-140a6f62fa26",
+            "item": {
+              "name": "OTRIVIN ADULT (FAST RELIFE)",
+              "company": "GLA",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 132.86
+            },
+            "batch_no": "PX26152",
+            "expiry": "2029-09",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 132.86,
+            "sale_rate": 126.53,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 101.23,
+            "cgst": 2.53,
+            "sgst": 2.53,
+            "igst": 0,
+            "total_amount": 106.29
+          },
+          {
+            "item_sync_uuid": "93ebff7d-39af-4c8e-90c3-f0161651ebcd",
+            "item": {
+              "name": "MULTICAINE SYP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 146.25
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 146.25,
+            "sale_rate": 139.29,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 111.43,
+            "cgst": 2.79,
+            "sgst": 2.79,
+            "igst": 0,
+            "total_amount": 117
+          },
+          {
+            "item_sync_uuid": "6bb8496b-dbb9-46ac-b89f-3604dd4768d3",
+            "item": {
+              "name": "PERINORM TAB",
+              "company": "IPCA LAB.LTD.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 14.49
+            },
+            "batch_no": "OPENING",
+            "expiry": "2029-03",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 14.49,
+            "sale_rate": 13.8,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 11.04,
+            "cgst": 0.28,
+            "sgst": 0.28,
+            "igst": 0,
+            "total_amount": 11.59
+          }
+        ]
+      },
+      "created_at": "2026-12-28 13:19:48"
+    }
+  ]
+}
