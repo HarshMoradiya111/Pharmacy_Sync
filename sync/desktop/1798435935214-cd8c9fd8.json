@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798435935214-cd8c9fd8",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T05:32:15.214Z",
+  "changes": [
+    {
+      "sync_uuid": "8d67e253-5f81-4853-ab8d-5ce28bda787f",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321447",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 145,
+        "discount_amount": 15.5,
+        "cgst": 1.05,
+        "sgst": 1.05,
+        "igst": 0,
+        "round_off": 0.5,
+        "other_amount": 0,
+        "net_amount": 130,
+        "payment_mode": "cash",
+        "paid_amount": 130,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "27046c99-c50e-4ae1-800b-4d965d3dc01c",
+            "item": {
+              "name": "COLDAX DROP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 55
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-03",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 55,
+            "sale_rate": 52.38,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 41.9,
+            "cgst": 1.05,
+            "sgst": 1.05,
+            "igst": 0,
+            "total_amount": 44
+          },
+          {
+            "item_sync_uuid": "1b3ca777-b1bb-4787-831b-147bd48535fd",
+            "item": {
+              "name": "HIMALAYA BABY CREAME 50ML",
+              "company": "HIMALAYA DRUG CO.",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 90
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 90,
+            "sale_rate": 90,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 85.5,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 85.5
+          }
+        ]
+      },
+      "created_at": "2026-12-28 05:32:12"
+    }
+  ]
+}
