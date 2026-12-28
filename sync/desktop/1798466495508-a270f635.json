@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798466495508-a270f635",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T14:01:35.508Z",
+  "changes": [
+    {
+      "sync_uuid": "b62f8b17-3a04-447c-957a-ba8acc066bb7",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321519",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 339,
+        "discount_amount": 16.95,
+        "cgst": 6.51,
+        "sgst": 6.51,
+        "igst": 0,
+        "round_off": -0.05,
+        "other_amount": 0,
+        "net_amount": 322,
+        "payment_mode": "cash",
+        "paid_amount": 322,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "de914a01-e671-42df-8c33-45ac5adcca33",
+            "item": {
+              "name": "PEARS SOAP 211",
+              "company": "",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 211
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 211,
+            "sale_rate": 211,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 200.45,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 200.45
+          },
+          {
+            "item_sync_uuid": "e24ef5cd-b187-4bb8-bbc5-2af4f870d16c",
+            "item": {
+              "name": "STAYFREE RS 128",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 128
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 128,
+            "sale_rate": 114.29,
+            "discount_percent": 5,
+            "gst_percent": 12,
+            "taxable_amount": 108.57,
+            "cgst": 6.51,
+            "sgst": 6.51,
+            "igst": 0,
+            "total_amount": 121.6
+          }
+        ]
+      },
+      "created_at": "2026-12-28 14:01:33"
+    }
+  ]
+}
