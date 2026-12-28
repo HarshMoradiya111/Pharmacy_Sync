@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798446285475-cb459e2f",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T08:24:45.475Z",
+  "changes": [
+    {
+      "sync_uuid": "74699cb7-8009-49f3-9a69-4958603901e4",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321468",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 133.14,
+        "discount_amount": 17.98,
+        "cgst": 4.17,
+        "sgst": 4.17,
+        "igst": 0,
+        "round_off": -0.16,
+        "other_amount": 0,
+        "net_amount": 115,
+        "payment_mode": "cash",
+        "paid_amount": 115,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "c19c116f-598f-4021-a19b-dcbd452c72f1",
+            "item": {
+              "name": "DICLOWIN PLUS TAB",
+              "company": "WINGS PHARMA (P) LTD.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 27.19
+            },
+            "batch_no": "DPT 4547",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 29.9,
+            "sale_rate": 28.48,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 22.78,
+            "cgst": 0.57,
+            "sgst": 0.57,
+            "igst": 0,
+            "total_amount": 23.92
+          },
+          {
+            "item_sync_uuid": "45c4d05a-3810-4e3d-b005-ddc33c159d94",
+            "item": {
+              "name": "RABISOS DSR CAP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 12,
+              "units_per_pack": 10,
+              "mrp": 100
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-06",
+            "qty_packs": 0,
+            "units_sold": 6,
+            "mrp": 100,
+            "sale_rate": 89.29,
+            "discount_percent": 20,
+            "gst_percent": 12,
+            "taxable_amount": 42.86,
+            "cgst": 2.57,
+            "sgst": 2.57,
+            "igst": 0,
+            "total_amount": 48
+          },
+          {
+            "item_sync_uuid": "eaf23413-858b-49c5-8b71-da1a73cf56ac",
+            "item": {
+              "name": "DROXYL 500 CD 5%",
+              "company": "TOR",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 72.06
+            },
+            "batch_no": "R779N003.",
+            "expiry": "2028-03",
+            "qty_packs": 0,
+            "units_sold": 0.6,
+            "mrp": 72.06,
+            "sale_rate": 68.63,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 41.18,
+            "cgst": 1.03,
+            "sgst": 1.03,
+            "igst": 0,
+            "total_amount": 43.24
+          }
+        ]
+      },
+      "created_at": "2026-12-28 08:24:42"
+    }
+  ]
+}
