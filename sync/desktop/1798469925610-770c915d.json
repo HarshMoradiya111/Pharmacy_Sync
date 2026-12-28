@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798469925610-770c915d",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T14:58:45.611Z",
+  "changes": [
+    {
+      "sync_uuid": "3f3bb810-da4e-4131-b7ca-897c9543bcd6",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321529",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 94.26,
+        "discount_amount": 18.85,
+        "cgst": 1.8,
+        "sgst": 1.8,
+        "igst": 0,
+        "round_off": -0.41,
+        "other_amount": 0,
+        "net_amount": 75,
+        "payment_mode": "cash",
+        "paid_amount": 75,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "59198813-c1bb-4b62-ad69-cd7f501078de",
+            "item": {
+              "name": "NASIVION-0.25% PAED.DROPS",
+              "company": "MERCK INDIA LTD.",
+              "pack": "10 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 94.26
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 94.26,
+            "sale_rate": 89.77,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 71.82,
+            "cgst": 1.8,
+            "sgst": 1.8,
+            "igst": 0,
+            "total_amount": 75.41
+          }
+        ]
+      },
+      "created_at": "2026-12-28 14:58:43"
+    }
+  ]
+}
