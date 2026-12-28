@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798477350773-86caef1c",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T17:02:30.773Z",
+  "changes": [
+    {
+      "sync_uuid": "39afef27-3166-4bcb-a72c-907d11224d10",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321568",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 219,
+        "discount_amount": 10.95,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": -0.05,
+        "other_amount": 0,
+        "net_amount": 208,
+        "payment_mode": "cash",
+        "paid_amount": 208,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "9f034aac-0cbc-44cb-af1c-bcd515e1a129",
+            "item": {
+              "name": "GARNIER FACE WASH",
+              "company": "LOREAL IND PVT.LTD.",
+              "pack": "100ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 219
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 219,
+            "sale_rate": 219,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 208.05,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 208.05
+          }
+        ]
+      },
+      "created_at": "2026-12-28 17:02:28"
+    }
+  ]
+}
