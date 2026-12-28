@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798471264798-400335bc",
+  "device_id": "desktop",
+  "created_at": "2026-12-28T15:21:04.798Z",
+  "changes": [
+    {
+      "sync_uuid": "64cdb3d7-acc6-4901-8c5f-4b29cea1f660",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321539",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 135.76,
+        "discount_amount": 27.15,
+        "cgst": 2.59,
+        "sgst": 2.59,
+        "igst": 0,
+        "round_off": 0.39,
+        "other_amount": 0,
+        "net_amount": 109,
+        "payment_mode": "cash",
+        "paid_amount": 109,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "6fdd672f-f0d5-410b-bf05-57aee6eb4c43",
+            "item": {
+              "name": "LOSATAN 50 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 135.76
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-02",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 135.76,
+            "sale_rate": 129.3,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 103.44,
+            "cgst": 2.59,
+            "sgst": 2.59,
+            "igst": 0,
+            "total_amount": 108.61
+          }
+        ]
+      },
+      "created_at": "2026-12-28 15:21:03"
+    }
+  ]
+}
