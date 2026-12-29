@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798558607066-1e7eea4e",
+  "device_id": "desktop",
+  "created_at": "2026-12-29T15:36:47.066Z",
+  "changes": [
+    {
+      "sync_uuid": "e7ab634d-9fa7-4c42-b266-2955e384a70f",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321653",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-29",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 285.28,
+        "discount_amount": 57.06,
+        "cgst": 5.43,
+        "sgst": 5.43,
+        "igst": 0,
+        "round_off": -0.22,
+        "other_amount": 0,
+        "net_amount": 228,
+        "payment_mode": "cash",
+        "paid_amount": 228,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "ed8141dd-ccad-4f4c-935e-b23d33fcb371",
+            "item": {
+              "name": "CILACAR 10 TAB",
+              "company": "UNIQUE PHARMA.LAB.LTD.",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 15,
+              "mrp": 241.28
+            },
+            "batch_no": "KC924003",
+            "expiry": "2029-03",
+            "qty_packs": 1,
+            "units_sold": 15,
+            "mrp": 241.28,
+            "sale_rate": 229.79,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 183.83,
+            "cgst": 4.6,
+            "sgst": 4.6,
+            "igst": 0,
+            "total_amount": 193.02
+          },
+          {
+            "item_sync_uuid": "a61a00ad-efda-4f41-8445-b6f19e19d5d0",
+            "item": {
+              "name": "DIOMINIC-DCA TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 44
+            },
+            "batch_no": "241010875",
+            "expiry": "2028-02",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 44,
+            "sale_rate": 41.9,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 33.52,
+            "cgst": 0.84,
+            "sgst": 0.84,
+            "igst": 0,
+            "total_amount": 35.2
+          }
+        ]
+      },
+      "created_at": "2026-12-29 15:36:44"
+    }
+  ]
+}
