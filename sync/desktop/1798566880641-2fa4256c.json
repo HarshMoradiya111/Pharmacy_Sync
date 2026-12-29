@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798566880641-2fa4256c",
+  "device_id": "desktop",
+  "created_at": "2026-12-29T17:54:40.641Z",
+  "changes": [
+    {
+      "sync_uuid": "8a11adfd-940b-4657-9539-7070b82f98e5",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321680",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-29",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 100,
+        "discount_amount": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 100,
+        "payment_mode": "cash",
+        "paid_amount": 100,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "b8402340-3cc1-4281-ba74-f7a1a8a7bbda",
+            "item": {
+              "name": "ENO COOL COMBO SAC 5G",
+              "company": "GLAXO SMITHKLINE PHARMA",
+              "pack": "5GM",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 10
+            },
+            "batch_no": "MRP-10",
+            "expiry": "1000-01",
+            "qty_packs": 10,
+            "units_sold": 10,
+            "mrp": 10,
+            "sale_rate": 10,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 100,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 100
+          }
+        ]
+      },
+      "created_at": "2026-12-29 17:54:38"
+    }
+  ]
+}
