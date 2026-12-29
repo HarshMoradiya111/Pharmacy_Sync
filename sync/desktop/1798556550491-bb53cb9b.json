@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798556550491-bb53cb9b",
+  "device_id": "desktop",
+  "created_at": "2026-12-29T15:02:30.491Z",
+  "changes": [
+    {
+      "sync_uuid": "a96873dc-8150-402b-8d5b-17a0d45eb7aa",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321646",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-29",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 92,
+        "discount_amount": 1.84,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": -0.16,
+        "other_amount": 0,
+        "net_amount": 90,
+        "payment_mode": "cash",
+        "paid_amount": 90,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "daaee709-d78e-4c4f-8725-185c426340d5",
+            "item": {
+              "name": "MOOV SPRAY 35GM",
+              "company": "RECKITT BENCKISER (INDIA) LTD.",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 92
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 92,
+            "sale_rate": 92,
+            "discount_percent": 2,
+            "gst_percent": 0,
+            "taxable_amount": 90.16,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 90.16
+          }
+        ]
+      },
+      "created_at": "2026-12-29 15:02:27"
+    }
+  ]
+}
