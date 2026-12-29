@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798521159191-9bae5dd8",
+  "device_id": "desktop",
+  "created_at": "2026-12-29T05:12:39.192Z",
+  "changes": [
+    {
+      "sync_uuid": "0c6a4330-d677-4cd9-ac72-79fede7ab530",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321583",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-29",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 247,
+        "discount_amount": 9.95,
+        "cgst": 14.42,
+        "sgst": 14.42,
+        "igst": 0,
+        "round_off": -0.05,
+        "other_amount": 0,
+        "net_amount": 237,
+        "payment_mode": "cash",
+        "paid_amount": 237,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "219d7187-e780-4f33-a0da-369b7636df0d",
+            "item": {
+              "name": "VICKS VAPORUB 10GM",
+              "company": "PROCTER & GEMBLE LTD.",
+              "pack": "10GM",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 48
+            },
+            "batch_no": "123",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 48,
+            "sale_rate": 48,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 48,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 48
+          },
+          {
+            "item_sync_uuid": "ad8c56b3-b213-4871-87b4-a8bc1abc371b",
+            "item": {
+              "name": "CLEAN & CLEAR FACE WASH 200ML",
+              "company": "J&J COSMETICS",
+              "pack": "60ML",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 199
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 199,
+            "sale_rate": 168.64,
+            "discount_percent": 5,
+            "gst_percent": 18,
+            "taxable_amount": 160.21,
+            "cgst": 14.42,
+            "sgst": 14.42,
+            "igst": 0,
+            "total_amount": 189.05
+          }
+        ]
+      },
+      "created_at": "2026-12-29 05:12:36"
+    }
+  ]
+}
