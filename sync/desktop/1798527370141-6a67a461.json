@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798527370141-6a67a461",
+  "device_id": "desktop",
+  "created_at": "2026-12-29T06:56:10.142Z",
+  "changes": [
+    {
+      "sync_uuid": "cc35ae27-87ac-4e3e-b094-693508f6db98",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321594",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-29",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 201.43,
+        "discount_amount": 23.6,
+        "cgst": 4.23,
+        "sgst": 4.23,
+        "igst": 0,
+        "round_off": 0.17,
+        "other_amount": 0,
+        "net_amount": 178,
+        "payment_mode": "cash",
+        "paid_amount": 178,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "e3061727-be47-4c09-9570-b04c1c2fd1eb",
+            "item": {
+              "name": "ACILOC-RD TAB",
+              "company": "CADILA PHARMACEUTICALS",
+              "pack": "30TAB",
+              "gst_percent": 5,
+              "units_per_pack": 15,
+              "mrp": 94.69
+            },
+            "batch_no": "JKAD23040",
+            "expiry": "2027-08",
+            "qty_packs": 0,
+            "units_sold": 6,
+            "mrp": 94.69,
+            "sale_rate": 90.18,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 36.07,
+            "cgst": 0.9,
+            "sgst": 0.9,
+            "igst": 0,
+            "total_amount": 37.88
+          },
+          {
+            "item_sync_uuid": "2cce2e1a-ec45-4f9f-b80f-563c8e39b57e",
+            "item": {
+              "name": "ZERODOL-P TAB",
+              "company": "IPCA LAB.LTD.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 75.94
+            },
+            "batch_no": "FRW643033B (75.94)",
+            "expiry": "2027-01",
+            "qty_packs": 0,
+            "units_sold": 6,
+            "mrp": 75.94,
+            "sale_rate": 72.32,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 43.39,
+            "cgst": 1.08,
+            "sgst": 1.08,
+            "igst": 0,
+            "total_amount": 45.56
+          },
+          {
+            "item_sync_uuid": "ee0e2b76-2c36-4dc4-a38c-abae53d0b3e8",
+            "item": {
+              "name": "AUGMENTIN-625 DUO TAB",
+              "company": "GLAXO SMITHKLINE PHARMA",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 196.65
+            },
+            "batch_no": "824D101",
+            "expiry": "2028-01",
+            "qty_packs": 0,
+            "units_sold": 6,
+            "mrp": 196.65,
+            "sale_rate": 187.29,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 89.9,
+            "cgst": 2.25,
+            "sgst": 2.25,
+            "igst": 0,
+            "total_amount": 94.39
+          }
+        ]
+      },
+      "created_at": "2026-12-29 06:56:07"
+    }
+  ]
+}
