@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798541858184-98830359",
+  "device_id": "desktop",
+  "created_at": "2026-12-29T10:57:38.184Z",
+  "changes": [
+    {
+      "sync_uuid": "62686826-599c-4175-a61e-d94e3082a8cd",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321602",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-29",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 675,
+        "discount_amount": 67.5,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0.5,
+        "other_amount": 0,
+        "net_amount": 608,
+        "payment_mode": "cash",
+        "paid_amount": 608,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "b9b3a46b-7261-467b-b36b-4189aeef06a1",
+            "item": {
+              "name": "NIVEA AFS BALM",
+              "company": "NIVEA INDIA PVT. LTD.",
+              "pack": "100ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 175
+            },
+            "batch_no": "MRP-675",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 675,
+            "sale_rate": 675,
+            "discount_percent": 10,
+            "gst_percent": 0,
+            "taxable_amount": 607.5,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 607.5
+          }
+        ]
+      },
+      "created_at": "2026-12-29 10:57:35"
+    }
+  ]
+}
