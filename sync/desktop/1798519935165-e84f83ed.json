@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798519935165-e84f83ed",
+  "device_id": "desktop",
+  "created_at": "2026-12-29T04:52:15.165Z",
+  "changes": [
+    {
+      "sync_uuid": "f120ece3-77c0-4286-9672-fd694fde76fe",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321580",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-29",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 135,
+        "discount_amount": 27,
+        "cgst": 2.57,
+        "sgst": 2.57,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 108,
+        "payment_mode": "cash",
+        "paid_amount": 108,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "a3c3bbea-c3ac-4949-9dd6-796e0abb2988",
+            "item": {
+              "name": "SUCRAWALL ANO CREAM",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 135
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-08",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 135,
+            "sale_rate": 128.57,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 102.86,
+            "cgst": 2.57,
+            "sgst": 2.57,
+            "igst": 0,
+            "total_amount": 108
+          }
+        ]
+      },
+      "created_at": "2026-12-29 04:52:12"
+    }
+  ]
+}
