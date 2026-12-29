@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798558683841-a6ac1dc0",
+  "device_id": "desktop",
+  "created_at": "2026-12-29T15:38:03.842Z",
+  "changes": [
+    {
+      "sync_uuid": "568b762f-0995-48ed-aa18-ca1094fb5b37",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321654",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-29",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 60,
+        "discount_amount": 12,
+        "cgst": 1.14,
+        "sgst": 1.14,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 48,
+        "payment_mode": "cash",
+        "paid_amount": 48,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "21e17659-ce17-42bd-a1d7-baf11da467c0",
+            "item": {
+              "name": "CLOZOTIC EAR DROP",
+              "company": "SUPRIYA BIOTECH",
+              "pack": "5ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 75
+            },
+            "batch_no": "I-550 (60)",
+            "expiry": "2027-10",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 60,
+            "sale_rate": 57.14,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 45.71,
+            "cgst": 1.14,
+            "sgst": 1.14,
+            "igst": 0,
+            "total_amount": 48
+          }
+        ]
+      },
+      "created_at": "2026-12-29 15:38:01"
+    }
+  ]
+}
