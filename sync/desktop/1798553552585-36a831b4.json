@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798553552585-36a831b4",
+  "device_id": "desktop",
+  "created_at": "2026-12-29T14:12:32.585Z",
+  "changes": [
+    {
+      "sync_uuid": "74ad5243-2b00-4139-bcd7-09cf7f5eab98",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321635",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-29",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 166.25,
+        "discount_amount": 33.25,
+        "cgst": 3.17,
+        "sgst": 3.17,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 133,
+        "payment_mode": "cash",
+        "paid_amount": 133,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "6011d0ba-3294-44bc-984d-9b7e3c66a6ad",
+            "item": {
+              "name": "ARISTOZYME SYRUP",
+              "company": "ARISTO PHARMA.LTD.",
+              "pack": "200 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 166.25
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 166.25,
+            "sale_rate": 158.33,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 126.67,
+            "cgst": 3.17,
+            "sgst": 3.17,
+            "igst": 0,
+            "total_amount": 133
+          }
+        ]
+      },
+      "created_at": "2026-12-29 14:12:29"
+    }
+  ]
+}
