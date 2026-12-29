@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798551636650-fca98ee7",
+  "device_id": "desktop",
+  "created_at": "2026-12-29T13:40:36.650Z",
+  "changes": [
+    {
+      "sync_uuid": "58b89671-eaba-488b-a9ee-6644d41e7c09",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321627",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-29",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 35,
+        "discount_amount": 7,
+        "cgst": 0.67,
+        "sgst": 0.67,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 28,
+        "payment_mode": "cash",
+        "paid_amount": 28,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "dcf7b216-fe1a-4608-8ffe-609b0e867b14",
+            "item": {
+              "name": "COTTON BANDAGE 5*3",
+              "company": "SANTAM PRODUCTS",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 35
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 35,
+            "sale_rate": 33.33,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 26.67,
+            "cgst": 0.67,
+            "sgst": 0.67,
+            "igst": 0,
+            "total_amount": 28
+          }
+        ]
+      },
+      "created_at": "2026-12-29 13:40:36"
+    }
+  ]
+}
