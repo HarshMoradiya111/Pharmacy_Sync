@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798521644866-b472764d",
+  "device_id": "desktop",
+  "created_at": "2026-12-29T05:20:44.866Z",
+  "changes": [
+    {
+      "sync_uuid": "54a586f3-d7da-4ec9-81e5-bd1e6643f26e",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321584",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-29",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 10.38,
+        "discount_amount": 0,
+        "cgst": 0.25,
+        "sgst": 0.25,
+        "igst": 0,
+        "round_off": -0.38,
+        "other_amount": 0,
+        "net_amount": 10,
+        "payment_mode": "cash",
+        "paid_amount": 10,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "dfbe7618-0f3c-44c4-a7fd-000bcb65808a",
+            "item": {
+              "name": "BECOSULES-Z CAP",
+              "company": "PFIZER LTD.",
+              "pack": "20CAP",
+              "gst_percent": 5,
+              "units_per_pack": 20,
+              "mrp": 69.23
+            },
+            "batch_no": "2530022N0",
+            "expiry": "2027-11",
+            "qty_packs": 0,
+            "units_sold": 3,
+            "mrp": 69.23,
+            "sale_rate": 65.93,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 9.89,
+            "cgst": 0.25,
+            "sgst": 0.25,
+            "igst": 0,
+            "total_amount": 10.38
+          }
+        ]
+      },
+      "created_at": "2026-12-29 05:20:41"
+    }
+  ]
+}
