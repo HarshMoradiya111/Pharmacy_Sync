@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798564278010-8c27d385",
+  "device_id": "desktop",
+  "created_at": "2026-12-29T17:11:18.010Z",
+  "changes": [
+    {
+      "sync_uuid": "f32cbb9a-6217-4e1b-8ab7-cf3795c89a85",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321675",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-29",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 35,
+        "discount_amount": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 35,
+        "payment_mode": "cash",
+        "paid_amount": 35,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "b92f7093-2c4d-45ce-8493-9b36d824c30d",
+            "item": {
+              "name": "SATYFREE 35",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 35
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 35,
+            "sale_rate": 35,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 35,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 35
+          }
+        ]
+      },
+      "created_at": "2026-12-29 17:11:15"
+    }
+  ]
+}
