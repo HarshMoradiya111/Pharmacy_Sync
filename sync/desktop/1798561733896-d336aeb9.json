@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798561733896-d336aeb9",
+  "device_id": "desktop",
+  "created_at": "2026-12-29T16:28:53.897Z",
+  "changes": [
+    {
+      "sync_uuid": "84300961-d37a-4db8-a2c6-d3f270bab9e4",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321663",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-29",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 149,
+        "discount_amount": 7.45,
+        "cgst": 3.37,
+        "sgst": 3.37,
+        "igst": 0,
+        "round_off": 0.45,
+        "other_amount": 0,
+        "net_amount": 142,
+        "payment_mode": "cash",
+        "paid_amount": 142,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "1d7e337f-f502-4743-aab4-41f7e00f0752",
+            "item": {
+              "name": "ENSHINE KIDS TOOTHPASTE 80GM",
+              "company": "LEE",
+              "pack": "80GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 149
+            },
+            "batch_no": "BLBQ6002",
+            "expiry": "2028-08",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 149,
+            "sale_rate": 141.9,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 134.81,
+            "cgst": 3.37,
+            "sgst": 3.37,
+            "igst": 0,
+            "total_amount": 141.55
+          }
+        ]
+      },
+      "created_at": "2026-12-29 16:28:51"
+    }
+  ]
+}
