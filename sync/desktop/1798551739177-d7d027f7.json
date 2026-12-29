@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798551739177-d7d027f7",
+  "device_id": "desktop",
+  "created_at": "2026-12-29T13:42:19.177Z",
+  "changes": [
+    {
+      "sync_uuid": "66133f98-0867-4c0f-83c0-1d0e586a7eed",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321628",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-29",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 261.85,
+        "discount_amount": 52.37,
+        "cgst": 4.99,
+        "sgst": 4.99,
+        "igst": 0,
+        "round_off": -0.48,
+        "other_amount": 0,
+        "net_amount": 209,
+        "payment_mode": "cash",
+        "paid_amount": 209,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "3f508cbf-4b9f-4699-b7ec-f5f7eb44aede",
+            "item": {
+              "name": "CLOP G CREAM",
+              "company": "CAMLIN LTD",
+              "pack": "10 GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 48.8
+            },
+            "batch_no": "I40272 (44.37)",
+            "expiry": "2028-03",
+            "qty_packs": 5,
+            "units_sold": 5,
+            "mrp": 44.37,
+            "sale_rate": 42.26,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 169.03,
+            "cgst": 4.23,
+            "sgst": 4.23,
+            "igst": 0,
+            "total_amount": 177.48
+          },
+          {
+            "item_sync_uuid": "6813a108-8b0d-473c-9bc2-79d155a5e842",
+            "item": {
+              "name": "PYRICOL DROP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 40
+            },
+            "batch_no": "SEA-482 (40)",
+            "expiry": "2027-04",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 40,
+            "sale_rate": 38.1,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 30.48,
+            "cgst": 0.76,
+            "sgst": 0.76,
+            "igst": 0,
+            "total_amount": 32
+          }
+        ]
+      },
+      "created_at": "2026-12-29 13:42:15"
+    }
+  ]
+}
