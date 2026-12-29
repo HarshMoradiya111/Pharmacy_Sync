@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798559883422-c2f5618f",
+  "device_id": "desktop",
+  "created_at": "2026-12-29T15:58:03.422Z",
+  "changes": [
+    {
+      "sync_uuid": "417eacff-6ad1-451a-a252-30e9d5198850",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321657",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-29",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 230,
+        "discount_amount": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 230,
+        "payment_mode": "cash",
+        "paid_amount": 230,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "890fa24e-c47f-4f61-8831-d22f69123883",
+            "item": {
+              "name": "KAPUR DANI",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 150
+            },
+            "batch_no": "MRP-150",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 150,
+            "sale_rate": 150,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 150,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 150
+          },
+          {
+            "item_sync_uuid": "81819e01-e9e5-4c21-8b89-f1e2844f0d1d",
+            "item": {
+              "name": "KAPUR 80",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 80
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 80,
+            "sale_rate": 80,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 80,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 80
+          }
+        ]
+      },
+      "created_at": "2026-12-29 15:58:00"
+    }
+  ]
+}
