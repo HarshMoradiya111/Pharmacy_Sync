@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798557488877-85d54f42",
+  "device_id": "desktop",
+  "created_at": "2026-12-29T15:18:08.878Z",
+  "changes": [
+    {
+      "sync_uuid": "6dd219cc-7d20-4c56-9dd8-462f5438fa11",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321649",
+        "customer": null,
+        "customer_name": "GHANSHYBHAI HIMATBHAI CHODVAVIYA",
+        "customer_phone": "9904179886",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-29",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 495.63,
+        "discount_amount": 99.13,
+        "cgst": 9.44,
+        "sgst": 9.44,
+        "igst": 0,
+        "round_off": 0.5,
+        "other_amount": 0,
+        "net_amount": 397,
+        "payment_mode": "cash",
+        "paid_amount": 397,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "eda44819-c3c6-4f40-ad76-23ef19b8e6ce",
+            "item": {
+              "name": "GLIMISAVE-MV 3.3 TAB",
+              "company": "ERIS LIFE SCIENCES",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 165.21
+            },
+            "batch_no": "GGSF24007",
+            "expiry": "2029-02",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 165.21,
+            "sale_rate": 157.34,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 377.62,
+            "cgst": 9.44,
+            "sgst": 9.44,
+            "igst": 0,
+            "total_amount": 396.5
+          }
+        ]
+      },
+      "created_at": "2026-12-29 15:18:08"
+    }
+  ]
+}
