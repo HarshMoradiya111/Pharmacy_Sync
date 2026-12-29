@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798562492055-58e41c54",
+  "device_id": "desktop",
+  "created_at": "2026-12-29T16:41:32.055Z",
+  "changes": [
+    {
+      "sync_uuid": "fa488fda-be40-463c-bc7d-46651d5e3ed4",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321666",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-29",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 117.04,
+        "discount_amount": 23.41,
+        "cgst": 2.23,
+        "sgst": 2.23,
+        "igst": 0,
+        "round_off": 0.37,
+        "other_amount": 0,
+        "net_amount": 94,
+        "payment_mode": "cash",
+        "paid_amount": 94,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "1622f3a5-591b-4ca2-8c90-d725aea46b57",
+            "item": {
+              "name": "ATARAX 25 TAB",
+              "company": "DR RED",
+              "pack": "1X15-TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 117.04
+            },
+            "batch_no": "E2602568",
+            "expiry": "2028-09",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 117.04,
+            "sale_rate": 111.47,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 89.17,
+            "cgst": 2.23,
+            "sgst": 2.23,
+            "igst": 0,
+            "total_amount": 93.63
+          }
+        ]
+      },
+      "created_at": "2026-12-29 16:41:29"
+    }
+  ]
+}
