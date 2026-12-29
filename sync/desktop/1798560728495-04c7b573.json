@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798560728495-04c7b573",
+  "device_id": "desktop",
+  "created_at": "2026-12-29T16:12:08.495Z",
+  "changes": [
+    {
+      "sync_uuid": "fa586168-08f0-4c4e-a72e-3d8686d06ad7",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321660",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-29",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 204.25,
+        "discount_amount": 40.85,
+        "cgst": 3.89,
+        "sgst": 3.89,
+        "igst": 0,
+        "round_off": -0.4,
+        "other_amount": 0,
+        "net_amount": 163,
+        "payment_mode": "cash",
+        "paid_amount": 163,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "9b021fb6-09cc-43cf-b6f6-0bd514e4d0f6",
+            "item": {
+              "name": "MET-XL 25MG TAB",
+              "company": "AJANTA PHARMA PVT.LTD",
+              "pack": "15TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 91.29
+            },
+            "batch_no": "GT09593",
+            "expiry": "2029-05",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 91.29,
+            "sale_rate": 86.94,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 69.55,
+            "cgst": 1.74,
+            "sgst": 1.74,
+            "igst": 0,
+            "total_amount": 73.03
+          },
+          {
+            "item_sync_uuid": "66e45dbf-d70d-4139-8a33-ca23ce552e52",
+            "item": {
+              "name": "NICARDIA-RETARD 10 TAB",
+              "company": "UNIQUE PHARMA.LAB.LTD.",
+              "pack": "15TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 112.96
+            },
+            "batch_no": "ACG9005",
+            "expiry": "2028-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 112.96,
+            "sale_rate": 107.58,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 86.06,
+            "cgst": 2.15,
+            "sgst": 2.15,
+            "igst": 0,
+            "total_amount": 90.37
+          }
+        ]
+      },
+      "created_at": "2026-12-29 16:12:06"
+    }
+  ]
+}
