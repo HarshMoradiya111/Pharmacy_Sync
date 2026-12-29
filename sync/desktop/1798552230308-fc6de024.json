@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798552230308-fc6de024",
+  "device_id": "desktop",
+  "created_at": "2026-12-29T13:50:30.308Z",
+  "changes": [
+    {
+      "sync_uuid": "01f98d0e-da8e-4612-82a8-c6913caec434",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321629",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-29",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 249,
+        "discount_amount": 9.95,
+        "cgst": 15.61,
+        "sgst": 15.61,
+        "igst": 0,
+        "round_off": -0.05,
+        "other_amount": 0,
+        "net_amount": 239,
+        "payment_mode": "cash",
+        "paid_amount": 239,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "463cb1ee-6aaf-44de-a182-7fe7da32d8a6",
+            "item": {
+              "name": "EVITEK 400 PLUS",
+              "company": "MEDITEK PVT LTD.",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 44
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 50,
+            "sale_rate": 47.62,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 47.62,
+            "cgst": 1.19,
+            "sgst": 1.19,
+            "igst": 0,
+            "total_amount": 50
+          },
+          {
+            "item_sync_uuid": "bae29a91-b370-42b9-91e5-4f30828c8907",
+            "item": {
+              "name": "PIMPLE CLEAR NEEM FW 50ML",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 199
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 199,
+            "sale_rate": 168.64,
+            "discount_percent": 5,
+            "gst_percent": 18,
+            "taxable_amount": 160.21,
+            "cgst": 14.42,
+            "sgst": 14.42,
+            "igst": 0,
+            "total_amount": 189.05
+          }
+        ]
+      },
+      "created_at": "2026-12-29 13:50:27"
+    }
+  ]
+}
