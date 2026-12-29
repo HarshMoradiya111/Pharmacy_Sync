@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798561566450-6d465fc3",
+  "device_id": "desktop",
+  "created_at": "2026-12-29T16:26:06.450Z",
+  "changes": [
+    {
+      "sync_uuid": "87fc583d-76dd-4b8a-825d-a3c82c491750",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321662",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-29",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 128.55,
+        "discount_amount": 25.71,
+        "cgst": 2.45,
+        "sgst": 2.45,
+        "igst": 0,
+        "round_off": 0.16,
+        "other_amount": 0,
+        "net_amount": 103,
+        "payment_mode": "cash",
+        "paid_amount": 103,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "5ab2a4ea-c820-4d81-af74-4514fae0833f",
+            "item": {
+              "name": "DUOLIN RESPULES",
+              "company": "CIPLA LTD",
+              "pack": "2 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 28.28
+            },
+            "batch_no": "SN21769",
+            "expiry": "2027-05",
+            "qty_packs": 5,
+            "units_sold": 5,
+            "mrp": 25.71,
+            "sale_rate": 24.49,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 97.94,
+            "cgst": 2.45,
+            "sgst": 2.45,
+            "igst": 0,
+            "total_amount": 102.84
+          }
+        ]
+      },
+      "created_at": "2026-12-29 16:26:03"
+    }
+  ]
+}
