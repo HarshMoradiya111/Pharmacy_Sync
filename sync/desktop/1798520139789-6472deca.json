@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798520139789-6472deca",
+  "device_id": "desktop",
+  "created_at": "2026-12-29T04:55:39.789Z",
+  "changes": [
+    {
+      "sync_uuid": "87317d2a-b3db-4fd4-bcf7-8ce79c4755cd",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321581",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-29",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 398.95,
+        "discount_amount": 79.79,
+        "cgst": 10.67,
+        "sgst": 10.67,
+        "igst": 0,
+        "round_off": -0.16,
+        "other_amount": 0,
+        "net_amount": 319,
+        "payment_mode": "cash",
+        "paid_amount": 319,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "84fc3d91-cfd7-4cff-9d41-d1b655dacbf7",
+            "item": {
+              "name": "CTD MT 12.5/50/40",
+              "company": "IPCA",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 198.05
+            },
+            "batch_no": "FIIH2606",
+            "expiry": "2028-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 198.05,
+            "sale_rate": 188.62,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 150.9,
+            "cgst": 3.77,
+            "sgst": 3.77,
+            "igst": 0,
+            "total_amount": 158.44
+          },
+          {
+            "item_sync_uuid": "92fea724-c072-4625-908b-8d7fa1990748",
+            "item": {
+              "name": "SITASPEC M 50/500 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 128.9
+            },
+            "batch_no": "CMNT2422252A",
+            "expiry": "2028-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 128.9,
+            "sale_rate": 115.09,
+            "discount_percent": 20,
+            "gst_percent": 12,
+            "taxable_amount": 92.07,
+            "cgst": 5.52,
+            "sgst": 5.52,
+            "igst": 0,
+            "total_amount": 103.12
+          },
+          {
+            "item_sync_uuid": "58c22b94-ba51-4671-991d-99287531419f",
+            "item": {
+              "name": "LIPILINE 10 TAB",
+              "company": "NLD",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 72
+            },
+            "batch_no": "AT2404048B",
+            "expiry": "2028-04",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 72,
+            "sale_rate": 68.57,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 54.86,
+            "cgst": 1.37,
+            "sgst": 1.37,
+            "igst": 0,
+            "total_amount": 57.6
+          }
+        ]
+      },
+      "created_at": "2026-12-29 04:55:37"
+    }
+  ]
+}
