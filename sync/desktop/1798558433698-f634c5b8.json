@@ -1,0 +1,133 @@
+{
+  "batch_id": "1798558433698-f634c5b8",
+  "device_id": "desktop",
+  "created_at": "2026-12-29T15:33:53.699Z",
+  "changes": [
+    {
+      "sync_uuid": "6be73027-3963-4463-8414-db9130ee8817",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321650",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-29",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 879.08,
+        "discount_amount": 96.23,
+        "cgst": 21.32,
+        "sgst": 21.32,
+        "igst": 0,
+        "round_off": 0.15,
+        "other_amount": 0,
+        "net_amount": 783,
+        "payment_mode": "cash",
+        "paid_amount": 783,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "985d8da7-751d-4acd-9001-21343a6e2f97",
+            "item": {
+              "name": "PARASMANI VANSAPATI OIL50ML=TN",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 100
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 100,
+            "sale_rate": 89.29,
+            "discount_percent": 10,
+            "gst_percent": 12,
+            "taxable_amount": 80.36,
+            "cgst": 4.82,
+            "sgst": 4.82,
+            "igst": 0,
+            "total_amount": 90
+          },
+          {
+            "item_sync_uuid": "4dc876bc-8499-4960-a303-07cb45d4682a",
+            "item": {
+              "name": "DORZOX EYE DROP",
+              "company": "CIPLA LTD",
+              "pack": "5 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 583
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-04",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 497.03,
+            "sale_rate": 473.36,
+            "discount_percent": 6,
+            "gst_percent": 5,
+            "taxable_amount": 444.96,
+            "cgst": 11.12,
+            "sgst": 11.12,
+            "igst": 0,
+            "total_amount": 467.21
+          },
+          {
+            "item_sync_uuid": "acc31764-c4ec-461e-9e73-f8dde971ec95",
+            "item": {
+              "name": "BRIMOTAS T EYE DROPS",
+              "company": "INTA",
+              "pack": "1*",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 191.25
+            },
+            "batch_no": "VI26008",
+            "expiry": "2028-03",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 191.25,
+            "sale_rate": 182.14,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 145.71,
+            "cgst": 3.64,
+            "sgst": 3.64,
+            "igst": 0,
+            "total_amount": 153
+          },
+          {
+            "item_sync_uuid": "8d650cac-a178-4371-9078-a0e3007eed92",
+            "item": {
+              "name": "GLIMISON MP2 TAB",
+              "company": "UNISO",
+              "pack": "1*15",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 90.8
+            },
+            "batch_no": "260911100",
+            "expiry": "2028-08",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 90.8,
+            "sale_rate": 86.48,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 69.18,
+            "cgst": 1.73,
+            "sgst": 1.73,
+            "igst": 0,
+            "total_amount": 72.64
+          }
+        ]
+      },
+      "created_at": "2026-12-29 15:33:51"
+    }
+  ]
+}
