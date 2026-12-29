@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798562001007-5ae9ed82",
+  "device_id": "desktop",
+  "created_at": "2026-12-29T16:33:21.007Z",
+  "changes": [
+    {
+      "sync_uuid": "842741dc-6237-4e7c-a9b6-f5bdc15f69e6",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321665",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-29",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 88,
+        "discount_amount": 17.6,
+        "cgst": 1.68,
+        "sgst": 1.68,
+        "igst": 0,
+        "round_off": -0.4,
+        "other_amount": 0,
+        "net_amount": 70,
+        "payment_mode": "cash",
+        "paid_amount": 70,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "6b91a0e6-f472-43cc-afc1-2aee7d350fcf",
+            "item": {
+              "name": "CARDIVAS 3.125 TAB",
+              "company": "SUN",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 88
+            },
+            "batch_no": "SH1702",
+            "expiry": "2029-07",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 88,
+            "sale_rate": 83.81,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 67.05,
+            "cgst": 1.68,
+            "sgst": 1.68,
+            "igst": 0,
+            "total_amount": 70.4
+          }
+        ]
+      },
+      "created_at": "2026-12-29 16:33:17"
+    }
+  ]
+}
