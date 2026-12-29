@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798558004426-d65dff12",
+  "device_id": "desktop",
+  "created_at": "2026-12-29T15:26:44.426Z",
+  "changes": [
+    {
+      "sync_uuid": "757c6fc0-2a4f-4203-ab60-51facfa9ab1a",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321651",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-29",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 168.2,
+        "discount_amount": 30.28,
+        "cgst": 3.28,
+        "sgst": 3.28,
+        "igst": 0,
+        "round_off": 0.08,
+        "other_amount": 0,
+        "net_amount": 138,
+        "payment_mode": "cash",
+        "paid_amount": 138,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "989038bc-33a3-4f22-845f-423c90bb0ec9",
+            "item": {
+              "name": "EUKROMA CREAM",
+              "company": "YASH PHARMA LAB.",
+              "pack": "20 GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 168.2
+            },
+            "batch_no": "E2510",
+            "expiry": "2027-02",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 168.2,
+            "sale_rate": 160.19,
+            "discount_percent": 18,
+            "gst_percent": 5,
+            "taxable_amount": 131.36,
+            "cgst": 3.28,
+            "sgst": 3.28,
+            "igst": 0,
+            "total_amount": 137.92
+          }
+        ]
+      },
+      "created_at": "2026-12-29 15:26:41"
+    }
+  ]
+}
