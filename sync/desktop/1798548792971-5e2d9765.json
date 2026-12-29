@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798548792971-5e2d9765",
+  "device_id": "desktop",
+  "created_at": "2026-12-29T12:53:12.971Z",
+  "changes": [
+    {
+      "sync_uuid": "3b82f400-6ce3-41ce-abc9-86dc8353a7b8",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321621",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-29",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 1135.97,
+        "discount_amount": 227.19,
+        "cgst": 21.64,
+        "sgst": 21.64,
+        "igst": 0,
+        "round_off": 0.22,
+        "other_amount": 0,
+        "net_amount": 909,
+        "payment_mode": "cash",
+        "paid_amount": 909,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "b284ebd4-930f-484f-b485-1971e0f2ec19",
+            "item": {
+              "name": "NIMESON TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 26.63
+            },
+            "batch_no": "231010861",
+            "expiry": "2029-06",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 26.63,
+            "sale_rate": 25.36,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 20.29,
+            "cgst": 0.51,
+            "sgst": 0.51,
+            "igst": 0,
+            "total_amount": 21.3
+          },
+          {
+            "item_sync_uuid": "1bba5884-073b-466b-9e40-b1b955e0dd54",
+            "item": {
+              "name": "MONTEMAC L TAB",
+              "company": "MACL",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 184.89
+            },
+            "batch_no": "18263946A",
+            "expiry": "2029-08",
+            "qty_packs": 6,
+            "units_sold": 6,
+            "mrp": 184.89,
+            "sale_rate": 176.09,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 845.21,
+            "cgst": 21.13,
+            "sgst": 21.13,
+            "igst": 0,
+            "total_amount": 887.47
+          }
+        ]
+      },
+      "created_at": "2026-12-29 12:53:10"
+    }
+  ]
+}
