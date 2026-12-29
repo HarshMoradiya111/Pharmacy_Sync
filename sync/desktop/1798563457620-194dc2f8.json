@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798563457620-194dc2f8",
+  "device_id": "desktop",
+  "created_at": "2026-12-29T16:57:37.620Z",
+  "changes": [
+    {
+      "sync_uuid": "ae60639a-bc66-4fa2-a9d2-85f39a286770",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321671",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-29",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 339.14,
+        "discount_amount": 63.43,
+        "cgst": 6.04,
+        "sgst": 6.04,
+        "igst": 0,
+        "round_off": 0.29,
+        "other_amount": 0,
+        "net_amount": 276,
+        "payment_mode": "cash",
+        "paid_amount": 276,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "d671a7a9-bd25-4752-8824-7c1b662d829e",
+            "item": {
+              "name": "TORVATE CHRONO 500 T",
+              "company": "TORR",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 76.59
+            },
+            "batch_no": "AESN5A001",
+            "expiry": "2028-05",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 76.59,
+            "sale_rate": 72.94,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 116.71,
+            "cgst": 2.92,
+            "sgst": 2.92,
+            "igst": 0,
+            "total_amount": 122.54
+          },
+          {
+            "item_sync_uuid": "9c453402-b4df-4277-8fd1-8db18d9caf0c",
+            "item": {
+              "name": "SEIZAMIDE 50 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 81.98
+            },
+            "batch_no": "AKS03BCB",
+            "expiry": "2029-09",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 81.98,
+            "sale_rate": 78.08,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 124.92,
+            "cgst": 3.12,
+            "sgst": 3.12,
+            "igst": 0,
+            "total_amount": 131.17
+          },
+          {
+            "item_sync_uuid": "7447b8b3-a991-4ae5-bd35-25974535f399",
+            "item": {
+              "name": "STREAX HAIR COLOUR (COPPER BROWN)",
+              "company": "HYGIENIC RESEARCH INST.",
+              "pack": "1*1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 22
+            },
+            "batch_no": "MRP-22",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 22,
+            "sale_rate": 22,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 22,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 22
+          }
+        ]
+      },
+      "created_at": "2026-12-29 16:57:35"
+    }
+  ]
+}
