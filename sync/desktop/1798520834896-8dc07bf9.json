@@ -1,0 +1,181 @@
+{
+  "batch_id": "1798520834896-8dc07bf9",
+  "device_id": "desktop",
+  "created_at": "2026-12-29T05:07:14.896Z",
+  "changes": [
+    {
+      "sync_uuid": "3edd7f48-aee3-49bf-8087-7390018b77f2",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321582",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-29",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 1245.96,
+        "discount_amount": 249.19,
+        "cgst": 23.73,
+        "sgst": 23.73,
+        "igst": 0,
+        "round_off": 0.23,
+        "other_amount": 0,
+        "net_amount": 997,
+        "payment_mode": "cash",
+        "paid_amount": 997,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "6cdab2fc-1f28-404e-a65b-c5b78c3ec581",
+            "item": {
+              "name": "FORACORT 100 ROTACAP",
+              "company": "CIPLA LTD",
+              "pack": "30 CAP",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 138.6
+            },
+            "batch_no": "5SA1680",
+            "expiry": "2028-02",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 139.54,
+            "sale_rate": 132.9,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 106.32,
+            "cgst": 2.66,
+            "sgst": 2.66,
+            "igst": 0,
+            "total_amount": 111.63
+          },
+          {
+            "item_sync_uuid": "b2b9cf93-e236-467d-ad99-825791016de5",
+            "item": {
+              "name": "TAZLOC-CT 6.25MG TAB",
+              "company": "USV LTD.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 147.95
+            },
+            "batch_no": "M256153",
+            "expiry": "2028-07",
+            "qty_packs": 3,
+            "units_sold": 30,
+            "mrp": 147.95,
+            "sale_rate": 140.9,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 338.17,
+            "cgst": 8.45,
+            "sgst": 8.45,
+            "igst": 0,
+            "total_amount": 355.08
+          },
+          {
+            "item_sync_uuid": "d19f4889-74a1-411e-87af-4722c6ddee7e",
+            "item": {
+              "name": "TELMA-40MG TAB",
+              "company": "GLENMARK PHARMA.LTD.",
+              "pack": "15 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 108.36
+            },
+            "batch_no": "0125",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 113.57,
+            "sale_rate": 108.16,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 86.53,
+            "cgst": 2.16,
+            "sgst": 2.16,
+            "igst": 0,
+            "total_amount": 90.86
+          },
+          {
+            "item_sync_uuid": "47377336-d528-4436-8cb4-0b14283b1b91",
+            "item": {
+              "name": "ROSUVA GOLD 20",
+              "company": "RANBAXY LAB.LTD.",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 379
+            },
+            "batch_no": "FHD0180",
+            "expiry": "2028-03",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 379,
+            "sale_rate": 360.95,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 288.76,
+            "cgst": 7.22,
+            "sgst": 7.22,
+            "igst": 0,
+            "total_amount": 303.2
+          },
+          {
+            "item_sync_uuid": "e61c1442-ec84-481a-9603-7818a92d6ea9",
+            "item": {
+              "name": "CLOFRESH-GM CREAM",
+              "company": "SMART LABORATORIES",
+              "pack": "10GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 90
+            },
+            "batch_no": "123",
+            "expiry": "2027-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 84,
+            "sale_rate": 80,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 64,
+            "cgst": 1.6,
+            "sgst": 1.6,
+            "igst": 0,
+            "total_amount": 67.2
+          },
+          {
+            "item_sync_uuid": "00d8e24d-6c8f-468a-bc71-e6555724c7a2",
+            "item": {
+              "name": "FOOTFRESH CREAM 25GM",
+              "company": "SMART LABORATORIES",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 86
+            },
+            "batch_no": "MRP-86",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 86,
+            "sale_rate": 81.9,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 65.52,
+            "cgst": 1.64,
+            "sgst": 1.64,
+            "igst": 0,
+            "total_amount": 68.8
+          }
+        ]
+      },
+      "created_at": "2026-12-29 05:07:12"
+    }
+  ]
+}
