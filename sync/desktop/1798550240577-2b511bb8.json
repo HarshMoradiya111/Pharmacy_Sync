@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798550240577-2b511bb8",
+  "device_id": "desktop",
+  "created_at": "2026-12-29T13:17:20.577Z",
+  "changes": [
+    {
+      "sync_uuid": "bd9f4255-e2ce-4e4a-b97c-5160b70bdd42",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321624",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-29",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 307.03,
+        "discount_amount": 61.41,
+        "cgst": 5.85,
+        "sgst": 5.85,
+        "igst": 0,
+        "round_off": 0.38,
+        "other_amount": 0,
+        "net_amount": 246,
+        "payment_mode": "cash",
+        "paid_amount": 246,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "8a896c76-b529-4eb8-84f1-873c35c8138d",
+            "item": {
+              "name": "Z&D DRY SYP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 152.99
+            },
+            "batch_no": "0220",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 141.87,
+            "sale_rate": 135.11,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 108.09,
+            "cgst": 2.7,
+            "sgst": 2.7,
+            "igst": 0,
+            "total_amount": 113.5
+          },
+          {
+            "item_sync_uuid": "eff38733-693e-416f-9e41-3c1ea20368e8",
+            "item": {
+              "name": "REFLORA R SACHET",
+              "company": "SUN",
+              "pack": "1PIC",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 41.29
+            },
+            "batch_no": "12SRF022",
+            "expiry": "2027-11",
+            "qty_packs": 4,
+            "units_sold": 4,
+            "mrp": 41.29,
+            "sale_rate": 39.32,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 125.84,
+            "cgst": 3.15,
+            "sgst": 3.15,
+            "igst": 0,
+            "total_amount": 132.13
+          }
+        ]
+      },
+      "created_at": "2026-12-29 13:17:18"
+    }
+  ]
+}
