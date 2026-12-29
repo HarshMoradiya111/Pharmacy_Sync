@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798558731402-690b7881",
+  "device_id": "desktop",
+  "created_at": "2026-12-29T15:38:51.402Z",
+  "changes": [
+    {
+      "sync_uuid": "e90eba52-6cc2-44a9-bf33-af33bf6001ea",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321655",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-29",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 80,
+        "discount_amount": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 80,
+        "payment_mode": "cash",
+        "paid_amount": 80,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "30dcaccb-c32b-4ea3-b580-c1725e9cce81",
+            "item": {
+              "name": "DOVE SHAMPOO 100ML",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 60
+            },
+            "batch_no": "MRP-60",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 60,
+            "sale_rate": 60,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 60,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 60
+          },
+          {
+            "item_sync_uuid": "b7a2a284-9d6f-4b8d-b450-bf661cc728f4",
+            "item": {
+              "name": "PEARS BLUE SOAP(75G)",
+              "company": "HINDUSTAN UNILEVER LTD.",
+              "pack": "75G",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 360
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 20,
+            "sale_rate": 20,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 20,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 20
+          }
+        ]
+      },
+      "created_at": "2026-12-29 15:38:48"
+    }
+  ]
+}
