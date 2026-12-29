@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798545588980-71578aaf",
+  "device_id": "desktop",
+  "created_at": "2026-12-29T11:59:48.980Z",
+  "changes": [
+    {
+      "sync_uuid": "43c78a73-797c-4f43-8e7d-d9e615c346e1",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321610",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-29",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 212.86,
+        "discount_amount": 10.64,
+        "cgst": 4.81,
+        "sgst": 4.81,
+        "igst": 0,
+        "round_off": -0.22,
+        "other_amount": 0,
+        "net_amount": 202,
+        "payment_mode": "cash",
+        "paid_amount": 209,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "dcce17a0-2711-46df-b225-33a1b2af2cd3",
+            "item": {
+              "name": "SOFIRASH CREAM",
+              "company": "KLM PHARMA. LTD.",
+              "pack": "50GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 150
+            },
+            "batch_no": "STORE",
+            "expiry": "2029-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 142.86,
+            "sale_rate": 142.86,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 129.25,
+            "cgst": 3.23,
+            "sgst": 3.23,
+            "igst": 0,
+            "total_amount": 135.72
+          },
+          {
+            "item_sync_uuid": "385865f2-60cc-4b38-926a-4d3d4e1af019",
+            "item": {
+              "name": "NIDHI VEDANA BLUE",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 70
+            },
+            "batch_no": "5",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 70,
+            "sale_rate": 66.67,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 63.33,
+            "cgst": 1.58,
+            "sgst": 1.58,
+            "igst": 0,
+            "total_amount": 66.5
+          }
+        ]
+      },
+      "created_at": "2026-12-29 11:59:46"
+    }
+  ]
+}
