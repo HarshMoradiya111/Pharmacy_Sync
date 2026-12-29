@@ -1,0 +1,157 @@
+{
+  "batch_id": "1798541013969-fb55169c",
+  "device_id": "desktop",
+  "created_at": "2026-12-29T10:43:33.969Z",
+  "changes": [
+    {
+      "sync_uuid": "e2140c26-4fe4-48c8-a9f8-1f9c43aae1d7",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321601",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-29",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 171.81,
+        "discount_amount": 21.36,
+        "cgst": 2.51,
+        "sgst": 2.51,
+        "igst": 0,
+        "round_off": -0.45,
+        "other_amount": 0,
+        "net_amount": 150,
+        "payment_mode": "cash",
+        "paid_amount": 150,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "36e7e76c-032c-430c-b231-75a1572d2959",
+            "item": {
+              "name": "SHANAC TAB",
+              "company": "SHALMAN PHARMA.PVT.LTD.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 30
+            },
+            "batch_no": "000",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 28,
+            "sale_rate": 26.67,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 21.33,
+            "cgst": 0.53,
+            "sgst": 0.53,
+            "igst": 0,
+            "total_amount": 22.4
+          },
+          {
+            "item_sync_uuid": "028b28f8-b3cf-49b7-9492-c05870031cac",
+            "item": {
+              "name": "RANTAC-150MG TAB",
+              "company": "UNIQUE PHARMA.LAB.LTD.",
+              "pack": "20TAB",
+              "gst_percent": 5,
+              "units_per_pack": 30,
+              "mrp": 55.81
+            },
+            "batch_no": "BR323096",
+            "expiry": "2028-11",
+            "qty_packs": 1,
+            "units_sold": 30,
+            "mrp": 55.81,
+            "sale_rate": 53.15,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 42.52,
+            "cgst": 1.06,
+            "sgst": 1.06,
+            "igst": 0,
+            "total_amount": 44.65
+          },
+          {
+            "item_sync_uuid": "1a1e6d62-3957-4ffa-bf71-1c0a530be1f9",
+            "item": {
+              "name": "CTZ TAB",
+              "company": "SYNCOM HEALTHCARE LIMITED",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 20,
+              "mrp": 39.3
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-12",
+            "qty_packs": 1,
+            "units_sold": 20,
+            "mrp": 20,
+            "sale_rate": 19.05,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 19.05,
+            "cgst": 0.48,
+            "sgst": 0.48,
+            "igst": 0,
+            "total_amount": 20
+          },
+          {
+            "item_sync_uuid": "1e0901bd-7aa7-450c-aa87-a9b10a2562ed",
+            "item": {
+              "name": "LOPOX TAB",
+              "company": "SHALMAN PHARMA.PVT.LTD.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 24.5
+            },
+            "batch_no": "MRP-23",
+            "expiry": "2029-02",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 23,
+            "sale_rate": 21.9,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 17.52,
+            "cgst": 0.44,
+            "sgst": 0.44,
+            "igst": 0,
+            "total_amount": 18.4
+          },
+          {
+            "item_sync_uuid": "8819497b-8c57-472b-80ff-0157233b0239",
+            "item": {
+              "name": "BORO PLUS CREAM 45",
+              "company": "",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 45
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 45,
+            "sale_rate": 45,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 45,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 45
+          }
+        ]
+      },
+      "created_at": "2026-12-29 10:43:31"
+    }
+  ]
+}
