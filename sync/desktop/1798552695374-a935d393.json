@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798552695374-a935d393",
+  "device_id": "desktop",
+  "created_at": "2026-12-29T13:58:15.374Z",
+  "changes": [
+    {
+      "sync_uuid": "f7b4b83b-5acb-483e-b611-eaafac786ae0",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321631",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-29",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 380,
+        "discount_amount": 38,
+        "cgst": 26.08,
+        "sgst": 26.08,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 342,
+        "payment_mode": "cash",
+        "paid_amount": 342,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "546935c6-a2d6-4f75-a9da-72a1f4093b8c",
+            "item": {
+              "name": "KESHMA SHAMPOO 500 ML",
+              "company": "MORVIN",
+              "pack": "500 ML",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 338.2
+            },
+            "batch_no": "000",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 380,
+            "sale_rate": 322.03,
+            "discount_percent": 10,
+            "gst_percent": 18,
+            "taxable_amount": 289.83,
+            "cgst": 26.08,
+            "sgst": 26.08,
+            "igst": 0,
+            "total_amount": 342
+          }
+        ]
+      },
+      "created_at": "2026-12-29 13:58:12"
+    }
+  ]
+}
