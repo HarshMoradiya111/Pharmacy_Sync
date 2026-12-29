@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798555311787-07a03d70",
+  "device_id": "desktop",
+  "created_at": "2026-12-29T14:41:51.787Z",
+  "changes": [
+    {
+      "sync_uuid": "1d6c8bbb-8174-490a-a020-d1d7944b13c8",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321644",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-29",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 152.8,
+        "discount_amount": 30.56,
+        "cgst": 2.91,
+        "sgst": 2.91,
+        "igst": 0,
+        "round_off": -0.24,
+        "other_amount": 0,
+        "net_amount": 122,
+        "payment_mode": "cash",
+        "paid_amount": 122,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "6a76b818-0250-4489-bbb8-4b3e7459bfbf",
+            "item": {
+              "name": "TRIBEN-B CREAM",
+              "company": "JENBURKT PHARMA.LTD.",
+              "pack": "20 GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 152.8
+            },
+            "batch_no": "B1511",
+            "expiry": "2027-04",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 152.8,
+            "sale_rate": 145.52,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 116.42,
+            "cgst": 2.91,
+            "sgst": 2.91,
+            "igst": 0,
+            "total_amount": 122.24
+          }
+        ]
+      },
+      "created_at": "2026-12-29 14:41:48"
+    }
+  ]
+}
