@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798563158687-38dc3ed1",
+  "device_id": "desktop",
+  "created_at": "2026-12-29T16:52:38.687Z",
+  "changes": [
+    {
+      "sync_uuid": "217d133e-0d02-4a57-b053-b454c061006a",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321670",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-29",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 69,
+        "discount_amount": 3.45,
+        "cgst": 3.51,
+        "sgst": 3.51,
+        "igst": 0,
+        "round_off": 0.45,
+        "other_amount": 0,
+        "net_amount": 66,
+        "payment_mode": "cash",
+        "paid_amount": 66,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "9a7b950a-b549-4e5a-8af0-c4896dfd2c2d",
+            "item": {
+              "name": "VICKS INHELAR",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 69
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 69,
+            "sale_rate": 61.61,
+            "discount_percent": 5,
+            "gst_percent": 12,
+            "taxable_amount": 58.53,
+            "cgst": 3.51,
+            "sgst": 3.51,
+            "igst": 0,
+            "total_amount": 65.55
+          }
+        ]
+      },
+      "created_at": "2026-12-29 16:52:36"
+    }
+  ]
+}
