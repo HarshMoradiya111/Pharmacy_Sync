@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798524651862-7664c898",
+  "device_id": "desktop",
+  "created_at": "2026-12-29T06:10:51.862Z",
+  "changes": [
+    {
+      "sync_uuid": "17fa7cf0-bf8a-4f2a-bd4a-195faf2086ae",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321590",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-29",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 297,
+        "discount_amount": 59.4,
+        "cgst": 5.66,
+        "sgst": 5.66,
+        "igst": 0,
+        "round_off": 0.4,
+        "other_amount": 0,
+        "net_amount": 238,
+        "payment_mode": "cash",
+        "paid_amount": 238,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "32b2f425-44e8-40c0-b9dc-5d49751addd9",
+            "item": {
+              "name": "TELVAS-CT 40 TAB",
+              "company": "ARISTO PHARMA.LTD.",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 99
+            },
+            "batch_no": "SPH231432",
+            "expiry": "2028-02",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 99,
+            "sale_rate": 94.29,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 226.29,
+            "cgst": 5.66,
+            "sgst": 5.66,
+            "igst": 0,
+            "total_amount": 237.6
+          }
+        ]
+      },
+      "created_at": "2026-12-29 06:10:48"
+    }
+  ]
+}
