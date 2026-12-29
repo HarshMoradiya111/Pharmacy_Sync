@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798553236544-014dab1e",
+  "device_id": "desktop",
+  "created_at": "2026-12-29T14:07:16.544Z",
+  "changes": [
+    {
+      "sync_uuid": "2a4f2974-f4e2-4f12-aaf8-05522b827ddd",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321634",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-29",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 80.3,
+        "discount_amount": 16.06,
+        "cgst": 3.44,
+        "sgst": 3.44,
+        "igst": 0,
+        "round_off": -0.24,
+        "other_amount": 0,
+        "net_amount": 64,
+        "payment_mode": "cash",
+        "paid_amount": 64,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "be4ec5d0-0731-4d9e-b9d4-19dff34d8580",
+            "item": {
+              "name": "BETNOVATE C",
+              "company": "GLAXO",
+              "pack": "1*30gm",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 80.3
+            },
+            "batch_no": "CP6S",
+            "expiry": "2028-08",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 80.3,
+            "sale_rate": 71.7,
+            "discount_percent": 20,
+            "gst_percent": 12,
+            "taxable_amount": 57.36,
+            "cgst": 3.44,
+            "sgst": 3.44,
+            "igst": 0,
+            "total_amount": 64.24
+          }
+        ]
+      },
+      "created_at": "2026-12-29 14:07:13"
+    }
+  ]
+}
