@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798555131598-b60cb240",
+  "device_id": "desktop",
+  "created_at": "2026-12-29T14:38:51.598Z",
+  "changes": [
+    {
+      "sync_uuid": "e641e260-94e8-4c37-9491-8e4583b58789",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321643",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-29",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 156,
+        "discount_amount": 31.2,
+        "cgst": 2.97,
+        "sgst": 2.97,
+        "igst": 0,
+        "round_off": 0.2,
+        "other_amount": 0,
+        "net_amount": 125,
+        "payment_mode": "cash",
+        "paid_amount": 125,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "64e0124c-a126-4590-8f41-601c11ead0f4",
+            "item": {
+              "name": "SMUTH CREAM",
+              "company": "ARISTO PHARMA.LTD.",
+              "pack": "30 GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 156
+            },
+            "batch_no": "S3238",
+            "expiry": "2027-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 156,
+            "sale_rate": 148.57,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 118.86,
+            "cgst": 2.97,
+            "sgst": 2.97,
+            "igst": 0,
+            "total_amount": 124.8
+          }
+        ]
+      },
+      "created_at": "2026-12-29 14:38:49"
+    }
+  ]
+}
