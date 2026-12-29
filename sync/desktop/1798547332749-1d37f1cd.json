@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798547332749-1d37f1cd",
+  "device_id": "desktop",
+  "created_at": "2026-12-29T12:28:52.749Z",
+  "changes": [
+    {
+      "sync_uuid": "b697a6a7-084c-4a50-b515-7f427bf7b298",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321613",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-29",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 76,
+        "discount_amount": 3.8,
+        "cgst": 1.72,
+        "sgst": 1.72,
+        "igst": 0,
+        "round_off": -0.2,
+        "other_amount": 0,
+        "net_amount": 72,
+        "payment_mode": "cash",
+        "paid_amount": 72,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "56e391df-d23b-47af-93d0-9928fd95b78c",
+            "item": {
+              "name": "DENTONIC TAB.",
+              "company": "HOMOEO LAB",
+              "pack": "30 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 82
+            },
+            "batch_no": "126A",
+            "expiry": "2030-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 76,
+            "sale_rate": 72.38,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 68.76,
+            "cgst": 1.72,
+            "sgst": 1.72,
+            "igst": 0,
+            "total_amount": 72.2
+          }
+        ]
+      },
+      "created_at": "2026-12-29 12:28:50"
+    }
+  ]
+}
