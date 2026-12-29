@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798558484858-5152eb9d",
+  "device_id": "desktop",
+  "created_at": "2026-12-29T15:34:44.858Z",
+  "changes": [
+    {
+      "sync_uuid": "5181ba65-fcfc-428f-bd7f-e0ee92393cb2",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321652",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-29",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 144.1,
+        "discount_amount": 19.9,
+        "cgst": 2.96,
+        "sgst": 2.96,
+        "igst": 0,
+        "round_off": -0.2,
+        "other_amount": 0,
+        "net_amount": 124,
+        "payment_mode": "cash",
+        "paid_amount": 124,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "23df462d-5909-439f-b1fe-65e64c3f046b",
+            "item": {
+              "name": "DROFEM TAB",
+              "company": "FDC LTD.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 89.2
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-02",
+            "qty_packs": 0,
+            "units_sold": 5,
+            "mrp": 89.2,
+            "sale_rate": 84.95,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 42.48,
+            "cgst": 1.06,
+            "sgst": 1.06,
+            "igst": 0,
+            "total_amount": 44.6
+          },
+          {
+            "item_sync_uuid": "666f53ac-c324-4f7d-bfe1-31fb08ad624d",
+            "item": {
+              "name": "ESOMEFOL DSR",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 89
+            },
+            "batch_no": "123",
+            "expiry": "2027-12",
+            "qty_packs": 0,
+            "units_sold": 5,
+            "mrp": 89,
+            "sale_rate": 84.76,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 33.9,
+            "cgst": 0.85,
+            "sgst": 0.85,
+            "igst": 0,
+            "total_amount": 35.6
+          },
+          {
+            "item_sync_uuid": "62f4eb2b-1835-436e-864b-eaf5ad472a6e",
+            "item": {
+              "name": "ORNISOS O TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 110
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-04",
+            "qty_packs": 0,
+            "units_sold": 5,
+            "mrp": 110,
+            "sale_rate": 104.76,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 41.9,
+            "cgst": 1.05,
+            "sgst": 1.05,
+            "igst": 0,
+            "total_amount": 44
+          }
+        ]
+      },
+      "created_at": "2026-12-29 15:34:41"
+    }
+  ]
+}
