@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798564264539-7f86ea95",
+  "device_id": "desktop",
+  "created_at": "2026-12-29T17:11:04.539Z",
+  "changes": [
+    {
+      "sync_uuid": "9b4c50e3-3161-4f7a-af3d-241f009fb88c",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321674",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-29",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 302.43,
+        "discount_amount": 22.24,
+        "cgst": 6.67,
+        "sgst": 6.67,
+        "igst": 0,
+        "round_off": -0.19,
+        "other_amount": 0,
+        "net_amount": 280,
+        "payment_mode": "cash",
+        "paid_amount": 282,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "3c36af41-b596-4dd1-bb88-2969d19aeedf",
+            "item": {
+              "name": "SENSODYNE REPAIR & PROTECT TP",
+              "company": "GLA",
+              "pack": "100 G",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 255
+            },
+            "batch_no": "BGE260453",
+            "expiry": "2028-09",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 255,
+            "sale_rate": 242.86,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 230.71,
+            "cgst": 5.77,
+            "sgst": 5.77,
+            "igst": 0,
+            "total_amount": 242.25
+          },
+          {
+            "item_sync_uuid": "840098f7-66fc-4e63-8b35-2f8bdb41227f",
+            "item": {
+              "name": "PDSON ONIT",
+              "company": "UNISON PHARMA.",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 49.8
+            },
+            "batch_no": "STORE",
+            "expiry": "2029-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 47.43,
+            "sale_rate": 47.43,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 36.14,
+            "cgst": 0.9,
+            "sgst": 0.9,
+            "igst": 0,
+            "total_amount": 37.94
+          }
+        ]
+      },
+      "created_at": "2026-12-29 17:11:01"
+    }
+  ]
+}
