@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798542050415-c436f1a8",
+  "device_id": "desktop",
+  "created_at": "2026-12-29T11:00:50.415Z",
+  "changes": [
+    {
+      "sync_uuid": "5966d4a5-36c4-484a-9c52-3e51787071ef",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321603",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-29",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 103,
+        "discount_amount": 20.6,
+        "cgst": 1.96,
+        "sgst": 1.96,
+        "igst": 0,
+        "round_off": -0.4,
+        "other_amount": 0,
+        "net_amount": 82,
+        "payment_mode": "cash",
+        "paid_amount": 82,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "0a1c7c1b-364c-4133-adbb-cab6bc77ba29",
+            "item": {
+              "name": "RABICOR  DSR CAP",
+              "company": "A.S. ATTARWALA & SONS",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 113
+            },
+            "batch_no": "123",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 103,
+            "sale_rate": 98.1,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 78.48,
+            "cgst": 1.96,
+            "sgst": 1.96,
+            "igst": 0,
+            "total_amount": 82.4
+          }
+        ]
+      },
+      "created_at": "2026-12-29 11:00:47"
+    }
+  ]
+}
