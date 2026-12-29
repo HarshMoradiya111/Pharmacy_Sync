@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798548418735-a4189eee",
+  "device_id": "desktop",
+  "created_at": "2026-12-29T12:46:58.735Z",
+  "changes": [
+    {
+      "sync_uuid": "404e1431-7cdd-4567-ab4f-7445b97ddd72",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321617",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-29",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 141,
+        "discount_amount": 7.05,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0.05,
+        "other_amount": 0,
+        "net_amount": 134,
+        "payment_mode": "cash",
+        "paid_amount": 134,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "48145531-3cfb-4747-9a4c-a0e5af1b327b",
+            "item": {
+              "name": "NAVRATAN OIL 200ML",
+              "company": "EMAMI LIMITED",
+              "pack": "200ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 141
+            },
+            "batch_no": "MRP-141",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 141,
+            "sale_rate": 141,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 133.95,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 133.95
+          }
+        ]
+      },
+      "created_at": "2026-12-29 12:46:55"
+    }
+  ]
+}
