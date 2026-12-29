@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798559487329-50afcc65",
+  "device_id": "desktop",
+  "created_at": "2026-12-29T15:51:27.329Z",
+  "changes": [
+    {
+      "sync_uuid": "13f4222a-24f2-4a69-8b38-b094a67727c1",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321656",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-29",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 73.96,
+        "discount_amount": 14.79,
+        "cgst": 1.41,
+        "sgst": 1.41,
+        "igst": 0,
+        "round_off": -0.17,
+        "other_amount": 0,
+        "net_amount": 59,
+        "payment_mode": "cash",
+        "paid_amount": 59,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "e0ed6f22-9bd8-41cb-b9cd-0c0523f5efcc",
+            "item": {
+              "name": "NOVAMOX DROPS",
+              "company": "CIPL",
+              "pack": "10 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 73.96
+            },
+            "batch_no": "SKP0338",
+            "expiry": "2027-04",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 73.96,
+            "sale_rate": 70.44,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 56.35,
+            "cgst": 1.41,
+            "sgst": 1.41,
+            "igst": 0,
+            "total_amount": 59.17
+          }
+        ]
+      },
+      "created_at": "2026-12-29 15:51:24"
+    }
+  ]
+}
