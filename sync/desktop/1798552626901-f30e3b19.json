@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798552626901-f30e3b19",
+  "device_id": "desktop",
+  "created_at": "2026-12-29T13:57:06.901Z",
+  "changes": [
+    {
+      "sync_uuid": "2f4d7208-7484-425e-b16e-30c78d894f33",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321630",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-29",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 30.08,
+        "discount_amount": 0,
+        "cgst": 0.72,
+        "sgst": 0.72,
+        "igst": 0,
+        "round_off": -0.08,
+        "other_amount": 0,
+        "net_amount": 30,
+        "payment_mode": "cash",
+        "paid_amount": 30,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "ec2e71f6-63a9-45a1-b191-2c58d4d75399",
+            "item": {
+              "name": "CAFIPAR-TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 25.59
+            },
+            "batch_no": "251211267",
+            "expiry": "2028-11",
+            "qty_packs": 0,
+            "units_sold": 6,
+            "mrp": 25.59,
+            "sale_rate": 24.37,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 14.62,
+            "cgst": 0.37,
+            "sgst": 0.37,
+            "igst": 0,
+            "total_amount": 15.35
+          },
+          {
+            "item_sync_uuid": "d6fb9a8e-1e93-4b16-80eb-6e9ea5c09633",
+            "item": {
+              "name": "L DIO 1 M TAB",
+              "company": "UNISO",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 49.1
+            },
+            "batch_no": "260610741",
+            "expiry": "2028-05",
+            "qty_packs": 0,
+            "units_sold": 0.3,
+            "mrp": 49.1,
+            "sale_rate": 46.76,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 14.03,
+            "cgst": 0.35,
+            "sgst": 0.35,
+            "igst": 0,
+            "total_amount": 14.73
+          }
+        ]
+      },
+      "created_at": "2026-12-29 13:57:05"
+    }
+  ]
+}
