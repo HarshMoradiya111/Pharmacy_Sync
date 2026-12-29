@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798523802718-ca4844af",
+  "device_id": "desktop",
+  "created_at": "2026-12-29T05:56:42.718Z",
+  "changes": [
+    {
+      "sync_uuid": "740ad650-14b0-4ed8-9368-fe7222866a8e",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321588",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-29",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 115,
+        "discount_amount": 5.75,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": -0.25,
+        "other_amount": 0,
+        "net_amount": 109,
+        "payment_mode": "cash",
+        "paid_amount": 109,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "1d089751-6c2b-47c8-bdc0-c89857178e29",
+            "item": {
+              "name": "KAYAM CHURNA 100 GM",
+              "company": "SHEFALI SURGICAL.",
+              "pack": "100 GM",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 115
+            },
+            "batch_no": "MRP-115",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 115,
+            "sale_rate": 115,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 109.25,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 109.25
+          }
+        ]
+      },
+      "created_at": "2026-12-29 05:56:39"
+    }
+  ]
+}
