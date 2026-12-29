@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798530157896-49f1050e",
+  "device_id": "desktop",
+  "created_at": "2026-12-29T07:42:37.896Z",
+  "changes": [
+    {
+      "sync_uuid": "06ad9631-1aca-46e2-aa22-2c63d053e20e",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321597",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-29",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 124,
+        "discount_amount": 24.8,
+        "cgst": 2.36,
+        "sgst": 2.36,
+        "igst": 0,
+        "round_off": -0.2,
+        "other_amount": 0,
+        "net_amount": 99,
+        "payment_mode": "cash",
+        "paid_amount": 99,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "ff8916c4-a21b-4537-b930-031104a13875",
+            "item": {
+              "name": "FLIPTEL 40 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 62
+            },
+            "batch_no": "PFLAP11",
+            "expiry": "2027-11",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 62,
+            "sale_rate": 59.05,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 94.48,
+            "cgst": 2.36,
+            "sgst": 2.36,
+            "igst": 0,
+            "total_amount": 99.2
+          }
+        ]
+      },
+      "created_at": "2026-12-29 07:42:35"
+    }
+  ]
+}
