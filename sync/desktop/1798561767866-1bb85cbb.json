@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798561767866-1bb85cbb",
+  "device_id": "desktop",
+  "created_at": "2026-12-29T16:29:27.866Z",
+  "changes": [
+    {
+      "sync_uuid": "0b869f19-b514-4376-acf1-d1dcb372d5ee",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321664",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-29",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 249.3,
+        "discount_amount": 49.86,
+        "cgst": 4.75,
+        "sgst": 4.75,
+        "igst": 0,
+        "round_off": -0.44,
+        "other_amount": 0,
+        "net_amount": 199,
+        "payment_mode": "cash",
+        "paid_amount": 199,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "795f304e-4e5e-4543-9e9c-f694c8b6828a",
+            "item": {
+              "name": "BUDAMATE-200 ROTACAP",
+              "company": "LUPIN LTD.",
+              "pack": "30 CAP",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 183.2
+            },
+            "batch_no": "UA01496",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 183.2,
+            "sale_rate": 174.48,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 139.58,
+            "cgst": 3.49,
+            "sgst": 3.49,
+            "igst": 0,
+            "total_amount": 146.56
+          },
+          {
+            "item_sync_uuid": "541c15fa-6ecb-43b3-928c-c339895c13f2",
+            "item": {
+              "name": "ECOSPRIN-AV-150MG CAP",
+              "company": "USV LTD.",
+              "pack": "15CAP",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 61.97
+            },
+            "batch_no": "APB24010 (66.1)",
+            "expiry": "2027-07",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 66.1,
+            "sale_rate": 62.95,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 50.36,
+            "cgst": 1.26,
+            "sgst": 1.26,
+            "igst": 0,
+            "total_amount": 52.88
+          }
+        ]
+      },
+      "created_at": "2026-12-29 16:29:24"
+    }
+  ]
+}
