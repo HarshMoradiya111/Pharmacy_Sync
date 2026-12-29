@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798550723043-58b1eaad",
+  "device_id": "desktop",
+  "created_at": "2026-12-29T13:25:23.043Z",
+  "changes": [
+    {
+      "sync_uuid": "4fe083d9-c73b-44b3-aab2-05d85148e7d8",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321625",
+        "customer": null,
+        "customer_name": "GHANSHAM BHAI GORDHANBHAI",
+        "customer_phone": "9924248591",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-29",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 866.87,
+        "discount_amount": 166.37,
+        "cgst": 16.68,
+        "sgst": 16.68,
+        "igst": 0,
+        "round_off": -0.5,
+        "other_amount": 0,
+        "net_amount": 700,
+        "payment_mode": "cash",
+        "paid_amount": 700,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "b5aadbbd-be68-4bb6-b624-afd164bd598b",
+            "item": {
+              "name": "ECOSPRIN GOLD 10 CD",
+              "company": "USV",
+              "pack": "1*15",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 139.5
+            },
+            "batch_no": "EGSC26025",
+            "expiry": "2027-10",
+            "qty_packs": 4,
+            "units_sold": 4,
+            "mrp": 139.5,
+            "sale_rate": 132.86,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 425.14,
+            "cgst": 10.63,
+            "sgst": 10.63,
+            "igst": 0,
+            "total_amount": 446.4
+          },
+          {
+            "item_sync_uuid": "9b021fb6-09cc-43cf-b6f6-0bd514e4d0f6",
+            "item": {
+              "name": "MET-XL 25MG TAB",
+              "company": "AJANTA PHARMA PVT.LTD",
+              "pack": "15TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 91.29
+            },
+            "batch_no": "GT09593",
+            "expiry": "2029-05",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 91.29,
+            "sale_rate": 86.94,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 208.66,
+            "cgst": 5.22,
+            "sgst": 5.22,
+            "igst": 0,
+            "total_amount": 219.1
+          },
+          {
+            "item_sync_uuid": "6b8f9ced-ed2b-4e3c-99c9-14363d3b759e",
+            "item": {
+              "name": "GLIMP MP 1",
+              "company": "ZYDUS ALIDAC",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 35
+            },
+            "batch_no": "OPENING",
+            "expiry": "2029-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 35,
+            "sale_rate": 33.33,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 33.33,
+            "cgst": 0.83,
+            "sgst": 0.83,
+            "igst": 0,
+            "total_amount": 35
+          }
+        ]
+      },
+      "created_at": "2026-12-29 13:25:20"
+    }
+  ]
+}
