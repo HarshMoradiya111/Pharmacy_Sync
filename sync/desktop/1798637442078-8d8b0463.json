@@ -1,0 +1,157 @@
+{
+  "batch_id": "1798637442078-8d8b0463",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T13:30:42.078Z",
+  "changes": [
+    {
+      "sync_uuid": "9aae7a8d-8858-499e-85c7-11e29c44543e",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321741",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 1845,
+        "discount_amount": 91.25,
+        "cgst": 70.29,
+        "sgst": 70.29,
+        "igst": 0,
+        "round_off": 0.25,
+        "other_amount": 0,
+        "net_amount": 1754,
+        "payment_mode": "cash",
+        "paid_amount": 1754,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "bb05297b-ece1-4f3a-8700-9e86b142eedd",
+            "item": {
+              "name": "LK BABY LOTION 200ML",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 449
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 449,
+            "sale_rate": 400.89,
+            "discount_percent": 5,
+            "gst_percent": 12,
+            "taxable_amount": 380.85,
+            "cgst": 22.85,
+            "sgst": 22.85,
+            "igst": 0,
+            "total_amount": 426.55
+          },
+          {
+            "item_sync_uuid": "252ed36d-2306-497b-8724-a1be095ce708",
+            "item": {
+              "name": "LK BABY SHAMPOO 200ML",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 449
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 449,
+            "sale_rate": 400.89,
+            "discount_percent": 5,
+            "gst_percent": 12,
+            "taxable_amount": 380.85,
+            "cgst": 22.85,
+            "sgst": 22.85,
+            "igst": 0,
+            "total_amount": 426.55
+          },
+          {
+            "item_sync_uuid": "a7404210-962b-4151-a877-526c0ec203f4",
+            "item": {
+              "name": "LK BABY SHAMPOO",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 249
+            },
+            "batch_no": "MRP-799",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 799,
+            "sale_rate": 760.95,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 722.9,
+            "cgst": 18.07,
+            "sgst": 18.07,
+            "igst": 0,
+            "total_amount": 759.05
+          },
+          {
+            "item_sync_uuid": "d40784f4-097a-4fcf-b793-c9a6cc4914d7",
+            "item": {
+              "name": "VICKS BABY 25 G",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 128
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 128,
+            "sale_rate": 114.29,
+            "discount_percent": 5,
+            "gst_percent": 12,
+            "taxable_amount": 108.57,
+            "cgst": 6.51,
+            "sgst": 6.51,
+            "igst": 0,
+            "total_amount": 121.6
+          },
+          {
+            "item_sync_uuid": "bc88b957-74cd-4aad-874b-891d9839b5c7",
+            "item": {
+              "name": "CELL HYPER  PANASOINC",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 50
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 20,
+            "sale_rate": 20,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 20,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 20
+          }
+        ]
+      },
+      "created_at": "2026-12-30 13:30:39"
+    }
+  ]
+}
