@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798642123305-714eb8e6",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T14:48:43.305Z",
+  "changes": [
+    {
+      "sync_uuid": "3324a6a6-7232-4e1a-a060-e1b46cc84c7f",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321763",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 316.88,
+        "discount_amount": 63.38,
+        "cgst": 6.04,
+        "sgst": 6.04,
+        "igst": 0,
+        "round_off": 0.5,
+        "other_amount": 0,
+        "net_amount": 254,
+        "payment_mode": "cash",
+        "paid_amount": 254,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "490fc329-7638-4a6b-b429-831e1ce42384",
+            "item": {
+              "name": "ZORYL-MV1 TAB",
+              "company": "INTAS PHRMACEUTICALS LTD",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 316.88
+            },
+            "batch_no": "N2503148",
+            "expiry": "2027-08",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 316.88,
+            "sale_rate": 301.79,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 241.43,
+            "cgst": 6.04,
+            "sgst": 6.04,
+            "igst": 0,
+            "total_amount": 253.5
+          }
+        ]
+      },
+      "created_at": "2026-12-30 14:48:41"
+    }
+  ]
+}
