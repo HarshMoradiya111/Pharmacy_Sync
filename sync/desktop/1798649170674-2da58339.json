@@ -1,0 +1,133 @@
+{
+  "batch_id": "1798649170674-2da58339",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T16:46:10.674Z",
+  "changes": [
+    {
+      "sync_uuid": "4ed4730b-c2b2-49ef-b950-af554c9f6b66",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321809",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 194,
+        "discount_amount": 7.7,
+        "cgst": 9.36,
+        "sgst": 9.36,
+        "igst": 0,
+        "round_off": -0.3,
+        "other_amount": 0,
+        "net_amount": 186,
+        "payment_mode": "cash",
+        "paid_amount": 186,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "0db3f2e6-a15f-4742-8d26-8090d1befe6b",
+            "item": {
+              "name": "HIMALAYA LIP BALM",
+              "company": "HIMALAYA GENERAL",
+              "pack": "10 GM",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 140
+            },
+            "batch_no": "012525",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 20,
+            "sale_rate": 16.95,
+            "discount_percent": 0,
+            "gst_percent": 18,
+            "taxable_amount": 16.95,
+            "cgst": 1.53,
+            "sgst": 1.53,
+            "igst": 0,
+            "total_amount": 20
+          },
+          {
+            "item_sync_uuid": "99a78ce9-fad1-4210-95d3-53dd18727914",
+            "item": {
+              "name": "COLGATE ACTIBRUSH (BATTERY)",
+              "company": "COLGATE PALMOLIVE (INDIA) LTD.",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 10
+            },
+            "batch_no": "MRP-10",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 10,
+            "sale_rate": 10,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 10,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 10
+          },
+          {
+            "item_sync_uuid": "a369c1c8-24bc-422f-80dd-298d2df4434d",
+            "item": {
+              "name": "SANTOOR GLISERIN 154 MRP",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 154
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 154,
+            "sale_rate": 137.5,
+            "discount_percent": 5,
+            "gst_percent": 12,
+            "taxable_amount": 130.63,
+            "cgst": 7.84,
+            "sgst": 7.84,
+            "igst": 0,
+            "total_amount": 146.3
+          },
+          {
+            "item_sync_uuid": "5f85a603-ad1a-4024-844c-0f8f1a18ff26",
+            "item": {
+              "name": "PATANJALI HALDI SOAP",
+              "company": "PATANJALI AYURVEDIC LTD",
+              "pack": "3",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 160
+            },
+            "batch_no": "12 (10)",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 10,
+            "sale_rate": 10,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 10,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 10
+          }
+        ]
+      },
+      "created_at": "2026-12-30 16:46:07"
+    }
+  ]
+}
