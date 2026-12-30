@@ -1,0 +1,107 @@
+{
+  "batch_id": "1798626531857-e8d102e5",
+  "device_id": "laptop",
+  "created_at": "2026-12-30T10:28:51.857Z",
+  "changes": [
+    {
+      "sync_uuid": "4a95dc16-87df-4f5b-83ed-4d51c526eb35",
+      "entity_type": "purchase",
+      "action": "update",
+      "payload": {
+        "bill_no": "CHL-PUR-47703",
+        "supplier": {
+          "name": "B.S (ESTIMATE)",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "non_gst",
+        "supplier_bill_no": "I/5087",
+        "bill_date": "2026-12-28",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 1646.6,
+        "discount_amount": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0.4,
+        "net_amount": 1647,
+        "items": [
+          {
+            "item_sync_uuid": "a1d54de3-328c-49a8-9720-1740645947bc",
+            "item": {
+              "name": "OPTI CON 96GM",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 355,
+            "purchase_rate": 284,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 568,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 568
+          },
+          {
+            "item_sync_uuid": "457902ac-f173-40ce-a9f0-5687439b06b0",
+            "item": {
+              "name": "OPTI CONDITIONER 196GM",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 650,
+            "purchase_rate": 520,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 520,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 520
+          },
+          {
+            "item_sync_uuid": "a52f1096-c30f-4bb9-8db2-ccea0eb1b4e2",
+            "item": {
+              "name": "M BABY WASH 300ML",
+              "company": "",
+              "pack": "1",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 399,
+            "purchase_rate": 279.3,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 558.6,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 558.6
+          }
+        ]
+      },
+      "created_at": "2026-12-30 10:28:49"
+    }
+  ]
+}
