@@ -1,0 +1,84 @@
+{
+  "batch_id": "1798626346206-77ffd9aa",
+  "device_id": "laptop",
+  "created_at": "2026-12-30T10:25:46.206Z",
+  "changes": [
+    {
+      "sync_uuid": "f91c910e-de08-44c3-b93f-915c5ab87fc2",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47700",
+        "supplier": {
+          "name": "BALAJI SALES",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "A/8393",
+        "bill_date": "2026-12-28",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 1183.04,
+        "discount_amount": 304.24,
+        "cgst": 79.09,
+        "sgst": 79.09,
+        "igst": 0,
+        "round_off": 0.01,
+        "net_amount": 1037,
+        "items": [
+          {
+            "item_sync_uuid": "d8ba04d5-4e17-4e86-9298-7d9e9f843545",
+            "item": {
+              "name": "MC LOTION 300ML",
+              "company": "MC",
+              "pack": "1",
+              "gst_percent": 18,
+              "units_per_pack": 1
+            },
+            "batch_no": "2627",
+            "expiry": "2000-01",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 399,
+            "purchase_rate": 338.14,
+            "discount_percent": 30,
+            "gst_percent": 18,
+            "taxable_amount": 473.4,
+            "cgst": 42.61,
+            "sgst": 42.61,
+            "igst": 0,
+            "total_amount": 558.61
+          },
+          {
+            "item_sync_uuid": "32a3d2fd-97f4-4dce-b8b0-981d48d9db9e",
+            "item": {
+              "name": "CH LOTION 200ML",
+              "company": "49",
+              "pack": "1",
+              "gst_percent": 18,
+              "units_per_pack": 1
+            },
+            "batch_no": "299",
+            "expiry": "2000-01",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 299,
+            "purchase_rate": 253.38,
+            "discount_percent": 20,
+            "gst_percent": 18,
+            "taxable_amount": 405.41,
+            "cgst": 36.49,
+            "sgst": 36.49,
+            "igst": 0,
+            "total_amount": 478.38
+          }
+        ]
+      },
+      "created_at": "2026-12-30 10:25:43"
+    }
+  ]
+}
