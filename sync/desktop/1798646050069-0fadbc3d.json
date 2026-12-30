@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798646050069-0fadbc3d",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T15:54:10.069Z",
+  "changes": [
+    {
+      "sync_uuid": "4733dac8-7346-4300-9672-8927c09fc268",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321781",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 99,
+        "discount_amount": 19.8,
+        "cgst": 1.89,
+        "sgst": 1.89,
+        "igst": 0,
+        "round_off": -0.2,
+        "other_amount": 0,
+        "net_amount": 79,
+        "payment_mode": "cash",
+        "paid_amount": 79,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "bd663152-f175-41d4-bd1a-dbf0274439dd",
+            "item": {
+              "name": "GLICDUO XR 60/500 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 99
+            },
+            "batch_no": "ST 25483",
+            "expiry": "2028-07",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 99,
+            "sale_rate": 94.29,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 75.43,
+            "cgst": 1.89,
+            "sgst": 1.89,
+            "igst": 0,
+            "total_amount": 79.2
+          }
+        ]
+      },
+      "created_at": "2026-12-30 15:54:07"
+    }
+  ]
+}
