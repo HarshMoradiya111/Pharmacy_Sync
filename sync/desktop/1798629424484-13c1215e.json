@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798629424484-13c1215e",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T11:17:04.484Z",
+  "changes": [
+    {
+      "sync_uuid": "d28d41d2-3198-41ad-878d-4f5995dde85e",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321714",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 175,
+        "discount_amount": 8.75,
+        "cgst": 3.96,
+        "sgst": 3.96,
+        "igst": 0,
+        "round_off": -0.25,
+        "other_amount": 0,
+        "net_amount": 166,
+        "payment_mode": "cash",
+        "paid_amount": 166,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "74e1c6a8-43fb-43ab-a35a-e0187769eaa1",
+            "item": {
+              "name": "SHILLS FACIAL KIT",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 175
+            },
+            "batch_no": "OPENING",
+            "expiry": "2029-08",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 175,
+            "sale_rate": 166.67,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 158.33,
+            "cgst": 3.96,
+            "sgst": 3.96,
+            "igst": 0,
+            "total_amount": 166.25
+          }
+        ]
+      },
+      "created_at": "2026-12-30 11:17:01"
+    }
+  ]
+}
