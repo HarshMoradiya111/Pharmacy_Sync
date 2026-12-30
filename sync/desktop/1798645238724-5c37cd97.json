@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798645238724-5c37cd97",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T15:40:38.724Z",
+  "changes": [
+    {
+      "sync_uuid": "9dff3fc0-e084-4f91-b880-a765322fbbd4",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321776",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 152.63,
+        "discount_amount": 30.53,
+        "cgst": 2.91,
+        "sgst": 2.91,
+        "igst": 0,
+        "round_off": -0.1,
+        "other_amount": 0,
+        "net_amount": 122,
+        "payment_mode": "cash",
+        "paid_amount": 122,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "10a6309d-b732-4a9d-85d3-2b92d9bef5db",
+            "item": {
+              "name": "RESPICURE-LS SYP",
+              "company": "CORONA REMEDIES",
+              "pack": "100ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 152.63
+            },
+            "batch_no": "000",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 152.63,
+            "sale_rate": 145.36,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 116.29,
+            "cgst": 2.91,
+            "sgst": 2.91,
+            "igst": 0,
+            "total_amount": 122.1
+          }
+        ]
+      },
+      "created_at": "2026-12-30 15:40:35"
+    }
+  ]
+}
