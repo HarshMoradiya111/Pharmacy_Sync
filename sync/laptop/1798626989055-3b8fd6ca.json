@@ -1,0 +1,107 @@
+{
+  "batch_id": "1798626989055-3b8fd6ca",
+  "device_id": "laptop",
+  "created_at": "2026-12-30T10:36:29.055Z",
+  "changes": [
+    {
+      "sync_uuid": "7f8920a3-ba9e-4491-be08-a33eabb71e88",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47716",
+        "supplier": {
+          "name": "VASUDEV AGENCY",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "902",
+        "bill_date": "2026-12-24",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 864.09,
+        "discount_amount": 328.78,
+        "cgst": 37.11,
+        "sgst": 37.11,
+        "igst": 0,
+        "round_off": 0.46,
+        "net_amount": 610,
+        "items": [
+          {
+            "item_sync_uuid": "6af06414-3e82-40bc-8460-c0c72f04a464",
+            "item": {
+              "name": "Wowpad Xxl 6pcs {55mrp}[dabeli]",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 6,
+            "free_qty": 0,
+            "mrp": 55,
+            "purchase_rate": 42.7,
+            "discount_percent": 16.66,
+            "gst_percent": 12,
+            "taxable_amount": 213.52,
+            "cgst": 12.81,
+            "sgst": 12.81,
+            "igst": 0,
+            "total_amount": 239.14
+          },
+          {
+            "item_sync_uuid": "5bd2cf2d-87f0-4fdb-9695-2f1043eda0c6",
+            "item": {
+              "name": "Wowpad Xl 6pcs {40mrp}[dabeli}",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 6,
+            "free_qty": 0,
+            "mrp": 40,
+            "purchase_rate": 31.05,
+            "discount_percent": 16.66,
+            "gst_percent": 12,
+            "taxable_amount": 155.26,
+            "cgst": 9.32,
+            "sgst": 9.32,
+            "igst": 0,
+            "total_amount": 173.89
+          },
+          {
+            "item_sync_uuid": "fc839840-0171-4930-aa63-6fb44fcc6c2c",
+            "item": {
+              "name": "Wowper Wips 72pcs {199mrp}",
+              "company": "",
+              "pack": "",
+              "gst_percent": 18,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 199,
+            "purchase_rate": 140.53,
+            "discount_percent": 60.5,
+            "gst_percent": 18,
+            "taxable_amount": 166.53,
+            "cgst": 14.99,
+            "sgst": 14.99,
+            "igst": 0,
+            "total_amount": 196.5
+          }
+        ]
+      },
+      "created_at": "2026-12-30 10:36:26"
+    }
+  ]
+}
