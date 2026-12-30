@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798646764790-2af989ea",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T16:06:04.790Z",
+  "changes": [
+    {
+      "sync_uuid": "3444ac38-e7f7-431c-86d6-041a3d2a8781",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321789",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 405.86,
+        "discount_amount": 71.37,
+        "cgst": 6.8,
+        "sgst": 6.8,
+        "igst": 0,
+        "round_off": -0.49,
+        "other_amount": 0,
+        "net_amount": 334,
+        "payment_mode": "cash",
+        "paid_amount": 334,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "b9a96224-557a-4557-af51-924f13cd54f4",
+            "item": {
+              "name": "EASYLAX PLUS ORAL EMULSION",
+              "company": "CIPLA GENERIC",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 178
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-12",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 178.43,
+            "sale_rate": 169.93,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 271.89,
+            "cgst": 6.8,
+            "sgst": 6.8,
+            "igst": 0,
+            "total_amount": 285.49
+          },
+          {
+            "item_sync_uuid": "7a4cfeb3-9a3d-4b40-967b-90aac4d55798",
+            "item": {
+              "name": "CLINIC PLUS AD 80ML",
+              "company": "HINDUSTAN UNILEVER LTD.",
+              "pack": "80ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 49
+            },
+            "batch_no": "MRP-49",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 49,
+            "sale_rate": 49,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 49,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 49
+          }
+        ]
+      },
+      "created_at": "2026-12-30 16:06:02"
+    }
+  ]
+}
