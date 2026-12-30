@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798611033879-c62db41f",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T06:10:33.879Z",
+  "changes": [
+    {
+      "sync_uuid": "2e827001-7176-4957-b0bf-1cfd6e3c8aa6",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321694",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 51.76,
+        "discount_amount": 10.35,
+        "cgst": 0.99,
+        "sgst": 0.99,
+        "igst": 0,
+        "round_off": -0.41,
+        "other_amount": 0,
+        "net_amount": 41,
+        "payment_mode": "cash",
+        "paid_amount": 41,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "e99ab59b-d1e6-4c59-a30d-f0f5e5700e7c",
+            "item": {
+              "name": "LEVOFLOX-250MG TAB",
+              "company": "CIPLA LTD",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 51.45
+            },
+            "batch_no": "4SD0049",
+            "expiry": "2029-07",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 51.76,
+            "sale_rate": 49.3,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 39.44,
+            "cgst": 0.99,
+            "sgst": 0.99,
+            "igst": 0,
+            "total_amount": 41.41
+          }
+        ]
+      },
+      "created_at": "2026-12-30 06:10:31"
+    }
+  ]
+}
