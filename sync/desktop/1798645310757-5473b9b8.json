@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798645310757-5473b9b8",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T15:41:50.757Z",
+  "changes": [
+    {
+      "sync_uuid": "7f45367e-c335-4844-b743-54efad91352e",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321778",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 50.44,
+        "discount_amount": 10.09,
+        "cgst": 0.96,
+        "sgst": 0.96,
+        "igst": 0,
+        "round_off": -0.35,
+        "other_amount": 0,
+        "net_amount": 40,
+        "payment_mode": "cash",
+        "paid_amount": 40,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "e455d65c-679e-4dd8-b38b-4ce5291b606c",
+            "item": {
+              "name": "ACILOC-150 MG TAB",
+              "company": "CADILA PHARMACEUTICALS",
+              "pack": "15 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 30,
+              "mrp": 50.44
+            },
+            "batch_no": "LD24353",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 30,
+            "mrp": 50.44,
+            "sale_rate": 48.04,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 38.43,
+            "cgst": 0.96,
+            "sgst": 0.96,
+            "igst": 0,
+            "total_amount": 40.35
+          }
+        ]
+      },
+      "created_at": "2026-12-30 15:41:48"
+    }
+  ]
+}
