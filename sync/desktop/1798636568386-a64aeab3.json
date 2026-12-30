@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798636568386-a64aeab3",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T13:16:08.386Z",
+  "changes": [
+    {
+      "sync_uuid": "0f23d0c2-5606-4ad2-8981-19bc4a391955",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321736",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 295.04,
+        "discount_amount": 59.01,
+        "cgst": 5.62,
+        "sgst": 5.62,
+        "igst": 0,
+        "round_off": -0.03,
+        "other_amount": 0,
+        "net_amount": 236,
+        "payment_mode": "cash",
+        "paid_amount": 236,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "1ed02c3c-0145-4dc5-8ac0-3570afa818b8",
+            "item": {
+              "name": "SAAZ 500 TAB",
+              "company": "IPCA",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 76.07
+            },
+            "batch_no": "JMT0526013",
+            "expiry": "2029-05",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 76.07,
+            "sale_rate": 72.45,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 115.92,
+            "cgst": 2.9,
+            "sgst": 2.9,
+            "igst": 0,
+            "total_amount": 121.71
+          },
+          {
+            "item_sync_uuid": "5186a133-5d0a-416f-b0cf-261039be473b",
+            "item": {
+              "name": "FOLITRAX-10MG TAB",
+              "company": "IPCA LAB.LTD.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 71.45
+            },
+            "batch_no": "AT 151024",
+            "expiry": "2029-03",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 71.45,
+            "sale_rate": 68.05,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 108.88,
+            "cgst": 2.72,
+            "sgst": 2.72,
+            "igst": 0,
+            "total_amount": 114.32
+          }
+        ]
+      },
+      "created_at": "2026-12-30 13:16:05"
+    }
+  ]
+}
