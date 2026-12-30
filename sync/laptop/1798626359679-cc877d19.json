@@ -1,0 +1,130 @@
+{
+  "batch_id": "1798626359679-cc877d19",
+  "device_id": "laptop",
+  "created_at": "2026-12-30T10:25:59.679Z",
+  "changes": [
+    {
+      "sync_uuid": "a8109238-2e0a-4f12-b65a-fde7b1dcabdb",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47701",
+        "supplier": {
+          "name": "BHAVANA DISTRIBUTORS",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "18470",
+        "bill_date": "2026-12-28",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 1426.63,
+        "discount_amount": 0,
+        "cgst": 35.67,
+        "sgst": 35.67,
+        "igst": 0,
+        "round_off": 0.04,
+        "net_amount": 1498,
+        "items": [
+          {
+            "item_sync_uuid": "36d4b857-95c2-4d32-be94-2277217f1f02",
+            "item": {
+              "name": "Toothpaste Strawbery 80g(125)new Mrp",
+              "company": "",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 125,
+            "purchase_rate": 99.2381,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 198.48,
+            "cgst": 4.96,
+            "sgst": 4.96,
+            "igst": 0,
+            "total_amount": 208.4
+          },
+          {
+            "item_sync_uuid": "d3900b15-92b9-4ce0-84f5-89acf8c59ef4",
+            "item": {
+              "name": "Toothpaste Watermelon 80g(125)new Mrp",
+              "company": "",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 125,
+            "purchase_rate": 99.2381,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 198.48,
+            "cgst": 4.96,
+            "sgst": 4.96,
+            "igst": 0,
+            "total_amount": 208.4
+          },
+          {
+            "item_sync_uuid": "04352afe-0b71-4df2-ae71-735ac95d3924",
+            "item": {
+              "name": "Toothpaste Bubble 80g(125)new Mrp",
+              "company": "",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 125,
+            "purchase_rate": 99.2381,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 198.48,
+            "cgst": 4.96,
+            "sgst": 4.96,
+            "igst": 0,
+            "total_amount": 208.4
+          },
+          {
+            "item_sync_uuid": "918a4f9b-1f31-4204-9e72-372e7a8576af",
+            "item": {
+              "name": "Medimix Dryskin(3+1*75g)160 Jar New Mrp",
+              "company": "",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 6,
+            "free_qty": 0,
+            "mrp": 160,
+            "purchase_rate": 138.533,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 831.2,
+            "cgst": 20.78,
+            "sgst": 20.78,
+            "igst": 0,
+            "total_amount": 872.76
+          }
+        ]
+      },
+      "created_at": "2026-12-30 10:25:57"
+    }
+  ]
+}
