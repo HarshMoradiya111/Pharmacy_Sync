@@ -1,0 +1,133 @@
+{
+  "batch_id": "1798642408310-f4d0485d",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T14:53:28.310Z",
+  "changes": [
+    {
+      "sync_uuid": "035c3274-6852-4e5a-961a-595cd789ccb8",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321765",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 1395,
+        "discount_amount": 93.72,
+        "cgst": 56.46,
+        "sgst": 56.46,
+        "igst": 0,
+        "round_off": -0.28,
+        "other_amount": 0,
+        "net_amount": 1301,
+        "payment_mode": "cash",
+        "paid_amount": 1301,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "d11162d2-7b48-4d45-9590-f170741bf7fd",
+            "item": {
+              "name": "TULIPS 200PC DABBA 200PC",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 125
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 125,
+            "sale_rate": 111.61,
+            "discount_percent": 5,
+            "gst_percent": 12,
+            "taxable_amount": 106.03,
+            "cgst": 6.36,
+            "sgst": 6.36,
+            "igst": 0,
+            "total_amount": 118.75
+          },
+          {
+            "item_sync_uuid": "c829ea09-f39b-444a-b6e3-36d1effe5544",
+            "item": {
+              "name": "COL CIBACA 175 G",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 71
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 71,
+            "sale_rate": 63.39,
+            "discount_percent": 5,
+            "gst_percent": 12,
+            "taxable_amount": 60.22,
+            "cgst": 3.61,
+            "sgst": 3.61,
+            "igst": 0,
+            "total_amount": 67.45
+          },
+          {
+            "item_sync_uuid": "5faa9ab1-9133-4793-bb77-04463ddc61e3",
+            "item": {
+              "name": "NAT SOFT&CARE LOTION 400ML",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 400
+            },
+            "batch_no": "OPENING",
+            "expiry": "2029-08",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 400,
+            "sale_rate": 338.98,
+            "discount_percent": 5,
+            "gst_percent": 18,
+            "taxable_amount": 322.03,
+            "cgst": 28.98,
+            "sgst": 28.98,
+            "igst": 0,
+            "total_amount": 380
+          },
+          {
+            "item_sync_uuid": "a7404210-962b-4151-a877-526c0ec203f4",
+            "item": {
+              "name": "LK BABY SHAMPOO",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 249
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 799,
+            "sale_rate": 760.95,
+            "discount_percent": 8,
+            "gst_percent": 5,
+            "taxable_amount": 700.08,
+            "cgst": 17.5,
+            "sgst": 17.5,
+            "igst": 0,
+            "total_amount": 735.08
+          }
+        ]
+      },
+      "created_at": "2026-12-30 14:53:26"
+    }
+  ]
+}
