@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798642417097-15b11bec",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T14:53:37.097Z",
+  "changes": [
+    {
+      "sync_uuid": "f469bd3d-b8ee-457f-9278-652e60064d99",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321766",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 91.78,
+        "discount_amount": 13.77,
+        "cgst": 1.86,
+        "sgst": 1.86,
+        "igst": 0,
+        "round_off": -0.01,
+        "other_amount": 0,
+        "net_amount": 78,
+        "payment_mode": "cash",
+        "paid_amount": 78,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "cd9a879e-c77d-479a-8bbd-4c1439e985d7",
+            "item": {
+              "name": "OTRIVIN PD OXY NASAL DROP 10ML",
+              "company": "GLA",
+              "pack": "10ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 91.78
+            },
+            "batch_no": "PJ26042",
+            "expiry": "2028-09",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 91.78,
+            "sale_rate": 87.41,
+            "discount_percent": 15,
+            "gst_percent": 5,
+            "taxable_amount": 74.3,
+            "cgst": 1.86,
+            "sgst": 1.86,
+            "igst": 0,
+            "total_amount": 78.01
+          }
+        ]
+      },
+      "created_at": "2026-12-30 14:53:34"
+    }
+  ]
+}
