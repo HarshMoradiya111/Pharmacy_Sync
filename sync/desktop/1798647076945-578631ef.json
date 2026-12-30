@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798647076945-578631ef",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T16:11:16.945Z",
+  "changes": [
+    {
+      "sync_uuid": "e4a59b94-130b-434c-a4a8-61a97b3571f5",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321794",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 344.94,
+        "discount_amount": 68.99,
+        "cgst": 6.57,
+        "sgst": 6.57,
+        "igst": 0,
+        "round_off": 0.05,
+        "other_amount": 0,
+        "net_amount": 276,
+        "payment_mode": "cash",
+        "paid_amount": 276,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "f508e4f0-efa9-4dc6-8eb7-6291fb8afdd2",
+            "item": {
+              "name": "LEVERA 500",
+              "company": "INTA",
+              "pack": "1*15",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 209.48
+            },
+            "batch_no": "N2602371",
+            "expiry": "2029-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 209.48,
+            "sale_rate": 199.5,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 159.6,
+            "cgst": 3.99,
+            "sgst": 3.99,
+            "igst": 0,
+            "total_amount": 167.58
+          },
+          {
+            "item_sync_uuid": "54423db2-c650-49b9-9129-eef00672912b",
+            "item": {
+              "name": "SITASPEC-M 100/500 TAB.",
+              "company": "SPECT",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 135.46
+            },
+            "batch_no": "MHT26043OA",
+            "expiry": "2028-08",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 135.46,
+            "sale_rate": 129.01,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 103.21,
+            "cgst": 2.58,
+            "sgst": 2.58,
+            "igst": 0,
+            "total_amount": 108.37
+          }
+        ]
+      },
+      "created_at": "2026-12-30 16:11:14"
+    }
+  ]
+}
