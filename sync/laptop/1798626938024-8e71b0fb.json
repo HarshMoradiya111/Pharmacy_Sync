@@ -1,0 +1,222 @@
+{
+  "batch_id": "1798626938024-8e71b0fb",
+  "device_id": "laptop",
+  "created_at": "2026-12-30T10:35:38.024Z",
+  "changes": [
+    {
+      "sync_uuid": "684424eb-ab35-4f45-90ad-cc80aaf6f2b9",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47715",
+        "supplier": {
+          "name": "VISHVA ENTERPRISE",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "T12369",
+        "bill_date": "2026-12-28",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 5148.24,
+        "discount_amount": 0,
+        "cgst": 412.96,
+        "sgst": 412.96,
+        "igst": 0,
+        "round_off": -0.16,
+        "net_amount": 5974,
+        "items": [
+          {
+            "item_sync_uuid": "b5d67157-b817-4cb2-a169-e34e5ffe0b82",
+            "item": {
+              "name": "FIGARO OIL 50ML",
+              "company": "NA",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "01NEWMRP",
+            "expiry": "2028-12",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 99,
+            "purchase_rate": 81.98,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 163.96,
+            "cgst": 4.1,
+            "sgst": 4.1,
+            "igst": 0,
+            "total_amount": 172.16
+          },
+          {
+            "item_sync_uuid": "e16ddb59-2f9f-4ce8-903c-b52ab38bc5ca",
+            "item": {
+              "name": "SEBA BABY POWDER 200G",
+              "company": "USV",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "01NEWMRP",
+            "expiry": "2028-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 770,
+            "purchase_rate": 611.18,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 611.18,
+            "cgst": 15.28,
+            "sgst": 15.28,
+            "igst": 0,
+            "total_amount": 641.74
+          },
+          {
+            "item_sync_uuid": "60db6f2f-d839-4396-8d8d-e75c1847d239",
+            "item": {
+              "name": "SEBA BABY LOTION 100ML",
+              "company": "USV",
+              "pack": "",
+              "gst_percent": 18,
+              "units_per_pack": 1
+            },
+            "batch_no": "01NEWMRP",
+            "expiry": "2028-12",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 599,
+            "purchase_rate": 423.04,
+            "discount_percent": 0,
+            "gst_percent": 18,
+            "taxable_amount": 846.08,
+            "cgst": 76.15,
+            "sgst": 76.15,
+            "igst": 0,
+            "total_amount": 998.37
+          },
+          {
+            "item_sync_uuid": "10a3a699-218e-4edd-8dcc-0657bc9e2b2e",
+            "item": {
+              "name": "SEBA BABY MASSAGE OIL 150ML",
+              "company": "USV",
+              "pack": "",
+              "gst_percent": 18,
+              "units_per_pack": 1
+            },
+            "batch_no": "01NEWMRP",
+            "expiry": "2028-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 999,
+            "purchase_rate": 705.54,
+            "discount_percent": 0,
+            "gst_percent": 18,
+            "taxable_amount": 705.54,
+            "cgst": 63.5,
+            "sgst": 63.5,
+            "igst": 0,
+            "total_amount": 832.54
+          },
+          {
+            "item_sync_uuid": "0ad04fa7-c093-4506-99c5-13644e403a62",
+            "item": {
+              "name": "SEBA BABY WASH 400ML",
+              "company": "USV",
+              "pack": "",
+              "gst_percent": 18,
+              "units_per_pack": 1
+            },
+            "batch_no": "01NEWMRP",
+            "expiry": "2028-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 1099,
+            "purchase_rate": 776.17,
+            "discount_percent": 0,
+            "gst_percent": 18,
+            "taxable_amount": 776.17,
+            "cgst": 69.86,
+            "sgst": 69.86,
+            "igst": 0,
+            "total_amount": 915.88
+          },
+          {
+            "item_sync_uuid": "1f3f54dc-4d41-41e1-970e-a79188cc9a18",
+            "item": {
+              "name": "SEBA BABY CREAM 50ML",
+              "company": "USV",
+              "pack": "",
+              "gst_percent": 18,
+              "units_per_pack": 1
+            },
+            "batch_no": "01NEWMRP",
+            "expiry": "2028-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 299,
+            "purchase_rate": 211.17,
+            "discount_percent": 0,
+            "gst_percent": 18,
+            "taxable_amount": 211.17,
+            "cgst": 19.01,
+            "sgst": 19.01,
+            "igst": 0,
+            "total_amount": 249.18
+          },
+          {
+            "item_sync_uuid": "14f634be-73cf-4e09-ae6a-98919f46809e",
+            "item": {
+              "name": "SEBA DIAPERRASH CREAM 100ML",
+              "company": "USV",
+              "pack": "",
+              "gst_percent": 18,
+              "units_per_pack": 1
+            },
+            "batch_no": "01NEWMRP",
+            "expiry": "2028-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 699,
+            "purchase_rate": 493.66,
+            "discount_percent": 0,
+            "gst_percent": 18,
+            "taxable_amount": 493.66,
+            "cgst": 44.43,
+            "sgst": 44.43,
+            "igst": 0,
+            "total_amount": 582.52
+          },
+          {
+            "item_sync_uuid": "3189408e-283b-4e39-85a4-b326dd66e318",
+            "item": {
+              "name": "SEBA BABY LOTION 200ML",
+              "company": "USV",
+              "pack": "",
+              "gst_percent": 18,
+              "units_per_pack": 1
+            },
+            "batch_no": "01NEWMRP",
+            "expiry": "2028-12",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 949,
+            "purchase_rate": 670.24,
+            "discount_percent": 0,
+            "gst_percent": 18,
+            "taxable_amount": 1340.48,
+            "cgst": 120.64,
+            "sgst": 120.64,
+            "igst": 0,
+            "total_amount": 1581.77
+          }
+        ]
+      },
+      "created_at": "2026-12-30 10:35:35"
+    }
+  ]
+}
