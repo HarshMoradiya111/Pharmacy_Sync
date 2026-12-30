@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798639416024-820df1f6",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T14:03:36.024Z",
+  "changes": [
+    {
+      "sync_uuid": "3d3ca304-2d28-4b52-824d-5e811abe40e6",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321749",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 451.4,
+        "discount_amount": 90.28,
+        "cgst": 8.6,
+        "sgst": 8.6,
+        "igst": 0,
+        "round_off": -0.12,
+        "other_amount": 0,
+        "net_amount": 361,
+        "payment_mode": "cash",
+        "paid_amount": 361,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "a0a49038-cd7c-49b7-b5bb-bdb80c8accd3",
+            "item": {
+              "name": "SITABITE DM 100/10/500 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 225.7
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-03",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 225.7,
+            "sale_rate": 214.95,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 343.92,
+            "cgst": 8.6,
+            "sgst": 8.6,
+            "igst": 0,
+            "total_amount": 361.12
+          }
+        ]
+      },
+      "created_at": "2026-12-30 14:03:33"
+    }
+  ]
+}
