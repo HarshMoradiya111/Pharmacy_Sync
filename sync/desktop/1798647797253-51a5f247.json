@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798647797253-51a5f247",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T16:23:17.253Z",
+  "changes": [
+    {
+      "sync_uuid": "85a8e5d1-d51f-43ca-a9af-d4fb7ea6bbb0",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321800",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 81.2,
+        "discount_amount": 16.24,
+        "cgst": 1.55,
+        "sgst": 1.55,
+        "igst": 0,
+        "round_off": 0.04,
+        "other_amount": 0,
+        "net_amount": 65,
+        "payment_mode": "cash",
+        "paid_amount": 65,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "fc933dde-165d-41fd-b523-42d95e9036ca",
+            "item": {
+              "name": "CREMALAX TAB",
+              "company": "ABBOTT LABORATORIES",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 251.21
+            },
+            "batch_no": "01250",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 81.2,
+            "sale_rate": 77.33,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 61.87,
+            "cgst": 1.55,
+            "sgst": 1.55,
+            "igst": 0,
+            "total_amount": 64.96
+          }
+        ]
+      },
+      "created_at": "2026-12-30 16:23:14"
+    }
+  ]
+}
