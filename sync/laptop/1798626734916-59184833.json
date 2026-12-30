@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798626734916-59184833",
+  "device_id": "laptop",
+  "created_at": "2026-12-30T10:32:14.916Z",
+  "changes": [
+    {
+      "sync_uuid": "ac66aa04-3bd0-4079-a6f4-bd71cc3e7079",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47708",
+        "supplier": {
+          "name": "MARUTI PHARMA DISTRIBUTORS",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "DB-T/28200",
+        "bill_date": "2026-12-29",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 332.64,
+        "discount_amount": 23.28,
+        "cgst": 7.73,
+        "sgst": 7.73,
+        "igst": 0,
+        "round_off": 0.18,
+        "net_amount": 325,
+        "items": [
+          {
+            "item_sync_uuid": "b99d8169-35da-4b55-9202-45555267d8bf",
+            "item": {
+              "name": "GABAPIN NT 100",
+              "company": "INTA",
+              "pack": "1*15",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "N2602145",
+            "expiry": "2028-06",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 218.3,
+            "purchase_rate": 166.32,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 309.36,
+            "cgst": 7.73,
+            "sgst": 7.73,
+            "igst": 0,
+            "total_amount": 324.82
+          }
+        ]
+      },
+      "created_at": "2026-12-30 10:32:12"
+    }
+  ]
+}
