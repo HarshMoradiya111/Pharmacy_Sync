@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798620389996-11b03585",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T08:46:29.996Z",
+  "changes": [
+    {
+      "sync_uuid": "aefce92f-d8f2-48e8-9720-e0de44ca4bf5",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321703",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 275.37,
+        "discount_amount": 55.07,
+        "cgst": 5.25,
+        "sgst": 5.25,
+        "igst": 0,
+        "round_off": -0.3,
+        "other_amount": 0,
+        "net_amount": 220,
+        "payment_mode": "cash",
+        "paid_amount": 220,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "dad6efe9-d0b8-4da6-873c-bbbd7021e99a",
+            "item": {
+              "name": "ASCORIL LS SYP",
+              "company": "GLE",
+              "pack": "100",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 158
+            },
+            "batch_no": "11261220",
+            "expiry": "2028-07",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 158,
+            "sale_rate": 150.48,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 120.38,
+            "cgst": 3.01,
+            "sgst": 3.01,
+            "igst": 0,
+            "total_amount": 126.4
+          },
+          {
+            "item_sync_uuid": "c931dcff-c258-4b48-be3b-ef6e1df0bf68",
+            "item": {
+              "name": "WIKORYL SYRUP",
+              "company": "ALEMBIC LIMITED",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 117.37
+            },
+            "batch_no": "2613000002",
+            "expiry": "2029-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 117.37,
+            "sale_rate": 111.78,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 89.42,
+            "cgst": 2.24,
+            "sgst": 2.24,
+            "igst": 0,
+            "total_amount": 93.9
+          }
+        ]
+      },
+      "created_at": "2026-12-30 08:46:27"
+    }
+  ]
+}
