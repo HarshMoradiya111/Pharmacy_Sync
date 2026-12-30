@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798646558877-947c77f7",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T16:02:38.877Z",
+  "changes": [
+    {
+      "sync_uuid": "f7d0c9ff-7d1d-42a8-8475-9dcffdc28172",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321785",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 4382.54,
+        "discount_amount": 876.51,
+        "cgst": 83.48,
+        "sgst": 83.48,
+        "igst": 0,
+        "round_off": -0.03,
+        "other_amount": 0,
+        "net_amount": 3506,
+        "payment_mode": "cash",
+        "paid_amount": 3506,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "98202d47-2f0a-4db4-9a4b-6910f5750d85",
+            "item": {
+              "name": "FIASP PENEFIL",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 5,
+              "mrp": 4073.86
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-02",
+            "qty_packs": 0,
+            "units_sold": 3,
+            "mrp": 4073.86,
+            "sale_rate": 3879.87,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 1862.34,
+            "cgst": 46.56,
+            "sgst": 46.56,
+            "igst": 0,
+            "total_amount": 1955.45
+          },
+          {
+            "item_sync_uuid": "3a0b0013-4f2c-4f59-b4e9-29b515c62840",
+            "item": {
+              "name": "NOBEGLAR CARTRIDEGE",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 620.61
+            },
+            "batch_no": "C23IGH4003",
+            "expiry": "2028-10",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 620.61,
+            "sale_rate": 591.06,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 1418.54,
+            "cgst": 35.46,
+            "sgst": 35.46,
+            "igst": 0,
+            "total_amount": 1489.46
+          },
+          {
+            "item_sync_uuid": "8c44902c-c700-425e-8178-7203cf4be8a3",
+            "item": {
+              "name": "TRYPTOMER-10MG TAB",
+              "company": "MERIND LTD.",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 30,
+              "mrp": 76.88
+            },
+            "batch_no": "D2300441",
+            "expiry": "2027-07",
+            "qty_packs": 1,
+            "units_sold": 30,
+            "mrp": 76.39,
+            "sale_rate": 72.75,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 58.2,
+            "cgst": 1.46,
+            "sgst": 1.46,
+            "igst": 0,
+            "total_amount": 61.11
+          }
+        ]
+      },
+      "created_at": "2026-12-30 16:02:35"
+    }
+  ]
+}
