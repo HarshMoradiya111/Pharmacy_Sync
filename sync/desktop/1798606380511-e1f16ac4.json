@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798606380511-e1f16ac4",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T04:53:00.512Z",
+  "changes": [
+    {
+      "sync_uuid": "859fe211-b83a-4b5a-b963-223c27e593a3",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321687",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 812.19,
+        "discount_amount": 162.44,
+        "cgst": 15.47,
+        "sgst": 15.47,
+        "igst": 0,
+        "round_off": 0.25,
+        "other_amount": 0,
+        "net_amount": 650,
+        "payment_mode": "cash",
+        "paid_amount": 650,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "c440fc33-6583-4127-951c-148a81387057",
+            "item": {
+              "name": "AZORAN TAB",
+              "company": "RPG LIFE SCIEENCES LTD.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 240.31
+            },
+            "batch_no": "9A24013",
+            "expiry": "2028-02",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 240.31,
+            "sale_rate": 228.87,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 183.09,
+            "cgst": 4.58,
+            "sgst": 4.58,
+            "igst": 0,
+            "total_amount": 192.25
+          },
+          {
+            "item_sync_uuid": "d9197e29-190e-46e1-b2be-776a2c758e6e",
+            "item": {
+              "name": "MESACOL OD TAB",
+              "company": "SUN",
+              "pack": "1*15",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 571.88
+            },
+            "batch_no": "GKH1486A",
+            "expiry": "2028-08",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 571.88,
+            "sale_rate": 544.65,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 435.72,
+            "cgst": 10.89,
+            "sgst": 10.89,
+            "igst": 0,
+            "total_amount": 457.5
+          }
+        ]
+      },
+      "created_at": "2026-12-30 04:52:58"
+    }
+  ]
+}
