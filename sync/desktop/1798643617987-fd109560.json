@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798643617987-fd109560",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T15:13:37.987Z",
+  "changes": [
+    {
+      "sync_uuid": "dec5c5a0-7f5a-4489-8f42-a2fb5d6a16ae",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321771",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 125,
+        "discount_amount": 25,
+        "cgst": 2.38,
+        "sgst": 2.38,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 100,
+        "payment_mode": "cash",
+        "paid_amount": 100,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "aeb9c3ee-9284-4d53-a93f-7d9fe3cfce97",
+            "item": {
+              "name": "KETONAM CREAM",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 125
+            },
+            "batch_no": "MRP-125",
+            "expiry": "2027-07",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 125,
+            "sale_rate": 119.05,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 95.24,
+            "cgst": 2.38,
+            "sgst": 2.38,
+            "igst": 0,
+            "total_amount": 100
+          }
+        ]
+      },
+      "created_at": "2026-12-30 15:13:35"
+    }
+  ]
+}
