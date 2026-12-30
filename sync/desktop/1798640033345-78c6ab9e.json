@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798640033345-78c6ab9e",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T14:13:53.345Z",
+  "changes": [
+    {
+      "sync_uuid": "98b22f38-86d7-4370-abdd-186f3afe2178",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321754",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 156,
+        "discount_amount": 7.8,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": -0.2,
+        "other_amount": 0,
+        "net_amount": 148,
+        "payment_mode": "cash",
+        "paid_amount": 148,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "6ff01ba4-8f39-4c86-822b-7a4cda8bfe0a",
+            "item": {
+              "name": "DETTOL SOAP COOL 375GM",
+              "company": "REKID BENKIZER",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 217
+            },
+            "batch_no": "MRP-156",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 156,
+            "sale_rate": 156,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 148.2,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 148.2
+          }
+        ]
+      },
+      "created_at": "2026-12-30 14:13:51"
+    }
+  ]
+}
