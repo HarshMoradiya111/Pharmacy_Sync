@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798648982352-b26cab09",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T16:43:02.353Z",
+  "changes": [
+    {
+      "sync_uuid": "070245bc-a78e-4c34-9978-c77af538644a",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321810",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 158.5,
+        "discount_amount": 31.7,
+        "cgst": 3.02,
+        "sgst": 3.02,
+        "igst": 0,
+        "round_off": 0.2,
+        "other_amount": 0,
+        "net_amount": 127,
+        "payment_mode": "cash",
+        "paid_amount": 127,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "e3f13c00-9720-4e73-b0cb-b862f4787336",
+            "item": {
+              "name": "RA THERMOSEAL (100",
+              "company": "ICPA",
+              "pack": "100G",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 158.5
+            },
+            "batch_no": "026521",
+            "expiry": "2029-07",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 158.5,
+            "sale_rate": 150.95,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 120.76,
+            "cgst": 3.02,
+            "sgst": 3.02,
+            "igst": 0,
+            "total_amount": 126.8
+          }
+        ]
+      },
+      "created_at": "2026-12-30 16:42:59"
+    }
+  ]
+}
