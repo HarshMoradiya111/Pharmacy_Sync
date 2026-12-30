@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798630212190-66547730",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T11:30:12.190Z",
+  "changes": [
+    {
+      "sync_uuid": "338d05b7-1ea6-4ca7-89a5-0a09e2927a2d",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321716",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 76,
+        "discount_amount": 15.2,
+        "cgst": 1.45,
+        "sgst": 1.45,
+        "igst": 0,
+        "round_off": 0.2,
+        "other_amount": 0,
+        "net_amount": 61,
+        "payment_mode": "cash",
+        "paid_amount": 61,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "20a43944-993a-4262-a999-1f6ea002463b",
+            "item": {
+              "name": "ORANGE CS JUNIOR SYP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 70.31
+            },
+            "batch_no": "AN25032 (76)",
+            "expiry": "2027-08",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 76,
+            "sale_rate": 72.38,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 57.9,
+            "cgst": 1.45,
+            "sgst": 1.45,
+            "igst": 0,
+            "total_amount": 60.8
+          }
+        ]
+      },
+      "created_at": "2026-12-30 11:30:09"
+    }
+  ]
+}
