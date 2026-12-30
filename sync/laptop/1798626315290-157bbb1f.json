@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798626315290-157bbb1f",
+  "device_id": "laptop",
+  "created_at": "2026-12-30T10:25:15.290Z",
+  "changes": [
+    {
+      "sync_uuid": "3aae5436-204a-4357-977d-1782ec613e31",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47699",
+        "supplier": {
+          "name": "AMIDHARA MEDICAL AGENCIES",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "63474",
+        "bill_date": "2026-12-29",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 105,
+        "discount_amount": 2.1,
+        "cgst": 2.57,
+        "sgst": 2.57,
+        "igst": 0,
+        "round_off": -0.05,
+        "net_amount": 108,
+        "items": [
+          {
+            "item_sync_uuid": "d06c6f71-3bb8-4176-a1eb-fd42499170fe",
+            "item": {
+              "name": "PAINHEAL+GEL CREAM",
+              "company": "HEALI",
+              "pack": "30GM",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "DP-6118",
+            "expiry": "2028-04",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 101,
+            "purchase_rate": 35,
+            "discount_percent": 2,
+            "gst_percent": 5,
+            "taxable_amount": 102.9,
+            "cgst": 2.57,
+            "sgst": 2.57,
+            "igst": 0,
+            "total_amount": 108.05
+          }
+        ]
+      },
+      "created_at": "2026-12-30 10:25:13"
+    }
+  ]
+}
