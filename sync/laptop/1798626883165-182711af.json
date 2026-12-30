@@ -1,0 +1,107 @@
+{
+  "batch_id": "1798626883165-182711af",
+  "device_id": "laptop",
+  "created_at": "2026-12-30T10:34:43.165Z",
+  "changes": [
+    {
+      "sync_uuid": "d50c9ef1-3e18-4764-bb2e-c6c49fd77279",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47712",
+        "supplier": {
+          "name": "RAVI DISTRIBUTOR'S",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "HD50014",
+        "bill_date": "2026-12-28",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 415,
+        "discount_amount": 6.22,
+        "cgst": 10.22,
+        "sgst": 10.22,
+        "igst": 0,
+        "round_off": -0.21,
+        "net_amount": 429,
+        "items": [
+          {
+            "item_sync_uuid": "989e7a27-1115-4a14-a670-4893f312120d",
+            "item": {
+              "name": "MOXIDASH EYE DROPS 5ML",
+              "company": "SMA",
+              "pack": "5ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "FE26E-03",
+            "expiry": "2028-04",
+            "qty": 5,
+            "free_qty": 1,
+            "mrp": 70,
+            "purchase_rate": 20,
+            "discount_percent": 1.5,
+            "gst_percent": 5,
+            "taxable_amount": 98.5,
+            "cgst": 2.46,
+            "sgst": 2.46,
+            "igst": 0,
+            "total_amount": 103.42
+          },
+          {
+            "item_sync_uuid": "a21c0c73-5d03-4d59-9da7-753e0b70bd48",
+            "item": {
+              "name": "CHLORMIST COOL EYE DROP 10ML",
+              "company": "SMA",
+              "pack": "1X10M",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "CME092603",
+            "expiry": "2028-08",
+            "qty": 10,
+            "free_qty": 2,
+            "mrp": 70.45,
+            "purchase_rate": 22,
+            "discount_percent": 1.5,
+            "gst_percent": 5,
+            "taxable_amount": 216.7,
+            "cgst": 5.42,
+            "sgst": 5.42,
+            "igst": 0,
+            "total_amount": 227.53
+          },
+          {
+            "item_sync_uuid": "bc2013a2-906e-453e-b132-a360516dab8d",
+            "item": {
+              "name": "MOXIFRESH DROP",
+              "company": "SMA",
+              "pack": "1X5ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "260783",
+            "expiry": "2028-07",
+            "qty": 5,
+            "free_qty": 1,
+            "mrp": 65,
+            "purchase_rate": 19,
+            "discount_percent": 1.5,
+            "gst_percent": 5,
+            "taxable_amount": 93.58,
+            "cgst": 2.34,
+            "sgst": 2.34,
+            "igst": 0,
+            "total_amount": 98.25
+          }
+        ]
+      },
+      "created_at": "2026-12-30 10:34:41"
+    }
+  ]
+}
