@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798637733874-83eeec9f",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T13:35:33.874Z",
+  "changes": [
+    {
+      "sync_uuid": "5dcc58de-7ffc-4df3-b31e-605fb15a5884",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "OLD-INV-25651",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "7600767858",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-02",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 550,
+        "discount_amount": 247.5,
+        "cgst": 7.2,
+        "sgst": 7.2,
+        "igst": 0,
+        "round_off": 0.5,
+        "other_amount": 0,
+        "net_amount": 303,
+        "payment_mode": "cash",
+        "paid_amount": 303,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "01897720-31e9-45bf-a724-64f70f0071f0",
+            "item": {
+              "name": "NEBULIZER MACHINE",
+              "company": "COMMON PRODUCT",
+              "pack": "1*1PCS",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 1950
+            },
+            "batch_no": "OPENING",
+            "expiry": "2099-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 550,
+            "sale_rate": 1950,
+            "discount_percent": 45,
+            "gst_percent": 5,
+            "taxable_amount": 288.1,
+            "cgst": 7.2,
+            "sgst": 7.2,
+            "igst": 0,
+            "total_amount": 302.5
+          }
+        ]
+      },
+      "created_at": "2026-12-30 13:35:31"
+    }
+  ]
+}
