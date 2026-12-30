@@ -1,0 +1,153 @@
+{
+  "batch_id": "1798647902249-a275e641",
+  "device_id": "laptop",
+  "created_at": "2026-12-30T16:25:02.249Z",
+  "changes": [
+    {
+      "sync_uuid": "b5b2981d-72b9-49dc-b480-b3c30a7db1d5",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47720",
+        "supplier": {
+          "name": "NISHA DRUG HOUSE",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "A000089",
+        "bill_date": "2026-12-30",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 737.22,
+        "discount_amount": 0,
+        "cgst": 18.43,
+        "sgst": 18.43,
+        "igst": 0,
+        "round_off": -0.08,
+        "net_amount": 774,
+        "items": [
+          {
+            "item_sync_uuid": "9db81af2-bf35-4f8b-9144-3ef000a918b3",
+            "item": {
+              "name": "LAXIKEM PLUS SYRUP",
+              "company": "ALKEM",
+              "pack": "1*170ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "NLPS26027S",
+            "expiry": "2028-02",
+            "qty": 4,
+            "free_qty": 0,
+            "mrp": 144.35,
+            "purchase_rate": 45.37,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 181.48,
+            "cgst": 4.54,
+            "sgst": 4.54,
+            "igst": 0,
+            "total_amount": 190.55
+          },
+          {
+            "item_sync_uuid": "520b59e9-2934-4d38-8d62-2ae55b9d5fcf",
+            "item": {
+              "name": "LEVOZET M TABLET",
+              "company": "CADILA",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "SP260517",
+            "expiry": "2028-02",
+            "qty": 20,
+            "free_qty": 0,
+            "mrp": 75,
+            "purchase_rate": 17.96,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 359.2,
+            "cgst": 8.98,
+            "sgst": 8.98,
+            "igst": 0,
+            "total_amount": 377.16
+          },
+          {
+            "item_sync_uuid": "ff11b11d-d149-496d-88d3-ec583a817ce7",
+            "item": {
+              "name": "COMBNATE GM CREAM",
+              "company": "GLENSM",
+              "pack": "1*10GM",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "6207",
+            "expiry": "2028-04",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 84.79,
+            "purchase_rate": 10.58,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 31.74,
+            "cgst": 0.79,
+            "sgst": 0.79,
+            "igst": 0,
+            "total_amount": 33.33
+          },
+          {
+            "item_sync_uuid": "ff04596c-6d84-412c-b7f6-c8444c8f52f0",
+            "item": {
+              "name": "PANTOLIUM 40 TABLET",
+              "company": "INNOVE",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "GF986002A",
+            "expiry": "2027-12",
+            "qty": 5,
+            "free_qty": 0,
+            "mrp": 104.8,
+            "purchase_rate": 10.7,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 53.5,
+            "cgst": 1.34,
+            "sgst": 1.34,
+            "igst": 0,
+            "total_amount": 56.17
+          },
+          {
+            "item_sync_uuid": "5ebbdcaa-0a4d-4f95-89c1-ee54ece0bb78",
+            "item": {
+              "name": "MORESALIC F CREAM",
+              "company": "MOREPE",
+              "pack": "1*20GM",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "E6F043",
+            "expiry": "2028-05",
+            "qty": 5,
+            "free_qty": 0,
+            "mrp": 164.06,
+            "purchase_rate": 22.26,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 111.3,
+            "cgst": 2.78,
+            "sgst": 2.78,
+            "igst": 0,
+            "total_amount": 116.87
+          }
+        ]
+      },
+      "created_at": "2026-12-30 16:24:59"
+    }
+  ]
+}
