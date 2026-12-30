@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798631884660-80bc9345",
+  "device_id": "laptop",
+  "created_at": "2026-12-30T11:58:04.660Z",
+  "changes": [
+    {
+      "sync_uuid": "dcc3560e-0a0d-4cd6-8bed-d7562bed7d83",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "FY25-INV-3-24092",
+        "customer": null,
+        "customer_name": "KALU BHAI RKANANI",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2025-11-28",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 279,
+        "discount_amount": 55.8,
+        "cgst": 5.31,
+        "sgst": 5.31,
+        "igst": 0,
+        "round_off": -0.2,
+        "other_amount": 0,
+        "net_amount": 223,
+        "payment_mode": "cash",
+        "paid_amount": 223,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "cacc5ad8-b542-46b0-ba78-aeea3c0ff22a",
+            "item": {
+              "name": "ECOSPRIN-GOLD 10 CAP",
+              "company": "USV LTD.",
+              "pack": "15CAP",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 139.5
+            },
+            "batch_no": "EGSC25014",
+            "expiry": "2027-08",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 139.5,
+            "sale_rate": 132.86,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 212.57,
+            "cgst": 5.31,
+            "sgst": 5.31,
+            "igst": 0,
+            "total_amount": 223.2
+          }
+        ]
+      },
+      "created_at": "2026-12-30 11:58:03"
+    }
+  ]
+}
