@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798648509310-e5b1644d",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T16:35:09.310Z",
+  "changes": [
+    {
+      "sync_uuid": "4497b6e4-a688-4deb-a3a4-507afbca84b7",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321805",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 345,
+        "discount_amount": 34.5,
+        "cgst": 4.18,
+        "sgst": 4.18,
+        "igst": 0,
+        "round_off": 0.5,
+        "other_amount": 0,
+        "net_amount": 311,
+        "payment_mode": "cash",
+        "paid_amount": 311,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "62b113a0-dbfe-4ce6-a69d-1c30d6c12210",
+            "item": {
+              "name": "ADULT DIAPERS (M)",
+              "company": "GENARAL PRODUCT",
+              "pack": "5 PIC",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 608
+            },
+            "batch_no": "500",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 80,
+            "sale_rate": 76.19,
+            "discount_percent": 10,
+            "gst_percent": 5,
+            "taxable_amount": 68.57,
+            "cgst": 1.71,
+            "sgst": 1.71,
+            "igst": 0,
+            "total_amount": 72
+          },
+          {
+            "item_sync_uuid": "eb01ec98-0d34-49fd-b42c-65145605a30a",
+            "item": {
+              "name": "ADULT DIAPERS 3PC",
+              "company": "HYGIENE WEAR LTD.",
+              "pack": "1*03",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 110
+            },
+            "batch_no": "MRP-115",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 115,
+            "sale_rate": 109.52,
+            "discount_percent": 10,
+            "gst_percent": 5,
+            "taxable_amount": 98.57,
+            "cgst": 2.46,
+            "sgst": 2.46,
+            "igst": 0,
+            "total_amount": 103.5
+          },
+          {
+            "item_sync_uuid": "791362c6-40e3-4cdf-bc87-3736847f20cc",
+            "item": {
+              "name": "ADJUSTABLE POUCH ARM SLING",
+              "company": "VISSCO REHABILITATION AIDS PVT. LTD.",
+              "pack": "MEDIUM",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 150
+            },
+            "batch_no": "STORE",
+            "expiry": "2029-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 150,
+            "sale_rate": 150,
+            "discount_percent": 10,
+            "gst_percent": 0,
+            "taxable_amount": 135,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 135
+          }
+        ]
+      },
+      "created_at": "2026-12-30 16:35:07"
+    }
+  ]
+}
