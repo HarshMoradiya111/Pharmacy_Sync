@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798628107995-43c973f4",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T10:55:07.995Z",
+  "changes": [
+    {
+      "sync_uuid": "4f20b5b0-1169-48a4-9824-47d4be396c24",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321712",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 189.44,
+        "discount_amount": 37.89,
+        "cgst": 3.61,
+        "sgst": 3.61,
+        "igst": 0,
+        "round_off": 0.45,
+        "other_amount": 0,
+        "net_amount": 152,
+        "payment_mode": "cash",
+        "paid_amount": 152,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "61fb7ae2-edbc-4eb0-af8d-2fd19dcca073",
+            "item": {
+              "name": "CETZINE DROP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 75.71
+            },
+            "batch_no": "CT60011",
+            "expiry": "2028-02",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 101.31,
+            "sale_rate": 96.49,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 77.19,
+            "cgst": 1.93,
+            "sgst": 1.93,
+            "igst": 0,
+            "total_amount": 81.05
+          },
+          {
+            "item_sync_uuid": "b48cb882-6f9a-4339-a971-b77c88418f20",
+            "item": {
+              "name": "ASCORIL-LS DROPS",
+              "company": "GLENMARK PHARMA.LTD.",
+              "pack": "15ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 88.13
+            },
+            "batch_no": "62230264",
+            "expiry": "2028-05",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 88.13,
+            "sale_rate": 83.93,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 67.15,
+            "cgst": 1.68,
+            "sgst": 1.68,
+            "igst": 0,
+            "total_amount": 70.5
+          }
+        ]
+      },
+      "created_at": "2026-12-30 10:55:03"
+    }
+  ]
+}
