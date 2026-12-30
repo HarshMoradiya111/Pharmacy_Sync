@@ -1,0 +1,245 @@
+{
+  "batch_id": "1798647909837-5d1c40b0",
+  "device_id": "laptop",
+  "created_at": "2026-12-30T16:25:09.837Z",
+  "changes": [
+    {
+      "sync_uuid": "cde55880-66c0-4300-ac1b-b1d7f007e6af",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47721",
+        "supplier": {
+          "name": "HAREKRISHNA MEDICAL",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "98288",
+        "bill_date": "2026-12-30",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 2522.95,
+        "discount_amount": 173.21,
+        "cgst": 58.74,
+        "sgst": 58.74,
+        "igst": 0,
+        "round_off": -0.22,
+        "net_amount": 2467,
+        "items": [
+          {
+            "item_sync_uuid": "83de19fa-bfeb-41ff-a331-39d3f60aa7e7",
+            "item": {
+              "name": "AUGMENTIN 625 TAB",
+              "company": "GLA",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "826D288",
+            "expiry": "2028-01",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 196.65,
+            "purchase_rate": 149.83,
+            "discount_percent": 6,
+            "gst_percent": 5,
+            "taxable_amount": 422.52,
+            "cgst": 10.56,
+            "sgst": 10.56,
+            "igst": 0,
+            "total_amount": 443.65
+          },
+          {
+            "item_sync_uuid": "b79e0db6-0ba5-4bd5-bd20-2c30d141f503",
+            "item": {
+              "name": "L DIO 1 TAB",
+              "company": "UNISO",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "261011163",
+            "expiry": "2028-09",
+            "qty": 30,
+            "free_qty": 0,
+            "mrp": 14.8,
+            "purchase_rate": 11.28,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 321.48,
+            "cgst": 8.04,
+            "sgst": 8.04,
+            "igst": 0,
+            "total_amount": 337.55
+          },
+          {
+            "item_sync_uuid": "3bd389b9-ea10-4937-afbd-1d287671e9b9",
+            "item": {
+              "name": "FORACORT 100 ROTA",
+              "company": "CIPL",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "6SA1176",
+            "expiry": "2028-04",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 139.54,
+            "purchase_rate": 106.31,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 197.74,
+            "cgst": 4.94,
+            "sgst": 4.94,
+            "igst": 0,
+            "total_amount": 207.62
+          },
+          {
+            "item_sync_uuid": "957fb770-1ab1-4c53-b986-1b61daff37a7",
+            "item": {
+              "name": "ACILOC RD TAB",
+              "company": "CAD",
+              "pack": "15",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "JKAD26033",
+            "expiry": "2028-06",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 94.69,
+            "purchase_rate": 72.14,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 201.27,
+            "cgst": 5.03,
+            "sgst": 5.03,
+            "igst": 0,
+            "total_amount": 211.33
+          },
+          {
+            "item_sync_uuid": "cd90851f-adc5-4d8b-abd5-8a65a048d8a7",
+            "item": {
+              "name": "DENTONIC PILLS 15GM",
+              "company": "AYU",
+              "pack": "15GM",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2031-08",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 82,
+            "purchase_rate": 65.61,
+            "discount_percent": 3,
+            "gst_percent": 5,
+            "taxable_amount": 63.64,
+            "cgst": 1.59,
+            "sgst": 1.59,
+            "igst": 0,
+            "total_amount": 66.82
+          },
+          {
+            "item_sync_uuid": "9006b583-67a9-48f1-ae98-8cde09ed9e03",
+            "item": {
+              "name": "ZERODOL SP TAB",
+              "company": "IPCA",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "FND0726049BH",
+            "expiry": "2028-12",
+            "qty": 6,
+            "free_qty": 0,
+            "mrp": 150.85,
+            "purchase_rate": 114.94,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 641.37,
+            "cgst": 16.03,
+            "sgst": 16.03,
+            "igst": 0,
+            "total_amount": 673.43
+          },
+          {
+            "item_sync_uuid": "1a1b9414-0cd2-448b-85c3-2804d043c369",
+            "item": {
+              "name": "SEBOX L CAP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "FT26092",
+            "expiry": "2028-03",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 120,
+            "purchase_rate": 91.44,
+            "discount_percent": 16,
+            "gst_percent": 5,
+            "taxable_amount": 76.81,
+            "cgst": 1.92,
+            "sgst": 1.92,
+            "igst": 0,
+            "total_amount": 80.65
+          },
+          {
+            "item_sync_uuid": "46c1286a-1a41-4c41-aebe-a336363bf8bd",
+            "item": {
+              "name": "TELSAR AM",
+              "company": "TOR",
+              "pack": "10S",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "2ML1N002",
+            "expiry": "2029-03",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 302.8,
+            "purchase_rate": 230.73,
+            "discount_percent": 6,
+            "gst_percent": 5,
+            "taxable_amount": 216.89,
+            "cgst": 5.42,
+            "sgst": 5.42,
+            "igst": 0,
+            "total_amount": 227.73
+          },
+          {
+            "item_sync_uuid": "2ce075f7-99b6-42e5-b591-30f8d5e969c4",
+            "item": {
+              "name": "CLOPAD CREAM",
+              "company": "TRIPADA BIO-TECH PVT.LTD.",
+              "pack": "30GM",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "E806",
+            "expiry": "2028-06",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 150,
+            "purchase_rate": 114.3,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 208.03,
+            "cgst": 5.2,
+            "sgst": 5.2,
+            "igst": 0,
+            "total_amount": 218.43
+          }
+        ]
+      },
+      "created_at": "2026-12-30 16:25:07"
+    }
+  ]
+}
