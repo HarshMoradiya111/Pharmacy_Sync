@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798626886804-ccbbf11c",
+  "device_id": "laptop",
+  "created_at": "2026-12-30T10:34:46.804Z",
+  "changes": [
+    {
+      "sync_uuid": "e23aca96-6022-46e6-bf98-17feca29b1b4",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47713",
+        "supplier": {
+          "name": "RAVI DISTRIBUTOR'S",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "HD50040",
+        "bill_date": "2026-12-28",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 261,
+        "discount_amount": 3.92,
+        "cgst": 23.14,
+        "sgst": 23.14,
+        "igst": 0,
+        "round_off": -0.36,
+        "net_amount": 303,
+        "items": [
+          {
+            "item_sync_uuid": "52384504-34e4-407b-b0f0-ca53ea053028",
+            "item": {
+              "name": "<NET>WINTER LOTION (ALOVERA)300ML",
+              "company": "ARI",
+              "pack": "300ML",
+              "gst_percent": 18,
+              "units_per_pack": 1
+            },
+            "batch_no": "627",
+            "expiry": "2029-07",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 250,
+            "purchase_rate": 87,
+            "discount_percent": 1.5,
+            "gst_percent": 18,
+            "taxable_amount": 257.08,
+            "cgst": 23.14,
+            "sgst": 23.14,
+            "igst": 0,
+            "total_amount": 303.36
+          }
+        ]
+      },
+      "created_at": "2026-12-30 10:34:44"
+    }
+  ]
+}
