@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798622213922-ec25f3fd",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T09:16:53.922Z",
+  "changes": [
+    {
+      "sync_uuid": "1790817f-c74e-4a30-80e4-ffb0b4d56b12",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321706",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 30.79,
+        "discount_amount": 6.16,
+        "cgst": 0.59,
+        "sgst": 0.59,
+        "igst": 0,
+        "round_off": 0.37,
+        "other_amount": 0,
+        "net_amount": 25,
+        "payment_mode": "cash",
+        "paid_amount": 25,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "b499e5a7-fb86-4560-ab65-83a0281c456d",
+            "item": {
+              "name": "VOMIKIND-MD 4MG TAB",
+              "company": "MANKIND PHARMACEUTICALS",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 48.11
+            },
+            "batch_no": "D45X031 (51.32)",
+            "expiry": "2027-07",
+            "qty_packs": 0,
+            "units_sold": 6,
+            "mrp": 51.32,
+            "sale_rate": 48.88,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 23.46,
+            "cgst": 0.59,
+            "sgst": 0.59,
+            "igst": 0,
+            "total_amount": 24.63
+          }
+        ]
+      },
+      "created_at": "2026-12-30 09:16:51"
+    }
+  ]
+}
