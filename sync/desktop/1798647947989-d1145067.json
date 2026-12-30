@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798647947989-d1145067",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T16:25:47.989Z",
+  "changes": [
+    {
+      "sync_uuid": "976b57ae-5f61-4df2-b4f0-6a95dc9f09c1",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321801",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 40.23,
+        "discount_amount": 8.05,
+        "cgst": 0.77,
+        "sgst": 0.77,
+        "igst": 0,
+        "round_off": -0.18,
+        "other_amount": 0,
+        "net_amount": 32,
+        "payment_mode": "cash",
+        "paid_amount": 32,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "914a6c2f-64a6-4f4a-bb92-bfd35739d450",
+            "item": {
+              "name": "ONDEM SYRUP",
+              "company": "BERGEN HEALTHCARE",
+              "pack": "30 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 40.23
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 40.23,
+            "sale_rate": 38.31,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 30.65,
+            "cgst": 0.77,
+            "sgst": 0.77,
+            "igst": 0,
+            "total_amount": 32.18
+          }
+        ]
+      },
+      "created_at": "2026-12-30 16:25:43"
+    }
+  ]
+}
