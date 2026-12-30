@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798626373544-e188fd1f",
+  "device_id": "laptop",
+  "created_at": "2026-12-30T10:26:13.544Z",
+  "changes": [
+    {
+      "sync_uuid": "655255c0-ca71-4fcb-9b26-e970233e3af0",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47702",
+        "supplier": {
+          "name": "BLISS MEDICAL AGENCY",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "BMA044584",
+        "bill_date": "2026-12-29",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 937.66,
+        "discount_amount": 46.88,
+        "cgst": 22.27,
+        "sgst": 22.27,
+        "igst": 0,
+        "round_off": -0.32,
+        "net_amount": 935,
+        "items": [
+          {
+            "item_sync_uuid": "68f304b7-8f56-4107-bec6-9da083763191",
+            "item": {
+              "name": "BRILINTA 90 TAB",
+              "company": "AST",
+              "pack": "1*14TA",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "60053838",
+            "expiry": "2029-05",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 609.25,
+            "purchase_rate": 468.83,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 890.78,
+            "cgst": 22.27,
+            "sgst": 22.27,
+            "igst": 0,
+            "total_amount": 935.32
+          }
+        ]
+      },
+      "created_at": "2026-12-30 10:26:11"
+    }
+  ]
+}
