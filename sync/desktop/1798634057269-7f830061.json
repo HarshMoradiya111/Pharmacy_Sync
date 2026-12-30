@@ -1,0 +1,133 @@
+{
+  "batch_id": "1798634057269-7f830061",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T12:34:17.269Z",
+  "changes": [
+    {
+      "sync_uuid": "9523c12b-3288-4d88-be5e-64f806dddbf6",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321725",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 496.51,
+        "discount_amount": 99.3,
+        "cgst": 9.46,
+        "sgst": 9.46,
+        "igst": 0,
+        "round_off": -0.21,
+        "other_amount": 3,
+        "net_amount": 400,
+        "payment_mode": "cash",
+        "paid_amount": 400,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "cef5d215-3728-401f-bad0-976f84b0e384",
+            "item": {
+              "name": "K-PIO 15MG TAB",
+              "company": "BLUE CROSS LAB.LTD.",
+              "pack": "15 tab",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 35.62
+            },
+            "batch_no": "ZAI2301",
+            "expiry": "2027-07",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 35.62,
+            "sale_rate": 33.92,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 27.14,
+            "cgst": 0.68,
+            "sgst": 0.68,
+            "igst": 0,
+            "total_amount": 28.5
+          },
+          {
+            "item_sync_uuid": "02c356c2-6fbf-42d3-919c-6bbc0f4bd4da",
+            "item": {
+              "name": "NUROKIND-PLUS CAP",
+              "company": "MANKIND PHARMACEUTICALS",
+              "pack": "10CAP",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 133.94
+            },
+            "batch_no": "D15X050",
+            "expiry": "2026-12",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 121.77,
+            "sale_rate": 115.97,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 92.78,
+            "cgst": 2.32,
+            "sgst": 2.32,
+            "igst": 0,
+            "total_amount": 97.42
+          },
+          {
+            "item_sync_uuid": "4be91b63-a65a-484b-821b-e7e7ce6f9b96",
+            "item": {
+              "name": "SITACIP M 100/500 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 169.02
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-03",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 169.02,
+            "sale_rate": 160.97,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 128.78,
+            "cgst": 3.22,
+            "sgst": 3.22,
+            "igst": 0,
+            "total_amount": 135.22
+          },
+          {
+            "item_sync_uuid": "2b0503fa-0ff8-4f89-b2f1-f5a23295359d",
+            "item": {
+              "name": "DAPANORM M 10 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 170.1
+            },
+            "batch_no": "26440485",
+            "expiry": "2028-05",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 170.1,
+            "sale_rate": 162,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 129.6,
+            "cgst": 3.24,
+            "sgst": 3.24,
+            "igst": 0,
+            "total_amount": 136.08
+          }
+        ]
+      },
+      "created_at": "2026-12-30 12:34:14"
+    }
+  ]
+}
