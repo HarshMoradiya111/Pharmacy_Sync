@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798611603206-3d1dfce8",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T06:20:03.206Z",
+  "changes": [
+    {
+      "sync_uuid": "c7e65422-06b7-4200-af57-e31f12945319",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321696",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 318,
+        "discount_amount": 15.9,
+        "cgst": 4.7,
+        "sgst": 4.7,
+        "igst": 0,
+        "round_off": -0.1,
+        "other_amount": 0,
+        "net_amount": 302,
+        "payment_mode": "cash",
+        "paid_amount": 302,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "40ecd26e-dee3-48e2-aa23-7eacf791436c",
+            "item": {
+              "name": "SENSODYNE FRESHMINT(75GM)",
+              "company": "GLAXO SMITHKLINE PHARMA",
+              "pack": "75GM",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 110
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 110,
+            "sale_rate": 110,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 104.5,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 104.5
+          },
+          {
+            "item_sync_uuid": "0a820cb6-2710-4269-8522-ba52da8df939",
+            "item": {
+              "name": "COLGATE PASTE ( 300 GM )",
+              "company": "COLGATE PALMOLIVE (INDIA) LTD.",
+              "pack": "300 GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 208
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 208,
+            "sale_rate": 198.1,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 188.19,
+            "cgst": 4.7,
+            "sgst": 4.7,
+            "igst": 0,
+            "total_amount": 197.6
+          }
+        ]
+      },
+      "created_at": "2026-12-30 06:20:00"
+    }
+  ]
+}
