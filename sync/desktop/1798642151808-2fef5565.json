@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798642151808-2fef5565",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T14:49:11.809Z",
+  "changes": [
+    {
+      "sync_uuid": "7b1cd450-fce5-445e-95b3-3b380eb62f4d",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321764",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 362.42,
+        "discount_amount": 49.45,
+        "cgst": 7.45,
+        "sgst": 7.45,
+        "igst": 0,
+        "round_off": 0.03,
+        "other_amount": 0,
+        "net_amount": 313,
+        "payment_mode": "cash",
+        "paid_amount": 313,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "ee0e2b76-2c36-4dc4-a38c-abae53d0b3e8",
+            "item": {
+              "name": "AUGMENTIN-625 DUO TAB",
+              "company": "GLAXO SMITHKLINE PHARMA",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 196.65
+            },
+            "batch_no": "824D101",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 196.65,
+            "sale_rate": 187.29,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 149.83,
+            "cgst": 3.75,
+            "sgst": 3.75,
+            "igst": 0,
+            "total_amount": 157.32
+          },
+          {
+            "item_sync_uuid": "55c497aa-cb6d-455d-b7b6-98cf87340d2a",
+            "item": {
+              "name": "SUMO COLD TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 15,
+              "mrp": 50.6
+            },
+            "batch_no": "2544029",
+            "expiry": "2028-09",
+            "qty_packs": 1,
+            "units_sold": 15,
+            "mrp": 50.6,
+            "sale_rate": 48.19,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 38.55,
+            "cgst": 0.96,
+            "sgst": 0.96,
+            "igst": 0,
+            "total_amount": 40.48
+          },
+          {
+            "item_sync_uuid": "c7fc98b2-fc30-464f-8573-762d739d96a2",
+            "item": {
+              "name": "NEXPRO-RD 40 CAP",
+              "company": "TORRENT PHARMACEUTICALS LTD",
+              "pack": "10 CAP",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 191.95
+            },
+            "batch_no": "RF1324002",
+            "expiry": "2028-01",
+            "qty_packs": 0,
+            "units_sold": 6,
+            "mrp": 191.95,
+            "sale_rate": 182.81,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 109.69,
+            "cgst": 2.74,
+            "sgst": 2.74,
+            "igst": 0,
+            "total_amount": 115.17
+          }
+        ]
+      },
+      "created_at": "2026-12-30 14:49:09"
+    }
+  ]
+}
