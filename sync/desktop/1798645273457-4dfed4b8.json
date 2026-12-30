@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798645273457-4dfed4b8",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T15:41:13.457Z",
+  "changes": [
+    {
+      "sync_uuid": "39d15ca2-7d91-485c-b120-46d0ca793f6e",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321777",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 299,
+        "discount_amount": 29.9,
+        "cgst": 6.41,
+        "sgst": 6.41,
+        "igst": 0,
+        "round_off": -0.1,
+        "other_amount": 0,
+        "net_amount": 269,
+        "payment_mode": "cash",
+        "paid_amount": 269,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "aa50fbb5-5fe1-4213-a759-afada867ba51",
+            "item": {
+              "name": "CHEMIST AT PLAY FACE SERUM",
+              "company": "",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 299
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 299,
+            "sale_rate": 284.76,
+            "discount_percent": 10,
+            "gst_percent": 5,
+            "taxable_amount": 256.29,
+            "cgst": 6.41,
+            "sgst": 6.41,
+            "igst": 0,
+            "total_amount": 269.1
+          }
+        ]
+      },
+      "created_at": "2026-12-30 15:41:11"
+    }
+  ]
+}
