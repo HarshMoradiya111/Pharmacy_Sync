@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798632338376-d2b189f4",
+  "device_id": "laptop",
+  "created_at": "2026-12-30T12:05:38.376Z",
+  "changes": [
+    {
+      "sync_uuid": "15ba7949-cf71-4657-958f-f5f9712be145",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321721",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 397.02,
+        "discount_amount": 79.4,
+        "cgst": 7.56,
+        "sgst": 7.56,
+        "igst": 0,
+        "round_off": 0.38,
+        "other_amount": 0,
+        "net_amount": 318,
+        "payment_mode": "cash",
+        "paid_amount": 318,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "772e9b4f-4317-4fe7-9ce5-c35fcbad1ca1",
+            "item": {
+              "name": "BESTBETA-50MG TAB",
+              "company": "APRIC PHARMA",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 66.17
+            },
+            "batch_no": "BTE23007",
+            "expiry": "2028-12",
+            "qty_packs": 6,
+            "units_sold": 6,
+            "mrp": 66.17,
+            "sale_rate": 63.02,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 302.49,
+            "cgst": 7.56,
+            "sgst": 7.56,
+            "igst": 0,
+            "total_amount": 317.62
+          }
+        ]
+      },
+      "created_at": "2026-12-30 12:05:35"
+    }
+  ]
+}
