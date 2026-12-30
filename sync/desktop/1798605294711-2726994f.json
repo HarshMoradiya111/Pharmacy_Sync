@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798605294711-2726994f",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T04:34:54.711Z",
+  "changes": [
+    {
+      "sync_uuid": "fde86ead-d8be-4dbf-b58f-8a0b9be16ab2",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321684",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": -600,
+        "discount_amount": -60,
+        "cgst": -12.86,
+        "sgst": -12.86,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": -540,
+        "payment_mode": "cash",
+        "paid_amount": -540,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "ec78fbef-42a8-4bc7-bf72-797aa0e3a44e",
+            "item": {
+              "name": "WOWPER M-34",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 399
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 399,
+            "sale_rate": 380,
+            "discount_percent": 10,
+            "gst_percent": 5,
+            "taxable_amount": 342,
+            "cgst": 8.55,
+            "sgst": 8.55,
+            "igst": 0,
+            "total_amount": 359.1
+          },
+          {
+            "item_sync_uuid": "ec78fbef-42a8-4bc7-bf72-797aa0e3a44e",
+            "item": {
+              "name": "WOWPER M-34",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 399
+            },
+            "batch_no": "0000",
+            "expiry": "2027-01",
+            "qty_packs": -1,
+            "units_sold": -1,
+            "mrp": 999,
+            "sale_rate": 951.43,
+            "discount_percent": 10,
+            "gst_percent": 5,
+            "taxable_amount": -856.29,
+            "cgst": -21.41,
+            "sgst": -21.41,
+            "igst": 0,
+            "total_amount": -899.1
+          }
+        ]
+      },
+      "created_at": "2026-12-30 04:34:52"
+    }
+  ]
+}
