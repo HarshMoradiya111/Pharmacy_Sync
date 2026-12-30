@@ -1,0 +1,222 @@
+{
+  "batch_id": "1798626919107-da2c4267",
+  "device_id": "laptop",
+  "created_at": "2026-12-30T10:35:19.107Z",
+  "changes": [
+    {
+      "sync_uuid": "1dd3ff63-7068-433a-bbd0-2a1e9f9e2b1e",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47714",
+        "supplier": {
+          "name": "VASUDEV AGENCY",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "903",
+        "bill_date": "2026-12-24",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 4914.28,
+        "discount_amount": 94.29,
+        "cgst": 120.5,
+        "sgst": 120.5,
+        "igst": 0,
+        "round_off": 0.01,
+        "net_amount": 5061,
+        "items": [
+          {
+            "item_sync_uuid": "d37c6ba2-ff19-4f5b-84c5-ab6554e94a76",
+            "item": {
+              "name": "Wowper Pants M-30 {399}",
+              "company": "",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 375,
+            "purchase_rate": 238.095,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 714.28,
+            "cgst": 17.86,
+            "sgst": 17.86,
+            "igst": 0,
+            "total_amount": 750
+          },
+          {
+            "item_sync_uuid": "c9ae40d6-7a0f-4725-832f-cf70d79cc743",
+            "item": {
+              "name": "Wowper Pants L-28 {399mrp}",
+              "company": "",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 375,
+            "purchase_rate": 238.095,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 714.28,
+            "cgst": 17.86,
+            "sgst": 17.86,
+            "igst": 0,
+            "total_amount": 750
+          },
+          {
+            "item_sync_uuid": "2d8b534b-d58d-4749-84a0-ab82272b8d63",
+            "item": {
+              "name": "Wowper Pants Xl-24{399}",
+              "company": "",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 375,
+            "purchase_rate": 238.095,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 714.28,
+            "cgst": 17.86,
+            "sgst": 17.86,
+            "igst": 0,
+            "total_amount": 750
+          },
+          {
+            "item_sync_uuid": "dab70e9e-457b-44d1-a1e3-ecf13624bb10",
+            "item": {
+              "name": "Wowper Pants M-8 {99mrp}",
+              "company": "",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 6,
+            "free_qty": 0,
+            "mrp": 99,
+            "purchase_rate": 78.5714,
+            "discount_percent": 10,
+            "gst_percent": 5,
+            "taxable_amount": 424.29,
+            "cgst": 10.61,
+            "sgst": 10.61,
+            "igst": 0,
+            "total_amount": 445.5
+          },
+          {
+            "item_sync_uuid": "c01b59bf-050b-47e6-9e7e-7a780a88d213",
+            "item": {
+              "name": "Wowper Pants L-7{99mrp}",
+              "company": "",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 6,
+            "free_qty": 0,
+            "mrp": 99,
+            "purchase_rate": 78.5714,
+            "discount_percent": 10,
+            "gst_percent": 5,
+            "taxable_amount": 424.29,
+            "cgst": 10.61,
+            "sgst": 10.61,
+            "igst": 0,
+            "total_amount": 445.5
+          },
+          {
+            "item_sync_uuid": "5d5c1f5a-a51c-45f0-ad50-2ca553cafbac",
+            "item": {
+              "name": "Wowper Maha Jumbo M-72{999}",
+              "company": "",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 937,
+            "purchase_rate": 457.142,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 914.28,
+            "cgst": 22.86,
+            "sgst": 22.86,
+            "igst": 0,
+            "total_amount": 960
+          },
+          {
+            "item_sync_uuid": "eb0de0b6-bd35-443a-87bb-733d51e5525b",
+            "item": {
+              "name": "Wowper Maha Jumbo L-62{999}",
+              "company": "",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 937,
+            "purchase_rate": 457.142,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 457.14,
+            "cgst": 11.43,
+            "sgst": 11.43,
+            "igst": 0,
+            "total_amount": 480
+          },
+          {
+            "item_sync_uuid": "d1e493c5-2eec-476b-a0c2-e622f5465ca1",
+            "item": {
+              "name": "Wowper Maha Jumbo Xl-56{999}",
+              "company": "",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 937,
+            "purchase_rate": 457.142,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 457.14,
+            "cgst": 11.43,
+            "sgst": 11.43,
+            "igst": 0,
+            "total_amount": 480
+          }
+        ]
+      },
+      "created_at": "2026-12-30 10:35:16"
+    }
+  ]
+}
