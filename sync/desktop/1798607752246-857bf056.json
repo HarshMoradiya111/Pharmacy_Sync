@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798607752246-857bf056",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T05:15:52.246Z",
+  "changes": [
+    {
+      "sync_uuid": "ec957233-f139-4e66-9da9-1919d2d2fc52",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321690",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 15.43,
+        "discount_amount": 3.09,
+        "cgst": 0.29,
+        "sgst": 0.29,
+        "igst": 0,
+        "round_off": -0.34,
+        "other_amount": 0,
+        "net_amount": 12,
+        "payment_mode": "cash",
+        "paid_amount": 12,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "30a54b0c-0e02-4e38-9c35-23e8fea638bd",
+            "item": {
+              "name": "NAPROSYN-250MG TAB",
+              "company": "RPG LIFE SCIEENCES LTD.",
+              "pack": "15TAB",
+              "gst_percent": 5,
+              "units_per_pack": 15,
+              "mrp": 119.3
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-01",
+            "qty_packs": 0,
+            "units_sold": 2,
+            "mrp": 115.69,
+            "sale_rate": 110.18,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 11.75,
+            "cgst": 0.29,
+            "sgst": 0.29,
+            "igst": 0,
+            "total_amount": 12.34
+          }
+        ]
+      },
+      "created_at": "2026-12-30 05:15:49"
+    }
+  ]
+}
