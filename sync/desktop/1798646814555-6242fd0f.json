@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798646814555-6242fd0f",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T16:06:54.555Z",
+  "changes": [
+    {
+      "sync_uuid": "5edee80b-5f2d-4393-aa9a-a6080bee5f6c",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321790",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 132.4,
+        "discount_amount": 26.48,
+        "cgst": 2.52,
+        "sgst": 2.52,
+        "igst": 0,
+        "round_off": 0.08,
+        "other_amount": 0,
+        "net_amount": 106,
+        "payment_mode": "cash",
+        "paid_amount": 106,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "2cce2e1a-ec45-4f9f-b80f-563c8e39b57e",
+            "item": {
+              "name": "ZERODOL-P TAB",
+              "company": "IPCA LAB.LTD.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 75.94
+            },
+            "batch_no": "FRW712021F",
+            "expiry": "2028-07",
+            "qty_packs": 0,
+            "units_sold": 4,
+            "mrp": 81,
+            "sale_rate": 77.14,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 24.69,
+            "cgst": 0.62,
+            "sgst": 0.62,
+            "igst": 0,
+            "total_amount": 25.92
+          },
+          {
+            "item_sync_uuid": "e42f4664-1911-487d-8f67-eab8e65f04f3",
+            "item": {
+              "name": "PAAGEE GEL 30GM",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 100
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 100,
+            "sale_rate": 95.24,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 76.19,
+            "cgst": 1.9,
+            "sgst": 1.9,
+            "igst": 0,
+            "total_amount": 80
+          }
+        ]
+      },
+      "created_at": "2026-12-30 16:06:52"
+    }
+  ]
+}
