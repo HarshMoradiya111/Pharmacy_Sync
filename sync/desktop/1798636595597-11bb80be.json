@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798636595597-11bb80be",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T13:16:35.597Z",
+  "changes": [
+    {
+      "sync_uuid": "f925f8f7-e507-4e4b-8099-e8175244935b",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321737",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 17.48,
+        "discount_amount": 0,
+        "cgst": 0.42,
+        "sgst": 0.42,
+        "igst": 0,
+        "round_off": -0.48,
+        "other_amount": 0,
+        "net_amount": 17,
+        "payment_mode": "cash",
+        "paid_amount": 17,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "c6e64d4e-edf4-4ae7-a790-1a0abee5955b",
+            "item": {
+              "name": "BRUFEN-600 MG TAB",
+              "company": "ABBOTT LABORATORIES",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 15,
+              "mrp": 43.7
+            },
+            "batch_no": "OPENING",
+            "expiry": "2029-07",
+            "qty_packs": 0,
+            "units_sold": 6,
+            "mrp": 43.7,
+            "sale_rate": 41.62,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 16.65,
+            "cgst": 0.42,
+            "sgst": 0.42,
+            "igst": 0,
+            "total_amount": 17.48
+          }
+        ]
+      },
+      "created_at": "2026-12-30 13:16:32"
+    }
+  ]
+}
