@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798641774309-8b7784de",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T14:42:54.309Z",
+  "changes": [
+    {
+      "sync_uuid": "0d7df8da-c81b-4e16-9f81-784644b60a19",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321762",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 235,
+        "discount_amount": 47,
+        "cgst": 4.48,
+        "sgst": 4.48,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 188,
+        "payment_mode": "cash",
+        "paid_amount": 188,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "8fb26863-9f74-4058-8275-6295da082fd1",
+            "item": {
+              "name": "MONOCEF-O 200MG TAB",
+              "company": "ARISTO PHARMA.LTD.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 235
+            },
+            "batch_no": "BPA240079",
+            "expiry": "2028-06",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 235,
+            "sale_rate": 223.81,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 179.05,
+            "cgst": 4.48,
+            "sgst": 4.48,
+            "igst": 0,
+            "total_amount": 188
+          }
+        ]
+      },
+      "created_at": "2026-12-30 14:42:52"
+    }
+  ]
+}
