@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798647885972-07b4ef18",
+  "device_id": "laptop",
+  "created_at": "2026-12-30T16:24:45.972Z",
+  "changes": [
+    {
+      "sync_uuid": "a4401cb2-1a25-4f4b-ba2a-d387852490a7",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47718",
+        "supplier": {
+          "name": "G M MEDICO",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "DB-T/2988",
+        "bill_date": "2026-12-30",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 720,
+        "discount_amount": 0,
+        "cgst": 18,
+        "sgst": 18,
+        "igst": 0,
+        "round_off": 0,
+        "net_amount": 756,
+        "items": [
+          {
+            "item_sync_uuid": "c87b2f07-eb4b-49f8-a212-05bd35da2860",
+            "item": {
+              "name": "RABITRO D TAB",
+              "company": "TRY",
+              "pack": "1*10*1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "LV25M",
+            "expiry": "2027-05",
+            "qty": 90,
+            "free_qty": 0,
+            "mrp": 65,
+            "purchase_rate": 8,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 720,
+            "cgst": 18,
+            "sgst": 18,
+            "igst": 0,
+            "total_amount": 756
+          }
+        ]
+      },
+      "created_at": "2026-12-30 16:24:43"
+    }
+  ]
+}
