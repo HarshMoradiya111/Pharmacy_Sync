@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798651131982-0e44a809",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T17:18:51.982Z",
+  "changes": [
+    {
+      "sync_uuid": "de1bbd2d-2fa9-4ec8-a6b7-eb941cfcb413",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321822",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 44,
+        "discount_amount": 0,
+        "cgst": 1.05,
+        "sgst": 1.05,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 44,
+        "payment_mode": "cash",
+        "paid_amount": 44,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "04bc1f5c-abb7-4fa0-8b0f-f0300db4b5ec",
+            "item": {
+              "name": "SAPAT LOTION",
+              "company": "SAPAT & CO.",
+              "pack": "15 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 44
+            },
+            "batch_no": "083",
+            "expiry": "2029-09",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 44,
+            "sale_rate": 41.9,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 41.9,
+            "cgst": 1.05,
+            "sgst": 1.05,
+            "igst": 0,
+            "total_amount": 44
+          }
+        ]
+      },
+      "created_at": "2026-12-30 17:18:49"
+    }
+  ]
+}
