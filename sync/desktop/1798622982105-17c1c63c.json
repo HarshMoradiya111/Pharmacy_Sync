@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798622982105-17c1c63c",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T09:29:42.105Z",
+  "changes": [
+    {
+      "sync_uuid": "1be0fa9b-7969-4826-9d66-bc7d3647832c",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321707",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 732,
+        "discount_amount": 146.4,
+        "cgst": 13.94,
+        "sgst": 13.94,
+        "igst": 0,
+        "round_off": 0.4,
+        "other_amount": 0,
+        "net_amount": 586,
+        "payment_mode": "cash",
+        "paid_amount": 586,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "f4830315-bb0d-43c9-bf62-865c9d4c46bf",
+            "item": {
+              "name": "EPIAD-50 TAB",
+              "company": "TASME",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 122
+            },
+            "batch_no": "ART-814",
+            "expiry": "2028-05",
+            "qty_packs": 6,
+            "units_sold": 6,
+            "mrp": 122,
+            "sale_rate": 116.19,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 557.71,
+            "cgst": 13.94,
+            "sgst": 13.94,
+            "igst": 0,
+            "total_amount": 585.6
+          }
+        ]
+      },
+      "created_at": "2026-12-30 09:29:39"
+    }
+  ]
+}
