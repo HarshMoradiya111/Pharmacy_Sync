@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798636642565-006a5cd8",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T13:17:22.566Z",
+  "changes": [
+    {
+      "sync_uuid": "e7679475-ae34-4c85-9ddb-dab6052dd881",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321738",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 113,
+        "discount_amount": 22.6,
+        "cgst": 4.84,
+        "sgst": 4.84,
+        "igst": 0,
+        "round_off": -0.4,
+        "other_amount": 0,
+        "net_amount": 90,
+        "payment_mode": "cash",
+        "paid_amount": 90,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "bdcfa44d-6934-4510-926f-a5409b67e3f4",
+            "item": {
+              "name": "TUSQ DX SYP",
+              "company": "BLUE CROSS",
+              "pack": "1*100ml",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 113
+            },
+            "batch_no": "DX26206",
+            "expiry": "2028-08",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 113,
+            "sale_rate": 100.89,
+            "discount_percent": 20,
+            "gst_percent": 12,
+            "taxable_amount": 80.71,
+            "cgst": 4.84,
+            "sgst": 4.84,
+            "igst": 0,
+            "total_amount": 90.4
+          }
+        ]
+      },
+      "created_at": "2026-12-30 13:17:20"
+    }
+  ]
+}
