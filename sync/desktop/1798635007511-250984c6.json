@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798635007511-250984c6",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T12:50:07.511Z",
+  "changes": [
+    {
+      "sync_uuid": "3251e15a-36fc-49bd-a593-4972707af914",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321729",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 599,
+        "discount_amount": 29.95,
+        "cgst": 13.55,
+        "sgst": 13.55,
+        "igst": 0,
+        "round_off": -0.05,
+        "other_amount": 0,
+        "net_amount": 569,
+        "payment_mode": "cash",
+        "paid_amount": 569,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "abd25fad-cdb0-4d1c-9c6f-88a65d7c3701",
+            "item": {
+              "name": "MAMY POKO PANTS XXL(24P)",
+              "company": "UNICHARM",
+              "pack": "24PCS",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 599
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 599,
+            "sale_rate": 570.48,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 541.95,
+            "cgst": 13.55,
+            "sgst": 13.55,
+            "igst": 0,
+            "total_amount": 569.05
+          }
+        ]
+      },
+      "created_at": "2026-12-30 12:50:05"
+    }
+  ]
+}
