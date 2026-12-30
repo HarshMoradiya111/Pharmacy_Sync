@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798644708322-2e50a757",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T15:31:48.322Z",
+  "changes": [
+    {
+      "sync_uuid": "15e2159f-6d34-4631-b3f8-6e1a52729b7a",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321773",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 115,
+        "discount_amount": 5.75,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": -0.25,
+        "other_amount": 0,
+        "net_amount": 109,
+        "payment_mode": "cash",
+        "paid_amount": 109,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "7656988d-1d8b-4313-91fb-d96716776541",
+            "item": {
+              "name": "VATIKA  ANTIDANDRUFF SHAMPOO 100ML.",
+              "company": "DABUR PHARMACEUTICALS LTD",
+              "pack": "1*100ML.",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 115
+            },
+            "batch_no": "000",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 115,
+            "sale_rate": 115,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 109.25,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 109.25
+          }
+        ]
+      },
+      "created_at": "2026-12-30 15:31:46"
+    }
+  ]
+}
