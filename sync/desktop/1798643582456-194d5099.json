@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798643582456-194d5099",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T15:13:02.456Z",
+  "changes": [
+    {
+      "sync_uuid": "e94c13a4-db10-479f-a4fc-f7d91a844a61",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321770",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 194,
+        "discount_amount": 9.7,
+        "cgst": 9.87,
+        "sgst": 9.87,
+        "igst": 0,
+        "round_off": -0.3,
+        "other_amount": 0,
+        "net_amount": 184,
+        "payment_mode": "cash",
+        "paid_amount": 184,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "81f91806-1155-46b8-94ad-8532bd2b499d",
+            "item": {
+              "name": "MENTHODEX BALM 40 G",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 85
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 85,
+            "sale_rate": 75.89,
+            "discount_percent": 5,
+            "gst_percent": 12,
+            "taxable_amount": 72.1,
+            "cgst": 4.33,
+            "sgst": 4.33,
+            "igst": 0,
+            "total_amount": 80.75
+          },
+          {
+            "item_sync_uuid": "dffa50d1-1c8c-47d0-805c-2386a1536cd4",
+            "item": {
+              "name": "VICKS 25 G",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 109
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 109,
+            "sale_rate": 97.32,
+            "discount_percent": 5,
+            "gst_percent": 12,
+            "taxable_amount": 92.46,
+            "cgst": 5.55,
+            "sgst": 5.55,
+            "igst": 0,
+            "total_amount": 103.55
+          }
+        ]
+      },
+      "created_at": "2026-12-30 15:13:00"
+    }
+  ]
+}
