@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798616010258-c9c9777b",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T07:33:30.259Z",
+  "changes": [
+    {
+      "sync_uuid": "d61e0dfb-6350-4026-acae-d869b26e83cf",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321702",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 184.75,
+        "discount_amount": 36.95,
+        "cgst": 3.52,
+        "sgst": 3.52,
+        "igst": 0,
+        "round_off": 0.2,
+        "other_amount": 0,
+        "net_amount": 148,
+        "payment_mode": "cash",
+        "paid_amount": 148,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "94f6afdc-5245-487d-a70e-59f39c128a81",
+            "item": {
+              "name": "AZITRO 250 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "6",
+              "gst_percent": 5,
+              "units_per_pack": 6,
+              "mrp": 74.75
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-03",
+            "qty_packs": 1,
+            "units_sold": 6,
+            "mrp": 74.75,
+            "sale_rate": 71.19,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 56.95,
+            "cgst": 1.42,
+            "sgst": 1.42,
+            "igst": 0,
+            "total_amount": 59.8
+          },
+          {
+            "item_sync_uuid": "89429080-72a4-4c10-a43e-5d76c40c0a5d",
+            "item": {
+              "name": "CODISTAR DX SYRUP",
+              "company": "MANKIND PHARMACEUTICALS",
+              "pack": "100ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 110
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-07",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 110,
+            "sale_rate": 104.76,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 83.81,
+            "cgst": 2.1,
+            "sgst": 2.1,
+            "igst": 0,
+            "total_amount": 88
+          }
+        ]
+      },
+      "created_at": "2026-12-30 07:33:27"
+    }
+  ]
+}
