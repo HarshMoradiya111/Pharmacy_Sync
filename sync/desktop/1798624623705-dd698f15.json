@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798624623705-dd698f15",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T09:57:03.705Z",
+  "changes": [
+    {
+      "sync_uuid": "76f40f0c-49a1-4670-8bca-5be0dcbacd41",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321708",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 303.31,
+        "discount_amount": 29.46,
+        "cgst": 10.14,
+        "sgst": 10.14,
+        "igst": 0,
+        "round_off": 0.15,
+        "other_amount": 0,
+        "net_amount": 274,
+        "payment_mode": "cash",
+        "paid_amount": 274,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "d40784f4-097a-4fcf-b793-c9a6cc4914d7",
+            "item": {
+              "name": "VICKS BABY 25 G",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 128
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 128,
+            "sale_rate": 114.29,
+            "discount_percent": 5,
+            "gst_percent": 12,
+            "taxable_amount": 108.57,
+            "cgst": 6.51,
+            "sgst": 6.51,
+            "igst": 0,
+            "total_amount": 121.6
+          },
+          {
+            "item_sync_uuid": "64fda9e9-7e59-4280-8361-916e5e5423c1",
+            "item": {
+              "name": "THROMBOTAS CREAM.20GM",
+              "company": "INT",
+              "pack": "20GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 115.31
+            },
+            "batch_no": "EH931",
+            "expiry": "2028-07",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 115.31,
+            "sale_rate": 109.82,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 87.86,
+            "cgst": 2.2,
+            "sgst": 2.2,
+            "igst": 0,
+            "total_amount": 92.25
+          },
+          {
+            "item_sync_uuid": "df5afb24-b204-46b1-ac4e-d7c1bcf4982e",
+            "item": {
+              "name": "HETAL DILL WATER",
+              "company": "B.BHARATKUMAR N BROS",
+              "pack": "100ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 60
+            },
+            "batch_no": "123 (60)",
+            "expiry": "2027-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 60,
+            "sale_rate": 57.14,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 57.14,
+            "cgst": 1.43,
+            "sgst": 1.43,
+            "igst": 0,
+            "total_amount": 60
+          }
+        ]
+      },
+      "created_at": "2026-12-30 09:57:01"
+    }
+  ]
+}
