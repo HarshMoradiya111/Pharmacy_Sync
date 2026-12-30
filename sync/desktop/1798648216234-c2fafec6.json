@@ -1,0 +1,181 @@
+{
+  "batch_id": "1798648216234-c2fafec6",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T16:30:16.234Z",
+  "changes": [
+    {
+      "sync_uuid": "6a542512-a0de-4a11-af8c-ffeab3609f3c",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321803",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 1065.78,
+        "discount_amount": 64.81,
+        "cgst": 72.07,
+        "sgst": 72.07,
+        "igst": 0,
+        "round_off": 0.03,
+        "other_amount": 0,
+        "net_amount": 1001,
+        "payment_mode": "cash",
+        "paid_amount": 1001,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "0e9cfcea-01d2-4267-b5d7-62711ec867d2",
+            "item": {
+              "name": "NIMEKA PLUS TAB",
+              "company": "NIBIN PHARMA.",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 15,
+              "mrp": 101.78
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-10",
+            "qty_packs": 1,
+            "units_sold": 15,
+            "mrp": 101.78,
+            "sale_rate": 96.93,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 77.55,
+            "cgst": 1.94,
+            "sgst": 1.94,
+            "igst": 0,
+            "total_amount": 81.42
+          },
+          {
+            "item_sync_uuid": "bcde7eff-bfd4-44f3-8b89-b3bd6c1deada",
+            "item": {
+              "name": "MEGLOW ALOEVERA COLD CREAM 125",
+              "company": "LEE",
+              "pack": "125GM",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 145
+            },
+            "batch_no": "BLAF6002",
+            "expiry": "2029-08",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 145,
+            "sale_rate": 122.88,
+            "discount_percent": 5,
+            "gst_percent": 18,
+            "taxable_amount": 116.74,
+            "cgst": 10.51,
+            "sgst": 10.51,
+            "igst": 0,
+            "total_amount": 137.75
+          },
+          {
+            "item_sync_uuid": "9c7ba210-0084-4a59-a5d5-038d5a70ab38",
+            "item": {
+              "name": "LIPSY LIPGAURD",
+              "company": "CURETE",
+              "pack": "1*10GM",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 64
+            },
+            "batch_no": "BCC6923",
+            "expiry": "2029-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 64,
+            "sale_rate": 54.24,
+            "discount_percent": 5,
+            "gst_percent": 18,
+            "taxable_amount": 51.53,
+            "cgst": 4.64,
+            "sgst": 4.64,
+            "igst": 0,
+            "total_amount": 60.8
+          },
+          {
+            "item_sync_uuid": "de24d22f-a277-4bb2-bfc3-42035ae3e406",
+            "item": {
+              "name": "HIMALAYA SOAP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 100
+            },
+            "batch_no": "000",
+            "expiry": "2027-01",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 100,
+            "sale_rate": 84.75,
+            "discount_percent": 5,
+            "gst_percent": 18,
+            "taxable_amount": 161.02,
+            "cgst": 14.49,
+            "sgst": 14.49,
+            "igst": 0,
+            "total_amount": 190
+          },
+          {
+            "item_sync_uuid": "97a17f7c-e2b5-4a92-879e-10d566a9b735",
+            "item": {
+              "name": "FIAMA SKINCARE SOAP 3X100GM",
+              "company": "ITC DI WIILLS LTD.",
+              "pack": "3X100GM",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 480
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 480,
+            "sale_rate": 406.78,
+            "discount_percent": 5,
+            "gst_percent": 18,
+            "taxable_amount": 386.44,
+            "cgst": 34.78,
+            "sgst": 34.78,
+            "igst": 0,
+            "total_amount": 456
+          },
+          {
+            "item_sync_uuid": "22a32766-4535-4461-969a-5adf63ae47ba",
+            "item": {
+              "name": "AIRVEL POUCH (BERRY BLOSSOM)",
+              "company": "LEE",
+              "pack": "1X10G",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 75
+            },
+            "batch_no": "RCL263033",
+            "expiry": "2029-04",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 75,
+            "sale_rate": 63.56,
+            "discount_percent": 0,
+            "gst_percent": 18,
+            "taxable_amount": 63.56,
+            "cgst": 5.72,
+            "sgst": 5.72,
+            "igst": 0,
+            "total_amount": 75
+          }
+        ]
+      },
+      "created_at": "2026-12-30 16:30:13"
+    }
+  ]
+}
