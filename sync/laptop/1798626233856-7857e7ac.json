@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798626233856-7857e7ac",
+  "device_id": "laptop",
+  "created_at": "2026-12-30T10:23:53.856Z",
+  "changes": [
+    {
+      "sync_uuid": "26268ac2-9a89-4d28-b089-cf755954cd0d",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47697",
+        "supplier": {
+          "name": "A.B.C. AGENCIES",
+          "type": "supplier",
+          "phone": "9825861920",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "207189",
+        "bill_date": "2026-12-29",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 142.72,
+        "discount_amount": 0,
+        "cgst": 3.57,
+        "sgst": 3.57,
+        "igst": 0,
+        "round_off": 0.14,
+        "net_amount": 150,
+        "items": [
+          {
+            "item_sync_uuid": "89f9c17c-e8ec-44c9-bd6e-92d6ed7a0671",
+            "item": {
+              "name": "PANTILO CP",
+              "company": "VIBR",
+              "pack": "10 CAP",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "YC1288",
+            "expiry": "2028-02",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 93.66,
+            "purchase_rate": 71.36,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 142.72,
+            "cgst": 3.57,
+            "sgst": 3.57,
+            "igst": 0,
+            "total_amount": 149.86
+          }
+        ]
+      },
+      "created_at": "2026-12-30 10:23:51"
+    }
+  ]
+}
