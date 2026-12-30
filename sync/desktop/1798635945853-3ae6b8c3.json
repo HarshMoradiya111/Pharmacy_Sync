@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798635945853-3ae6b8c3",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T13:05:45.853Z",
+  "changes": [
+    {
+      "sync_uuid": "3f8237dc-9f1d-4167-ba83-2703460601cd",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321734",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 971,
+        "discount_amount": 194.2,
+        "cgst": 18.5,
+        "sgst": 18.5,
+        "igst": 0,
+        "round_off": 0.2,
+        "other_amount": 0,
+        "net_amount": 777,
+        "payment_mode": "cash",
+        "paid_amount": 777,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "5a62ab59-ef7f-4438-9037-70a7be48ec6b",
+            "item": {
+              "name": "ETOFORD-MR",
+              "company": "QUIXOTIC PHARMA LTD.",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 192
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-07",
+            "qty_packs": 0,
+            "units_sold": 45,
+            "mrp": 192,
+            "sale_rate": 182.86,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 658.29,
+            "cgst": 16.46,
+            "sgst": 16.46,
+            "igst": 0,
+            "total_amount": 691.2
+          },
+          {
+            "item_sync_uuid": "0ff16e0d-4327-4573-90d0-183ef13c973e",
+            "item": {
+              "name": "LANOL ER TAB",
+              "company": "HETERO HEALTHCARE LTD.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 21.4
+            },
+            "batch_no": "HTR0124010 (21.4)",
+            "expiry": "2028-02",
+            "qty_packs": 5,
+            "units_sold": 50,
+            "mrp": 21.4,
+            "sale_rate": 20.38,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 81.52,
+            "cgst": 2.04,
+            "sgst": 2.04,
+            "igst": 0,
+            "total_amount": 85.6
+          }
+        ]
+      },
+      "created_at": "2026-12-30 13:05:43"
+    }
+  ]
+}
