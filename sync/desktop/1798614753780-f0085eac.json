@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798614753780-f0085eac",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T07:12:33.780Z",
+  "changes": [
+    {
+      "sync_uuid": "6506cc0b-e4cd-4935-afe9-48ab04874084",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321700",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 234,
+        "discount_amount": 11.7,
+        "cgst": 4.71,
+        "sgst": 4.71,
+        "igst": 0,
+        "round_off": -0.3,
+        "other_amount": 0,
+        "net_amount": 222,
+        "payment_mode": "cash",
+        "paid_amount": 222,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "de24d22f-a277-4bb2-bfc3-42035ae3e406",
+            "item": {
+              "name": "HIMALAYA SOAP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 100
+            },
+            "batch_no": "MRP-65",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 65,
+            "sale_rate": 55.08,
+            "discount_percent": 5,
+            "gst_percent": 18,
+            "taxable_amount": 52.33,
+            "cgst": 4.71,
+            "sgst": 4.71,
+            "igst": 0,
+            "total_amount": 61.75
+          },
+          {
+            "item_sync_uuid": "b9960bfb-730e-4be4-b5e2-4ca377fb2f24",
+            "item": {
+              "name": "LOREAL SHAMPOO 192ML",
+              "company": "LORIAL",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 169
+            },
+            "batch_no": "MRP-169",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 169,
+            "sale_rate": 169,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 160.55,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 160.55
+          }
+        ]
+      },
+      "created_at": "2026-12-30 07:12:31"
+    }
+  ]
+}
