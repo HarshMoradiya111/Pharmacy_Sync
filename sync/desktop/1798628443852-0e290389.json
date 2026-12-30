@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798628443852-0e290389",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T11:00:43.852Z",
+  "changes": [
+    {
+      "sync_uuid": "5125414f-62b7-4b68-acaf-1604acc99a52",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321713",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 51.56,
+        "discount_amount": 10.31,
+        "cgst": 0.98,
+        "sgst": 0.98,
+        "igst": 0,
+        "round_off": -0.25,
+        "other_amount": 0,
+        "net_amount": 41,
+        "payment_mode": "cash",
+        "paid_amount": 41,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "4033611b-294c-4d84-b1de-84638abafcbd",
+            "item": {
+              "name": "MEFTAL-SPAS TAB",
+              "company": "BLUE CROSS LAB.LTD.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 51.56
+            },
+            "batch_no": "YMS2455",
+            "expiry": "2028-02",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 51.56,
+            "sale_rate": 49.1,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 39.28,
+            "cgst": 0.98,
+            "sgst": 0.98,
+            "igst": 0,
+            "total_amount": 41.25
+          }
+        ]
+      },
+      "created_at": "2026-12-30 11:00:41"
+    }
+  ]
+}
