@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798647531377-ee48db82",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T16:18:51.377Z",
+  "changes": [
+    {
+      "sync_uuid": "1d93c8a2-80b8-4256-9690-66b8a2da2922",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321797",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 599,
+        "discount_amount": 29.95,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": -0.05,
+        "other_amount": 0,
+        "net_amount": 569,
+        "payment_mode": "cash",
+        "paid_amount": 569,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "d40fff75-90ec-4d0a-b182-a23ac4b3047e",
+            "item": {
+              "name": "WHISPER CHOICE ULT NIGHT 5PC",
+              "company": "SBL LIMITED",
+              "pack": "5PC",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 125
+            },
+            "batch_no": "MRP-599",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 599,
+            "sale_rate": 599,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 569.05,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 569.05
+          }
+        ]
+      },
+      "created_at": "2026-12-30 16:18:49"
+    }
+  ]
+}
