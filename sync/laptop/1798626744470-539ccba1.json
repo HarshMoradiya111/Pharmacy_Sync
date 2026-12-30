@@ -1,0 +1,268 @@
+{
+  "batch_id": "1798626744470-539ccba1",
+  "device_id": "laptop",
+  "created_at": "2026-12-30T10:32:24.470Z",
+  "changes": [
+    {
+      "sync_uuid": "c740d271-7df3-40d2-b009-0f9a18adc217",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47709",
+        "supplier": {
+          "name": "MARUTI PHARMA DISTRIBUTORS",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "DB-T/28302",
+        "bill_date": "2026-12-30",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 4791.68,
+        "discount_amount": 134.92,
+        "cgst": 116.42,
+        "sgst": 116.42,
+        "igst": 0,
+        "round_off": 0.4,
+        "net_amount": 4890,
+        "items": [
+          {
+            "item_sync_uuid": "9194fcd4-1792-432e-b3f9-67c9bfe633d2",
+            "item": {
+              "name": "RABICIP D",
+              "company": "CIPL",
+              "pack": "1*15",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "G25RDP009",
+            "expiry": "2027-07",
+            "qty": 7,
+            "free_qty": 0,
+            "mrp": 334.8,
+            "purchase_rate": 196.22,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 1373.54,
+            "cgst": 34.34,
+            "sgst": 34.34,
+            "igst": 0,
+            "total_amount": 1442.22
+          },
+          {
+            "item_sync_uuid": "9194fcd4-1792-432e-b3f9-67c9bfe633d2",
+            "item": {
+              "name": "RABICIP D",
+              "company": "CIPL",
+              "pack": "1*15",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "G26RDP006",
+            "expiry": "2028-08",
+            "qty": 6,
+            "free_qty": 0,
+            "mrp": 345.25,
+            "purchase_rate": 202.35,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 1214.1,
+            "cgst": 30.35,
+            "sgst": 30.35,
+            "igst": 0,
+            "total_amount": 1274.8
+          },
+          {
+            "item_sync_uuid": "bdeb8eb1-30d5-4571-a716-db4454231170",
+            "item": {
+              "name": "RELENT COLD SYP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "AAB01AFA",
+            "expiry": "2027-04",
+            "qty": 4,
+            "free_qty": 0,
+            "mrp": 133.25,
+            "purchase_rate": 86.55,
+            "discount_percent": 6,
+            "gst_percent": 5,
+            "taxable_amount": 325.43,
+            "cgst": 8.14,
+            "sgst": 8.14,
+            "igst": 0,
+            "total_amount": 341.7
+          },
+          {
+            "item_sync_uuid": "7dc9b9ad-5b64-4436-b629-5d4ed1cef6dc",
+            "item": {
+              "name": "CARDIVAS 3.125 CD 5%",
+              "company": "SUN",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "SIH1889A",
+            "expiry": "2029-08",
+            "qty": 5,
+            "free_qty": 0,
+            "mrp": 88,
+            "purchase_rate": 67.05,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 318.49,
+            "cgst": 7.96,
+            "sgst": 7.96,
+            "igst": 0,
+            "total_amount": 334.41
+          },
+          {
+            "item_sync_uuid": "555d551a-dea7-4944-a1a3-3933fc9d6147",
+            "item": {
+              "name": "ARISTOZYME SYP",
+              "company": "MARIS",
+              "pack": "200",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "DPG261334",
+            "expiry": "2027-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 166.25,
+            "purchase_rate": 126.68,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 117.81,
+            "cgst": 2.95,
+            "sgst": 2.95,
+            "igst": 0,
+            "total_amount": 123.7
+          },
+          {
+            "item_sync_uuid": "1d2e2e8f-eddb-46c6-8a1f-ea245ec4b37d",
+            "item": {
+              "name": "NUCOXIA 60",
+              "company": "CAD",
+              "pack": "1*15",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "1B00803A",
+            "expiry": "2028-03",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 276.22,
+            "purchase_rate": 210.45,
+            "discount_percent": 8,
+            "gst_percent": 5,
+            "taxable_amount": 387.23,
+            "cgst": 9.68,
+            "sgst": 9.68,
+            "igst": 0,
+            "total_amount": 406.59
+          },
+          {
+            "item_sync_uuid": "53b651c0-e23d-4ea3-9452-37de8b35e840",
+            "item": {
+              "name": "MUCAINE GEL MINT",
+              "company": "PFIZ",
+              "pack": "200",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "2620171E",
+            "expiry": "2029-04",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 275.68,
+            "purchase_rate": 210.07,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 195.37,
+            "cgst": 4.88,
+            "sgst": 4.88,
+            "igst": 0,
+            "total_amount": 205.13
+          },
+          {
+            "item_sync_uuid": "ff8916c4-a21b-4537-b930-031104a13875",
+            "item": {
+              "name": "FLIPTEL 40 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "BY001AVA",
+            "expiry": "2027-11",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 62,
+            "purchase_rate": 47.24,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 42.99,
+            "cgst": 1.07,
+            "sgst": 1.07,
+            "igst": 0,
+            "total_amount": 45.14
+          },
+          {
+            "item_sync_uuid": "53951fb4-07ba-46f2-90c4-1c1e7418cfd4",
+            "item": {
+              "name": "ETOS MR CD5%",
+              "company": "SYS",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "ER072612",
+            "expiry": "2028-06",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 158,
+            "purchase_rate": 120.38,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 343.08,
+            "cgst": 8.58,
+            "sgst": 8.58,
+            "igst": 0,
+            "total_amount": 360.24
+          },
+          {
+            "item_sync_uuid": "30c54b5a-1029-4c55-a1a9-a00bf7225a08",
+            "item": {
+              "name": "PIOPLUS 2 CD5%",
+              "company": "SYS",
+              "pack": "1*15",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "PP072653",
+            "expiry": "2028-06",
+            "qty": 4,
+            "free_qty": 0,
+            "mrp": 117,
+            "purchase_rate": 89.14,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 338.73,
+            "cgst": 8.47,
+            "sgst": 8.47,
+            "igst": 0,
+            "total_amount": 355.67
+          }
+        ]
+      },
+      "created_at": "2026-12-30 10:32:22"
+    }
+  ]
+}
