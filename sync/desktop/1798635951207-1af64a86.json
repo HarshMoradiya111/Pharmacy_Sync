@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798635951207-1af64a86",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T13:05:51.207Z",
+  "changes": [
+    {
+      "sync_uuid": "2ec0e298-7b5e-4108-bbc0-4b104e7dacd6",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321733",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 742.76,
+        "discount_amount": 148.55,
+        "cgst": 14.15,
+        "sgst": 14.15,
+        "igst": 0,
+        "round_off": -0.21,
+        "other_amount": 0,
+        "net_amount": 594,
+        "payment_mode": "cash",
+        "paid_amount": 594,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "c9054c13-8231-4b25-8cc4-facbdc066fa3",
+            "item": {
+              "name": "METSMALL 500MG TAB",
+              "company": "DR.REDDY'S  LABORATORIES LTD.",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 64.37
+            },
+            "batch_no": "E2500873",
+            "expiry": "2029-03",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 64.78,
+            "sale_rate": 61.7,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 98.71,
+            "cgst": 2.47,
+            "sgst": 2.47,
+            "igst": 0,
+            "total_amount": 103.65
+          },
+          {
+            "item_sync_uuid": "3521cff1-af2f-4740-af73-35c8a801b63e",
+            "item": {
+              "name": "ROSUBEST 10 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 108.56
+            },
+            "batch_no": "JKFUA25001",
+            "expiry": "2027-01",
+            "qty_packs": 4,
+            "units_sold": 4,
+            "mrp": 115.8,
+            "sale_rate": 110.29,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 352.91,
+            "cgst": 8.82,
+            "sgst": 8.82,
+            "igst": 0,
+            "total_amount": 370.56
+          },
+          {
+            "item_sync_uuid": "ead8dc19-f4ca-49ec-9c16-440a826309cb",
+            "item": {
+              "name": "SUPRADYN TAB",
+              "company": "NICHOLAS PIRAMAL INDIA LIMITED",
+              "pack": "15TAB",
+              "gst_percent": 5,
+              "units_per_pack": 15,
+              "mrp": 75
+            },
+            "batch_no": "MH0869",
+            "expiry": "2027-10",
+            "qty_packs": 2,
+            "units_sold": 30,
+            "mrp": 75,
+            "sale_rate": 71.43,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 114.29,
+            "cgst": 2.86,
+            "sgst": 2.86,
+            "igst": 0,
+            "total_amount": 120
+          }
+        ]
+      },
+      "created_at": "2026-12-30 13:05:49"
+    }
+  ]
+}
