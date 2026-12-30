@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798620429023-1ce76d65",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T08:47:09.023Z",
+  "changes": [
+    {
+      "sync_uuid": "4a91614f-fb39-42a5-be0c-da871799af57",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321704",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 135.32,
+        "discount_amount": 0,
+        "cgst": 3.22,
+        "sgst": 3.22,
+        "igst": 0,
+        "round_off": -0.32,
+        "other_amount": 0,
+        "net_amount": 135,
+        "payment_mode": "cash",
+        "paid_amount": 135,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "cafb3839-cca6-4d62-8907-841c70c24554",
+            "item": {
+              "name": "VIBACT-DS CAP",
+              "company": "USV LTD.",
+              "pack": "10CAP",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 228.3
+            },
+            "batch_no": "BA24T1",
+            "expiry": "2028-02",
+            "qty_packs": 0,
+            "units_sold": 4,
+            "mrp": 228.3,
+            "sale_rate": 217.43,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 86.97,
+            "cgst": 2.17,
+            "sgst": 2.17,
+            "igst": 0,
+            "total_amount": 91.32
+          },
+          {
+            "item_sync_uuid": "62f4eb2b-1835-436e-864b-eaf5ad472a6e",
+            "item": {
+              "name": "ORNISOS O TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 110
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-04",
+            "qty_packs": 0,
+            "units_sold": 4,
+            "mrp": 110,
+            "sale_rate": 104.76,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 41.9,
+            "cgst": 1.05,
+            "sgst": 1.05,
+            "igst": 0,
+            "total_amount": 44
+          }
+        ]
+      },
+      "created_at": "2026-12-30 08:47:06"
+    }
+  ]
+}
