@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798650077597-ebb9a87f",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T17:01:17.597Z",
+  "changes": [
+    {
+      "sync_uuid": "8a9ecbed-dc34-4ce5-9441-151ecdceb012",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321813",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 580,
+        "discount_amount": 29,
+        "cgst": 42.03,
+        "sgst": 42.03,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 551,
+        "payment_mode": "cash",
+        "paid_amount": 551,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "cc756357-4522-42f6-8d1f-94a367057bd7",
+            "item": {
+              "name": "SIMILAC ADVANCE 1",
+              "company": "ABBOTT LABORATORIES",
+              "pack": "400 GM",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 550
+            },
+            "batch_no": "MRP-580",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 580,
+            "sale_rate": 491.53,
+            "discount_percent": 5,
+            "gst_percent": 18,
+            "taxable_amount": 466.95,
+            "cgst": 42.03,
+            "sgst": 42.03,
+            "igst": 0,
+            "total_amount": 551
+          }
+        ]
+      },
+      "created_at": "2026-12-30 17:01:15"
+    }
+  ]
+}
