@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798633962437-823818d0",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T12:32:42.438Z",
+  "changes": [
+    {
+      "sync_uuid": "4013b3ae-d674-4dee-9ff3-706196880aa9",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321726",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 177.6,
+        "discount_amount": 35.52,
+        "cgst": 3.38,
+        "sgst": 3.38,
+        "igst": 0,
+        "round_off": -0.08,
+        "other_amount": 0,
+        "net_amount": 142,
+        "payment_mode": "cash",
+        "paid_amount": 142,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "22c73802-7dde-46e3-8ce0-5aacb80d2158",
+            "item": {
+              "name": "SHELCAL-M TAB",
+              "company": "ELDER PHARMA.LTD.",
+              "pack": "15 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 177.6
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-04",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 177.6,
+            "sale_rate": 169.14,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 135.31,
+            "cgst": 3.38,
+            "sgst": 3.38,
+            "igst": 0,
+            "total_amount": 142.08
+          }
+        ]
+      },
+      "created_at": "2026-12-30 12:32:40"
+    }
+  ]
+}
