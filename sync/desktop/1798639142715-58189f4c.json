@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798639142715-58189f4c",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T13:59:02.715Z",
+  "changes": [
+    {
+      "sync_uuid": "a7f5a840-9c90-429f-b4a0-7bbc57e6c69a",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321746",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 1932.56,
+        "discount_amount": 386.51,
+        "cgst": 36.81,
+        "sgst": 36.81,
+        "igst": 0,
+        "round_off": -0.05,
+        "other_amount": 0,
+        "net_amount": 1546,
+        "payment_mode": "cash",
+        "paid_amount": 1546,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "26d8a02b-1464-48c1-9b66-1dea8c427660",
+            "item": {
+              "name": "NEXPRO 40 TAB",
+              "company": "TORRENT PHARMACEUTICALS LTD",
+              "pack": "15TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 196.87
+            },
+            "batch_no": "CF25260068A",
+            "expiry": "2028-07",
+            "qty_packs": 8,
+            "units_sold": 8,
+            "mrp": 196.87,
+            "sale_rate": 187.5,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 1199.97,
+            "cgst": 30,
+            "sgst": 30,
+            "igst": 0,
+            "total_amount": 1259.97
+          },
+          {
+            "item_sync_uuid": "e93c1799-8a69-4470-8568-ba86a16c91db",
+            "item": {
+              "name": "LTK-H TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 44.7
+            },
+            "batch_no": "240530063",
+            "expiry": "2029-05",
+            "qty_packs": 8,
+            "units_sold": 80,
+            "mrp": 44.7,
+            "sale_rate": 42.57,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 272.46,
+            "cgst": 6.81,
+            "sgst": 6.81,
+            "igst": 0,
+            "total_amount": 286.08
+          }
+        ]
+      },
+      "created_at": "2026-12-30 13:59:00"
+    }
+  ]
+}
