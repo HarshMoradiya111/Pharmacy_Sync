@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798625287447-592e5e6c",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T10:08:07.448Z",
+  "changes": [
+    {
+      "sync_uuid": "41562dda-881a-4a0f-8cd3-933c7dec7d0a",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321709",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 178.12,
+        "discount_amount": 35.62,
+        "cgst": 3.39,
+        "sgst": 3.39,
+        "igst": 0,
+        "round_off": -0.5,
+        "other_amount": 0,
+        "net_amount": 142,
+        "payment_mode": "cash",
+        "paid_amount": 142,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "94f85856-a9c5-4781-a092-4e4588930e07",
+            "item": {
+              "name": "UBIL 20 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 178.12
+            },
+            "batch_no": "UBA230302",
+            "expiry": "2027-10",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 178.12,
+            "sale_rate": 169.64,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 135.71,
+            "cgst": 3.39,
+            "sgst": 3.39,
+            "igst": 0,
+            "total_amount": 142.5
+          }
+        ]
+      },
+      "created_at": "2026-12-30 10:08:05"
+    }
+  ]
+}
