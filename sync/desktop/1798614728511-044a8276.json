@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798614728511-044a8276",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T07:12:08.511Z",
+  "changes": [
+    {
+      "sync_uuid": "7df6157e-3921-469d-9862-7432b0cc3711",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321699",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 112.55,
+        "discount_amount": 22.51,
+        "cgst": 2.14,
+        "sgst": 2.14,
+        "igst": 0,
+        "round_off": -0.04,
+        "other_amount": 0,
+        "net_amount": 90,
+        "payment_mode": "cash",
+        "paid_amount": 90,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "d2317567-e116-44e7-89d4-046261e036c8",
+            "item": {
+              "name": "ACELYX SP TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 120
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-06",
+            "qty_packs": 0,
+            "units_sold": 5,
+            "mrp": 120,
+            "sale_rate": 114.29,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 45.71,
+            "cgst": 1.14,
+            "sgst": 1.14,
+            "igst": 0,
+            "total_amount": 48
+          },
+          {
+            "item_sync_uuid": "50307ae3-44b8-4b1f-bbba-64d3a4fc949b",
+            "item": {
+              "name": "CEFITAXE 200 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 105.1
+            },
+            "batch_no": "000",
+            "expiry": "2028-01",
+            "qty_packs": 0,
+            "units_sold": 5,
+            "mrp": 105.1,
+            "sale_rate": 100.1,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 40.04,
+            "cgst": 1,
+            "sgst": 1,
+            "igst": 0,
+            "total_amount": 42.04
+          }
+        ]
+      },
+      "created_at": "2026-12-30 07:12:06"
+    }
+  ]
+}
