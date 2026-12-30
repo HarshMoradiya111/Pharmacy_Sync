@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798650687228-271afaa6",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T17:11:27.228Z",
+  "changes": [
+    {
+      "sync_uuid": "e07537a0-1433-4247-b87a-d901e36dd15e",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321818",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 55,
+        "discount_amount": 2.75,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": -0.25,
+        "other_amount": 0,
+        "net_amount": 52,
+        "payment_mode": "cash",
+        "paid_amount": 52,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "27933007-3b24-43a8-8b9b-6188e15f6022",
+            "item": {
+              "name": "CAREX COND.",
+              "company": "CRYSTAL PRODUCT",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 149
+            },
+            "batch_no": "MRP-55",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 55,
+            "sale_rate": 55,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 52.25,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 52.25
+          }
+        ]
+      },
+      "created_at": "2026-12-30 17:11:25"
+    }
+  ]
+}
