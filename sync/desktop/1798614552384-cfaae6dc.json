@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798614552384-cfaae6dc",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T07:09:12.384Z",
+  "changes": [
+    {
+      "sync_uuid": "8468704d-9a9b-4831-b073-69ea08271b38",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321698",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 83.37,
+        "discount_amount": 16.67,
+        "cgst": 1.59,
+        "sgst": 1.59,
+        "igst": 0,
+        "round_off": 0.31,
+        "other_amount": 0,
+        "net_amount": 67,
+        "payment_mode": "cash",
+        "paid_amount": 67,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "ee0e2b76-2c36-4dc4-a38c-abae53d0b3e8",
+            "item": {
+              "name": "AUGMENTIN-625 DUO TAB",
+              "company": "GLAXO SMITHKLINE PHARMA",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 196.65
+            },
+            "batch_no": "824D101",
+            "expiry": "2026-12",
+            "qty_packs": 0,
+            "units_sold": 4,
+            "mrp": 208.42,
+            "sale_rate": 198.5,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 63.52,
+            "cgst": 1.59,
+            "sgst": 1.59,
+            "igst": 0,
+            "total_amount": 66.69
+          }
+        ]
+      },
+      "created_at": "2026-12-30 07:09:10"
+    }
+  ]
+}
