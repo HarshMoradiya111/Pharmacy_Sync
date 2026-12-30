@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798652538593-474073ee",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T17:42:18.593Z",
+  "changes": [
+    {
+      "sync_uuid": "eb7efe7e-ae01-457f-ae40-8d5e7219c76c",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321828",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 340,
+        "discount_amount": 68,
+        "cgst": 6.48,
+        "sgst": 6.48,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 272,
+        "payment_mode": "cash",
+        "paid_amount": 272,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "ce2250ec-811d-4f57-a262-1ce1da2020ca",
+            "item": {
+              "name": "CREPE BANDAGE 10CM X 4MT",
+              "company": "SURGICAL PRODUCTS",
+              "pack": "10X4MT",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 60
+            },
+            "batch_no": "MRP-340",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 340,
+            "sale_rate": 323.81,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 259.05,
+            "cgst": 6.48,
+            "sgst": 6.48,
+            "igst": 0,
+            "total_amount": 272
+          }
+        ]
+      },
+      "created_at": "2026-12-30 17:42:15"
+    }
+  ]
+}
