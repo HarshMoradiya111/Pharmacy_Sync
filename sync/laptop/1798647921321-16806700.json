@@ -1,0 +1,291 @@
+{
+  "batch_id": "1798647921321-16806700",
+  "device_id": "laptop",
+  "created_at": "2026-12-30T16:25:21.321Z",
+  "changes": [
+    {
+      "sync_uuid": "e20323e2-0eaa-4a8c-b05e-59a91fbc8766",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47722",
+        "supplier": {
+          "name": "AAYUSH PHARMA",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "DB-T/117263",
+        "bill_date": "2026-12-30",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 3326.3,
+        "discount_amount": 275.27,
+        "cgst": 130.34,
+        "sgst": 130.34,
+        "igst": 0,
+        "round_off": 0.28,
+        "net_amount": 3312,
+        "items": [
+          {
+            "item_sync_uuid": "2b9d3166-046e-4e1a-97f3-a9292241c524",
+            "item": {
+              "name": "AVOMINE TAB",
+              "company": "NICHOLAS PIRAMAL INDIA LIMITED",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10
+            },
+            "batch_no": "AVA26009",
+            "expiry": "2029-02",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 69.83,
+            "purchase_rate": 53.2,
+            "discount_percent": 8,
+            "gst_percent": 5,
+            "taxable_amount": 146.83,
+            "cgst": 3.67,
+            "sgst": 3.67,
+            "igst": 0,
+            "total_amount": 154.17
+          },
+          {
+            "item_sync_uuid": "0599ed25-f825-49e6-a98d-5890d3ab1578",
+            "item": {
+              "name": "MEGA CV ES SYR",
+              "company": "ARIS",
+              "pack": "1*30M",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "AD25375",
+            "expiry": "2027-05",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 173.43,
+            "purchase_rate": 132.14,
+            "discount_percent": 8,
+            "gst_percent": 5,
+            "taxable_amount": 243.14,
+            "cgst": 6.08,
+            "sgst": 6.08,
+            "igst": 0,
+            "total_amount": 255.29
+          },
+          {
+            "item_sync_uuid": "684fc95a-bb9a-4c76-b820-c79b6b76e7bf",
+            "item": {
+              "name": "CORTEL 3D 12.5 TAB",
+              "company": "CORO",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "346526002",
+            "expiry": "2028-08",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 113.44,
+            "purchase_rate": 86.43,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 78.65,
+            "cgst": 1.97,
+            "sgst": 1.97,
+            "igst": 0,
+            "total_amount": 82.58
+          },
+          {
+            "item_sync_uuid": "d1e0be6f-5cb5-44ec-a769-7f5fe168ab44",
+            "item": {
+              "name": "ATOGLA LOTION 200ML",
+              "company": "CURA",
+              "pack": "1*200",
+              "gst_percent": 18,
+              "units_per_pack": 1
+            },
+            "batch_no": "ATL26006",
+            "expiry": "2028-07",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 666.75,
+            "purchase_rate": 452.06,
+            "discount_percent": 8,
+            "gst_percent": 18,
+            "taxable_amount": 831.79,
+            "cgst": 74.86,
+            "sgst": 74.86,
+            "igst": 0,
+            "total_amount": 981.51
+          },
+          {
+            "item_sync_uuid": "9c453402-b4df-4277-8fd1-8db18d9caf0c",
+            "item": {
+              "name": "SEIZAMIDE 50 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "AKS03BCB",
+            "expiry": "2029-09",
+            "qty": 6,
+            "free_qty": 0,
+            "mrp": 81.98,
+            "purchase_rate": 62.46,
+            "discount_percent": 8,
+            "gst_percent": 5,
+            "taxable_amount": 344.78,
+            "cgst": 8.62,
+            "sgst": 8.62,
+            "igst": 0,
+            "total_amount": 362.02
+          },
+          {
+            "item_sync_uuid": "acc31764-c4ec-461e-9e73-f8dde971ec95",
+            "item": {
+              "name": "BRIMOTAS T EYE DROPS",
+              "company": "INTA",
+              "pack": "1*",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "VI26008",
+            "expiry": "2028-03",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 191.25,
+            "purchase_rate": 145.71,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 132.6,
+            "cgst": 3.31,
+            "sgst": 3.31,
+            "igst": 0,
+            "total_amount": 139.23
+          },
+          {
+            "item_sync_uuid": "0689c767-b191-4219-a153-1e84ace9b797",
+            "item": {
+              "name": "EMPANEO L 25 TAB",
+              "company": "INTA",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "N2603222",
+            "expiry": "2028-08",
+            "qty": 4,
+            "free_qty": 0,
+            "mrp": 143.3,
+            "purchase_rate": 109.18,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 397.42,
+            "cgst": 9.94,
+            "sgst": 9.94,
+            "igst": 0,
+            "total_amount": 417.29
+          },
+          {
+            "item_sync_uuid": "ebe216aa-07ee-48e6-a42d-38f2263c6ac0",
+            "item": {
+              "name": "URIBID TAB",
+              "company": "INTA",
+              "pack": "1*15",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "K2602241",
+            "expiry": "2029-07",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 130.65,
+            "purchase_rate": 99.54,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 181.16,
+            "cgst": 4.53,
+            "sgst": 4.53,
+            "igst": 0,
+            "total_amount": 190.22
+          },
+          {
+            "item_sync_uuid": "cda6420e-36eb-48d3-aaa9-98738dc098c7",
+            "item": {
+              "name": "TRIBEN B CREAM",
+              "company": "JENB",
+              "pack": "1*20G",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "B1606",
+            "expiry": "2027-11",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 152.8,
+            "purchase_rate": 116.43,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 211.9,
+            "cgst": 5.3,
+            "sgst": 5.3,
+            "igst": 0,
+            "total_amount": 222.5
+          },
+          {
+            "item_sync_uuid": "8787f865-0bb9-4a3b-9920-90950b781014",
+            "item": {
+              "name": "DEPLATT A 75 TAB",
+              "company": "TORRENT PHARMACEUTICALS",
+              "pack": "1*10",
+              "gst_percent": 12,
+              "units_per_pack": 10
+            },
+            "batch_no": "DZ2926001A",
+            "expiry": "2028-01",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 121.12,
+            "purchase_rate": 92.29,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 171.66,
+            "cgst": 4.29,
+            "sgst": 4.29,
+            "igst": 0,
+            "total_amount": 180.24
+          },
+          {
+            "item_sync_uuid": "9ab96605-a5c3-41d6-a644-87a233be6436",
+            "item": {
+              "name": "TAZLOC CT 6.25 TAB",
+              "company": "USV",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "M261073",
+            "expiry": "2028-07",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 147.95,
+            "purchase_rate": 112.72,
+            "discount_percent": 8,
+            "gst_percent": 5,
+            "taxable_amount": 311.11,
+            "cgst": 7.78,
+            "sgst": 7.78,
+            "igst": 0,
+            "total_amount": 326.66
+          }
+        ]
+      },
+      "created_at": "2026-12-30 16:25:18"
+    }
+  ]
+}
