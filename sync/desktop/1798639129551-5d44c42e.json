@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798639129551-5d44c42e",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T13:58:49.551Z",
+  "changes": [
+    {
+      "sync_uuid": "3c188e8b-0044-49e0-bede-443921a66100",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321747",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 85,
+        "discount_amount": 4.25,
+        "cgst": 1.92,
+        "sgst": 1.92,
+        "igst": 0,
+        "round_off": 0.25,
+        "other_amount": 0,
+        "net_amount": 81,
+        "payment_mode": "cash",
+        "paid_amount": 81,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "ca5296c3-f7fc-428f-954d-7b61170d9fb9",
+            "item": {
+              "name": "MEGLO CREAME 50GM",
+              "company": "LEFORD",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 85
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 85,
+            "sale_rate": 80.95,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 76.9,
+            "cgst": 1.92,
+            "sgst": 1.92,
+            "igst": 0,
+            "total_amount": 80.75
+          }
+        ]
+      },
+      "created_at": "2026-12-30 13:58:49"
+    }
+  ]
+}
