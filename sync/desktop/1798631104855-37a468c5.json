@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798631104855-37a468c5",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T11:45:04.855Z",
+  "changes": [
+    {
+      "sync_uuid": "8c68e642-a97d-4883-a4cf-d0b5750c3d3e",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321717",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 92,
+        "discount_amount": 18.4,
+        "cgst": 1.75,
+        "sgst": 1.75,
+        "igst": 0,
+        "round_off": 0.4,
+        "other_amount": 0,
+        "net_amount": 74,
+        "payment_mode": "cash",
+        "paid_amount": 74,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "95e9d7cd-88c4-418e-a9e0-4b356a7c735d",
+            "item": {
+              "name": "HISTONATE-PLUS EXP.",
+              "company": "ORNATE LABS PVT.LTD.",
+              "pack": "110ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 92
+            },
+            "batch_no": "24L035",
+            "expiry": "2027-09",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 92,
+            "sale_rate": 87.62,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 70.1,
+            "cgst": 1.75,
+            "sgst": 1.75,
+            "igst": 0,
+            "total_amount": 73.6
+          }
+        ]
+      },
+      "created_at": "2026-12-30 11:45:02"
+    }
+  ]
+}
