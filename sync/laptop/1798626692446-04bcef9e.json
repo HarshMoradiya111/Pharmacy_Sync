@@ -1,0 +1,84 @@
+{
+  "batch_id": "1798626692446-04bcef9e",
+  "device_id": "laptop",
+  "created_at": "2026-12-30T10:31:32.446Z",
+  "changes": [
+    {
+      "sync_uuid": "bc511a78-03d5-4a27-9bed-148d2957df2c",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47705",
+        "supplier": {
+          "name": "J.K. SALES",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "285",
+        "bill_date": "2026-12-29",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 1069,
+        "discount_amount": 0,
+        "cgst": 64.14,
+        "sgst": 64.14,
+        "igst": 0,
+        "round_off": -0.28,
+        "net_amount": 1197,
+        "items": [
+          {
+            "item_sync_uuid": "ebbb76b4-3fd0-4638-a686-ff6b72f79ad6",
+            "item": {
+              "name": "GOORAL - ELECTIC BRUSH (BABY)",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 300,
+            "purchase_rate": 140,
+            "discount_percent": 0,
+            "gst_percent": 12,
+            "taxable_amount": 280,
+            "cgst": 16.8,
+            "sgst": 16.8,
+            "igst": 0,
+            "total_amount": 313.6
+          },
+          {
+            "item_sync_uuid": "9b45a5af-74c5-436b-a691-c87d2e9bc574",
+            "item": {
+              "name": "CETAPHIL MOISTURISING LOTION",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 789,
+            "purchase_rate": 789,
+            "discount_percent": 0,
+            "gst_percent": 12,
+            "taxable_amount": 789,
+            "cgst": 47.34,
+            "sgst": 47.34,
+            "igst": 0,
+            "total_amount": 883.68
+          }
+        ]
+      },
+      "created_at": "2026-12-30 10:31:30"
+    }
+  ]
+}
