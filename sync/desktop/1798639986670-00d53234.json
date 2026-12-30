@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798639986670-00d53234",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T14:13:06.670Z",
+  "changes": [
+    {
+      "sync_uuid": "aa2c2e5c-3787-4340-b17d-d569809055dc",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321753",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 73.45,
+        "discount_amount": 14.69,
+        "cgst": 1.4,
+        "sgst": 1.4,
+        "igst": 0,
+        "round_off": 0.24,
+        "other_amount": 0,
+        "net_amount": 59,
+        "payment_mode": "cash",
+        "paid_amount": 59,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "eee4be6e-4f36-4433-aa4a-20de4a881bff",
+            "item": {
+              "name": "ECOSPRIN-AV-150/20MG CAP",
+              "company": "USV LTD.",
+              "pack": "10CAP",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 78.6
+            },
+            "batch_no": "SPE24049 (73.45)",
+            "expiry": "2027-07",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 73.45,
+            "sale_rate": 69.95,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 55.96,
+            "cgst": 1.4,
+            "sgst": 1.4,
+            "igst": 0,
+            "total_amount": 58.76
+          }
+        ]
+      },
+      "created_at": "2026-12-30 14:13:04"
+    }
+  ]
+}
