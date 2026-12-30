@@ -1,0 +1,199 @@
+{
+  "batch_id": "1798626578241-1b9ba78f",
+  "device_id": "laptop",
+  "created_at": "2026-12-30T10:29:38.241Z",
+  "changes": [
+    {
+      "sync_uuid": "74b566d6-77f2-4361-95ec-943b5ac02389",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47704",
+        "supplier": {
+          "name": "GLOBAL PHARMA AND SPECIALITY",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "1627",
+        "bill_date": "2026-12-28",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 2561.67,
+        "discount_amount": 0,
+        "cgst": 64.04,
+        "sgst": 64.04,
+        "igst": 0,
+        "round_off": 0.25,
+        "net_amount": 2690,
+        "items": [
+          {
+            "item_sync_uuid": "f3ece5e0-30dc-41f2-a4c6-75874af33c58",
+            "item": {
+              "name": "TAH 40 TAB",
+              "company": "INTA",
+              "pack": "15TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "N2601673",
+            "expiry": "2029-04",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 315.94,
+            "purchase_rate": 220.65,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 441.3,
+            "cgst": 11.03,
+            "sgst": 11.03,
+            "igst": 0,
+            "total_amount": 463.37
+          },
+          {
+            "item_sync_uuid": "26d8a02b-1464-48c1-9b66-1dea8c427660",
+            "item": {
+              "name": "NEXPRO 40 TAB",
+              "company": "TORRENT PHARMACEUTICALS LTD",
+              "pack": "15TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "CF25260068A",
+            "expiry": "2028-07",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 196.87,
+            "purchase_rate": 139.29,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 278.58,
+            "cgst": 6.96,
+            "sgst": 6.96,
+            "igst": 0,
+            "total_amount": 292.51
+          },
+          {
+            "item_sync_uuid": "d31e3c97-3d39-4fe0-8393-97fd0a0fc569",
+            "item": {
+              "name": "FUNZI NM CREAM",
+              "company": "COR",
+              "pack": "20GM",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "ED402",
+            "expiry": "2028-03",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 164.28,
+            "purchase_rate": 100.14,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 200.28,
+            "cgst": 5.01,
+            "sgst": 5.01,
+            "igst": 0,
+            "total_amount": 210.29
+          },
+          {
+            "item_sync_uuid": "c85a4d6e-ba61-48e8-98b3-72a0ae00d412",
+            "item": {
+              "name": "AZTOGOLD 20 TAB",
+              "company": "SUN",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "BFD0087",
+            "expiry": "2028-04",
+            "qty": 6,
+            "free_qty": 0,
+            "mrp": 92.4,
+            "purchase_rate": 64.53,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 387.18,
+            "cgst": 9.68,
+            "sgst": 9.68,
+            "igst": 0,
+            "total_amount": 406.54
+          },
+          {
+            "item_sync_uuid": "d1edff08-7eee-4c18-9d08-689221244328",
+            "item": {
+              "name": "CTD 6.25 TAB",
+              "company": "IPCA",
+              "pack": "15TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "EKA0826005AS",
+            "expiry": "2028-04",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 128.2,
+            "purchase_rate": 87.91,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 263.73,
+            "cgst": 6.59,
+            "sgst": 6.59,
+            "igst": 0,
+            "total_amount": 276.92
+          },
+          {
+            "item_sync_uuid": "891af592-0f2a-46ca-999d-866b7e76b09e",
+            "item": {
+              "name": "TRIGLYNASE 2 TAB",
+              "company": "USV",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "48021838",
+            "expiry": "2028-02",
+            "qty": 10,
+            "free_qty": 1,
+            "mrp": 102.4,
+            "purchase_rate": 78.02,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 780.2,
+            "cgst": 19.5,
+            "sgst": 19.5,
+            "igst": 0,
+            "total_amount": 819.21
+          },
+          {
+            "item_sync_uuid": "437998a2-80b1-41e6-a674-3c507e84f90d",
+            "item": {
+              "name": "EMESET 4 TAB",
+              "company": "CIPL",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "6SN1621",
+            "expiry": "2029-02",
+            "qty": 5,
+            "free_qty": 1,
+            "mrp": 55.23,
+            "purchase_rate": 42.08,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 210.4,
+            "cgst": 5.26,
+            "sgst": 5.26,
+            "igst": 0,
+            "total_amount": 220.92
+          }
+        ]
+      },
+      "created_at": "2026-12-30 10:29:36"
+    }
+  ]
+}
