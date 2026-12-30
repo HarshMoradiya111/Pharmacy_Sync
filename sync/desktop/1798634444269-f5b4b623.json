@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798634444269-f5b4b623",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T12:40:44.269Z",
+  "changes": [
+    {
+      "sync_uuid": "e03bfd0e-3a8f-4ded-a736-d4d12c47a744",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321727",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 316,
+        "discount_amount": 63.2,
+        "cgst": 6.02,
+        "sgst": 6.02,
+        "igst": 0,
+        "round_off": 0.2,
+        "other_amount": 0,
+        "net_amount": 253,
+        "payment_mode": "cash",
+        "paid_amount": 253,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "53951fb4-07ba-46f2-90c4-1c1e7418cfd4",
+            "item": {
+              "name": "ETOS MR CD5%",
+              "company": "SYS",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 158
+            },
+            "batch_no": "ER072612",
+            "expiry": "2028-06",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 158,
+            "sale_rate": 150.48,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 240.76,
+            "cgst": 6.02,
+            "sgst": 6.02,
+            "igst": 0,
+            "total_amount": 252.8
+          }
+        ]
+      },
+      "created_at": "2026-12-30 12:40:41"
+    }
+  ]
+}
