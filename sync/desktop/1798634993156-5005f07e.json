@@ -1,0 +1,157 @@
+{
+  "batch_id": "1798634993156-5005f07e",
+  "device_id": "desktop",
+  "created_at": "2026-12-30T12:49:53.157Z",
+  "changes": [
+    {
+      "sync_uuid": "e2da96d9-e11a-4f60-b7e6-3c1a20f8b74d",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321728",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-30",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 249.12,
+        "discount_amount": 34.82,
+        "cgst": 5.6,
+        "sgst": 5.6,
+        "igst": 0,
+        "round_off": -0.3,
+        "other_amount": 0,
+        "net_amount": 214,
+        "payment_mode": "cash",
+        "paid_amount": 214,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "c83d283a-6121-4192-b958-c8d2ce4363f0",
+            "item": {
+              "name": "BOROLINE CREAM(20G)",
+              "company": "G.D.PHARMACEUTICALS LTD.",
+              "pack": "20GM",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 45
+            },
+            "batch_no": "MRP-45",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 45,
+            "sale_rate": 45,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 45,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 45
+          },
+          {
+            "item_sync_uuid": "dcf7b216-fe1a-4608-8ffe-609b0e867b14",
+            "item": {
+              "name": "COTTON BANDAGE 5*3",
+              "company": "SANTAM PRODUCTS",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 35
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 35,
+            "sale_rate": 33.33,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 26.67,
+            "cgst": 0.67,
+            "sgst": 0.67,
+            "igst": 0,
+            "total_amount": 28
+          },
+          {
+            "item_sync_uuid": "2b8b6ca6-cf50-4439-a959-0f8b7c132716",
+            "item": {
+              "name": "HYDROGEN PEROXIDE 100 ML",
+              "company": "GUJRAT HELTHCARE",
+              "pack": "100 ML",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 30
+            },
+            "batch_no": "MRP-30",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 30,
+            "sale_rate": 25.42,
+            "discount_percent": 0,
+            "gst_percent": 18,
+            "taxable_amount": 25.42,
+            "cgst": 2.29,
+            "sgst": 2.29,
+            "igst": 0,
+            "total_amount": 30
+          },
+          {
+            "item_sync_uuid": "070450de-085b-4e5f-95b6-b0b1e1eab5f5",
+            "item": {
+              "name": "BETADINE SOLUTION 100ML",
+              "company": "WIN-MEDICARE LTD.",
+              "pack": "100 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 103.95
+            },
+            "batch_no": "SPB240200",
+            "expiry": "2027-11",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 102.9,
+            "sale_rate": 98,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 78.4,
+            "cgst": 1.96,
+            "sgst": 1.96,
+            "igst": 0,
+            "total_amount": 82.32
+          },
+          {
+            "item_sync_uuid": "7065f28e-db5d-4886-bbcc-480e5fb8bdee",
+            "item": {
+              "name": "CIPLADINE OINTMENT. 10GM",
+              "company": "CIP",
+              "pack": "10GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 36.22
+            },
+            "batch_no": "N0260192",
+            "expiry": "2028-03",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 36.22,
+            "sale_rate": 34.5,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 27.6,
+            "cgst": 0.69,
+            "sgst": 0.69,
+            "igst": 0,
+            "total_amount": 28.98
+          }
+        ]
+      },
+      "created_at": "2026-12-30 12:49:50"
+    }
+  ]
+}
