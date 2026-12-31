@@ -1,0 +1,3361 @@
+{
+  "batch_id": "1798729607114-2ce1819c",
+  "device_id": "laptop",
+  "created_at": "2026-12-31T15:06:47.115Z",
+  "changes": [
+    {
+      "sync_uuid": "4e69842d-274e-4d64-b36a-c524dd132ea7",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47724",
+        "supplier": {
+          "name": "A.B.C. AGENCIES",
+          "type": "supplier",
+          "phone": "9825861920",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "208061 /Cash",
+        "bill_date": "2026-12-30",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "Imported from A.B.C. AGENCIES 208061 -Cash.csv",
+        "subtotal": 51.42,
+        "discount_amount": 0,
+        "cgst": 1.29,
+        "sgst": 1.29,
+        "igst": 0,
+        "round_off": 0,
+        "net_amount": 54,
+        "items": [
+          {
+            "item_sync_uuid": "2f5942a9-a643-4f2c-9d15-cda144c9dfb3",
+            "item": {
+              "name": "TORAIN 10 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "ST26-1486",
+            "expiry": "2028-03",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 33.75,
+            "purchase_rate": 25.71,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 51.42,
+            "cgst": 1.29,
+            "sgst": 1.29,
+            "igst": 0,
+            "total_amount": 54
+          }
+        ]
+      },
+      "created_at": "2026-12-31 15:00:24"
+    },
+    {
+      "sync_uuid": "a184bdbe-c1c7-4530-bbb6-f39d7aa65184",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47725",
+        "supplier": {
+          "name": "A.B.C. AGENCIES",
+          "type": "supplier",
+          "phone": "9825861920",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "208769 /Cash",
+        "bill_date": "2026-12-30",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "Imported from A.B.C. AGENCIES 208769 -Cash.csv",
+        "subtotal": 210.02,
+        "discount_amount": 4.2,
+        "cgst": 5.15,
+        "sgst": 5.15,
+        "igst": 0,
+        "round_off": -0.12,
+        "net_amount": 216,
+        "items": [
+          {
+            "item_sync_uuid": "a8e4a1f6-0f65-4c85-aa91-5b65d6dd65fa",
+            "item": {
+              "name": "DEPOTEX 16 TAB",
+              "company": "ZYD",
+              "pack": "1*10 T",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "AFC1032",
+            "expiry": "2028-01",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 137.82,
+            "purchase_rate": 105.01,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 205.82,
+            "cgst": 5.15,
+            "sgst": 5.15,
+            "igst": 0,
+            "total_amount": 216.12
+          }
+        ]
+      },
+      "created_at": "2026-12-31 15:00:24"
+    },
+    {
+      "sync_uuid": "8a97af29-fdaa-4009-9fb2-adb91a2b6d4b",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47726",
+        "supplier": {
+          "name": "A.B.C. AGENCIES",
+          "type": "supplier",
+          "phone": "9825861920",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "209485",
+        "bill_date": "2026-12-31",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "Imported from A.B.C. AGENCIES 209485.csv",
+        "subtotal": 137.14,
+        "discount_amount": 0,
+        "cgst": 3.43,
+        "sgst": 3.43,
+        "igst": 0,
+        "round_off": 0,
+        "net_amount": 144,
+        "items": [
+          {
+            "item_sync_uuid": "acc4ef82-f00f-4f35-8173-698835d4ae42",
+            "item": {
+              "name": "TRAMAFLAM TAB (NRX)",
+              "company": "SKY",
+              "pack": "1*10T",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "TR26E046",
+            "expiry": "2029-06",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 90,
+            "purchase_rate": 68.57,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 137.14,
+            "cgst": 3.43,
+            "sgst": 3.43,
+            "igst": 0,
+            "total_amount": 144
+          }
+        ]
+      },
+      "created_at": "2026-12-31 15:00:24"
+    },
+    {
+      "sync_uuid": "f8c5f58f-515a-4cf6-adb2-86969c5b59f2",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47727",
+        "supplier": {
+          "name": "A.B.C. AGENCIES",
+          "type": "supplier",
+          "phone": "9825861920",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "209548",
+        "bill_date": "2026-12-31",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "Imported from A.B.C. AGENCIES 209548.csv",
+        "subtotal": 327.78,
+        "discount_amount": 6.56,
+        "cgst": 8.03,
+        "sgst": 8.03,
+        "igst": 0,
+        "round_off": -0.28,
+        "net_amount": 337,
+        "items": [
+          {
+            "item_sync_uuid": "97422910-8ccb-4e2b-a0a3-2a964f7ebbd9",
+            "item": {
+              "name": "VILDAPRIDE M 1000 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "VICS0044",
+            "expiry": "2028-01",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 143.4,
+            "purchase_rate": 109.26,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 321.22,
+            "cgst": 8.03,
+            "sgst": 8.03,
+            "igst": 0,
+            "total_amount": 337.28
+          }
+        ]
+      },
+      "created_at": "2026-12-31 15:00:24"
+    },
+    {
+      "sync_uuid": "13116173-fbbc-4d3e-bc51-a6e84e8f957c",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47728",
+        "supplier": {
+          "name": "AAYUSH PHARMA",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "DB-T/117774",
+        "bill_date": "2026-12-31",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "Imported from AAYUSH PHARMA DB-T-117774.csv",
+        "subtotal": 553.84,
+        "discount_amount": 38.77,
+        "cgst": 12.88,
+        "sgst": 12.88,
+        "igst": 0,
+        "round_off": 0.17,
+        "net_amount": 541,
+        "items": [
+          {
+            "item_sync_uuid": "bf40f5e4-2d1d-4e8b-b0af-38ff5c24d058",
+            "item": {
+              "name": "FELIZ S PLUS 10 TAB",
+              "company": "TORR",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "D39626001A",
+            "expiry": "2029-06",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 363.46,
+            "purchase_rate": 276.92,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 515.07,
+            "cgst": 12.88,
+            "sgst": 12.88,
+            "igst": 0,
+            "total_amount": 540.82
+          }
+        ]
+      },
+      "created_at": "2026-12-31 15:00:24"
+    },
+    {
+      "sync_uuid": "f61ae7ea-b8a5-4e0e-8c4c-499f07cb7f96",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47729",
+        "supplier": {
+          "name": "AAYUSH PHARMA",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "DB-T/118190",
+        "bill_date": "2026-12-31",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "Imported from AAYUSH PHARMA DB-T-118190.csv",
+        "subtotal": 5155.95,
+        "discount_amount": 457.29,
+        "cgst": 117.48,
+        "sgst": 117.48,
+        "igst": 0,
+        "round_off": 0.38,
+        "net_amount": 4934,
+        "items": [
+          {
+            "item_sync_uuid": "67ab21c2-91ac-48bf-9a83-25d5aeb95906",
+            "item": {
+              "name": "LEVESAM 500 TAB",
+              "company": "NICHOLAS PIRAMAL INDIA LIMITED",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "HTM0087",
+            "expiry": "2028-08",
+            "qty": 10,
+            "free_qty": 0,
+            "mrp": 209.33,
+            "purchase_rate": 159.49,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 1451.36,
+            "cgst": 36.28,
+            "sgst": 36.28,
+            "igst": 0,
+            "total_amount": 1523.93
+          },
+          {
+            "item_sync_uuid": "94f85856-a9c5-4781-a092-4e4588930e07",
+            "item": {
+              "name": "UBIL 20 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "UBA251102",
+            "expiry": "2027-10",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 178.12,
+            "purchase_rate": 135.72,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 247.01,
+            "cgst": 6.18,
+            "sgst": 6.18,
+            "igst": 0,
+            "total_amount": 259.36
+          },
+          {
+            "item_sync_uuid": "eb1cb2df-8b2c-419b-ae32-b33df274c4d7",
+            "item": {
+              "name": "BLEMINOR CREAM",
+              "company": "HIMA",
+              "pack": "1*1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "442501600",
+            "expiry": "2028-11",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 257,
+            "purchase_rate": 195.8,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 178.18,
+            "cgst": 4.45,
+            "sgst": 4.45,
+            "igst": 0,
+            "total_amount": 187.09
+          },
+          {
+            "item_sync_uuid": "72b839ed-0dbb-425b-a7bd-9682c97a69c5",
+            "item": {
+              "name": "DAPAVEL M 10/500 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "N2601996",
+            "expiry": "2028-05",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 170.1,
+            "purchase_rate": 129.6,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 353.81,
+            "cgst": 8.85,
+            "sgst": 8.85,
+            "igst": 0,
+            "total_amount": 371.5
+          },
+          {
+            "item_sync_uuid": "0689c767-b191-4219-a153-1e84ace9b797",
+            "item": {
+              "name": "EMPANEO L 25 TAB",
+              "company": "INTA",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "N2603222",
+            "expiry": "2028-08",
+            "qty": 4,
+            "free_qty": 0,
+            "mrp": 143.3,
+            "purchase_rate": 109.18,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 397.42,
+            "cgst": 9.94,
+            "sgst": 9.94,
+            "igst": 0,
+            "total_amount": 417.29
+          },
+          {
+            "item_sync_uuid": "e45516bc-808a-4c2a-a397-eb1074cd1263",
+            "item": {
+              "name": "ZORYL MV 1 TAB",
+              "company": "INTA",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "N2603005",
+            "expiry": "2028-08",
+            "qty": 8,
+            "free_qty": 0,
+            "mrp": 316.88,
+            "purchase_rate": 241.43,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 1757.61,
+            "cgst": 43.94,
+            "sgst": 43.94,
+            "igst": 0,
+            "total_amount": 1845.49
+          },
+          {
+            "item_sync_uuid": "1ed02c3c-0145-4dc5-8ac0-3570afa818b8",
+            "item": {
+              "name": "SAAZ 500 TAB",
+              "company": "IPCA",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "JMT0526013",
+            "expiry": "2029-05",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 76.07,
+            "purchase_rate": 57.96,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 107.81,
+            "cgst": 2.7,
+            "sgst": 2.7,
+            "igst": 0,
+            "total_amount": 113.2
+          },
+          {
+            "item_sync_uuid": "df0341ce-ea7f-4374-916a-89b24bd22cde",
+            "item": {
+              "name": "CORBIS 2.5 TAB",
+              "company": "TORR",
+              "pack": "1*15",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "DFW326005A",
+            "expiry": "2029-08",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 115.59,
+            "purchase_rate": 88.07,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 163.81,
+            "cgst": 4.1,
+            "sgst": 4.1,
+            "igst": 0,
+            "total_amount": 172
+          },
+          {
+            "item_sync_uuid": "719c4f48-e229-4a38-af70-1416aeb964af",
+            "item": {
+              "name": "GLYCOMET 500 TAB",
+              "company": "USV LTD.",
+              "pack": "20 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "26011544",
+            "expiry": "2029-09",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 19.59,
+            "purchase_rate": 14.93,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 41.65,
+            "cgst": 1.04,
+            "sgst": 1.04,
+            "igst": 0,
+            "total_amount": 43.73
+          }
+        ]
+      },
+      "created_at": "2026-12-31 15:00:25"
+    },
+    {
+      "sync_uuid": "0ac3b817-7966-410c-9184-80d3a02b60bb",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47730",
+        "supplier": {
+          "name": "ABC DISTRIBUTORS",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "173580",
+        "bill_date": "2026-12-31",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "Imported from ABC DISTRIBUTORS 173580.csv",
+        "subtotal": 525.71,
+        "discount_amount": 10.51,
+        "cgst": 12.88,
+        "sgst": 12.88,
+        "igst": 0,
+        "round_off": 0.04,
+        "net_amount": 541,
+        "items": [
+          {
+            "item_sync_uuid": "e83832c6-d946-4d30-9b27-52d11b81993d",
+            "item": {
+              "name": "OREKA + PAIN RELIEF OIL",
+              "company": "VITAM",
+              "pack": "1*50M",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "MM26007B",
+            "expiry": "2028-08",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 690,
+            "purchase_rate": 525.71,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 515.2,
+            "cgst": 12.88,
+            "sgst": 12.88,
+            "igst": 0,
+            "total_amount": 540.96
+          }
+        ]
+      },
+      "created_at": "2026-12-31 15:00:25"
+    },
+    {
+      "sync_uuid": "73bb49ef-7a09-4b3e-94fc-24ee3dfa9712",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47731",
+        "supplier": {
+          "name": "ATC PHARAMA LIMETED",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "DS-26-320542",
+        "bill_date": "2026-12-30",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "Imported from ATC MEDICARE PRIVATE LIMITED DS-26-320542.csv",
+        "subtotal": 3108.06,
+        "discount_amount": 124.32,
+        "cgst": 74.59,
+        "sgst": 74.59,
+        "igst": 0,
+        "round_off": -24.92,
+        "net_amount": 3108,
+        "items": [
+          {
+            "item_sync_uuid": "8c3539fa-3d2e-46b4-90af-da48f501fa7c",
+            "item": {
+              "name": "BACTRIM DS TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "PMM0063",
+            "expiry": "2029-04",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 24.71,
+            "purchase_rate": 18.83,
+            "discount_percent": 4,
+            "gst_percent": 5,
+            "taxable_amount": 36.15,
+            "cgst": 0.9,
+            "sgst": 0.9,
+            "igst": 0,
+            "total_amount": 37.66
+          },
+          {
+            "item_sync_uuid": "610bf49e-2aa7-40a2-9130-431ba7e3b636",
+            "item": {
+              "name": "ECOSPRIN AV-75/20 CAP",
+              "company": "USV",
+              "pack": "10`S",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "28029021",
+            "expiry": "2028-02",
+            "qty": 20,
+            "free_qty": 0,
+            "mrp": 71.8,
+            "purchase_rate": 57.44,
+            "discount_percent": 4,
+            "gst_percent": 5,
+            "taxable_amount": 1102.85,
+            "cgst": 27.57,
+            "sgst": 27.57,
+            "igst": 0,
+            "total_amount": 1148.8
+          },
+          {
+            "item_sync_uuid": "610bf49e-2aa7-40a2-9130-431ba7e3b636",
+            "item": {
+              "name": "ECOSPRIN AV-75/20 CAP",
+              "company": "USV",
+              "pack": "10`S",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "28029021",
+            "expiry": "2028-02",
+            "qty": 10,
+            "free_qty": 0,
+            "mrp": 71.8,
+            "purchase_rate": 57.44,
+            "discount_percent": 4,
+            "gst_percent": 5,
+            "taxable_amount": 551.42,
+            "cgst": 13.79,
+            "sgst": 13.79,
+            "igst": 0,
+            "total_amount": 574.4
+          },
+          {
+            "item_sync_uuid": "6677fb7b-6997-4e15-a3a3-28e7d4ed517d",
+            "item": {
+              "name": "ECOSPRIN AV-75MG.CAP",
+              "company": "USV",
+              "pack": "15`S",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "28028995",
+            "expiry": "2028-02",
+            "qty": 10,
+            "free_qty": 0,
+            "mrp": 65.5,
+            "purchase_rate": 52.4,
+            "discount_percent": 4,
+            "gst_percent": 5,
+            "taxable_amount": 503.04,
+            "cgst": 12.58,
+            "sgst": 12.58,
+            "igst": 0,
+            "total_amount": 524
+          },
+          {
+            "item_sync_uuid": "dd72c6c0-9493-487f-9468-c24f02eccc43",
+            "item": {
+              "name": "CLOBA MT 5MG TAB",
+              "company": "INTA",
+              "pack": "10`S",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "K2601901",
+            "expiry": "2028-06",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 92.45,
+            "purchase_rate": 70.44,
+            "discount_percent": 4,
+            "gst_percent": 5,
+            "taxable_amount": 202.87,
+            "cgst": 5.07,
+            "sgst": 5.07,
+            "igst": 0,
+            "total_amount": 211.32
+          },
+          {
+            "item_sync_uuid": "6ae60e72-08a7-4155-b5d4-ecf84bc5766d",
+            "item": {
+              "name": "164 | K GLIM TRIO 2MG TAB",
+              "company": "BLUE",
+              "pack": "10`S",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "ZAFQ2616",
+            "expiry": "2028-06",
+            "qty": 4,
+            "free_qty": 0,
+            "mrp": 169,
+            "purchase_rate": 128.76,
+            "discount_percent": 4,
+            "gst_percent": 5,
+            "taxable_amount": 494.44,
+            "cgst": 12.36,
+            "sgst": 12.36,
+            "igst": 0,
+            "total_amount": 515.04
+          },
+          {
+            "item_sync_uuid": "cddc6cb3-64d3-46e0-8092-6a90456dca3c",
+            "item": {
+              "name": "DOMSTAL 5 DT TABS.",
+              "company": "TORR",
+              "pack": "10`T",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "2KA2N001",
+            "expiry": "2029-01",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 63.55,
+            "purchase_rate": 48.42,
+            "discount_percent": 4,
+            "gst_percent": 5,
+            "taxable_amount": 92.97,
+            "cgst": 2.32,
+            "sgst": 2.32,
+            "igst": 0,
+            "total_amount": 96.84
+          }
+        ]
+      },
+      "created_at": "2026-12-31 15:00:25"
+    },
+    {
+      "sync_uuid": "2ce24820-7162-4e81-a6cf-e3edd88c7cb4",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47732",
+        "supplier": {
+          "name": "AARCHI DISTRIBUTOR",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "T-136688",
+        "bill_date": "2026-12-31",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "Imported from Aarchi Distributor T-136688.csv",
+        "subtotal": 2956.64,
+        "discount_amount": 147.83,
+        "cgst": 70.22,
+        "sgst": 70.22,
+        "igst": 0,
+        "round_off": -0.25,
+        "net_amount": 2949,
+        "items": [
+          {
+            "item_sync_uuid": "1ed4aaf7-77cb-41f6-b4d6-70b37d78c9d1",
+            "item": {
+              "name": "SHELCAL HD TAB",
+              "company": "TORRE",
+              "pack": "1*15",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "DMB526082A",
+            "expiry": "2028-08",
+            "qty": 8,
+            "free_qty": 0,
+            "mrp": 170.9,
+            "purchase_rate": 130.21,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 989.6,
+            "cgst": 24.74,
+            "sgst": 24.74,
+            "igst": 0,
+            "total_amount": 1039.08
+          },
+          {
+            "item_sync_uuid": "48800f64-0320-4663-85fb-4c53006f1d6c",
+            "item": {
+              "name": "NOVAMOX DROPS 10ML",
+              "company": "CIPLA",
+              "pack": "10ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "6KP0093",
+            "expiry": "2027-08",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 81.35,
+            "purchase_rate": 61.98,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 117.76,
+            "cgst": 2.94,
+            "sgst": 2.94,
+            "igst": 0,
+            "total_amount": 123.64
+          },
+          {
+            "item_sync_uuid": "c1a3f562-8c6b-49d0-b518-2ad722e6c9cc",
+            "item": {
+              "name": "EFNOCAR MX 40/25 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "Z05EB26006",
+            "expiry": "2028-08",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 236.35,
+            "purchase_rate": 180.08,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 513.23,
+            "cgst": 12.83,
+            "sgst": 12.83,
+            "igst": 0,
+            "total_amount": 538.89
+          },
+          {
+            "item_sync_uuid": "c5b591ff-67c5-44a6-9a79-78fb4f540248",
+            "item": {
+              "name": "EFNOCAR T 20/40 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "Z05ED26002",
+            "expiry": "2028-04",
+            "qty": 12,
+            "free_qty": 0,
+            "mrp": 136.8,
+            "purchase_rate": 104.23,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 1188.22,
+            "cgst": 29.71,
+            "sgst": 29.71,
+            "igst": 0,
+            "total_amount": 1247.64
+          }
+        ]
+      },
+      "created_at": "2026-12-31 15:00:25"
+    },
+    {
+      "sync_uuid": "96211118-a640-4823-a5a3-661a6f61c506",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47733",
+        "supplier": {
+          "name": "BHARAT MEDICAL AGENCY",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "T-126894",
+        "bill_date": "2026-12-31",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "Imported from BHARAT MEDICAL AGENCY T-126894.csv",
+        "subtotal": 1328.75,
+        "discount_amount": 26.57,
+        "cgst": 32.55,
+        "sgst": 32.55,
+        "igst": 0,
+        "round_off": -0.28,
+        "net_amount": 1367,
+        "items": [
+          {
+            "item_sync_uuid": "5e6f2e24-7731-494b-98d7-be0e8b59fa34",
+            "item": {
+              "name": "SITASON DM 500 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "26L3GTA277",
+            "expiry": "2028-09",
+            "qty": 6,
+            "free_qty": 0,
+            "mrp": 115,
+            "purchase_rate": 87.62,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 515.21,
+            "cgst": 12.88,
+            "sgst": 12.88,
+            "igst": 0,
+            "total_amount": 540.97
+          },
+          {
+            "item_sync_uuid": "9b79ca2a-e6ef-4ef2-9333-3b95a8b29dba",
+            "item": {
+              "name": "C UDP 20 TAB",
+              "company": "UNISO",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "260510547",
+            "expiry": "2029-04",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 53.3,
+            "purchase_rate": 40.61,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 119.39,
+            "cgst": 2.98,
+            "sgst": 2.98,
+            "igst": 0,
+            "total_amount": 125.35
+          },
+          {
+            "item_sync_uuid": "5c388980-3ff4-4633-8617-e51442dab188",
+            "item": {
+              "name": "LTK H TAB",
+              "company": "UNISO",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "260911018",
+            "expiry": "2029-08",
+            "qty": 20,
+            "free_qty": 0,
+            "mrp": 44.7,
+            "purchase_rate": 34.06,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 667.58,
+            "cgst": 16.69,
+            "sgst": 16.69,
+            "igst": 0,
+            "total_amount": 700.96
+          }
+        ]
+      },
+      "created_at": "2026-12-31 15:00:25"
+    },
+    {
+      "sync_uuid": "0951a8da-7f4b-4eee-bc83-f1a1cd22dae3",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47734",
+        "supplier": {
+          "name": "BLISS MEDICAL AGENCY",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "BMA044855",
+        "bill_date": "2026-12-30",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "Imported from BLISS MEDICAL AGENCY BMA044855.csv",
+        "subtotal": 636.64,
+        "discount_amount": 31.83,
+        "cgst": 15.12,
+        "sgst": 15.12,
+        "igst": 0,
+        "round_off": -0.05,
+        "net_amount": 635,
+        "items": [
+          {
+            "item_sync_uuid": "e036a049-fa0f-4d8e-b74d-dd3f6ce861fc",
+            "item": {
+              "name": "GUDLAX-PLUS 200M SYP",
+              "company": "MA",
+              "pack": "200 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "Q0AIZ018",
+            "expiry": "2028-03",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 192.83,
+            "purchase_rate": 148.39,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 281.94,
+            "cgst": 7.05,
+            "sgst": 7.05,
+            "igst": 0,
+            "total_amount": 296.04
+          },
+          {
+            "item_sync_uuid": "1fdbdc99-7512-495c-9fb1-87783fb39aed",
+            "item": {
+              "name": "DEPLATT CV 20 CAP",
+              "company": "TORRE",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "BBRN5A004",
+            "expiry": "2028-06",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 220.83,
+            "purchase_rate": 169.93,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 322.87,
+            "cgst": 8.07,
+            "sgst": 8.07,
+            "igst": 0,
+            "total_amount": 339.01
+          }
+        ]
+      },
+      "created_at": "2026-12-31 15:00:25"
+    },
+    {
+      "sync_uuid": "cef471f9-737f-4628-b90d-e8eff870a930",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47735",
+        "supplier": {
+          "name": "BLISS MEDICAL AGENCY",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "BMA044911",
+        "bill_date": "2026-12-30",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "Imported from BLISS MEDICAL AGENCY BMA044911.csv",
+        "subtotal": 756.89,
+        "discount_amount": 20.44,
+        "cgst": 18.41,
+        "sgst": 18.41,
+        "igst": 0,
+        "round_off": -0.27,
+        "net_amount": 773,
+        "items": [
+          {
+            "item_sync_uuid": "d3490a05-5fa4-4658-8cb1-36ba28807db1",
+            "item": {
+              "name": "ECOSPRIN AV 75/20 DP",
+              "company": "USV",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "28029021",
+            "expiry": "2028-02",
+            "qty": 10,
+            "free_qty": 0,
+            "mrp": 71.8,
+            "purchase_rate": 58.01,
+            "discount_percent": 2,
+            "gst_percent": 5,
+            "taxable_amount": 568.5,
+            "cgst": 14.21,
+            "sgst": 14.21,
+            "igst": 0,
+            "total_amount": 596.92
+          },
+          {
+            "item_sync_uuid": "274bfb87-71b1-4f19-b5c7-6e8fd5ee7026",
+            "item": {
+              "name": "TORVATE CHRONO 500MG TAB",
+              "company": "TOR",
+              "pack": "1*10T",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "AESN8A001",
+            "expiry": "2028-05",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 76.59,
+            "purchase_rate": 58.93,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 167.95,
+            "cgst": 4.2,
+            "sgst": 4.2,
+            "igst": 0,
+            "total_amount": 176.35
+          }
+        ]
+      },
+      "created_at": "2026-12-31 15:00:26"
+    },
+    {
+      "sync_uuid": "5740bcea-7754-42ce-9612-9223aa41bcf4",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47736",
+        "supplier": {
+          "name": "BRAHMANI MEDICAL AGENCY",
+          "type": "supplier",
+          "phone": "98250 56042,9879883001,9924640705",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "T-86478",
+        "bill_date": "2026-12-31",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "Imported from Brahmani Medical Agency T-86478.csv",
+        "subtotal": 121.9,
+        "discount_amount": 0,
+        "cgst": 3.05,
+        "sgst": 3.05,
+        "igst": 0,
+        "round_off": 0,
+        "net_amount": 128,
+        "items": [
+          {
+            "item_sync_uuid": "ea51c0e3-d484-4619-9a2c-11b63e3922e7",
+            "item": {
+              "name": "CALOFT-P SYP",
+              "company": "ALINOI",
+              "pack": "200ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "YN-66055",
+            "expiry": "2027-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 160,
+            "purchase_rate": 121.9,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 121.9,
+            "cgst": 3.05,
+            "sgst": 3.05,
+            "igst": 0,
+            "total_amount": 128
+          }
+        ]
+      },
+      "created_at": "2026-12-31 15:00:26"
+    },
+    {
+      "sync_uuid": "2c2dd2cf-1c19-4cfc-a307-90201c8d7b52",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47737",
+        "supplier": {
+          "name": "DAVIDNEEL PHARMA HUB",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "44697",
+        "bill_date": "2026-12-31",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "Imported from DAVIDNEEL PHARMA HUB 44697.csv",
+        "subtotal": 363.42,
+        "discount_amount": 7.27,
+        "cgst": 8.9,
+        "sgst": 8.9,
+        "igst": 0,
+        "round_off": 0.05,
+        "net_amount": 374,
+        "items": [
+          {
+            "item_sync_uuid": "4ffffc43-0e08-439c-839d-d464add6222c",
+            "item": {
+              "name": "SISMET-PM FORTE TAB",
+              "company": "VAKS P",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "CYI01ABB",
+            "expiry": "2028-07",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 159,
+            "purchase_rate": 121.14,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 356.15,
+            "cgst": 8.9,
+            "sgst": 8.9,
+            "igst": 0,
+            "total_amount": 373.95
+          }
+        ]
+      },
+      "created_at": "2026-12-31 15:00:26"
+    },
+    {
+      "sync_uuid": "7c2e25f3-9cfe-4d57-bf43-ccbbdd5cfa4b",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47738",
+        "supplier": {
+          "name": "GLOBAL PHARMA AND SPECIALITY",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "1686",
+        "bill_date": "2026-12-31",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "Imported from GLOBAL PHARMA AND SPECIALITY 1686.csv",
+        "subtotal": 2397.62,
+        "discount_amount": 60.64,
+        "cgst": 58.43,
+        "sgst": 58.43,
+        "igst": 0,
+        "round_off": 0.16,
+        "net_amount": 2454,
+        "items": [
+          {
+            "item_sync_uuid": "cd8a965f-cc92-413b-b720-83c222e7197a",
+            "item": {
+              "name": "ORANGE CS SYRUP",
+              "company": "ANH",
+              "pack": "100ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "AN26022",
+            "expiry": "2028-03",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 100,
+            "purchase_rate": 63.49,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 126.98,
+            "cgst": 3.17,
+            "sgst": 3.17,
+            "igst": 0,
+            "total_amount": 133.32
+          },
+          {
+            "item_sync_uuid": "b4f3422d-2803-48d2-9020-a9ee4c6e2f1c",
+            "item": {
+              "name": "ROSULESS 10 TAB",
+              "company": "COR",
+              "pack": "15TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "02260539",
+            "expiry": "2029-05",
+            "qty": 4,
+            "free_qty": 0,
+            "mrp": 108.42,
+            "purchase_rate": 74.36,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 297.44,
+            "cgst": 7.44,
+            "sgst": 7.44,
+            "igst": 0,
+            "total_amount": 312.32
+          },
+          {
+            "item_sync_uuid": "155e3d83-a38e-4502-bcf3-21626c64e1c9",
+            "item": {
+              "name": "ASCORIL LS DROP",
+              "company": "GLE",
+              "pack": "15ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "51260094",
+            "expiry": "2029-01",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 96,
+            "purchase_rate": 62.69,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 62.69,
+            "cgst": 1.57,
+            "sgst": 1.57,
+            "igst": 0,
+            "total_amount": 65.83
+          },
+          {
+            "item_sync_uuid": "c440fc33-6583-4127-951c-148a81387057",
+            "item": {
+              "name": "AZORAN TAB",
+              "company": "RPG LIFE SCIEENCES LTD.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "39A26013",
+            "expiry": "2029-03",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 241.87,
+            "purchase_rate": 167.53,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 335.06,
+            "cgst": 8.38,
+            "sgst": 8.38,
+            "igst": 0,
+            "total_amount": 351.82
+          },
+          {
+            "item_sync_uuid": "2e269426-d978-41cc-9305-e42d45d4ca8c",
+            "item": {
+              "name": "ROSULESS C 10 CAP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "02260494",
+            "expiry": "2028-04",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 164.28,
+            "purchase_rate": 112.65,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 337.95,
+            "cgst": 8.45,
+            "sgst": 8.45,
+            "igst": 0,
+            "total_amount": 354.85
+          },
+          {
+            "item_sync_uuid": "cfd3bf30-eb6e-4592-8c1e-801227c5139e",
+            "item": {
+              "name": "ZORYL M1 TAB",
+              "company": "INTA",
+              "pack": "15TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "N2601495",
+            "expiry": "2028-04",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 253.13,
+            "purchase_rate": 176.79,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 176.79,
+            "cgst": 4.42,
+            "sgst": 4.42,
+            "igst": 0,
+            "total_amount": 185.63
+          },
+          {
+            "item_sync_uuid": "cfd3bf30-eb6e-4592-8c1e-801227c5139e",
+            "item": {
+              "name": "ZORYL M1 TAB",
+              "company": "INTA",
+              "pack": "15TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "N2603088",
+            "expiry": "2028-08",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 278.4,
+            "purchase_rate": 194.43,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 194.43,
+            "cgst": 4.86,
+            "sgst": 4.86,
+            "igst": 0,
+            "total_amount": 204.15
+          },
+          {
+            "item_sync_uuid": "f4ecc8f8-09eb-4c41-95e3-35d96a265087",
+            "item": {
+              "name": "ROSUVA GOLD 20 TAB",
+              "company": "SUN",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "FHD0323",
+            "expiry": "2028-03",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 379,
+            "purchase_rate": 288.76,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 805.64,
+            "cgst": 20.14,
+            "sgst": 20.14,
+            "igst": 0,
+            "total_amount": 845.92
+          }
+        ]
+      },
+      "created_at": "2026-12-31 15:00:26"
+    },
+    {
+      "sync_uuid": "8505e035-bac7-4b04-bafe-d490a2a6e9a2",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47739",
+        "supplier": {
+          "name": "GURUKRUPA MEDICAL AGENCIES",
+          "type": "supplier",
+          "phone": "9824114701,9824115900",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "355890",
+        "bill_date": "2026-12-31",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "Imported from GURUKRUPA MEDICAL AGENCIES 355890.csv",
+        "subtotal": 2650.95,
+        "discount_amount": 53.02,
+        "cgst": 64.95,
+        "sgst": 64.95,
+        "igst": 0,
+        "round_off": 0.17,
+        "net_amount": 2728,
+        "items": [
+          {
+            "item_sync_uuid": "7f333da3-5bb3-444e-b6c5-fcb0ab09e100",
+            "item": {
+              "name": "EMPACREST-L TAB.",
+              "company": "SPECT",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "MT263099B",
+            "expiry": "2028-06",
+            "qty": 15,
+            "free_qty": 0,
+            "mrp": 118.55,
+            "purchase_rate": 90.33,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 1327.85,
+            "cgst": 33.2,
+            "sgst": 33.2,
+            "igst": 0,
+            "total_amount": 1394.25
+          },
+          {
+            "item_sync_uuid": "39f5c9d9-a815-419c-a048-bcce4706dcad",
+            "item": {
+              "name": "TELMIPIL-CTM25 TAB.",
+              "company": "SPECT",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "MT263554",
+            "expiry": "2028-07",
+            "qty": 15,
+            "free_qty": 0,
+            "mrp": 113.4,
+            "purchase_rate": 86.4,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 1270.08,
+            "cgst": 31.75,
+            "sgst": 31.75,
+            "igst": 0,
+            "total_amount": 1333.58
+          }
+        ]
+      },
+      "created_at": "2026-12-31 15:00:26"
+    },
+    {
+      "sync_uuid": "d6c77c8e-62b1-4b7a-a53e-309030842ef5",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47740",
+        "supplier": {
+          "name": "HAREKRISHNA MEDICAL",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "98700",
+        "bill_date": "2026-12-31",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "Imported from HAREKRISHNA MEDICAL 98700.csv",
+        "subtotal": 551.1,
+        "discount_amount": 33.07,
+        "cgst": 12.95,
+        "sgst": 12.95,
+        "igst": 0,
+        "round_off": 0.07,
+        "net_amount": 544,
+        "items": [
+          {
+            "item_sync_uuid": "9ad9025a-2ee8-47e4-9a0e-61340269f02b",
+            "item": {
+              "name": "NOVASTAT ASP 10 CAP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "S26106412I",
+            "expiry": "2028-08",
+            "qty": 6,
+            "free_qty": 0,
+            "mrp": 120.55,
+            "purchase_rate": 91.85,
+            "discount_percent": 6,
+            "gst_percent": 5,
+            "taxable_amount": 518.03,
+            "cgst": 12.95,
+            "sgst": 12.95,
+            "igst": 0,
+            "total_amount": 543.93
+          }
+        ]
+      },
+      "created_at": "2026-12-31 15:00:26"
+    },
+    {
+      "sync_uuid": "f61bc159-3423-4f32-94d9-a5f0db3d4836",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47741",
+        "supplier": {
+          "name": "HAREKRISHNA MEDICAL",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "99029",
+        "bill_date": "2026-12-31",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "Imported from HAREKRISHNA MEDICAL 99029.csv",
+        "subtotal": 3531.78,
+        "discount_amount": 213.65,
+        "cgst": 82.95,
+        "sgst": 82.95,
+        "igst": 0,
+        "round_off": -0.03,
+        "net_amount": 3484,
+        "items": [
+          {
+            "item_sync_uuid": "7c1b004f-e75e-408a-b71d-9b14d06421cc",
+            "item": {
+              "name": "ITRASON 200 CAP",
+              "company": "UNI",
+              "pack": "4",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "26091109",
+            "expiry": "2028-02",
+            "qty": 5,
+            "free_qty": 0,
+            "mrp": 64.48,
+            "purchase_rate": 49.13,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 233.37,
+            "cgst": 5.83,
+            "sgst": 5.83,
+            "igst": 0,
+            "total_amount": 245.03
+          },
+          {
+            "item_sync_uuid": "d6fb9a8e-1e93-4b16-80eb-6e9ea5c09633",
+            "item": {
+              "name": "L DIO 1 M TAB",
+              "company": "UNISO",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "261011121",
+            "expiry": "2028-09",
+            "qty": 20,
+            "free_qty": 0,
+            "mrp": 49.1,
+            "purchase_rate": 37.41,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 710.79,
+            "cgst": 17.77,
+            "sgst": 17.77,
+            "igst": 0,
+            "total_amount": 746.33
+          },
+          {
+            "item_sync_uuid": "0d151c0d-9f93-45b0-91c7-241409ecc869",
+            "item": {
+              "name": "TELMIRIDE LNB 50 TAB",
+              "company": "UNI",
+              "pack": "10-TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "301626006",
+            "expiry": "2028-02",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 70,
+            "purchase_rate": 53.33,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 151.99,
+            "cgst": 3.8,
+            "sgst": 3.8,
+            "igst": 0,
+            "total_amount": 159.59
+          },
+          {
+            "item_sync_uuid": "c9630818-780d-4941-9759-24c1b7648100",
+            "item": {
+              "name": "SOBISIS EC (30)TAB",
+              "company": "LA R",
+              "pack": "30 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "D2260122",
+            "expiry": "2028-12",
+            "qty": 10,
+            "free_qty": 0,
+            "mrp": 137.79,
+            "purchase_rate": 104.98,
+            "discount_percent": 6,
+            "gst_percent": 5,
+            "taxable_amount": 986.81,
+            "cgst": 24.67,
+            "sgst": 24.67,
+            "igst": 0,
+            "total_amount": 1036.15
+          },
+          {
+            "item_sync_uuid": "0689c767-b191-4219-a153-1e84ace9b797",
+            "item": {
+              "name": "EMPANEO L 25 TAB",
+              "company": "INTA",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "N2603222",
+            "expiry": "2028-08",
+            "qty": 4,
+            "free_qty": 0,
+            "mrp": 143.3,
+            "purchase_rate": 109.18,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 406.15,
+            "cgst": 10.15,
+            "sgst": 10.15,
+            "igst": 0,
+            "total_amount": 426.45
+          },
+          {
+            "item_sync_uuid": "429b3043-eaab-4623-9871-3f00d3c91ee9",
+            "item": {
+              "name": "MECTOS FORTE TAB",
+              "company": "STA",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "CT7375A",
+            "expiry": "2028-04",
+            "qty": 6,
+            "free_qty": 0,
+            "mrp": 195,
+            "purchase_rate": 148.57,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 829.02,
+            "cgst": 20.73,
+            "sgst": 20.73,
+            "igst": 0,
+            "total_amount": 870.48
+          }
+        ]
+      },
+      "created_at": "2026-12-31 15:00:26"
+    },
+    {
+      "sync_uuid": "dd3b524e-46f1-4a4b-838c-64b32e9cd629",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47742",
+        "supplier": {
+          "name": "KIRAN MEDICINE",
+          "type": "supplier",
+          "phone": "9825196265",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "90812 /Cash",
+        "bill_date": "2026-12-30",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "Imported from KIRAN MEDICINE 90812 -Cash.csv",
+        "subtotal": 74.5,
+        "discount_amount": 0,
+        "cgst": 1.86,
+        "sgst": 1.86,
+        "igst": 0,
+        "round_off": -0.22,
+        "net_amount": 78,
+        "items": [
+          {
+            "item_sync_uuid": "bffcafe0-61b6-4256-b8b0-d544d7c41aee",
+            "item": {
+              "name": "ESOMEFOL D SR CAP",
+              "company": "LEEF",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "6156007",
+            "expiry": "2028-05",
+            "qty": 4,
+            "free_qty": 0,
+            "mrp": 95,
+            "purchase_rate": 31,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 124,
+            "cgst": 3.1,
+            "sgst": 3.1,
+            "igst": 0,
+            "total_amount": 130.2
+          },
+          {
+            "item_sync_uuid": "09f91cc0-487b-4967-945c-4702a7a85d6b",
+            "item": {
+              "name": "APP-UP 200ML SYR",
+              "company": "INTA",
+              "pack": "200ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "VHL2606016",
+            "expiry": "2028-05",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 115.31,
+            "purchase_rate": 39,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 78,
+            "cgst": 1.95,
+            "sgst": 1.95,
+            "igst": 0,
+            "total_amount": 81.9
+          },
+          {
+            "item_sync_uuid": "abcd7cef-d7b8-4e0a-8ed1-c40d7ae3a9d1",
+            "item": {
+              "name": "NICIP PLUS TAB 1",
+              "company": "CIPL",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "STC26586",
+            "expiry": "2029-07",
+            "qty": 5,
+            "free_qty": 0,
+            "mrp": 67.13,
+            "purchase_rate": 13.5,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 67.5,
+            "cgst": 1.69,
+            "sgst": 1.69,
+            "igst": 0,
+            "total_amount": 70.88
+          },
+          {
+            "item_sync_uuid": "fbfeb5e9-4008-41b2-8188-ded43a34484e",
+            "item": {
+              "name": "DILVAS-2.5 TAB",
+              "company": "CIPL",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "AMQ09AYB",
+            "expiry": "2028-04",
+            "qty": -30,
+            "free_qty": 0,
+            "mrp": 23.52,
+            "purchase_rate": 6.5,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": -195,
+            "cgst": -4.88,
+            "sgst": -4.88,
+            "igst": 0,
+            "total_amount": -204.76
+          }
+        ]
+      },
+      "created_at": "2026-12-31 15:00:26"
+    },
+    {
+      "sync_uuid": "ee3bf71c-7d1b-4bb2-aeaf-64aae1e121ef",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47743",
+        "supplier": {
+          "name": "KIRAN MEDICINE",
+          "type": "supplier",
+          "phone": "9825196265",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "91151",
+        "bill_date": "2026-12-31",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "Imported from KIRAN MEDICINE 91151.csv",
+        "subtotal": 176,
+        "discount_amount": 3.52,
+        "cgst": 4.31,
+        "sgst": 4.31,
+        "igst": 0,
+        "round_off": -0.1,
+        "net_amount": 181,
+        "items": [
+          {
+            "item_sync_uuid": "4351b424-0ddd-4283-b223-11fa8ce98bf9",
+            "item": {
+              "name": "BIOSALIC-F CREAM",
+              "company": "BIO",
+              "pack": "20GM",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "705",
+            "expiry": "2028-06",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 133.59,
+            "purchase_rate": 18,
+            "discount_percent": 2,
+            "gst_percent": 5,
+            "taxable_amount": 35.28,
+            "cgst": 0.88,
+            "sgst": 0.88,
+            "igst": 0,
+            "total_amount": 37.04
+          },
+          {
+            "item_sync_uuid": "1b52f4be-fdb9-4b36-bb7d-822f9aab7b8b",
+            "item": {
+              "name": "ETOFORD-P TAB",
+              "company": "LEEF",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "4376003",
+            "expiry": "2028-05",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 103,
+            "purchase_rate": 35,
+            "discount_percent": 2,
+            "gst_percent": 5,
+            "taxable_amount": 102.9,
+            "cgst": 2.57,
+            "sgst": 2.57,
+            "igst": 0,
+            "total_amount": 108.04
+          },
+          {
+            "item_sync_uuid": "6d392452-bc5c-4356-abc7-a6608e275ab6",
+            "item": {
+              "name": "HAIR O SHINE TAB",
+              "company": "VAL",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "BFTB26423",
+            "expiry": "2028-09",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 195,
+            "purchase_rate": 35,
+            "discount_percent": 2,
+            "gst_percent": 5,
+            "taxable_amount": 34.3,
+            "cgst": 0.86,
+            "sgst": 0.86,
+            "igst": 0,
+            "total_amount": 36.02
+          }
+        ]
+      },
+      "created_at": "2026-12-31 15:00:27"
+    },
+    {
+      "sync_uuid": "dba511a9-63b3-4198-a749-0c6638a9f8d5",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47744",
+        "supplier": {
+          "name": "LIPI PHARMA",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "T-10785",
+        "bill_date": "2026-12-31",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "Imported from Lipi Pharma T-10785.csv",
+        "subtotal": 2923.47,
+        "discount_amount": 58.47,
+        "cgst": 71.62,
+        "sgst": 71.62,
+        "igst": 0,
+        "round_off": -0.24,
+        "net_amount": 3008,
+        "items": [
+          {
+            "item_sync_uuid": "033f687e-6d7a-408e-a871-e2b748c70530",
+            "item": {
+              "name": ".ESOROL-LS CAP",
+              "company": "tri",
+              "pack": "1X10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "UC-260536C",
+            "expiry": "2028-05",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 195,
+            "purchase_rate": 148.57,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 436.8,
+            "cgst": 10.92,
+            "sgst": 10.92,
+            "igst": 0,
+            "total_amount": 458.64
+          },
+          {
+            "item_sync_uuid": "1badff4e-93da-431e-9933-a79b71e147fe",
+            "item": {
+              "name": "TEPENDOL-50 TAB",
+              "company": "GM",
+              "pack": "10X10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "341AB03",
+            "expiry": "2028-08",
+            "qty": 12,
+            "free_qty": 0,
+            "mrp": 271,
+            "purchase_rate": 206.48,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 2428.2,
+            "cgst": 60.7,
+            "sgst": 60.7,
+            "igst": 0,
+            "total_amount": 2549.6
+          }
+        ]
+      },
+      "created_at": "2026-12-31 15:00:27"
+    },
+    {
+      "sync_uuid": "b64ddb92-c324-4509-9517-9b5391ba3a87",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47745",
+        "supplier": {
+          "name": "MARUTI PHARMA DISTRIBUTORS",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "DB-T/28484",
+        "bill_date": "2026-12-31",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "Imported from MARUTI PHARMA DISTRIBUTORS DB-T-28484.csv",
+        "subtotal": 4293.65,
+        "discount_amount": 203.43,
+        "cgst": 102.26,
+        "sgst": 102.26,
+        "igst": 0,
+        "round_off": 0.26,
+        "net_amount": 4295,
+        "items": [
+          {
+            "item_sync_uuid": "06cc2868-933c-4e14-9b2f-3f1518761f12",
+            "item": {
+              "name": "THYRONORM 100",
+              "company": "ABB",
+              "pack": "1*12",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "TMH26172",
+            "expiry": "2028-07",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 169.91,
+            "purchase_rate": 129.46,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 120.4,
+            "cgst": 3.01,
+            "sgst": 3.01,
+            "igst": 0,
+            "total_amount": 126.42
+          },
+          {
+            "item_sync_uuid": "231d1345-7afc-488b-98dc-4279177a3d99",
+            "item": {
+              "name": "GLUCORYL MV2",
+              "company": "ALK",
+              "pack": "1*15",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "26441502",
+            "expiry": "2028-03",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 381.5,
+            "purchase_rate": 290.67,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 540.65,
+            "cgst": 13.52,
+            "sgst": 13.52,
+            "igst": 0,
+            "total_amount": 567.68
+          },
+          {
+            "item_sync_uuid": "e94490ac-15c9-4225-b71c-e49a35a47dd8",
+            "item": {
+              "name": "SHELCAL M TAB",
+              "company": "TOR",
+              "pack": "1*15",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "GBAG0020",
+            "expiry": "2028-04",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 177.6,
+            "purchase_rate": 135.31,
+            "discount_percent": 6,
+            "gst_percent": 5,
+            "taxable_amount": 127.19,
+            "cgst": 3.18,
+            "sgst": 3.18,
+            "igst": 0,
+            "total_amount": 133.55
+          },
+          {
+            "item_sync_uuid": "3dc8dd93-ad3f-4153-893a-854655424ac3",
+            "item": {
+              "name": "AMODEP AT",
+              "company": "FDC",
+              "pack": "1*15",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "0726G012",
+            "expiry": "2028-06",
+            "qty": 4,
+            "free_qty": 0,
+            "mrp": 52.75,
+            "purchase_rate": 40.2,
+            "discount_percent": 8,
+            "gst_percent": 5,
+            "taxable_amount": 147.94,
+            "cgst": 3.7,
+            "sgst": 3.7,
+            "igst": 0,
+            "total_amount": 155.34
+          },
+          {
+            "item_sync_uuid": "642b91c6-0ade-461d-b5be-e437e028681c",
+            "item": {
+              "name": "MESACOL OD CD05%",
+              "company": "SUN",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "GKH1706A",
+            "expiry": "2028-08",
+            "qty": 4,
+            "free_qty": 0,
+            "mrp": 571.88,
+            "purchase_rate": 435.72,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 1655.74,
+            "cgst": 41.39,
+            "sgst": 41.39,
+            "igst": 0,
+            "total_amount": 1738.53
+          },
+          {
+            "item_sync_uuid": "018b62f2-3df9-41df-8f6c-d2ecb99fd12c",
+            "item": {
+              "name": "FOLITRAX 20 TAB",
+              "company": "IPCA",
+              "pack": "1*4",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "AT-210725",
+            "expiry": "2028-06",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 346.9,
+            "purchase_rate": 264.31,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 251.09,
+            "cgst": 6.28,
+            "sgst": 6.28,
+            "igst": 0,
+            "total_amount": 263.64
+          },
+          {
+            "item_sync_uuid": "27e90436-eb4f-403f-9d25-84a05a078093",
+            "item": {
+              "name": "ZERODOL TH 4",
+              "company": "IPCA",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "FXT0126008",
+            "expiry": "2029-06",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 275,
+            "purchase_rate": 209.53,
+            "discount_percent": 6,
+            "gst_percent": 5,
+            "taxable_amount": 196.96,
+            "cgst": 4.92,
+            "sgst": 4.92,
+            "igst": 0,
+            "total_amount": 206.81
+          },
+          {
+            "item_sync_uuid": "517305b8-d436-471a-8321-5701a5e24c8f",
+            "item": {
+              "name": "SOBISIS TAB",
+              "company": "LA RENON HEALTHCARE PVT. LTD.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "D2251154",
+            "expiry": "2028-09",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 146,
+            "purchase_rate": 104.3,
+            "discount_percent": 6,
+            "gst_percent": 5,
+            "taxable_amount": 196.08,
+            "cgst": 4.9,
+            "sgst": 4.9,
+            "igst": 0,
+            "total_amount": 205.88
+          },
+          {
+            "item_sync_uuid": "058cfc34-c818-4ddf-9013-ed6ad6b1e0d3",
+            "item": {
+              "name": "CODISTAR NF COUGH S",
+              "company": "MMAN",
+              "pack": "100",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "Y9ALZ028",
+            "expiry": "2028-06",
+            "qty": 5,
+            "free_qty": 0,
+            "mrp": 174.54,
+            "purchase_rate": 102.29,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 511.45,
+            "cgst": 12.79,
+            "sgst": 12.79,
+            "igst": 0,
+            "total_amount": 537.02
+          },
+          {
+            "item_sync_uuid": "70309532-e721-42f4-88a1-9eb1b80d1c39",
+            "item": {
+              "name": "BEST BETA 50",
+              "company": "APRI",
+              "pack": "10*1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "ABEB26002",
+            "expiry": "2029-02",
+            "qty": 5,
+            "free_qty": 0,
+            "mrp": 66.17,
+            "purchase_rate": 45.84,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 229.2,
+            "cgst": 5.73,
+            "sgst": 5.73,
+            "igst": 0,
+            "total_amount": 240.66
+          },
+          {
+            "item_sync_uuid": "e3f13c00-9720-4e73-b0cb-b862f4787336",
+            "item": {
+              "name": "RA THERMOSEAL (100",
+              "company": "ICPA",
+              "pack": "100G",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "026521",
+            "expiry": "2029-07",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 158.5,
+            "purchase_rate": 120.77,
+            "discount_percent": 6,
+            "gst_percent": 5,
+            "taxable_amount": 113.52,
+            "cgst": 2.84,
+            "sgst": 2.84,
+            "igst": 0,
+            "total_amount": 119.2
+          }
+        ]
+      },
+      "created_at": "2026-12-31 15:00:27"
+    },
+    {
+      "sync_uuid": "4ce48779-a6d6-4bfc-9213-850393340cd4",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47746",
+        "supplier": {
+          "name": "MARUTI PHARMA DISTRIBUTORS",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "DB-T/28492",
+        "bill_date": "2026-12-31",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "Imported from MARUTI PHARMA DISTRIBUTORS DB-T-28492.csv",
+        "subtotal": 467.52,
+        "discount_amount": 0,
+        "cgst": 11.69,
+        "sgst": 11.69,
+        "igst": 0,
+        "round_off": 0.1,
+        "net_amount": 491,
+        "items": [
+          {
+            "item_sync_uuid": "e76759d4-ab98-4295-ad1d-5e531c19376d",
+            "item": {
+              "name": "GLIMEFINE MV2 FORTE",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "GFMVF2601",
+            "expiry": "2027-12",
+            "qty": 6,
+            "free_qty": 0,
+            "mrp": 112.5,
+            "purchase_rate": 77.92,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 467.52,
+            "cgst": 11.69,
+            "sgst": 11.69,
+            "igst": 0,
+            "total_amount": 490.9
+          }
+        ]
+      },
+      "created_at": "2026-12-31 15:00:27"
+    },
+    {
+      "sync_uuid": "eb9e0493-b9c9-41d7-a042-390883f4b933",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47747",
+        "supplier": {
+          "name": "NAVJIVAN MEDICAL AGENCY",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "T-34659",
+        "bill_date": "2026-12-31",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "Imported from NAVJIVAN MEDICAL AGENCY T-34659.csv",
+        "subtotal": 2660.44,
+        "discount_amount": 0,
+        "cgst": 66.51,
+        "sgst": 66.51,
+        "igst": 0,
+        "round_off": -0.46,
+        "net_amount": 2793,
+        "items": [
+          {
+            "item_sync_uuid": "3442565b-10d5-4f3b-8582-b03f173ef171",
+            "item": {
+              "name": "EPIGLOW 30 GUMMIES",
+              "company": "SANKA",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "SL260030",
+            "expiry": "2028-02",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 1650,
+            "purchase_rate": 1257.14,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 2514.28,
+            "cgst": 62.86,
+            "sgst": 62.86,
+            "igst": 0,
+            "total_amount": 2640
+          },
+          {
+            "item_sync_uuid": "8052a55f-18ab-46e2-b814-da61e7c8468d",
+            "item": {
+              "name": "NEPHTOR 10MG TAB",
+              "company": "SEPTA",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "AOG02AKB",
+            "expiry": "2028-06",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 63.94,
+            "purchase_rate": 48.72,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 146.16,
+            "cgst": 3.65,
+            "sgst": 3.65,
+            "igst": 0,
+            "total_amount": 153.46
+          }
+        ]
+      },
+      "created_at": "2026-12-31 15:00:27"
+    },
+    {
+      "sync_uuid": "28ee6f4b-4cab-47da-beb5-68ffd9c6dcd8",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47748",
+        "supplier": {
+          "name": "NILKANTH MEDICAL AGENCY",
+          "type": "supplier",
+          "phone": "9825492203",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "131083",
+        "bill_date": "2026-12-29",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "Imported from NILKANTH MEDICAL AGENCY 131083.csv",
+        "subtotal": 91.5,
+        "discount_amount": 0,
+        "cgst": 2.29,
+        "sgst": 2.29,
+        "igst": 0,
+        "round_off": -0.08,
+        "net_amount": 96,
+        "items": [
+          {
+            "item_sync_uuid": "3c4d2043-683b-437d-8668-7a018407aa2b",
+            "item": {
+              "name": "NOSRAMYCIN POWD 1X10GM",
+              "company": "",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "N1560003",
+            "expiry": "2028-07",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 75,
+            "purchase_rate": 30.5,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 91.5,
+            "cgst": 2.29,
+            "sgst": 2.29,
+            "igst": 0,
+            "total_amount": 96
+          }
+        ]
+      },
+      "created_at": "2026-12-31 15:00:27"
+    },
+    {
+      "sync_uuid": "e36cf172-f781-4cea-9c76-97457ecdb90d",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47749",
+        "supplier": {
+          "name": "NILKANTH MEDICAL AGENCY",
+          "type": "supplier",
+          "phone": "9825492203",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "131705/Cash",
+        "bill_date": "2026-12-30",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "Imported from NILKANTH MEDICAL AGENCY 131705-Cash.csv",
+        "subtotal": 108,
+        "discount_amount": 2.16,
+        "cgst": 2.65,
+        "sgst": 2.65,
+        "igst": 0,
+        "round_off": -0.14,
+        "net_amount": 111,
+        "items": [
+          {
+            "item_sync_uuid": "7828d4ae-62ea-4367-87a8-6beb433a5742",
+            "item": {
+              "name": "ESOMEFOL TAB 1X10",
+              "company": "",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "EF26001",
+            "expiry": "2028-04",
+            "qty": 6,
+            "free_qty": 0,
+            "mrp": 70,
+            "purchase_rate": 18,
+            "discount_percent": 2,
+            "gst_percent": 5,
+            "taxable_amount": 105.84,
+            "cgst": 2.65,
+            "sgst": 2.65,
+            "igst": 0,
+            "total_amount": 111
+          }
+        ]
+      },
+      "created_at": "2026-12-31 15:00:27"
+    },
+    {
+      "sync_uuid": "b8a570b6-dda2-4192-842d-f87671ae58d1",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47750",
+        "supplier": {
+          "name": "NILKANTH MEDICAL AGENCY",
+          "type": "supplier",
+          "phone": "9825492203",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "132731",
+        "bill_date": "2026-12-31",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "Imported from NILKANTH MEDICAL AGENCY 132731.csv",
+        "subtotal": 80,
+        "discount_amount": 0,
+        "cgst": 2,
+        "sgst": 2,
+        "igst": 0,
+        "round_off": 0,
+        "net_amount": 84,
+        "items": [
+          {
+            "item_sync_uuid": "e74bdb76-2bab-47c1-aebc-029d3c9fec50",
+            "item": {
+              "name": "SCAREPRIME LOTION 1X100ML -",
+              "company": "",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "T006",
+            "expiry": "2028-09",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 118,
+            "purchase_rate": 40,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 80,
+            "cgst": 2,
+            "sgst": 2,
+            "igst": 0,
+            "total_amount": 84
+          }
+        ]
+      },
+      "created_at": "2026-12-31 15:00:27"
+    },
+    {
+      "sync_uuid": "186c2acf-d31a-4490-8e5a-b7df2b718a7f",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47751",
+        "supplier": {
+          "name": "NILKANTH PHARMA & SURGICAL",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "10250 /Cash",
+        "bill_date": "2026-12-30",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "Imported from NILKANTH PHARMA & SURGICAL 10250 -Cash.csv",
+        "subtotal": 156,
+        "discount_amount": 3.12,
+        "cgst": 13.76,
+        "sgst": 13.76,
+        "igst": 0,
+        "round_off": -0.4,
+        "net_amount": 180,
+        "items": [
+          {
+            "item_sync_uuid": "b845a8ab-7c3f-4e95-bff8-e1a32f19858b",
+            "item": {
+              "name": "CLINSELFIE FACE WASH 1X60ML",
+              "company": "DER",
+              "pack": "-",
+              "gst_percent": 18,
+              "units_per_pack": 1
+            },
+            "batch_no": "C037",
+            "expiry": "2029-09",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 160,
+            "purchase_rate": 78,
+            "discount_percent": 2,
+            "gst_percent": 18,
+            "taxable_amount": 152.88,
+            "cgst": 13.76,
+            "sgst": 13.76,
+            "igst": 0,
+            "total_amount": 180.4
+          }
+        ]
+      },
+      "created_at": "2026-12-31 15:00:27"
+    },
+    {
+      "sync_uuid": "1fb84988-b41b-4642-921e-c1daf98635ad",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "CHL-PUR-47752",
+        "supplier": {
+          "name": "RAJUBHAI",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "non_gst",
+        "supplier_bill_no": "",
+        "bill_date": "2026-12-30",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "Imported from RAJUBHAI.csv",
+        "subtotal": 1545.4,
+        "discount_amount": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": -0.4,
+        "net_amount": 1545,
+        "items": [
+          {
+            "item_sync_uuid": "d03f15ae-e356-49a1-af79-7af4f4ff960e",
+            "item": {
+              "name": "NIVEA BL 75 ML BLUE",
+              "company": "",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 20,
+            "free_qty": 4,
+            "mrp": 85,
+            "purchase_rate": 77.27,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 1545.4,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 1545.4
+          }
+        ]
+      },
+      "created_at": "2026-12-31 15:00:27"
+    },
+    {
+      "sync_uuid": "39332370-acc4-48cc-9bbf-4f42799b7357",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47753",
+        "supplier": {
+          "name": "SWASTIK MEDICAL AGENCY",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "26/SZ-006037",
+        "bill_date": "2026-12-30",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "Imported from SWASTIK MEDICAL AGENCY 26-SZ-006037.csv",
+        "subtotal": 1634.32,
+        "discount_amount": 128.87,
+        "cgst": 37.64,
+        "sgst": 37.64,
+        "igst": 0,
+        "round_off": 0.27,
+        "net_amount": 1581,
+        "items": [
+          {
+            "item_sync_uuid": "431cf56d-1e01-462c-b186-be4cd6192aa6",
+            "item": {
+              "name": "TELVAS CT 40 TAB",
+              "company": "",
+              "pack": "10 TAB-T/",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "SPC260391",
+            "expiry": "2028-02",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 99,
+            "purchase_rate": 75.43,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 140.3,
+            "cgst": 3.51,
+            "sgst": 3.51,
+            "igst": 0,
+            "total_amount": 147.32
+          },
+          {
+            "item_sync_uuid": "4dc876bc-8499-4960-a303-07cb45d4682a",
+            "item": {
+              "name": "DORZOX EYE DROP",
+              "company": "CIPLA LTD",
+              "pack": "5 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "6C80133",
+            "expiry": "2028-03",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 546.73,
+            "purchase_rate": 416.55,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 387.39,
+            "cgst": 9.68,
+            "sgst": 9.68,
+            "igst": 0,
+            "total_amount": 406.76
+          },
+          {
+            "item_sync_uuid": "1622f3a5-591b-4ca2-8c90-d725aea46b57",
+            "item": {
+              "name": "ATARAX 25 TAB",
+              "company": "DR RED",
+              "pack": "1X15-TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "E2602568",
+            "expiry": "2028-09",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 117.04,
+            "purchase_rate": 89.17,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 165.86,
+            "cgst": 4.15,
+            "sgst": 4.15,
+            "igst": 0,
+            "total_amount": 174.15
+          },
+          {
+            "item_sync_uuid": "5ab6fb28-e7b4-45a9-8016-1c4c48dec73a",
+            "item": {
+              "name": "Telma 40",
+              "company": "GLP",
+              "pack": "10 Tablet",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "18250512",
+            "expiry": "2028-09",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 108.36,
+            "purchase_rate": 82.56,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 153.56,
+            "cgst": 3.84,
+            "sgst": 3.84,
+            "igst": 0,
+            "total_amount": 161.24
+          },
+          {
+            "item_sync_uuid": "49ef0385-5034-42c1-84ed-4b2ec9295beb",
+            "item": {
+              "name": "HIFENEC P TAB",
+              "company": "INTAS",
+              "pack": "1X15-TAE",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "K2502278",
+            "expiry": "2027-08",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 106.88,
+            "purchase_rate": 81.43,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 74.1,
+            "cgst": 1.85,
+            "sgst": 1.85,
+            "igst": 0,
+            "total_amount": 77.8
+          },
+          {
+            "item_sync_uuid": "49ef0385-5034-42c1-84ed-4b2ec9295beb",
+            "item": {
+              "name": "HIFENEC P TAB",
+              "company": "INTAS",
+              "pack": "1X15-TAE",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "K2602265",
+            "expiry": "2028-07",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 117.5,
+            "purchase_rate": 89.52,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 81.46,
+            "cgst": 2.04,
+            "sgst": 2.04,
+            "igst": 0,
+            "total_amount": 85.53
+          },
+          {
+            "item_sync_uuid": "25817776-796b-4fda-9a0f-1a38b4bf3ef3",
+            "item": {
+              "name": "CTD MT 12.5/50/40 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "FIIH2606",
+            "expiry": "2028-07",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 198.05,
+            "purchase_rate": 150.9,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 411.96,
+            "cgst": 10.3,
+            "sgst": 10.3,
+            "igst": 0,
+            "total_amount": 432.56
+          },
+          {
+            "item_sync_uuid": "d1e059b7-0afc-488d-b4ed-eb1ed923634f",
+            "item": {
+              "name": "COLICAID DROPS",
+              "company": "MAYER",
+              "pack": "1X15ML-",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "010DB2604",
+            "expiry": "2028-02",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 65.5,
+            "purchase_rate": 49.9,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 90.82,
+            "cgst": 2.27,
+            "sgst": 2.27,
+            "igst": 0,
+            "total_amount": 95.36
+          }
+        ]
+      },
+      "created_at": "2026-12-31 15:00:28"
+    },
+    {
+      "sync_uuid": "f05fd7e5-1bbc-464b-ae74-d12e9fd11d58",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47754",
+        "supplier": {
+          "name": "SWASTIK MEDICAL AGENCY",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "26/SZ-006070",
+        "bill_date": "2026-12-31",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "Imported from SWASTIK MEDICAL AGENCY 26-SZ-006070.csv",
+        "subtotal": 1284.48,
+        "discount_amount": 112.06,
+        "cgst": 29.31,
+        "sgst": 29.31,
+        "igst": 0,
+        "round_off": -0.04,
+        "net_amount": 1231,
+        "items": [
+          {
+            "item_sync_uuid": "71196f79-c5aa-4d3e-9e5f-3f44fd4cc460",
+            "item": {
+              "name": "SALISIA KT SHAMPOO",
+              "company": "",
+              "pack": "75 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "TH0086D",
+            "expiry": "2028-03",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 342.19,
+            "purchase_rate": 260.72,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 237.26,
+            "cgst": 5.93,
+            "sgst": 5.93,
+            "igst": 0,
+            "total_amount": 249.12
+          },
+          {
+            "item_sync_uuid": "e4ee586f-acdf-4379-bc53-4ebce071a489",
+            "item": {
+              "name": "MONOCEF O 200",
+              "company": "ARISTO",
+              "pack": "10-TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "BPG261859",
+            "expiry": "2028-06",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 235,
+            "purchase_rate": 179.05,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 325.87,
+            "cgst": 8.15,
+            "sgst": 8.15,
+            "igst": 0,
+            "total_amount": 342.16
+          },
+          {
+            "item_sync_uuid": "5ab6fb28-e7b4-45a9-8016-1c4c48dec73a",
+            "item": {
+              "name": "Telma 40",
+              "company": "GLP",
+              "pack": "10 Tablet",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "18250512",
+            "expiry": "2028-09",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 108.36,
+            "purchase_rate": 82.56,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 76.78,
+            "cgst": 1.92,
+            "sgst": 1.92,
+            "igst": 0,
+            "total_amount": 80.62
+          },
+          {
+            "item_sync_uuid": "8205d8bd-4459-4984-b64d-b2d25bf7aec3",
+            "item": {
+              "name": "TENOVATE OINT 15GM",
+              "company": "GLAXOS",
+              "pack": "1X15GM-",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "6HS20",
+            "expiry": "2028-06",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 123.94,
+            "purchase_rate": 94.43,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 87.82,
+            "cgst": 2.2,
+            "sgst": 2.2,
+            "igst": 0,
+            "total_amount": 92.21
+          },
+          {
+            "item_sync_uuid": "e59545cf-e15c-4a19-83fd-acb5a888675e",
+            "item": {
+              "name": "CTD 12.5 TAB",
+              "company": "IPCA",
+              "pack": "15TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "DWL1026005AS",
+            "expiry": "2029-06",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 159.5,
+            "purchase_rate": 121.53,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 331.78,
+            "cgst": 8.29,
+            "sgst": 8.29,
+            "igst": 0,
+            "total_amount": 348.37
+          },
+          {
+            "item_sync_uuid": "8e701577-5912-47cb-8d84-78e8bc00328c",
+            "item": {
+              "name": "LOBET 100MG TAB",
+              "company": "NICHOL",
+              "pack": "10-TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "TLBLAT613",
+            "expiry": "2028-08",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 162.85,
+            "purchase_rate": 124.08,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 112.91,
+            "cgst": 2.82,
+            "sgst": 2.82,
+            "igst": 0,
+            "total_amount": 118.56
+          }
+        ]
+      },
+      "created_at": "2026-12-31 15:00:28"
+    },
+    {
+      "sync_uuid": "aa23f5d1-d8d7-4862-b17f-c8baf72ae38d",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47755",
+        "supplier": {
+          "name": "SHREE SARASWATI AGENCY",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "",
+        "bill_date": "2026-12-31",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "Imported from Shree Saraswati Agency.csv",
+        "subtotal": 428.58,
+        "discount_amount": 8.57,
+        "cgst": 10.5,
+        "sgst": 10.5,
+        "igst": 0,
+        "round_off": -0.01,
+        "net_amount": 441,
+        "items": [
+          {
+            "item_sync_uuid": "96b7faa3-85e0-42ba-b437-11e3f0d2979f",
+            "item": {
+              "name": "LOTIMO EYE DROP",
+              "company": "NEO VISION",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "260944",
+            "expiry": "2028-09",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 131.25,
+            "purchase_rate": 100,
+            "discount_percent": 2,
+            "gst_percent": 5,
+            "taxable_amount": 196,
+            "cgst": 4.9,
+            "sgst": 4.9,
+            "igst": 0,
+            "total_amount": 205.8
+          },
+          {
+            "item_sync_uuid": "1dd8f50b-26b8-44f5-8a3b-c6134c908279",
+            "item": {
+              "name": "LOTEMOL EYE DROPS",
+              "company": "",
+              "pack": "5ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "26E257B",
+            "expiry": "2028-07",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 150,
+            "purchase_rate": 114.29,
+            "discount_percent": 2,
+            "gst_percent": 5,
+            "taxable_amount": 224.01,
+            "cgst": 5.6,
+            "sgst": 5.6,
+            "igst": 0,
+            "total_amount": 235.21
+          }
+        ]
+      },
+      "created_at": "2026-12-31 15:00:28"
+    },
+    {
+      "sync_uuid": "086967b2-2b82-422c-b3bc-33390e6050f1",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47756",
+        "supplier": {
+          "name": "VISHVA ENTERPRISE",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "T12485",
+        "bill_date": "2026-12-30",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "Imported from VISHVA ENTERPRISE T12485.csv",
+        "subtotal": 3208.4,
+        "discount_amount": 0,
+        "cgst": 215.86,
+        "sgst": 215.86,
+        "igst": 0,
+        "round_off": -0.12,
+        "net_amount": 3640,
+        "items": [
+          {
+            "item_sync_uuid": "14f634be-73cf-4e09-ae6a-98919f46809e",
+            "item": {
+              "name": "SEBA DIAPERRASH CREAM 100ML",
+              "company": "USV",
+              "pack": "",
+              "gst_percent": 18,
+              "units_per_pack": 1
+            },
+            "batch_no": "01NEWMRP",
+            "expiry": "2028-12",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 699,
+            "purchase_rate": 493.66,
+            "discount_percent": 0,
+            "gst_percent": 18,
+            "taxable_amount": 987.32,
+            "cgst": 88.86,
+            "sgst": 88.86,
+            "igst": 0,
+            "total_amount": 1165.04
+          },
+          {
+            "item_sync_uuid": "10a3a699-218e-4edd-8dcc-0657bc9e2b2e",
+            "item": {
+              "name": "SEBA BABY MASSAGE OIL 150ML",
+              "company": "USV",
+              "pack": "",
+              "gst_percent": 18,
+              "units_per_pack": 1
+            },
+            "batch_no": "01NEWMRP",
+            "expiry": "2028-12",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 999,
+            "purchase_rate": 705.54,
+            "discount_percent": 0,
+            "gst_percent": 18,
+            "taxable_amount": 1411.08,
+            "cgst": 127,
+            "sgst": 127,
+            "igst": 0,
+            "total_amount": 1665.07
+          },
+          {
+            "item_sync_uuid": "269089ab-919f-428a-95b6-31a5e59c229d",
+            "item": {
+              "name": "GHAR FACEWASH 100ML",
+              "company": "NA",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "01NEWMRP",
+            "expiry": "2028-12",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 333,
+            "purchase_rate": 270,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 810,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 810
+          }
+        ]
+      },
+      "created_at": "2026-12-31 15:00:28"
+    },
+    {
+      "sync_uuid": "a3c187a9-1b24-42d4-8a12-a02081c0f3d8",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47757",
+        "supplier": {
+          "name": "KRISHNA PHARMA",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "40601",
+        "bill_date": "2026-12-30",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "Imported from krishna Pharma 40601.csv",
+        "subtotal": 366.1,
+        "discount_amount": 7.32,
+        "cgst": 32.29,
+        "sgst": 32.29,
+        "igst": 0,
+        "round_off": -0.36,
+        "net_amount": 423,
+        "items": [
+          {
+            "item_sync_uuid": "10572388-9f92-4fa2-84b4-e71d01840b64",
+            "item": {
+              "name": "OLIW MOISTURIZING CREAM 200GM",
+              "company": "BIOTE",
+              "pack": "200GM",
+              "gst_percent": 18,
+              "units_per_pack": 1
+            },
+            "batch_no": "BLS/007",
+            "expiry": "2029-09",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 270,
+            "purchase_rate": 183.05,
+            "discount_percent": 0,
+            "gst_percent": 18,
+            "taxable_amount": 358.78,
+            "cgst": 32.29,
+            "sgst": 32.29,
+            "igst": 0,
+            "total_amount": 423.36
+          }
+        ]
+      },
+      "created_at": "2026-12-31 15:00:28"
+    }
+  ]
+}
