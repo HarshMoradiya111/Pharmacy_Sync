@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798729942349-815ff4b4",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T15:12:22.349Z",
+  "changes": [
+    {
+      "sync_uuid": "14a4549a-f9f4-42af-a6f8-50d8f152606a",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321906",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 104.97,
+        "discount_amount": 20.4,
+        "cgst": 2.01,
+        "sgst": 2.01,
+        "igst": 0,
+        "round_off": 0.43,
+        "other_amount": 0,
+        "net_amount": 85,
+        "payment_mode": "cash",
+        "paid_amount": 85,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "4504557e-5ab5-476d-897e-2ac8e96ecd32",
+            "item": {
+              "name": "ETHAMCIP-500MG TAB",
+              "company": "CIPLA GENERIC",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 204
+            },
+            "batch_no": "CPL",
+            "expiry": "2028-02",
+            "qty_packs": 0,
+            "units_sold": 5,
+            "mrp": 204,
+            "sale_rate": 194.29,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 77.71,
+            "cgst": 1.94,
+            "sgst": 1.94,
+            "igst": 0,
+            "total_amount": 81.6
+          },
+          {
+            "item_sync_uuid": "c2a0383a-862e-47be-a58a-4b33cb74a04f",
+            "item": {
+              "name": "BRUFEN-200 MG TAB",
+              "company": "ABBOTT LABORATORIES",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 15,
+              "mrp": 11.34
+            },
+            "batch_no": "612777D7",
+            "expiry": "2026-12",
+            "qty_packs": 0,
+            "units_sold": 4,
+            "mrp": 11.12,
+            "sale_rate": 10.59,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 2.82,
+            "cgst": 0.07,
+            "sgst": 0.07,
+            "igst": 0,
+            "total_amount": 2.97
+          }
+        ]
+      },
+      "created_at": "2026-12-31 15:12:18"
+    }
+  ]
+}
