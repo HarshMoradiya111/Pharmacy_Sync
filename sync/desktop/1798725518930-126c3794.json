@@ -1,0 +1,133 @@
+{
+  "batch_id": "1798725518930-126c3794",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T13:58:38.931Z",
+  "changes": [
+    {
+      "sync_uuid": "5618d3b3-d70b-4dca-855d-aca965e52ce9",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321875",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 813.81,
+        "discount_amount": 162.76,
+        "cgst": 15.5,
+        "sgst": 15.5,
+        "igst": 0,
+        "round_off": -0.05,
+        "other_amount": 0,
+        "net_amount": 651,
+        "payment_mode": "cash",
+        "paid_amount": 651,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "8d8ee8b6-77f1-44e0-98d1-a4b073d61c89",
+            "item": {
+              "name": "BECUTE-2K PLUS CAP",
+              "company": "RAPROSS PHARMACEUTICALS (P) LTD.",
+              "pack": "10CAP",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 280.31
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-08",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 280.31,
+            "sale_rate": 266.96,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 213.57,
+            "cgst": 5.34,
+            "sgst": 5.34,
+            "igst": 0,
+            "total_amount": 224.25
+          },
+          {
+            "item_sync_uuid": "2ffe4dea-68e6-46e7-b2a2-4faebfe08adb",
+            "item": {
+              "name": "MYORIL MAX TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 208.3
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 208.3,
+            "sale_rate": 198.38,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 158.7,
+            "cgst": 3.97,
+            "sgst": 3.97,
+            "igst": 0,
+            "total_amount": 166.64
+          },
+          {
+            "item_sync_uuid": "ec909586-b5cf-48f0-ab77-5d8fd0cff507",
+            "item": {
+              "name": "TENLISON M 500 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 66.9
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-07",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 66.9,
+            "sale_rate": 63.71,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 152.91,
+            "cgst": 3.82,
+            "sgst": 3.82,
+            "igst": 0,
+            "total_amount": 160.56
+          },
+          {
+            "item_sync_uuid": "e60f7ed5-ea7a-4bcd-ab4a-985d69e65057",
+            "item": {
+              "name": "ROSUSON 10",
+              "company": "UNIS",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 41.5
+            },
+            "batch_no": "260911006",
+            "expiry": "2029-08",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 41.5,
+            "sale_rate": 39.52,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 94.86,
+            "cgst": 2.37,
+            "sgst": 2.37,
+            "igst": 0,
+            "total_amount": 99.6
+          }
+        ]
+      },
+      "created_at": "2026-12-31 13:58:36"
+    }
+  ]
+}
