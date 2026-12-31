@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798737537815-eb098b1b",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T17:18:57.815Z",
+  "changes": [
+    {
+      "sync_uuid": "97c07ed7-3168-4d54-9f72-1773ca35a02f",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321938",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 20,
+        "discount_amount": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 20,
+        "payment_mode": "cash",
+        "paid_amount": 20,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "d3b93ede-75bc-4249-8444-db215c5ca80c",
+            "item": {
+              "name": "COLGATE MAXFRESH LEMON 40GM",
+              "company": "COLGATE PALMOLIVE (INDIA) LTD.",
+              "pack": "40GM",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 20
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 20,
+            "sale_rate": 20,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 20,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 20
+          }
+        ]
+      },
+      "created_at": "2026-12-31 17:18:55"
+    }
+  ]
+}
