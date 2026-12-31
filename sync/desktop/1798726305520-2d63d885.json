@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798726305520-2d63d885",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T14:11:45.520Z",
+  "changes": [
+    {
+      "sync_uuid": "a31a5c18-bff1-40c6-8acf-4b76560a7262",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321882",
+        "customer": null,
+        "customer_name": "21",
+        "customer_phone": "9978353344",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 215.6,
+        "discount_amount": 43.12,
+        "cgst": 4.11,
+        "sgst": 4.11,
+        "igst": 0,
+        "round_off": -0.48,
+        "other_amount": 0,
+        "net_amount": 172,
+        "payment_mode": "cash",
+        "paid_amount": 172,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "fef4d6c0-3f04-46f7-8f9d-f3d3a81acad4",
+            "item": {
+              "name": "CRINA NCR 10MG TAB",
+              "company": "ALEMBIC LIMITED",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 215.6
+            },
+            "batch_no": "EY3417028",
+            "expiry": "2027-03",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 215.6,
+            "sale_rate": 205.33,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 164.27,
+            "cgst": 4.11,
+            "sgst": 4.11,
+            "igst": 0,
+            "total_amount": 172.48
+          }
+        ]
+      },
+      "created_at": "2026-12-31 14:11:45"
+    }
+  ]
+}
