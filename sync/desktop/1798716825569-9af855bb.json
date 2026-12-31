@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798716825569-9af855bb",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T11:33:45.569Z",
+  "changes": [
+    {
+      "sync_uuid": "4e08f09d-65da-4e65-98e5-5ea1e3f2f6c5",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321853",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 61.33,
+        "discount_amount": 0,
+        "cgst": 2.41,
+        "sgst": 2.41,
+        "igst": 0,
+        "round_off": -0.33,
+        "other_amount": 0,
+        "net_amount": 61,
+        "payment_mode": "cash",
+        "paid_amount": 61,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "6c63fec3-c403-4c61-8e97-aa70c58fe086",
+            "item": {
+              "name": "GAR COLOR 45 MRP 3 BB",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 45
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 45,
+            "sale_rate": 40.18,
+            "discount_percent": 0,
+            "gst_percent": 12,
+            "taxable_amount": 40.18,
+            "cgst": 2.41,
+            "sgst": 2.41,
+            "igst": 0,
+            "total_amount": 45
+          },
+          {
+            "item_sync_uuid": "4b11c91c-abd7-4826-ab37-1509c0f9e0f5",
+            "item": {
+              "name": "CLINIC PLUS POUCH",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 960,
+              "mrp": 16
+            },
+            "batch_no": "MRP-16",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 980,
+            "mrp": 16,
+            "sale_rate": 16,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 16.33,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 16.33
+          }
+        ]
+      },
+      "created_at": "2026-12-31 11:33:43"
+    }
+  ]
+}
