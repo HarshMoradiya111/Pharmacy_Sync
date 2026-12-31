@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798697669214-6e0ca307",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T06:14:29.215Z",
+  "changes": [
+    {
+      "sync_uuid": "96716b8e-137b-4906-80f6-ebb21094226a",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321840",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 149.58,
+        "discount_amount": 29.92,
+        "cgst": 2.85,
+        "sgst": 2.85,
+        "igst": 0,
+        "round_off": 0.34,
+        "other_amount": 0,
+        "net_amount": 120,
+        "payment_mode": "cash",
+        "paid_amount": 120,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "4e146635-3186-4cb2-82f8-21a20585ef9a",
+            "item": {
+              "name": "CTD-12.50MG TAB",
+              "company": "IPCA LAB.LTD.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 145.1
+            },
+            "batch_no": "DWL10408AS",
+            "expiry": "2028-11",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 149.58,
+            "sale_rate": 142.46,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 113.97,
+            "cgst": 2.85,
+            "sgst": 2.85,
+            "igst": 0,
+            "total_amount": 119.66
+          }
+        ]
+      },
+      "created_at": "2026-12-31 06:14:26"
+    }
+  ]
+}
