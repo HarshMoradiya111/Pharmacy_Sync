@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798721622650-727bc3be",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T12:53:42.650Z",
+  "changes": [
+    {
+      "sync_uuid": "104e77ce-bf65-4637-9dad-972793e530e3",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321865",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 385.59,
+        "discount_amount": 77.12,
+        "cgst": 7.34,
+        "sgst": 7.34,
+        "igst": 0,
+        "round_off": -0.47,
+        "other_amount": 0,
+        "net_amount": 308,
+        "payment_mode": "cash",
+        "paid_amount": 308,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "35f4911c-fbb9-4b64-926c-42755debab04",
+            "item": {
+              "name": "CHYMORAL-FORTE TAB",
+              "company": "ELDER PHARMA.LTD.",
+              "pack": "20 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 20,
+              "mrp": 514.12
+            },
+            "batch_no": "2KU6L016",
+            "expiry": "2027-01",
+            "qty_packs": 0,
+            "units_sold": 15,
+            "mrp": 514.12,
+            "sale_rate": 489.64,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 293.78,
+            "cgst": 7.34,
+            "sgst": 7.34,
+            "igst": 0,
+            "total_amount": 308.47
+          }
+        ]
+      },
+      "created_at": "2026-12-31 12:53:40"
+    }
+  ]
+}
