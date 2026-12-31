@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798692493333-36c2c103",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T04:48:13.333Z",
+  "changes": [
+    {
+      "sync_uuid": "1a07b900-9221-45e2-8be9-736218aa66a6",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321836",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 614.26,
+        "discount_amount": 122.85,
+        "cgst": 11.7,
+        "sgst": 11.7,
+        "igst": 0,
+        "round_off": -0.41,
+        "other_amount": 0,
+        "net_amount": 491,
+        "payment_mode": "cash",
+        "paid_amount": 491,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "140f3c0b-8147-43b6-8cb0-65b2d9e047b1",
+            "item": {
+              "name": "ZORYL-M 1 TAB",
+              "company": "INTAS PHRMACEUTICALS LTD",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 20,
+              "mrp": 253.13
+            },
+            "batch_no": "N2203763",
+            "expiry": "2028-04",
+            "qty_packs": 2,
+            "units_sold": 40,
+            "mrp": 253.13,
+            "sale_rate": 241.08,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 385.72,
+            "cgst": 9.64,
+            "sgst": 9.64,
+            "igst": 0,
+            "total_amount": 405.01
+          },
+          {
+            "item_sync_uuid": "e5a4dfc6-e630-455e-a8c2-d0c90ae92d73",
+            "item": {
+              "name": "ATORGIC GOLD 20",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 108
+            },
+            "batch_no": "DC1453",
+            "expiry": "2028-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 108,
+            "sale_rate": 102.86,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 82.29,
+            "cgst": 2.06,
+            "sgst": 2.06,
+            "igst": 0,
+            "total_amount": 86.4
+          }
+        ]
+      },
+      "created_at": "2026-12-31 04:48:10"
+    }
+  ]
+}
