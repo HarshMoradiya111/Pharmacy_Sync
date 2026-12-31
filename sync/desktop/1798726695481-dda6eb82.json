@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798726695481-dda6eb82",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T14:18:15.481Z",
+  "changes": [
+    {
+      "sync_uuid": "3179a28a-c774-43f5-b192-082f1fdc33d5",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321885",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 214,
+        "discount_amount": 14.8,
+        "cgst": 4.65,
+        "sgst": 4.65,
+        "igst": 0,
+        "round_off": -0.2,
+        "other_amount": 0,
+        "net_amount": 199,
+        "payment_mode": "cash",
+        "paid_amount": 199,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "20753541-31b7-4890-8052-8e834e923bb3",
+            "item": {
+              "name": "GLYCERIN I.P. 400GM",
+              "company": "GUJARAT PHARMA.",
+              "pack": "400GM",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 120
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 120,
+            "sale_rate": 120,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 114,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 114
+          },
+          {
+            "item_sync_uuid": "91d0f342-2c79-4b59-ae8c-dead05563248",
+            "item": {
+              "name": "EVISOL 400 CAP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 44
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-06",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 44,
+            "sale_rate": 41.9,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 33.52,
+            "cgst": 0.84,
+            "sgst": 0.84,
+            "igst": 0,
+            "total_amount": 35.2
+          },
+          {
+            "item_sync_uuid": "8c2608f9-d7ca-4008-bfbd-ec3696c4af53",
+            "item": {
+              "name": "V WASH PLUS 100ML",
+              "company": "GLENMARK GENERIC LTD",
+              "pack": "",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 215
+            },
+            "batch_no": "B229",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 50,
+            "sale_rate": 42.37,
+            "discount_percent": 0,
+            "gst_percent": 18,
+            "taxable_amount": 42.37,
+            "cgst": 3.81,
+            "sgst": 3.81,
+            "igst": 0,
+            "total_amount": 50
+          }
+        ]
+      },
+      "created_at": "2026-12-31 14:18:13"
+    }
+  ]
+}
