@@ -1,0 +1,133 @@
+{
+  "batch_id": "1798728250130-0027e3d2",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T14:44:10.130Z",
+  "changes": [
+    {
+      "sync_uuid": "d034f1bd-0266-42d5-a349-69b1752230f0",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321897",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 1742.12,
+        "discount_amount": 663.53,
+        "cgst": 25.68,
+        "sgst": 25.68,
+        "igst": 0,
+        "round_off": 0.41,
+        "other_amount": -485,
+        "net_amount": 594,
+        "payment_mode": "cash",
+        "paid_amount": 594,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "e26f6545-83a1-469d-86d3-79341297c656",
+            "item": {
+              "name": "DYTOR-PLUS-10 TAB",
+              "company": "CIPLA LTD",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 122.56
+            },
+            "batch_no": "SB21132",
+            "expiry": "2028-08",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 122.56,
+            "sale_rate": 116.72,
+            "discount_percent": 25,
+            "gst_percent": 5,
+            "taxable_amount": 175.09,
+            "cgst": 4.38,
+            "sgst": 4.38,
+            "igst": 0,
+            "total_amount": 183.84
+          },
+          {
+            "item_sync_uuid": "ce599fd3-4ed6-4879-a55e-0539aa1a8f1f",
+            "item": {
+              "name": "APISMART 5 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 304
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-08",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 304,
+            "sale_rate": 289.52,
+            "discount_percent": 50,
+            "gst_percent": 5,
+            "taxable_amount": 434.29,
+            "cgst": 10.86,
+            "sgst": 10.86,
+            "igst": 0,
+            "total_amount": 456
+          },
+          {
+            "item_sync_uuid": "0af6af35-8865-4acd-868e-0d546474fd26",
+            "item": {
+              "name": "TELMIRIDE-LNB 50 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 70
+            },
+            "batch_no": "301625006",
+            "expiry": "2027-11",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 70,
+            "sale_rate": 66.67,
+            "discount_percent": 25,
+            "gst_percent": 5,
+            "taxable_amount": 150,
+            "cgst": 3.75,
+            "sgst": 3.75,
+            "igst": 0,
+            "total_amount": 157.5
+          },
+          {
+            "item_sync_uuid": "eecc3c34-e8b7-45d4-8e18-bfbcabf05d7e",
+            "item": {
+              "name": "TELVAS 3D TAB",
+              "company": "ARIS",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 125
+            },
+            "batch_no": "SPG261119",
+            "expiry": "2028-06",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 125,
+            "sale_rate": 119.05,
+            "discount_percent": 25,
+            "gst_percent": 5,
+            "taxable_amount": 267.86,
+            "cgst": 6.7,
+            "sgst": 6.7,
+            "igst": 0,
+            "total_amount": 281.25
+          }
+        ]
+      },
+      "created_at": "2026-12-31 14:44:07"
+    }
+  ]
+}
