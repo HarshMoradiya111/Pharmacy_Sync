@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798718435877-8387d57a",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T12:00:35.877Z",
+  "changes": [
+    {
+      "sync_uuid": "ffa6f130-8d5a-4b1e-b776-4461022ecacf",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321856",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 159.5,
+        "discount_amount": 31.9,
+        "cgst": 3.04,
+        "sgst": 3.04,
+        "igst": 0,
+        "round_off": 0.4,
+        "other_amount": 0,
+        "net_amount": 128,
+        "payment_mode": "cash",
+        "paid_amount": 128,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "e59545cf-e15c-4a19-83fd-acb5a888675e",
+            "item": {
+              "name": "CTD 12.5 TAB",
+              "company": "IPCA",
+              "pack": "15TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 159.5
+            },
+            "batch_no": "DWL10236005AS",
+            "expiry": "2029-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 159.5,
+            "sale_rate": 151.9,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 121.52,
+            "cgst": 3.04,
+            "sgst": 3.04,
+            "igst": 0,
+            "total_amount": 127.6
+          }
+        ]
+      },
+      "created_at": "2026-12-31 12:00:33"
+    }
+  ]
+}
