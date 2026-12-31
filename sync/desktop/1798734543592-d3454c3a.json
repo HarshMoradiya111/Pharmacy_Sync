@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798734543592-d3454c3a",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T16:29:03.592Z",
+  "changes": [
+    {
+      "sync_uuid": "1e018f1a-fcea-40fe-8521-a437680156b1",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321925",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 103,
+        "discount_amount": 20.6,
+        "cgst": 1.96,
+        "sgst": 1.96,
+        "igst": 0,
+        "round_off": -0.4,
+        "other_amount": 0,
+        "net_amount": 82,
+        "payment_mode": "cash",
+        "paid_amount": 82,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "1b52f4be-fdb9-4b36-bb7d-822f9aab7b8b",
+            "item": {
+              "name": "ETOFORD-P TAB",
+              "company": "LEEF",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 103
+            },
+            "batch_no": "4376003",
+            "expiry": "2028-05",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 103,
+            "sale_rate": 98.1,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 78.48,
+            "cgst": 1.96,
+            "sgst": 1.96,
+            "igst": 0,
+            "total_amount": 82.4
+          }
+        ]
+      },
+      "created_at": "2026-12-31 16:29:00"
+    }
+  ]
+}
