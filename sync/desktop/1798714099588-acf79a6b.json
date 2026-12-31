@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798714099588-acf79a6b",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T10:48:19.588Z",
+  "changes": [
+    {
+      "sync_uuid": "3ff400ad-bf81-498f-a48f-16805520f938",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321847",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 830.52,
+        "discount_amount": 166.1,
+        "cgst": 15.82,
+        "sgst": 15.82,
+        "igst": 0,
+        "round_off": -0.42,
+        "other_amount": 0,
+        "net_amount": 664,
+        "payment_mode": "cash",
+        "paid_amount": 664,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "ad951a18-f8a1-4900-af11-187c5b415334",
+            "item": {
+              "name": "SITRIIS DM TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 125
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-05",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 125,
+            "sale_rate": 119.05,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 285.71,
+            "cgst": 7.14,
+            "sgst": 7.14,
+            "igst": 0,
+            "total_amount": 300
+          },
+          {
+            "item_sync_uuid": "30a323e6-193c-421f-b897-87d23d1cfaa5",
+            "item": {
+              "name": "DIEXOMET G2 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 75.92
+            },
+            "batch_no": "D112602F",
+            "expiry": "2028-05",
+            "qty_packs": 6,
+            "units_sold": 6,
+            "mrp": 75.92,
+            "sale_rate": 72.3,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 347.06,
+            "cgst": 8.68,
+            "sgst": 8.68,
+            "igst": 0,
+            "total_amount": 364.42
+          }
+        ]
+      },
+      "created_at": "2026-12-31 10:48:17"
+    }
+  ]
+}
