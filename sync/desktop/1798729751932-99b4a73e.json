@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798729751932-99b4a73e",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T15:09:11.932Z",
+  "changes": [
+    {
+      "sync_uuid": "eff630af-a4c3-471b-8e2c-8a45f3b10c05",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321905",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 161.48,
+        "discount_amount": 32.3,
+        "cgst": 5.66,
+        "sgst": 5.66,
+        "igst": 0,
+        "round_off": -0.18,
+        "other_amount": 0,
+        "net_amount": 129,
+        "payment_mode": "cash",
+        "paid_amount": 129,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "5ab6fb28-e7b4-45a9-8016-1c4c48dec73a",
+            "item": {
+              "name": "Telma 40",
+              "company": "GLP",
+              "pack": "10 Tablet",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 108.36
+            },
+            "batch_no": "18250512",
+            "expiry": "2028-09",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 108.36,
+            "sale_rate": 96.75,
+            "discount_percent": 20,
+            "gst_percent": 12,
+            "taxable_amount": 77.4,
+            "cgst": 4.64,
+            "sgst": 4.64,
+            "igst": 0,
+            "total_amount": 86.69
+          },
+          {
+            "item_sync_uuid": "3b848e42-212b-4d0c-8d8c-3b383e9f3862",
+            "item": {
+              "name": "X TOR 10 TAB",
+              "company": "IPCA LAB.LTD.",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 53.45
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-09",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 53.12,
+            "sale_rate": 50.59,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 40.47,
+            "cgst": 1.01,
+            "sgst": 1.01,
+            "igst": 0,
+            "total_amount": 42.5
+          }
+        ]
+      },
+      "created_at": "2026-12-31 15:09:09"
+    }
+  ]
+}
