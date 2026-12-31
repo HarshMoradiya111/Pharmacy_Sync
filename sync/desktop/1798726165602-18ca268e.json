@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798726165602-18ca268e",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T14:09:25.602Z",
+  "changes": [
+    {
+      "sync_uuid": "037d729b-9774-4dbc-ad20-cfc70fd4a375",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321880",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 292.5,
+        "discount_amount": 58.5,
+        "cgst": 5.57,
+        "sgst": 5.57,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 234,
+        "payment_mode": "cash",
+        "paid_amount": 234,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "69ba7dac-04e1-44bf-9c29-da955afe1396",
+            "item": {
+              "name": "ECO TEARS EYE DROPS",
+              "company": "INTAS ANDERE PHARMA",
+              "pack": "10ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 177.13
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-11",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 177.13,
+            "sale_rate": 168.7,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 134.96,
+            "cgst": 3.37,
+            "sgst": 3.37,
+            "igst": 0,
+            "total_amount": 141.7
+          },
+          {
+            "item_sync_uuid": "b55209e3-e1f3-43c8-aba7-ef36a549193e",
+            "item": {
+              "name": "COSCOPIN PEAD.SUSP",
+              "company": "BIOLOGICAL E.LTD.",
+              "pack": "50 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 115.37
+            },
+            "batch_no": "VTL4003",
+            "expiry": "2028-09",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 115.37,
+            "sale_rate": 109.88,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 87.9,
+            "cgst": 2.2,
+            "sgst": 2.2,
+            "igst": 0,
+            "total_amount": 92.3
+          }
+        ]
+      },
+      "created_at": "2026-12-31 14:09:23"
+    }
+  ]
+}
