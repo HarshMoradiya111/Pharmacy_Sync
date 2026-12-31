@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798735498555-b19dafc8",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T16:44:58.555Z",
+  "changes": [
+    {
+      "sync_uuid": "2ab1d81e-901c-4d95-84b8-e160c50dbf7d",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321931",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "9106780401",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 191.82,
+        "discount_amount": 38.36,
+        "cgst": 3.65,
+        "sgst": 3.65,
+        "igst": 0,
+        "round_off": -0.46,
+        "other_amount": 0,
+        "net_amount": 153,
+        "payment_mode": "cash",
+        "paid_amount": 153,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "8052a55f-18ab-46e2-b814-da61e7c8468d",
+            "item": {
+              "name": "NEPHTOR 10MG TAB",
+              "company": "SEPTA",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 63.94
+            },
+            "batch_no": "AOG02AKB",
+            "expiry": "2028-06",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 63.94,
+            "sale_rate": 60.9,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 146.15,
+            "cgst": 3.65,
+            "sgst": 3.65,
+            "igst": 0,
+            "total_amount": 153.46
+          }
+        ]
+      },
+      "created_at": "2026-12-31 16:44:56"
+    }
+  ]
+}
