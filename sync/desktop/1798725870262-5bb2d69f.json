@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798725870262-5bb2d69f",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T14:04:30.262Z",
+  "changes": [
+    {
+      "sync_uuid": "165e86a3-27c8-45dc-97ef-ad3400266b93",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321878",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 154.55,
+        "discount_amount": 30.91,
+        "cgst": 2.94,
+        "sgst": 2.94,
+        "igst": 0,
+        "round_off": 0.36,
+        "other_amount": 0,
+        "net_amount": 124,
+        "payment_mode": "cash",
+        "paid_amount": 124,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "d3b0d2d6-c838-4d10-a830-b8283d90b2fd",
+            "item": {
+              "name": "SKINSHINE CREAM 15GM",
+              "company": "CADILA PHARMACEUTICALS",
+              "pack": "15GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 154.55
+            },
+            "batch_no": "2",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 154.55,
+            "sale_rate": 147.19,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 117.75,
+            "cgst": 2.94,
+            "sgst": 2.94,
+            "igst": 0,
+            "total_amount": 123.64
+          }
+        ]
+      },
+      "created_at": "2026-12-31 14:04:28"
+    }
+  ]
+}
