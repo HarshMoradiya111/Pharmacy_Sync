@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798729601765-0a5c8d87",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T15:06:41.765Z",
+  "changes": [
+    {
+      "sync_uuid": "3f4b23a8-2a40-4900-818d-5c7c66f56488",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321904",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 838.76,
+        "discount_amount": 167.75,
+        "cgst": 15.98,
+        "sgst": 15.98,
+        "igst": 0,
+        "round_off": -0.01,
+        "other_amount": 0,
+        "net_amount": 671,
+        "payment_mode": "cash",
+        "paid_amount": 671,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "eee4be6e-4f36-4433-aa4a-20de4a881bff",
+            "item": {
+              "name": "ECOSPRIN-AV-150/20MG CAP",
+              "company": "USV LTD.",
+              "pack": "10CAP",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 78.6
+            },
+            "batch_no": "SPE24049 (73.45)",
+            "expiry": "2027-07",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 73.45,
+            "sale_rate": 69.95,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 111.92,
+            "cgst": 2.8,
+            "sgst": 2.8,
+            "igst": 0,
+            "total_amount": 117.52
+          },
+          {
+            "item_sync_uuid": "940b06ad-d111-4e05-9c04-87bd462025e2",
+            "item": {
+              "name": "TELTAN-AM 40",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 115.31
+            },
+            "batch_no": "TES601",
+            "expiry": "2028-01",
+            "qty_packs": 6,
+            "units_sold": 6,
+            "mrp": 115.31,
+            "sale_rate": 109.82,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 527.13,
+            "cgst": 13.18,
+            "sgst": 13.18,
+            "igst": 0,
+            "total_amount": 553.49
+          }
+        ]
+      },
+      "created_at": "2026-12-31 15:06:39"
+    }
+  ]
+}
