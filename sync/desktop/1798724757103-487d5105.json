@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798724757103-487d5105",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T13:45:57.103Z",
+  "changes": [
+    {
+      "sync_uuid": "d2954fb5-80e6-42d4-b8dc-943e49d20e4f",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321872",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 116.71,
+        "discount_amount": 23.34,
+        "cgst": 2.22,
+        "sgst": 2.22,
+        "igst": 0,
+        "round_off": -0.37,
+        "other_amount": 0,
+        "net_amount": 93,
+        "payment_mode": "cash",
+        "paid_amount": 93,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "166c0bb5-b9db-4a66-b94d-d498121df4eb",
+            "item": {
+              "name": "DOLOGEL CT CREAM",
+              "company": "DR R",
+              "pack": "10GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 116.71
+            },
+            "batch_no": "V260516",
+            "expiry": "2028-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 116.71,
+            "sale_rate": 111.15,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 88.92,
+            "cgst": 2.22,
+            "sgst": 2.22,
+            "igst": 0,
+            "total_amount": 93.37
+          }
+        ]
+      },
+      "created_at": "2026-12-31 13:45:53"
+    }
+  ]
+}
