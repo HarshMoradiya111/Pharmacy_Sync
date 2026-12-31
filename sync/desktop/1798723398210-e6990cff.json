@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798723398210-e6990cff",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T13:23:18.210Z",
+  "changes": [
+    {
+      "sync_uuid": "98a21227-e5cb-426d-9947-1f5fe9f9656c",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321869",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 208.63,
+        "discount_amount": 31.53,
+        "cgst": 2.68,
+        "sgst": 2.68,
+        "igst": 0,
+        "round_off": -0.1,
+        "other_amount": 0,
+        "net_amount": 177,
+        "payment_mode": "cash",
+        "paid_amount": 177,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "3833d210-3e65-4996-8cf4-f09f3b68b7e7",
+            "item": {
+              "name": "DESOSOFT CREAM",
+              "company": "KLM PHARMA. LTD.",
+              "pack": "1TUBE",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 140.63
+            },
+            "batch_no": "BJ312",
+            "expiry": "2028-05",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 140.63,
+            "sale_rate": 133.93,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 107.15,
+            "cgst": 2.68,
+            "sgst": 2.68,
+            "igst": 0,
+            "total_amount": 112.5
+          },
+          {
+            "item_sync_uuid": "7368794f-d1e1-4bb4-a5ba-ac9d0e98a2fd",
+            "item": {
+              "name": "PARACHUTE 6 ML",
+              "company": "MARICO INDUSTRIES LTD.",
+              "pack": "6 ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 65
+            },
+            "batch_no": "MRP-68",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 68,
+            "sale_rate": 68,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 64.6,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 64.6
+          }
+        ]
+      },
+      "created_at": "2026-12-31 13:23:16"
+    }
+  ]
+}
