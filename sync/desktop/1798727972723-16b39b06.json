@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798727972723-16b39b06",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T14:39:32.723Z",
+  "changes": [
+    {
+      "sync_uuid": "2a39da70-2f44-405a-bc3a-fe30505aa46e",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321895",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 329.05,
+        "discount_amount": 65.81,
+        "cgst": 6.27,
+        "sgst": 6.27,
+        "igst": 0,
+        "round_off": -0.24,
+        "other_amount": 0,
+        "net_amount": 263,
+        "payment_mode": "cash",
+        "paid_amount": 263,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "600a9b18-6c93-4023-a31c-509c746b1af1",
+            "item": {
+              "name": "GLUFORMIN G2 FORTE TAB",
+              "company": "ABB",
+              "pack": "15TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 329.05
+            },
+            "batch_no": "AJM0178",
+            "expiry": "2028-08",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 329.05,
+            "sale_rate": 313.38,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 250.7,
+            "cgst": 6.27,
+            "sgst": 6.27,
+            "igst": 0,
+            "total_amount": 263.24
+          }
+        ]
+      },
+      "created_at": "2026-12-31 14:39:30"
+    }
+  ]
+}
