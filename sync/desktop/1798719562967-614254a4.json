@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798719562967-614254a4",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T12:19:22.968Z",
+  "changes": [
+    {
+      "sync_uuid": "bb5e36e1-febe-48cf-a449-4e168e744d74",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321860",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 762,
+        "discount_amount": 59.05,
+        "cgst": 32.46,
+        "sgst": 32.46,
+        "igst": 0,
+        "round_off": 0.05,
+        "other_amount": 0,
+        "net_amount": 703,
+        "payment_mode": "cash",
+        "paid_amount": 703,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "2dec3963-bdd3-4b8a-9658-c78406af9107",
+            "item": {
+              "name": "BOURNVITA POWDER ( ZAR ) 500",
+              "company": "B-TEX OINT.MFG.CO.",
+              "pack": "500 GM",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 263
+            },
+            "batch_no": "MRP-263",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 263,
+            "sale_rate": 263,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 249.85,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 249.85
+          },
+          {
+            "item_sync_uuid": "3569e300-dd9f-4569-b6a7-aeabdfa746e4",
+            "item": {
+              "name": "JAKHME RUZ 20GM",
+              "company": "BHAWSHAR CHEMICALS PVT. LTD.",
+              "pack": "20GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 40
+            },
+            "batch_no": "MRP-40",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 40,
+            "sale_rate": 38.1,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 38.1,
+            "cgst": 0.95,
+            "sgst": 0.95,
+            "igst": 0,
+            "total_amount": 40
+          },
+          {
+            "item_sync_uuid": "7b2dd14e-0b73-4f04-936d-d3a9c2c51408",
+            "item": {
+              "name": "CETAPHIL GENTLE CLEANSER LOTION",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 459
+            },
+            "batch_no": "0001",
+            "expiry": "2029-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 459,
+            "sale_rate": 388.98,
+            "discount_percent": 10,
+            "gst_percent": 18,
+            "taxable_amount": 350.08,
+            "cgst": 31.51,
+            "sgst": 31.51,
+            "igst": 0,
+            "total_amount": 413.1
+          }
+        ]
+      },
+      "created_at": "2026-12-31 12:19:20"
+    }
+  ]
+}
