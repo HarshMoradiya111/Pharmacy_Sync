@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798730783576-b34270b2",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T15:26:23.576Z",
+  "changes": [
+    {
+      "sync_uuid": "bb3f1336-f4de-4346-8703-10fd875544b7",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321912",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 287.2,
+        "discount_amount": 57.44,
+        "cgst": 5.47,
+        "sgst": 5.47,
+        "igst": 0,
+        "round_off": 0.24,
+        "other_amount": 0,
+        "net_amount": 230,
+        "payment_mode": "cash",
+        "paid_amount": 230,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "d3490a05-5fa4-4658-8cb1-36ba28807db1",
+            "item": {
+              "name": "ECOSPRIN AV 75/20 DP",
+              "company": "USV",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 71.8
+            },
+            "batch_no": "28029021",
+            "expiry": "2028-02",
+            "qty_packs": 4,
+            "units_sold": 4,
+            "mrp": 71.8,
+            "sale_rate": 68.38,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 218.82,
+            "cgst": 5.47,
+            "sgst": 5.47,
+            "igst": 0,
+            "total_amount": 229.76
+          }
+        ]
+      },
+      "created_at": "2026-12-31 15:26:21"
+    }
+  ]
+}
