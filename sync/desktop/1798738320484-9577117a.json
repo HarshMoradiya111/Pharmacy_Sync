@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798738320484-9577117a",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T17:32:00.484Z",
+  "changes": [
+    {
+      "sync_uuid": "2ba5b256-9bb7-4515-8c2c-78e154f422d9",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321941",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 539,
+        "discount_amount": 26.95,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": -0.05,
+        "other_amount": 0,
+        "net_amount": 512,
+        "payment_mode": "cash",
+        "paid_amount": 512,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "8eadf9f5-d01f-4c19-92be-6988beb510ae",
+            "item": {
+              "name": "LOREAL CONDITIONER 175 ML",
+              "company": "A ROY & CO.",
+              "pack": "175 ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 549
+            },
+            "batch_no": "123 (239)",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 239,
+            "sale_rate": 239,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 227.05,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 227.05
+          },
+          {
+            "item_sync_uuid": "3780d904-e130-4398-b10e-f01ce7778bae",
+            "item": {
+              "name": "MANFORCE CONDOM 10PC",
+              "company": "MANKIND PHARMACEUTICALS",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 99
+            },
+            "batch_no": "MRP-300",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 300,
+            "sale_rate": 300,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 285,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 285
+          }
+        ]
+      },
+      "created_at": "2026-12-31 17:31:58"
+    }
+  ]
+}
