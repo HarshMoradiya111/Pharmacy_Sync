@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798740486105-cd9b18fe",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T18:08:06.105Z",
+  "changes": [
+    {
+      "sync_uuid": "fc15adfa-42ec-499b-a767-7c036d5a0672",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321944",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 493,
+        "discount_amount": 98.6,
+        "cgst": 9.39,
+        "sgst": 9.39,
+        "igst": 0,
+        "round_off": -0.4,
+        "other_amount": 0,
+        "net_amount": 394,
+        "payment_mode": "cash",
+        "paid_amount": 394,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "3843607b-060b-4f1f-b97d-5b848a8394d5",
+            "item": {
+              "name": "ALLEGRA NASAL DROP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 493
+            },
+            "batch_no": "2412085",
+            "expiry": "2028-07",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 493,
+            "sale_rate": 469.52,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 375.62,
+            "cgst": 9.39,
+            "sgst": 9.39,
+            "igst": 0,
+            "total_amount": 394.4
+          }
+        ]
+      },
+      "created_at": "2026-12-31 18:08:03"
+    }
+  ]
+}
