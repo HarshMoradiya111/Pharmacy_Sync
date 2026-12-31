@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798720273186-b87b1562",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T12:31:13.186Z",
+  "changes": [
+    {
+      "sync_uuid": "504117e5-19e0-43b5-bc37-079f38aeefe9",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321861",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 219.76,
+        "discount_amount": 43.95,
+        "cgst": 4.19,
+        "sgst": 4.19,
+        "igst": 0,
+        "round_off": 0.19,
+        "other_amount": 0,
+        "net_amount": 176,
+        "payment_mode": "cash",
+        "paid_amount": 176,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "724bcbbe-2086-4efb-be40-ccac5c79dad2",
+            "item": {
+              "name": "BACLOF-10MG TAB",
+              "company": "INTAS PHRMACEUTICALS LTD",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 109.88
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-01",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 109.88,
+            "sale_rate": 104.65,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 167.44,
+            "cgst": 4.19,
+            "sgst": 4.19,
+            "igst": 0,
+            "total_amount": 175.81
+          }
+        ]
+      },
+      "created_at": "2026-12-31 12:31:12"
+    }
+  ]
+}
