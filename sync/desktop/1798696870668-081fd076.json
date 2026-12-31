@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798696870668-081fd076",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T06:01:10.669Z",
+  "changes": [
+    {
+      "sync_uuid": "1a07b900-9221-45e2-8be9-736218aa66a6",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321836",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 612.73,
+        "discount_amount": 122.55,
+        "cgst": 11.67,
+        "sgst": 11.67,
+        "igst": 0,
+        "round_off": -0.18,
+        "other_amount": 0,
+        "net_amount": 490,
+        "payment_mode": "cash",
+        "paid_amount": 490,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "140f3c0b-8147-43b6-8cb0-65b2d9e047b1",
+            "item": {
+              "name": "ZORYL-M 1 TAB",
+              "company": "INTAS PHRMACEUTICALS LTD",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 20,
+              "mrp": 253.13
+            },
+            "batch_no": "N2203763",
+            "expiry": "2028-04",
+            "qty_packs": 2,
+            "units_sold": 40,
+            "mrp": 253.13,
+            "sale_rate": 241.08,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 385.72,
+            "cgst": 9.64,
+            "sgst": 9.64,
+            "igst": 0,
+            "total_amount": 405.01
+          },
+          {
+            "item_sync_uuid": "d19f4889-74a1-411e-87af-4722c6ddee7e",
+            "item": {
+              "name": "TELMA-40MG TAB",
+              "company": "GLENMARK PHARMA.LTD.",
+              "pack": "15 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 108.36
+            },
+            "batch_no": "18211022",
+            "expiry": "2027-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 106.47,
+            "sale_rate": 101.4,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 81.12,
+            "cgst": 2.03,
+            "sgst": 2.03,
+            "igst": 0,
+            "total_amount": 85.18
+          }
+        ]
+      },
+      "created_at": "2026-12-31 06:01:08"
+    }
+  ]
+}
