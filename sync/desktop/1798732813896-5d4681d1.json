@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798732813896-5d4681d1",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T16:00:13.896Z",
+  "changes": [
+    {
+      "sync_uuid": "8a436abf-02ee-41bd-af07-4858da8ebb21",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321922",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 45,
+        "discount_amount": 2.25,
+        "cgst": 1.02,
+        "sgst": 1.02,
+        "igst": 0,
+        "round_off": 0.25,
+        "other_amount": 0,
+        "net_amount": 43,
+        "payment_mode": "cash",
+        "paid_amount": 43,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "bedca5dd-07a4-45a5-a55c-b705d2b316f2",
+            "item": {
+              "name": "SHREEJEE-HONEY 50GM",
+              "company": "SHREEJI FORMULATION",
+              "pack": "50GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 45
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 45,
+            "sale_rate": 42.86,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 40.71,
+            "cgst": 1.02,
+            "sgst": 1.02,
+            "igst": 0,
+            "total_amount": 42.75
+          }
+        ]
+      },
+      "created_at": "2026-12-31 16:00:11"
+    }
+  ]
+}
