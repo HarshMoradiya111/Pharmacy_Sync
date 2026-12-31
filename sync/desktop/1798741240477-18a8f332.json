@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798741240477-18a8f332",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T18:20:40.477Z",
+  "changes": [
+    {
+      "sync_uuid": "004f6205-453b-4563-bb99-7ac6b37d791f",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321947",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 199,
+        "discount_amount": 9.95,
+        "cgst": 4.5,
+        "sgst": 4.5,
+        "igst": 0,
+        "round_off": -0.05,
+        "other_amount": 0,
+        "net_amount": 189,
+        "payment_mode": "cash",
+        "paid_amount": 189,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "5f0c3f0a-b6b8-4f10-848d-37e40b0c005e",
+            "item": {
+              "name": "PIMPLE PACH",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 199
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 199,
+            "sale_rate": 189.52,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 180.05,
+            "cgst": 4.5,
+            "sgst": 4.5,
+            "igst": 0,
+            "total_amount": 189.05
+          }
+        ]
+      },
+      "created_at": "2026-12-31 18:20:36"
+    }
+  ]
+}
