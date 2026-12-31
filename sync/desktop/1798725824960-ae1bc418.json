@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798725824960-ae1bc418",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T14:03:44.960Z",
+  "changes": [
+    {
+      "sync_uuid": "772e7303-1471-43de-a49d-4675191a9954",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321877",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 961.98,
+        "discount_amount": 145.9,
+        "cgst": 34.88,
+        "sgst": 34.88,
+        "igst": 0,
+        "round_off": -0.08,
+        "other_amount": 0,
+        "net_amount": 816,
+        "payment_mode": "cash",
+        "paid_amount": 816,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "246b9f30-5239-41fd-99a4-958e917d4d19",
+            "item": {
+              "name": "LANTUS-CARTRIDGES",
+              "company": "AVENTIS PHARMA LTD",
+              "pack": "3ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 651.98
+            },
+            "batch_no": "5FA479A",
+            "expiry": "2028-03",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 651.98,
+            "sale_rate": 651.98,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 496.75,
+            "cgst": 12.42,
+            "sgst": 12.42,
+            "igst": 0,
+            "total_amount": 521.58
+          },
+          {
+            "item_sync_uuid": "49e1213f-6071-4ccd-82db-fec7863d772b",
+            "item": {
+              "name": "NIVEA CREAM 200ML",
+              "company": "NIVEA INDIA PVT. LTD.",
+              "pack": "200ML",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 310
+            },
+            "batch_no": "MRP-310",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 310,
+            "sale_rate": 262.71,
+            "discount_percent": 5,
+            "gst_percent": 18,
+            "taxable_amount": 249.58,
+            "cgst": 22.46,
+            "sgst": 22.46,
+            "igst": 0,
+            "total_amount": 294.5
+          }
+        ]
+      },
+      "created_at": "2026-12-31 14:03:43"
+    }
+  ]
+}
