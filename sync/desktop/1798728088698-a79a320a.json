@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798728088698-a79a320a",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T14:41:28.698Z",
+  "changes": [
+    {
+      "sync_uuid": "12055a7c-4b6d-4d93-be07-1d208f1bb6e2",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321896",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 117.13,
+        "discount_amount": 13.43,
+        "cgst": 1.28,
+        "sgst": 1.28,
+        "igst": 0,
+        "round_off": 0.3,
+        "other_amount": 0,
+        "net_amount": 104,
+        "payment_mode": "cash",
+        "paid_amount": 104,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "3f09415a-7cc7-44bc-9747-349c93ce1fa9",
+            "item": {
+              "name": "NICIP PLUS TAB",
+              "company": "CIPLA GENERIC",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 67.13
+            },
+            "batch_no": "L780370",
+            "expiry": "2029-02",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 67.13,
+            "sale_rate": 63.93,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 51.15,
+            "cgst": 1.28,
+            "sgst": 1.28,
+            "igst": 0,
+            "total_amount": 53.7
+          },
+          {
+            "item_sync_uuid": "340cb0b6-9d13-4d01-8699-47e463c58563",
+            "item": {
+              "name": "GUM PED",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 50
+            },
+            "batch_no": "123 (50)",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 50,
+            "sale_rate": 50,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 50,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 50
+          }
+        ]
+      },
+      "created_at": "2026-12-31 14:41:25"
+    }
+  ]
+}
