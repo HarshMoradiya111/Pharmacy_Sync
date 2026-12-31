@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798723239068-a566a8b0",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T13:20:39.068Z",
+  "changes": [
+    {
+      "sync_uuid": "3a70a43f-6edb-4a1a-b688-5ffb97c59fa3",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321868",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 233,
+        "discount_amount": 11.65,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": -0.35,
+        "other_amount": 0,
+        "net_amount": 221,
+        "payment_mode": "cash",
+        "paid_amount": 221,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "9fa5a881-fb3e-440b-a8ea-3eed79b3dc3b",
+            "item": {
+              "name": "MOTHER MED ROLLONE",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 233
+            },
+            "batch_no": "MRP-233",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 233,
+            "sale_rate": 233,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 221.35,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 221.35
+          }
+        ]
+      },
+      "created_at": "2026-12-31 13:20:35"
+    }
+  ]
+}
