@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798735966617-77177ac0",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T16:52:46.617Z",
+  "changes": [
+    {
+      "sync_uuid": "725da6aa-f6a7-49f6-b080-a53d319543f9",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321932",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 700,
+        "discount_amount": 140,
+        "cgst": 13.33,
+        "sgst": 13.33,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 560,
+        "payment_mode": "cash",
+        "paid_amount": 560,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "0ea03f7c-f29a-4ee9-a30a-fd23dbb9b873",
+            "item": {
+              "name": "GABANYL NT 400 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 175
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-07",
+            "qty_packs": 4,
+            "units_sold": 4,
+            "mrp": 175,
+            "sale_rate": 166.67,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 533.33,
+            "cgst": 13.33,
+            "sgst": 13.33,
+            "igst": 0,
+            "total_amount": 560
+          }
+        ]
+      },
+      "created_at": "2026-12-31 16:52:43"
+    }
+  ]
+}
