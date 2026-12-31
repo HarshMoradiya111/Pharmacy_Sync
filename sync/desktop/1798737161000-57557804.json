@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798737161000-57557804",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T17:12:41.000Z",
+  "changes": [
+    {
+      "sync_uuid": "c70a1300-8aab-46e9-a977-02397a7fd0d1",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321935",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 226.56,
+        "discount_amount": 26.11,
+        "cgst": 8.39,
+        "sgst": 8.39,
+        "igst": 0,
+        "round_off": -0.45,
+        "other_amount": 0,
+        "net_amount": 200,
+        "payment_mode": "cash",
+        "paid_amount": 200,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "5e6ce621-5452-4361-a187-6b626db08c48",
+            "item": {
+              "name": "SPASMONIL DROP",
+              "company": "CIPLA GENERIC",
+              "pack": "10 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 49.28
+            },
+            "batch_no": "K170038",
+            "expiry": "2028-02",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 49.28,
+            "sale_rate": 46.93,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 75.09,
+            "cgst": 1.88,
+            "sgst": 1.88,
+            "igst": 0,
+            "total_amount": 78.85
+          },
+          {
+            "item_sync_uuid": "d40784f4-097a-4fcf-b793-c9a6cc4914d7",
+            "item": {
+              "name": "VICKS BABY 25 G",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 128
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 128,
+            "sale_rate": 114.29,
+            "discount_percent": 5,
+            "gst_percent": 12,
+            "taxable_amount": 108.57,
+            "cgst": 6.51,
+            "sgst": 6.51,
+            "igst": 0,
+            "total_amount": 121.6
+          }
+        ]
+      },
+      "created_at": "2026-12-31 17:12:38"
+    }
+  ]
+}
