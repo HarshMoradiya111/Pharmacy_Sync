@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798720282410-a951dbf6",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T12:31:22.410Z",
+  "changes": [
+    {
+      "sync_uuid": "62bcd1fa-2166-4c09-ab9f-7c1747533c66",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321862",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 381.5,
+        "discount_amount": 76.3,
+        "cgst": 7.27,
+        "sgst": 7.27,
+        "igst": 0,
+        "round_off": -0.2,
+        "other_amount": 0,
+        "net_amount": 305,
+        "payment_mode": "cash",
+        "paid_amount": 305,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "18e396a0-4266-4199-a16a-47003cb44340",
+            "item": {
+              "name": "GLUCORYL-MV2 TAB",
+              "company": "ALKEM LAB.LTD.",
+              "pack": "15TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 381.5
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-03",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 381.5,
+            "sale_rate": 363.33,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 290.67,
+            "cgst": 7.27,
+            "sgst": 7.27,
+            "igst": 0,
+            "total_amount": 305.2
+          }
+        ]
+      },
+      "created_at": "2026-12-31 12:31:19"
+    }
+  ]
+}
