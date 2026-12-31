@@ -1,0 +1,157 @@
+{
+  "batch_id": "1798697537611-ebd0ad6f",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T06:12:17.612Z",
+  "changes": [
+    {
+      "sync_uuid": "33555633-203e-4dd6-8711-c672061b2540",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321839",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 196,
+        "discount_amount": 3,
+        "cgst": 5.48,
+        "sgst": 5.48,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 193,
+        "payment_mode": "cash",
+        "paid_amount": 193,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "bef82518-d985-4f21-9c72-a5961bdf7c43",
+            "item": {
+              "name": "CLOSE UP PASTE RED 40GM",
+              "company": "HINDUSTAN UNILEVER LTD.",
+              "pack": "40 GM",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 20
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 20,
+            "sale_rate": 20,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 20,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 20
+          },
+          {
+            "item_sync_uuid": "5ee668fa-2ea1-4022-b385-a8b1303549fb",
+            "item": {
+              "name": "SUNSILK BLACK SHAMP.180ML",
+              "company": "HINDUSTAN UNILEVER LTD.",
+              "pack": "180ML",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 54
+            },
+            "batch_no": "MRP-54",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 54,
+            "sale_rate": 45.76,
+            "discount_percent": 0,
+            "gst_percent": 18,
+            "taxable_amount": 45.76,
+            "cgst": 4.12,
+            "sgst": 4.12,
+            "igst": 0,
+            "total_amount": 54
+          },
+          {
+            "item_sync_uuid": "6543c81a-740b-41af-9d93-3d902bc08f8f",
+            "item": {
+              "name": "SUNSILK POUCH",
+              "company": "A. SAJ AGRICARE PVT. LTD.",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 16,
+              "mrp": 16
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 0,
+            "units_sold": 14,
+            "mrp": 16,
+            "sale_rate": 16,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 14,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 14
+          },
+          {
+            "item_sync_uuid": "219d7187-e780-4f33-a0da-369b7636df0d",
+            "item": {
+              "name": "VICKS VAPORUB 10GM",
+              "company": "PROCTER & GEMBLE LTD.",
+              "pack": "10GM",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 48
+            },
+            "batch_no": "123",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 48,
+            "sale_rate": 48,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 48,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 48
+          },
+          {
+            "item_sync_uuid": "99f205ec-20ca-4827-a3b5-6ac361d8d2ff",
+            "item": {
+              "name": "WINTER CARE COLD CREAM",
+              "company": "LEKME LTD.",
+              "pack": "25 GM.",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 60
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 60,
+            "sale_rate": 57.14,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 54.29,
+            "cgst": 1.36,
+            "sgst": 1.36,
+            "igst": 0,
+            "total_amount": 57
+          }
+        ]
+      },
+      "created_at": "2026-12-31 06:12:15"
+    }
+  ]
+}
