@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798731271611-5d49df8f",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T15:34:31.611Z",
+  "changes": [
+    {
+      "sync_uuid": "01393551-5f77-4635-a356-14f085bcc31b",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321914",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 180,
+        "discount_amount": 36,
+        "cgst": 3.43,
+        "sgst": 3.43,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 144,
+        "payment_mode": "cash",
+        "paid_amount": 144,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "d139a5d3-1777-4372-ac4d-5fecb583bd22",
+            "item": {
+              "name": "TRAMAFLAM TAB",
+              "company": "SKYMAX LABORATORIES PVT.LTD",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 90
+            },
+            "batch_no": "TR25D059",
+            "expiry": "2029-04",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 90,
+            "sale_rate": 85.71,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 137.14,
+            "cgst": 3.43,
+            "sgst": 3.43,
+            "igst": 0,
+            "total_amount": 144
+          }
+        ]
+      },
+      "created_at": "2026-12-31 15:34:29"
+    }
+  ]
+}
