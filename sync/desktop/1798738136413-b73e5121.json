@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798738136413-b73e5121",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T17:28:56.413Z",
+  "changes": [
+    {
+      "sync_uuid": "c4300dbf-053d-42c8-af17-8f1c716f4604",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321939",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 92.09,
+        "discount_amount": 18.42,
+        "cgst": 1.75,
+        "sgst": 1.75,
+        "igst": 0,
+        "round_off": 0.33,
+        "other_amount": 0,
+        "net_amount": 74,
+        "payment_mode": "cash",
+        "paid_amount": 74,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "0f04f200-69bb-46a4-8cac-d3684393992d",
+            "item": {
+              "name": "EMESET 8MG TAB",
+              "company": "CIPLA LTD",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 101.47
+            },
+            "batch_no": "4SN0558",
+            "expiry": "2027-02",
+            "qty_packs": 0,
+            "units_sold": 5,
+            "mrp": 95.13,
+            "sale_rate": 90.6,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 36.24,
+            "cgst": 0.91,
+            "sgst": 0.91,
+            "igst": 0,
+            "total_amount": 38.05
+          },
+          {
+            "item_sync_uuid": "8c28c28a-3b25-4352-ab6f-b9dcdeb564d1",
+            "item": {
+              "name": "ORS (ORANGE)",
+              "company": "AYURVEDIC CONCEPT",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 21.82
+            },
+            "batch_no": "OB18001 (22.26)",
+            "expiry": "2028-04",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 22.26,
+            "sale_rate": 21.2,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 33.92,
+            "cgst": 0.85,
+            "sgst": 0.85,
+            "igst": 0,
+            "total_amount": 35.62
+          }
+        ]
+      },
+      "created_at": "2026-12-31 17:28:53"
+    }
+  ]
+}
