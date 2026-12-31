@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798729462520-3c18f04d",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T15:04:22.521Z",
+  "changes": [
+    {
+      "sync_uuid": "2e871d78-47d8-4015-b879-1d9651e267fb",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321903",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 255,
+        "discount_amount": 51,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 204,
+        "payment_mode": "cash",
+        "paid_amount": 204,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "4fcd2f44-f5c2-486e-83fa-c2bd4de31713",
+            "item": {
+              "name": "ORTHO NIL POWDER",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 17
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 15,
+            "units_sold": 15,
+            "mrp": 17,
+            "sale_rate": 17,
+            "discount_percent": 20,
+            "gst_percent": 0,
+            "taxable_amount": 204,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 204
+          }
+        ]
+      },
+      "created_at": "2026-12-31 15:04:20"
+    }
+  ]
+}
