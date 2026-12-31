@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798702364253-d7e26d01",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T07:32:44.254Z",
+  "changes": [
+    {
+      "sync_uuid": "dbc88546-b5c8-47f4-a855-47110efd0761",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321844",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 160,
+        "discount_amount": 32,
+        "cgst": 3.05,
+        "sgst": 3.05,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 128,
+        "payment_mode": "cash",
+        "paid_amount": 128,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "ea51c0e3-d484-4619-9a2c-11b63e3922e7",
+            "item": {
+              "name": "CALOFT-P SYP",
+              "company": "ALINOI",
+              "pack": "200ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 160
+            },
+            "batch_no": "YN-66055",
+            "expiry": "2027-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 160,
+            "sale_rate": 152.38,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 121.9,
+            "cgst": 3.05,
+            "sgst": 3.05,
+            "igst": 0,
+            "total_amount": 128
+          }
+        ]
+      },
+      "created_at": "2026-12-31 07:32:41"
+    }
+  ]
+}
