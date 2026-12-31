@@ -1,0 +1,133 @@
+{
+  "batch_id": "1798696998684-2679a006",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T06:03:18.684Z",
+  "changes": [
+    {
+      "sync_uuid": "c4a4fd74-f6cc-4141-8fd8-ef42f9f7a228",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321837",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 359.12,
+        "discount_amount": 56.82,
+        "cgst": 7.2,
+        "sgst": 7.2,
+        "igst": 0,
+        "round_off": -0.3,
+        "other_amount": 0,
+        "net_amount": 302,
+        "payment_mode": "cash",
+        "paid_amount": 302,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "20a43944-993a-4262-a999-1f6ea002463b",
+            "item": {
+              "name": "ORANGE CS JUNIOR SYP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 70.31
+            },
+            "batch_no": "AN25032",
+            "expiry": "2027-08",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 75,
+            "sale_rate": 71.43,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 71.43,
+            "cgst": 1.79,
+            "sgst": 1.79,
+            "igst": 0,
+            "total_amount": 75
+          },
+          {
+            "item_sync_uuid": "d6e23590-b031-4e9a-92ae-5de46b4a25d3",
+            "item": {
+              "name": "OTRIVIN ADULT FAST RELIEF",
+              "company": "GLA",
+              "pack": "10ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 132.86
+            },
+            "batch_no": "PX6156",
+            "expiry": "2029-09",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 132.86,
+            "sale_rate": 126.53,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 101.23,
+            "cgst": 2.53,
+            "sgst": 2.53,
+            "igst": 0,
+            "total_amount": 106.29
+          },
+          {
+            "item_sync_uuid": "7ad42370-bc4c-4650-81d8-fde86059caeb",
+            "item": {
+              "name": "AZEE 500 TAB",
+              "company": "CIPLA",
+              "pack": "1X5-TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 126.71
+            },
+            "batch_no": "6SA2407",
+            "expiry": "2029-09",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 126.71,
+            "sale_rate": 120.68,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 96.54,
+            "cgst": 2.41,
+            "sgst": 2.41,
+            "igst": 0,
+            "total_amount": 101.37
+          },
+          {
+            "item_sync_uuid": "d6fb9a8e-1e93-4b16-80eb-6e9ea5c09633",
+            "item": {
+              "name": "L DIO 1 M TAB",
+              "company": "UNISO",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 49.1
+            },
+            "batch_no": "261011120",
+            "expiry": "2028-09",
+            "qty_packs": 0,
+            "units_sold": 0.5,
+            "mrp": 49.1,
+            "sale_rate": 46.76,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 18.7,
+            "cgst": 0.47,
+            "sgst": 0.47,
+            "igst": 0,
+            "total_amount": 19.64
+          }
+        ]
+      },
+      "created_at": "2026-12-31 06:03:16"
+    }
+  ]
+}
