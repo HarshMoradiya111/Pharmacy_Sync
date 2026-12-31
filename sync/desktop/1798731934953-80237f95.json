@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798731934953-80237f95",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T15:45:34.953Z",
+  "changes": [
+    {
+      "sync_uuid": "c79a1641-bb66-4857-9a5a-02cb2d4757c8",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321917",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 1134.98,
+        "discount_amount": 170.25,
+        "cgst": 40.91,
+        "sgst": 40.91,
+        "igst": 0,
+        "round_off": 0.27,
+        "other_amount": 0,
+        "net_amount": 965,
+        "payment_mode": "cash",
+        "paid_amount": 965,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "f40b9558-a33d-41df-ad7a-d711551e41c2",
+            "item": {
+              "name": "TAZLOC-AM TAB",
+              "company": "USV LTD.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 150.35
+            },
+            "batch_no": "28024546",
+            "expiry": "2027-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 150.35,
+            "sale_rate": 143.19,
+            "discount_percent": 15,
+            "gst_percent": 5,
+            "taxable_amount": 121.71,
+            "cgst": 3.04,
+            "sgst": 3.04,
+            "igst": 0,
+            "total_amount": 127.8
+          },
+          {
+            "item_sync_uuid": "c9630818-780d-4941-9759-24c1b7648100",
+            "item": {
+              "name": "SOBISIS EC (30)TAB",
+              "company": "LA R",
+              "pack": "30 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 137.79
+            },
+            "batch_no": "D2260122",
+            "expiry": "2028-12",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 137.79,
+            "sale_rate": 131.23,
+            "discount_percent": 15,
+            "gst_percent": 5,
+            "taxable_amount": 223.09,
+            "cgst": 5.58,
+            "sgst": 5.58,
+            "igst": 0,
+            "total_amount": 234.24
+          },
+          {
+            "item_sync_uuid": "c1a3f562-8c6b-49d0-b518-2ad722e6c9cc",
+            "item": {
+              "name": "EFNOCAR MX 40/25 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 236.35
+            },
+            "batch_no": "Z05EB26006",
+            "expiry": "2028-08",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 236.35,
+            "sale_rate": 211.03,
+            "discount_percent": 15,
+            "gst_percent": 12,
+            "taxable_amount": 538.12,
+            "cgst": 32.29,
+            "sgst": 32.29,
+            "igst": 0,
+            "total_amount": 602.69
+          }
+        ]
+      },
+      "created_at": "2026-12-31 15:45:32"
+    }
+  ]
+}
