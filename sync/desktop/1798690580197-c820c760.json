@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798690580197-c820c760",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T04:16:20.198Z",
+  "changes": [
+    {
+      "sync_uuid": "ef48301e-58b6-4bce-b8f7-d3fcd624add8",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321835",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 309.22,
+        "discount_amount": 61.84,
+        "cgst": 18.87,
+        "sgst": 18.87,
+        "igst": 0,
+        "round_off": -0.38,
+        "other_amount": 0,
+        "net_amount": 247,
+        "payment_mode": "cash",
+        "paid_amount": 247,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "179cea2a-8a84-49cd-9361-5a6ff0a6b85d",
+            "item": {
+              "name": "NICOTEX 2 MINT 15TAB",
+              "company": "CIPL",
+              "pack": "15TAB",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 154.61
+            },
+            "batch_no": "6M90563",
+            "expiry": "2028-06",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 154.61,
+            "sale_rate": 131.03,
+            "discount_percent": 20,
+            "gst_percent": 18,
+            "taxable_amount": 209.64,
+            "cgst": 18.87,
+            "sgst": 18.87,
+            "igst": 0,
+            "total_amount": 247.38
+          }
+        ]
+      },
+      "created_at": "2026-12-31 04:16:18"
+    }
+  ]
+}
