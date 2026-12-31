@@ -1,0 +1,199 @@
+{
+  "batch_id": "1798729963771-f170cab1",
+  "device_id": "laptop",
+  "created_at": "2026-12-31T15:12:43.771Z",
+  "changes": [
+    {
+      "sync_uuid": "73bb49ef-7a09-4b3e-94fc-24ee3dfa9712",
+      "entity_type": "purchase",
+      "action": "update",
+      "payload": {
+        "bill_no": "PUR-47731",
+        "supplier": {
+          "name": "ATC PHARAMA LIMETED",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "DS-26-320542",
+        "bill_date": "2026-12-30",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 3108.06,
+        "discount_amount": 124.32,
+        "cgst": 74.59,
+        "sgst": 74.59,
+        "igst": 0,
+        "round_off": 0.08,
+        "net_amount": 3133,
+        "items": [
+          {
+            "item_sync_uuid": "8c3539fa-3d2e-46b4-90af-da48f501fa7c",
+            "item": {
+              "name": "BACTRIM DS TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "PMM0063",
+            "expiry": "2029-04",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 24.71,
+            "purchase_rate": 18.83,
+            "discount_percent": 4,
+            "gst_percent": 5,
+            "taxable_amount": 36.15,
+            "cgst": 0.9,
+            "sgst": 0.9,
+            "igst": 0,
+            "total_amount": 37.96
+          },
+          {
+            "item_sync_uuid": "610bf49e-2aa7-40a2-9130-431ba7e3b636",
+            "item": {
+              "name": "ECOSPRIN AV-75/20 CAP",
+              "company": "USV",
+              "pack": "10`S",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "28029021",
+            "expiry": "2028-02",
+            "qty": 20,
+            "free_qty": 0,
+            "mrp": 71.8,
+            "purchase_rate": 57.44,
+            "discount_percent": 4,
+            "gst_percent": 5,
+            "taxable_amount": 1102.85,
+            "cgst": 27.57,
+            "sgst": 27.57,
+            "igst": 0,
+            "total_amount": 1157.99
+          },
+          {
+            "item_sync_uuid": "610bf49e-2aa7-40a2-9130-431ba7e3b636",
+            "item": {
+              "name": "ECOSPRIN AV-75/20 CAP",
+              "company": "USV",
+              "pack": "10`S",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "28029021",
+            "expiry": "2028-02",
+            "qty": 10,
+            "free_qty": 0,
+            "mrp": 71.8,
+            "purchase_rate": 57.44,
+            "discount_percent": 4,
+            "gst_percent": 5,
+            "taxable_amount": 551.42,
+            "cgst": 13.79,
+            "sgst": 13.79,
+            "igst": 0,
+            "total_amount": 579
+          },
+          {
+            "item_sync_uuid": "6677fb7b-6997-4e15-a3a3-28e7d4ed517d",
+            "item": {
+              "name": "ECOSPRIN AV-75MG.CAP",
+              "company": "USV",
+              "pack": "15`S",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "28028995",
+            "expiry": "2028-02",
+            "qty": 10,
+            "free_qty": 0,
+            "mrp": 65.5,
+            "purchase_rate": 52.4,
+            "discount_percent": 4,
+            "gst_percent": 5,
+            "taxable_amount": 503.04,
+            "cgst": 12.58,
+            "sgst": 12.58,
+            "igst": 0,
+            "total_amount": 528.19
+          },
+          {
+            "item_sync_uuid": "dd72c6c0-9493-487f-9468-c24f02eccc43",
+            "item": {
+              "name": "CLOBA MT 5MG TAB",
+              "company": "INTA",
+              "pack": "10`S",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "K2601901",
+            "expiry": "2028-06",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 92.45,
+            "purchase_rate": 70.44,
+            "discount_percent": 4,
+            "gst_percent": 5,
+            "taxable_amount": 202.87,
+            "cgst": 5.07,
+            "sgst": 5.07,
+            "igst": 0,
+            "total_amount": 213.01
+          },
+          {
+            "item_sync_uuid": "6ae60e72-08a7-4155-b5d4-ecf84bc5766d",
+            "item": {
+              "name": "164 | K GLIM TRIO 2MG TAB",
+              "company": "BLUE",
+              "pack": "10`S",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "ZAFQ2616",
+            "expiry": "2028-06",
+            "qty": 4,
+            "free_qty": 0,
+            "mrp": 169,
+            "purchase_rate": 128.76,
+            "discount_percent": 4,
+            "gst_percent": 5,
+            "taxable_amount": 494.44,
+            "cgst": 12.36,
+            "sgst": 12.36,
+            "igst": 0,
+            "total_amount": 519.16
+          },
+          {
+            "item_sync_uuid": "cddc6cb3-64d3-46e0-8092-6a90456dca3c",
+            "item": {
+              "name": "DOMSTAL 5 DT TABS.",
+              "company": "TORR",
+              "pack": "10`T",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "2KA2N001",
+            "expiry": "2029-01",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 63.55,
+            "purchase_rate": 48.42,
+            "discount_percent": 4,
+            "gst_percent": 5,
+            "taxable_amount": 92.97,
+            "cgst": 2.32,
+            "sgst": 2.32,
+            "igst": 0,
+            "total_amount": 97.61
+          }
+        ]
+      },
+      "created_at": "2026-12-31 15:12:41"
+    }
+  ]
+}
