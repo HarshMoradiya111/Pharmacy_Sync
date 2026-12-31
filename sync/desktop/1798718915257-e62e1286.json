@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798718915257-e62e1286",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T12:08:35.257Z",
+  "changes": [
+    {
+      "sync_uuid": "2a736128-43aa-4e5b-b2fb-1f57ac392d4b",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321858",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 168.15,
+        "discount_amount": 33.63,
+        "cgst": 3.2,
+        "sgst": 3.2,
+        "igst": 0,
+        "round_off": 0.48,
+        "other_amount": 0,
+        "net_amount": 135,
+        "payment_mode": "cash",
+        "paid_amount": 135,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "d496c307-71a0-41b8-b0d9-2fa4cd9c1d9b",
+            "item": {
+              "name": "INDOCAP-SR CAP",
+              "company": "JAGSONPAL PHARMA.",
+              "pack": "10 CAP",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 168.15
+            },
+            "batch_no": "JSR 295 (168.15)",
+            "expiry": "2027-09",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 168.15,
+            "sale_rate": 160.14,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 128.11,
+            "cgst": 3.2,
+            "sgst": 3.2,
+            "igst": 0,
+            "total_amount": 134.52
+          }
+        ]
+      },
+      "created_at": "2026-12-31 12:08:33"
+    }
+  ]
+}
