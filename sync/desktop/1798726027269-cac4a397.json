@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798726027269-cac4a397",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T14:07:07.269Z",
+  "changes": [
+    {
+      "sync_uuid": "418803e6-f53c-42be-9ae1-ca0312318daa",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321879",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 107.2,
+        "discount_amount": 21.44,
+        "cgst": 2.04,
+        "sgst": 2.04,
+        "igst": 0,
+        "round_off": 0.24,
+        "other_amount": 0,
+        "net_amount": 86,
+        "payment_mode": "cash",
+        "paid_amount": 86,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "acdfcf65-90f9-4797-91be-78b689341f33",
+            "item": {
+              "name": "COSCOPIN-BR SYRUP",
+              "company": "BIOLOGICAL E.LTD.",
+              "pack": "100 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 107.2
+            },
+            "batch_no": "D1400724",
+            "expiry": "2027-02",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 107.2,
+            "sale_rate": 102.1,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 81.68,
+            "cgst": 2.04,
+            "sgst": 2.04,
+            "igst": 0,
+            "total_amount": 85.76
+          }
+        ]
+      },
+      "created_at": "2026-12-31 14:07:04"
+    }
+  ]
+}
