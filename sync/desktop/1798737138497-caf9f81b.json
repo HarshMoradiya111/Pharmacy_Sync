@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798737138497-caf9f81b",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T17:12:18.497Z",
+  "changes": [
+    {
+      "sync_uuid": "27e63bc0-24c5-4849-8d3e-67973b5a48c8",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321934",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 60.06,
+        "discount_amount": 0,
+        "cgst": 1.43,
+        "sgst": 1.43,
+        "igst": 0,
+        "round_off": -0.06,
+        "other_amount": 0,
+        "net_amount": 60,
+        "payment_mode": "cash",
+        "paid_amount": 60,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "e90f7cc0-0ebf-4443-afd5-c2ad982e2a2d",
+            "item": {
+              "name": "ALLEGRA 120MG TAB",
+              "company": "AVENTIS PHARMA LTD.",
+              "pack": "6 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 300.28
+            },
+            "batch_no": "3NG027",
+            "expiry": "2028-08",
+            "qty_packs": 0,
+            "units_sold": 2,
+            "mrp": 300.28,
+            "sale_rate": 285.98,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 57.2,
+            "cgst": 1.43,
+            "sgst": 1.43,
+            "igst": 0,
+            "total_amount": 60.06
+          }
+        ]
+      },
+      "created_at": "2026-12-31 17:12:17"
+    }
+  ]
+}
