@@ -1,0 +1,133 @@
+{
+  "batch_id": "1798727768165-a9182978",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T14:36:08.165Z",
+  "changes": [
+    {
+      "sync_uuid": "18758df0-f7ea-47ff-acfa-2b76baea4e75",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "OLD-INV-10887",
+        "customer": null,
+        "customer_name": "SHOBANA BEN KANJIBHAI VYESHNANI",
+        "customer_phone": "9879370525",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-07-22",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 647.98,
+        "discount_amount": 109.76,
+        "cgst": 12.81,
+        "sgst": 12.81,
+        "igst": 0,
+        "round_off": -0.22,
+        "other_amount": 0,
+        "net_amount": 538,
+        "payment_mode": "cash",
+        "paid_amount": 538,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "291ab449-05f5-4af2-a8df-a30386ce0ab2",
+            "item": {
+              "name": "TRIBET-2 MG TAB",
+              "company": "NICHOLAS PIRAMAL INDIA LIMITED",
+              "pack": "15TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 413.58
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-02",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 375.99,
+            "sale_rate": 375.99,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 286.47,
+            "cgst": 7.16,
+            "sgst": 7.16,
+            "igst": 0,
+            "total_amount": 300.79
+          },
+          {
+            "item_sync_uuid": "ba7da793-c625-446e-93cc-74e8b8dcbbab",
+            "item": {
+              "name": "GLIMIGEM-M2 TAB",
+              "company": "STERLING LAB",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 80.9
+            },
+            "batch_no": "DT7275",
+            "expiry": "2027-09",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 73.59,
+            "sale_rate": 73.59,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 56.07,
+            "cgst": 1.4,
+            "sgst": 1.4,
+            "igst": 0,
+            "total_amount": 58.87
+          },
+          {
+            "item_sync_uuid": "492b93da-6fbd-4148-80c7-20c022497f1d",
+            "item": {
+              "name": "TELMIKAA AMH",
+              "company": "TROIKAA LABORATORIES.",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 99.18
+            },
+            "batch_no": "TA124001",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 99.18,
+            "sale_rate": 99.18,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 94.46,
+            "cgst": 2.36,
+            "sgst": 2.36,
+            "igst": 0,
+            "total_amount": 99.18
+          },
+          {
+            "item_sync_uuid": "10da101f-b3ea-4afb-bfe6-042f5cfa6588",
+            "item": {
+              "name": "TELMIKIND-AM TAB",
+              "company": "MANKIND PHARMACEUTICALS",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 86.08
+            },
+            "batch_no": "C65X048",
+            "expiry": "2027-03",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 99.22,
+            "sale_rate": 99.22,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 75.6,
+            "cgst": 1.89,
+            "sgst": 1.89,
+            "igst": 0,
+            "total_amount": 79.38
+          }
+        ]
+      },
+      "created_at": "2026-12-31 14:36:06"
+    }
+  ]
+}
