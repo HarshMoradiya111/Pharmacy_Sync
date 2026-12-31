@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798737385549-dc1ada01",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T17:16:25.549Z",
+  "changes": [
+    {
+      "sync_uuid": "0baf3c6a-6374-4d95-9cb5-0a64d60c25e0",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321936",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 1592,
+        "discount_amount": 132.95,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": -0.05,
+        "other_amount": 0,
+        "net_amount": 1459,
+        "payment_mode": "cash",
+        "paid_amount": 1459,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "c2119fab-2f70-4994-a81d-d8509a58dcc2",
+            "item": {
+              "name": "BAJAJ ALMOND DROP 300ML",
+              "company": "BAJAJ SEVASHRAM LTD",
+              "pack": "1*300ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 265
+            },
+            "batch_no": "MRP-265",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 265,
+            "sale_rate": 265,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 251.75,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 251.75
+          },
+          {
+            "item_sync_uuid": "2f3be884-cdc8-4fb6-b3bd-10f510399f16",
+            "item": {
+              "name": "MOTHERCARE BABY LOTION",
+              "company": "COMMON PRODUCT",
+              "pack": "1PC",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 399
+            },
+            "batch_no": "1235",
+            "expiry": "2029-01",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 399,
+            "sale_rate": 399,
+            "discount_percent": 10,
+            "gst_percent": 0,
+            "taxable_amount": 1077.3,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 1077.3
+          },
+          {
+            "item_sync_uuid": "3888f0e9-cef8-4c31-bbf4-6cab99fc8dfa",
+            "item": {
+              "name": "LUX SOAP",
+              "company": "HINDUSTAN UNILEVER LTD.",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 130
+            },
+            "batch_no": "123",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 130,
+            "sale_rate": 130,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 130,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 130
+          }
+        ]
+      },
+      "created_at": "2026-12-31 17:16:23"
+    }
+  ]
+}
