@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798741012337-17177ab1",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T18:16:52.337Z",
+  "changes": [
+    {
+      "sync_uuid": "53a70545-ab86-481d-b794-d74bcee05365",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321945",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 197.81,
+        "discount_amount": 33.56,
+        "cgst": 3.2,
+        "sgst": 3.2,
+        "igst": 0,
+        "round_off": -0.25,
+        "other_amount": 0,
+        "net_amount": 164,
+        "payment_mode": "cash",
+        "paid_amount": 164,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "6a0a652b-0a6a-4e11-8138-580f0d825c14",
+            "item": {
+              "name": "CLIMA-FORTE SOFT",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 167.81
+            },
+            "batch_no": "SY 003",
+            "expiry": "2028-02",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 167.81,
+            "sale_rate": 159.82,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 127.86,
+            "cgst": 3.2,
+            "sgst": 3.2,
+            "igst": 0,
+            "total_amount": 134.25
+          },
+          {
+            "item_sync_uuid": "d6aeeefe-4c27-4370-ac92-fdd8d2519a89",
+            "item": {
+              "name": "SAIF CARE BLED",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 30
+            },
+            "batch_no": "123",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 30,
+            "sale_rate": 30,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 30,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 30
+          }
+        ]
+      },
+      "created_at": "2026-12-31 18:16:50"
+    }
+  ]
+}
