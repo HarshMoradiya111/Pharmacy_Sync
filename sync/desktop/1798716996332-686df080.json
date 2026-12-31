@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798716996332-686df080",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T11:36:36.332Z",
+  "changes": [
+    {
+      "sync_uuid": "4a4ef005-0489-4fe1-b013-c4149c913298",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321854",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 179.1,
+        "discount_amount": 26.82,
+        "cgst": 3.63,
+        "sgst": 3.63,
+        "igst": 0,
+        "round_off": -0.28,
+        "other_amount": 0,
+        "net_amount": 152,
+        "payment_mode": "cash",
+        "paid_amount": 152,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "df5afb24-b204-46b1-ac4e-d7c1bcf4982e",
+            "item": {
+              "name": "HETAL DILL WATER",
+              "company": "B.BHARATKUMAR N BROS",
+              "pack": "100ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 60
+            },
+            "batch_no": "123 (60)",
+            "expiry": "2027-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 60,
+            "sale_rate": 57.14,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 54.29,
+            "cgst": 1.36,
+            "sgst": 1.36,
+            "igst": 0,
+            "total_amount": 57
+          },
+          {
+            "item_sync_uuid": "47151671-b174-4f0f-8832-50839d56d01f",
+            "item": {
+              "name": "TELMIRIDE H TAB",
+              "company": "UNISO",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 39.7
+            },
+            "batch_no": "261011149",
+            "expiry": "2028-09",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 39.7,
+            "sale_rate": 37.81,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 90.74,
+            "cgst": 2.27,
+            "sgst": 2.27,
+            "igst": 0,
+            "total_amount": 95.28
+          }
+        ]
+      },
+      "created_at": "2026-12-31 11:36:34"
+    }
+  ]
+}
