@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798727857185-9479bfd3",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T14:37:37.185Z",
+  "changes": [
+    {
+      "sync_uuid": "1f5366f7-0120-4138-aa25-ac8e5d8c89af",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321893",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 30,
+        "discount_amount": 0,
+        "cgst": 0.71,
+        "sgst": 0.71,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 30,
+        "payment_mode": "cash",
+        "paid_amount": 30,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "45b63cd2-a938-42ef-abd1-cb60e6c522d6",
+            "item": {
+              "name": "NIPLLE",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 30
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 30,
+            "sale_rate": 28.57,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 28.57,
+            "cgst": 0.71,
+            "sgst": 0.71,
+            "igst": 0,
+            "total_amount": 30
+          }
+        ]
+      },
+      "created_at": "2026-12-31 14:37:35"
+    }
+  ]
+}
