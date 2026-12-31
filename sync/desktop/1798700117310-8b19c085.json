@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798700117310-8b19c085",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T06:55:17.310Z",
+  "changes": [
+    {
+      "sync_uuid": "f240ab5b-09f1-4b4e-a757-d4e531982fb9",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321842",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 169,
+        "discount_amount": 0,
+        "cgst": 3.16,
+        "sgst": 3.16,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 169,
+        "payment_mode": "cash",
+        "paid_amount": 169,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "2a61cad6-f35e-4909-bc98-697a474cd6e7",
+            "item": {
+              "name": "PATANJALI SHAMPOO 200ML",
+              "company": "PATANJALI AYURVEDIC LTD",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 106
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 110,
+            "sale_rate": 110,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 110,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 110
+          },
+          {
+            "item_sync_uuid": "688dea53-fa09-4d90-b565-54bffb8c338d",
+            "item": {
+              "name": "VICKS BABY 10 G",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 59
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 59,
+            "sale_rate": 52.68,
+            "discount_percent": 0,
+            "gst_percent": 12,
+            "taxable_amount": 52.68,
+            "cgst": 3.16,
+            "sgst": 3.16,
+            "igst": 0,
+            "total_amount": 59
+          }
+        ]
+      },
+      "created_at": "2026-12-31 06:55:15"
+    }
+  ]
+}
