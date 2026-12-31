@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798732261018-a07c50c2",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T15:51:01.018Z",
+  "changes": [
+    {
+      "sync_uuid": "127517a2-5c37-41b3-aaf9-b6271789e901",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321919",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 2535.04,
+        "discount_amount": 507.01,
+        "cgst": 48.29,
+        "sgst": 48.29,
+        "igst": 0,
+        "round_off": -0.03,
+        "other_amount": 0,
+        "net_amount": 2028,
+        "payment_mode": "cash",
+        "paid_amount": 2028,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "e45516bc-808a-4c2a-a397-eb1074cd1263",
+            "item": {
+              "name": "ZORYL MV 1 TAB",
+              "company": "INTA",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 316.88
+            },
+            "batch_no": "N2603005",
+            "expiry": "2028-08",
+            "qty_packs": 8,
+            "units_sold": 8,
+            "mrp": 316.88,
+            "sale_rate": 301.79,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 1931.46,
+            "cgst": 48.29,
+            "sgst": 48.29,
+            "igst": 0,
+            "total_amount": 2028.03
+          }
+        ]
+      },
+      "created_at": "2026-12-31 15:50:58"
+    }
+  ]
+}
