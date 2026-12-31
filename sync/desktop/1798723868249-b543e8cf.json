@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798723868249-b543e8cf",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T13:31:08.249Z",
+  "changes": [
+    {
+      "sync_uuid": "d24aea97-0f20-4acf-90a6-a3857a0a05e1",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321871",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 198.5,
+        "discount_amount": 39.7,
+        "cgst": 3.78,
+        "sgst": 3.78,
+        "igst": 0,
+        "round_off": 0.2,
+        "other_amount": 0,
+        "net_amount": 159,
+        "payment_mode": "cash",
+        "paid_amount": 159,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "2cce2e1a-ec45-4f9f-b80f-563c8e39b57e",
+            "item": {
+              "name": "ZERODOL-P TAB",
+              "company": "IPCA LAB.LTD.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 75.94
+            },
+            "batch_no": "FRW643033B",
+            "expiry": "2027-01",
+            "qty_packs": 0,
+            "units_sold": 6,
+            "mrp": 72.19,
+            "sale_rate": 68.75,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 33,
+            "cgst": 0.83,
+            "sgst": 0.83,
+            "igst": 0,
+            "total_amount": 34.65
+          },
+          {
+            "item_sync_uuid": "72309457-caf4-4389-8499-b1adbd870e15",
+            "item": {
+              "name": "GEENOXI CV 625MG",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 195.51
+            },
+            "batch_no": "BT0226",
+            "expiry": "2027-08",
+            "qty_packs": 0,
+            "units_sold": 6,
+            "mrp": 195.51,
+            "sale_rate": 186.2,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 89.38,
+            "cgst": 2.23,
+            "sgst": 2.23,
+            "igst": 0,
+            "total_amount": 93.84
+          },
+          {
+            "item_sync_uuid": "e3061727-be47-4c09-9570-b04c1c2fd1eb",
+            "item": {
+              "name": "ACILOC-RD TAB",
+              "company": "CADILA PHARMACEUTICALS",
+              "pack": "30TAB",
+              "gst_percent": 5,
+              "units_per_pack": 15,
+              "mrp": 94.69
+            },
+            "batch_no": "JKAD23040",
+            "expiry": "2027-08",
+            "qty_packs": 0,
+            "units_sold": 6,
+            "mrp": 94.69,
+            "sale_rate": 90.18,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 28.86,
+            "cgst": 0.72,
+            "sgst": 0.72,
+            "igst": 0,
+            "total_amount": 30.3
+          }
+        ]
+      },
+      "created_at": "2026-12-31 13:31:04"
+    }
+  ]
+}
