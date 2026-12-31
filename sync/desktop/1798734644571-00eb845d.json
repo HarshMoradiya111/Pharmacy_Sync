@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798734644571-00eb845d",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T16:30:44.571Z",
+  "changes": [
+    {
+      "sync_uuid": "b79502e8-7e72-4505-ad5d-2940f1919833",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321927",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 376,
+        "discount_amount": 75.2,
+        "cgst": 7.16,
+        "sgst": 7.16,
+        "igst": 0,
+        "round_off": 0.2,
+        "other_amount": -10,
+        "net_amount": 291,
+        "payment_mode": "cash",
+        "paid_amount": 291,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "51ea532a-71a3-4fba-bdd3-82df3379ad53",
+            "item": {
+              "name": "CLONATE-F-20GM CREAM",
+              "company": "",
+              "pack": "1X20GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 376
+            },
+            "batch_no": "HH193",
+            "expiry": "2028-09",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 376,
+            "sale_rate": 358.1,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 286.48,
+            "cgst": 7.16,
+            "sgst": 7.16,
+            "igst": 0,
+            "total_amount": 300.8
+          }
+        ]
+      },
+      "created_at": "2026-12-31 16:30:42"
+    }
+  ]
+}
