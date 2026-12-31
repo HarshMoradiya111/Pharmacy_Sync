@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798731736990-69afd09e",
+  "device_id": "desktop",
+  "created_at": "2026-12-31T15:42:16.990Z",
+  "changes": [
+    {
+      "sync_uuid": "af6d6bef-31c7-4dae-90e1-738a4ba42d28",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321916",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-12-31",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 122.18,
+        "discount_amount": 20.44,
+        "cgst": 4.86,
+        "sgst": 4.86,
+        "igst": 0,
+        "round_off": 0.26,
+        "other_amount": 0,
+        "net_amount": 102,
+        "payment_mode": "cash",
+        "paid_amount": 102,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "2976754d-a97b-4203-8cdb-fa7b1cc12284",
+            "item": {
+              "name": "D3 MUST FORTE DROPS",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 102.18
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-08",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 102.18,
+            "sale_rate": 91.23,
+            "discount_percent": 20,
+            "gst_percent": 12,
+            "taxable_amount": 72.99,
+            "cgst": 4.38,
+            "sgst": 4.38,
+            "igst": 0,
+            "total_amount": 81.74
+          },
+          {
+            "item_sync_uuid": "7aca114a-5c31-4858-863d-97c63d832552",
+            "item": {
+              "name": "NIDHI VATI",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 25
+            },
+            "batch_no": "123 (20)",
+            "expiry": "2028-02",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 20,
+            "sale_rate": 19.05,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 19.05,
+            "cgst": 0.48,
+            "sgst": 0.48,
+            "igst": 0,
+            "total_amount": 20
+          }
+        ]
+      },
+      "created_at": "2026-12-31 15:42:15"
+    }
+  ]
+}
