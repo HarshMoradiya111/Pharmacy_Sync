@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798821999352-863cf4e0",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T16:46:39.352Z",
+  "changes": [
+    {
+      "sync_uuid": "fa53815f-7862-433a-8dc7-ce8d8950876b",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322059",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 136,
+        "discount_amount": 22.51,
+        "cgst": 2.7,
+        "sgst": 2.7,
+        "igst": 0,
+        "round_off": -0.48,
+        "other_amount": 0,
+        "net_amount": 113,
+        "payment_mode": "cash",
+        "paid_amount": 113,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "4033611b-294c-4d84-b1de-84638abafcbd",
+            "item": {
+              "name": "MEFTAL-SPAS TAB",
+              "company": "BLUE CROSS LAB.LTD.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 51.56
+            },
+            "batch_no": "YMS2429",
+            "expiry": "2027-01",
+            "qty_packs": 0,
+            "units_sold": 5,
+            "mrp": 46.88,
+            "sale_rate": 44.65,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 22.32,
+            "cgst": 0.56,
+            "sgst": 0.56,
+            "igst": 0,
+            "total_amount": 23.44
+          },
+          {
+            "item_sync_uuid": "5cf79f6f-6d04-4dd9-80e7-7d0b2f3ec14b",
+            "item": {
+              "name": "OMELYX D CAP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "20",
+              "gst_percent": 5,
+              "units_per_pack": 20,
+              "mrp": 150
+            },
+            "batch_no": "DYC25150",
+            "expiry": "2027-11",
+            "qty_packs": 0,
+            "units_sold": 4,
+            "mrp": 150,
+            "sale_rate": 142.86,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 22.86,
+            "cgst": 0.57,
+            "sgst": 0.57,
+            "igst": 0,
+            "total_amount": 24
+          },
+          {
+            "item_sync_uuid": "95ab06a5-44a0-4867-8412-72ee778c4fb0",
+            "item": {
+              "name": "OFLOX OZ TAB",
+              "company": "PROTEC (CIPLA)",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 206.39
+            },
+            "batch_no": "5SA0156",
+            "expiry": "2028-01",
+            "qty_packs": 0,
+            "units_sold": 4,
+            "mrp": 206.39,
+            "sale_rate": 196.56,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 62.9,
+            "cgst": 1.57,
+            "sgst": 1.57,
+            "igst": 0,
+            "total_amount": 66.04
+          }
+        ]
+      },
+      "created_at": "2027-01-01 16:46:37"
+    }
+  ]
+}
