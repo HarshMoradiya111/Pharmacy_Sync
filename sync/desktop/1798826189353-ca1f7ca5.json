@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798826189353-ca1f7ca5",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T17:56:29.353Z",
+  "changes": [
+    {
+      "sync_uuid": "33bcb0d2-142e-4d0c-8e7d-bcec961c2449",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322073",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 1650,
+        "discount_amount": 825,
+        "cgst": 19.64,
+        "sgst": 19.64,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 825,
+        "payment_mode": "cash",
+        "paid_amount": 825,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "cc2715c8-47bc-4d6c-9e12-664e335aede0",
+            "item": {
+              "name": "BREST PUMP",
+              "company": "SURGICAL PRODUCTS",
+              "pack": "1 PC",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 1650
+            },
+            "batch_no": "MRP-1650",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 1650,
+            "sale_rate": 1571.43,
+            "discount_percent": 50,
+            "gst_percent": 5,
+            "taxable_amount": 785.71,
+            "cgst": 19.64,
+            "sgst": 19.64,
+            "igst": 0,
+            "total_amount": 825
+          }
+        ]
+      },
+      "created_at": "2027-01-01 17:56:26"
+    }
+  ]
+}
