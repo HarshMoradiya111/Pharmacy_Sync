@@ -1,0 +1,130 @@
+{
+  "batch_id": "1798817217401-64125ea8",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T15:26:57.401Z",
+  "changes": [
+    {
+      "sync_uuid": "4f13ead8-b4d9-463b-8738-984556ba7c11",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47763",
+        "supplier": {
+          "name": "AAYUSH PHARMA",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "DB-T/118736",
+        "bill_date": "2027-01-01",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 2188.27,
+        "discount_amount": 176.88,
+        "cgst": 50.28,
+        "sgst": 50.28,
+        "igst": 0,
+        "round_off": 0.04,
+        "net_amount": 2112,
+        "items": [
+          {
+            "item_sync_uuid": "5f9de94c-b78e-4902-bf74-abfb48fd44ba",
+            "item": {
+              "name": "DOXOLIN 400 TAB",
+              "company": "CADI",
+              "pack": "1*30",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "IB02515A",
+            "expiry": "2028-08",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 158.21,
+            "purchase_rate": 120.54,
+            "discount_percent": 7,
+            "gst_percent": 5,
+            "taxable_amount": 336.31,
+            "cgst": 8.41,
+            "sgst": 8.41,
+            "igst": 0,
+            "total_amount": 353.12
+          },
+          {
+            "item_sync_uuid": "83541ba2-6a01-46fa-b001-2a95c59fbb1e",
+            "item": {
+              "name": "BACLOF 10 TAB",
+              "company": "INTA",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "N2602792",
+            "expiry": "2029-07",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 191.88,
+            "purchase_rate": 146.19,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 266.07,
+            "cgst": 6.65,
+            "sgst": 6.65,
+            "igst": 0,
+            "total_amount": 279.37
+          },
+          {
+            "item_sync_uuid": "3454e19c-e8e5-45bc-98c2-f5ec6f5f50d8",
+            "item": {
+              "name": "TRAVOTAS T EYE DROPS",
+              "company": "INTA",
+              "pack": "3ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "ANO01BOAR",
+            "expiry": "2027-08",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 330,
+            "purchase_rate": 251.43,
+            "discount_percent": 9,
+            "gst_percent": 5,
+            "taxable_amount": 228.8,
+            "cgst": 5.72,
+            "sgst": 5.72,
+            "igst": 0,
+            "total_amount": 240.24
+          },
+          {
+            "item_sync_uuid": "e3603db3-acf0-4968-89c3-0ba321d5fd1f",
+            "item": {
+              "name": "LYRICA 75 CAP",
+              "company": "PFIZ",
+              "pack": "1*14",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "NR3409",
+            "expiry": "2028-09",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 841.87,
+            "purchase_rate": 641.42,
+            "discount_percent": 8,
+            "gst_percent": 5,
+            "taxable_amount": 1180.21,
+            "cgst": 29.51,
+            "sgst": 29.51,
+            "igst": 0,
+            "total_amount": 1239.22
+          }
+        ]
+      },
+      "created_at": "2027-01-01 15:26:54"
+    }
+  ]
+}
