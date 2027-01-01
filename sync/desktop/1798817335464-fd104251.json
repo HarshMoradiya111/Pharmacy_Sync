@@ -1,0 +1,84 @@
+{
+  "batch_id": "1798817335464-fd104251",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T15:28:55.464Z",
+  "changes": [
+    {
+      "sync_uuid": "d9d53411-b484-4a60-a368-e49068425e36",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47771",
+        "supplier": {
+          "name": "HAREKRISHNA MEDICAL",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "99473 /Credit",
+        "bill_date": "2027-01-01",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 890.08,
+        "discount_amount": 47.08,
+        "cgst": 21.07,
+        "sgst": 21.07,
+        "igst": 0,
+        "round_off": -0.15,
+        "net_amount": 885,
+        "items": [
+          {
+            "item_sync_uuid": "d06608a9-2a13-4c5b-aa6e-c33f8ffd04de",
+            "item": {
+              "name": "ROSUSON 10 TAB",
+              "company": "UNI",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "260911006",
+            "expiry": "2029-08",
+            "qty": 20,
+            "free_qty": 0,
+            "mrp": 41.5,
+            "purchase_rate": 31.62,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 600.78,
+            "cgst": 15.02,
+            "sgst": 15.02,
+            "igst": 0,
+            "total_amount": 630.82
+          },
+          {
+            "item_sync_uuid": "b0394555-0274-466b-bcee-5c18e5cdbbd0",
+            "item": {
+              "name": "GLUCONORM GS 2 TAB",
+              "company": "LUPI",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "EMV262061A",
+            "expiry": "2028-07",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 169.1,
+            "purchase_rate": 128.84,
+            "discount_percent": 6,
+            "gst_percent": 5,
+            "taxable_amount": 242.22,
+            "cgst": 6.06,
+            "sgst": 6.06,
+            "igst": 0,
+            "total_amount": 254.33
+          }
+        ]
+      },
+      "created_at": "2027-01-01 15:28:52"
+    }
+  ]
+}
