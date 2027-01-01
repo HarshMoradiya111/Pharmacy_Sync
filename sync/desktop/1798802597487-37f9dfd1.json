@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798802597487-37f9dfd1",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T11:23:17.488Z",
+  "changes": [
+    {
+      "sync_uuid": "cf820fd6-a4f2-45f5-9c8a-232f932cfaa8",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321984",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 55,
+        "discount_amount": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 55,
+        "payment_mode": "cash",
+        "paid_amount": 55,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "ce23e096-a2ae-46da-a9b8-634ec3173fca",
+            "item": {
+              "name": "VASMOL 33",
+              "company": "VASMOL 33",
+              "pack": "50 ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 35
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 35,
+            "sale_rate": 35,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 35,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 35
+          },
+          {
+            "item_sync_uuid": "d021b371-5687-48f4-8be5-66ceb2cfa1f8",
+            "item": {
+              "name": "PARACHUTE 50 ML",
+              "company": "MARICO INDUSTRIES LTD.",
+              "pack": "50 ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 20
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 20,
+            "sale_rate": 20,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 20,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 20
+          }
+        ]
+      },
+      "created_at": "2027-01-01 11:23:15"
+    }
+  ]
+}
