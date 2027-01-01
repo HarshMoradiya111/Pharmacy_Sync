@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798792623748-fb1d5187",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T08:37:03.748Z",
+  "changes": [
+    {
+      "sync_uuid": "773f66f9-5718-419c-9c4f-023b0efbd575",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321976",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 27.99,
+        "discount_amount": 5.6,
+        "cgst": 0.53,
+        "sgst": 0.53,
+        "igst": 0,
+        "round_off": -0.39,
+        "other_amount": 0,
+        "net_amount": 22,
+        "payment_mode": "cash",
+        "paid_amount": 22,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "43da0018-ab42-4240-bd18-54e6918a4978",
+            "item": {
+              "name": "BIODIPIN 5 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 27.99
+            },
+            "batch_no": "SPAC25002",
+            "expiry": "2027-02",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 27.99,
+            "sale_rate": 26.66,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 21.33,
+            "cgst": 0.53,
+            "sgst": 0.53,
+            "igst": 0,
+            "total_amount": 22.39
+          }
+        ]
+      },
+      "created_at": "2027-01-01 08:37:01"
+    }
+  ]
+}
