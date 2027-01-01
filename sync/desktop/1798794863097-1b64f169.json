@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798794863097-1b64f169",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T09:14:23.097Z",
+  "changes": [
+    {
+      "sync_uuid": "beeaf421-c0f1-46f8-a338-c35b6ac44eed",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321977",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 234,
+        "discount_amount": 46.8,
+        "cgst": 4.46,
+        "sgst": 4.46,
+        "igst": 0,
+        "round_off": -0.2,
+        "other_amount": 0,
+        "net_amount": 187,
+        "payment_mode": "cash",
+        "paid_amount": 187,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "fbfeb5e9-4008-41b2-8188-ded43a34484e",
+            "item": {
+              "name": "DILVAS-2.5 TAB",
+              "company": "CIPL",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 23.52
+            },
+            "batch_no": "AMQ14AYA",
+            "expiry": "2027-07",
+            "qty_packs": 10,
+            "units_sold": 10,
+            "mrp": 23.4,
+            "sale_rate": 22.29,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 178.29,
+            "cgst": 4.46,
+            "sgst": 4.46,
+            "igst": 0,
+            "total_amount": 187.2
+          }
+        ]
+      },
+      "created_at": "2027-01-01 09:14:20"
+    }
+  ]
+}
