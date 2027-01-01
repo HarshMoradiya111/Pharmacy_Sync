@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798818266330-35b979d9",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T15:44:26.330Z",
+  "changes": [
+    {
+      "sync_uuid": "fb6089a9-b51e-4f4d-8fc3-4b586eb82f98",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322042",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 306.78,
+        "discount_amount": 61.36,
+        "cgst": 5.84,
+        "sgst": 5.84,
+        "igst": 0,
+        "round_off": -0.42,
+        "other_amount": 0,
+        "net_amount": 245,
+        "payment_mode": "cash",
+        "paid_amount": 245,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "dd72c6c0-9493-487f-9468-c24f02eccc43",
+            "item": {
+              "name": "CLOBA MT 5MG TAB",
+              "company": "INTA",
+              "pack": "10`S",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 92.45
+            },
+            "batch_no": "K2601901",
+            "expiry": "2028-06",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 92.45,
+            "sale_rate": 88.05,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 140.88,
+            "cgst": 3.52,
+            "sgst": 3.52,
+            "igst": 0,
+            "total_amount": 147.92
+          },
+          {
+            "item_sync_uuid": "70c4aa7c-07b8-4082-9c83-c3243767b513",
+            "item": {
+              "name": "ALLGLIC MV 80/500/0.3 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 130
+            },
+            "batch_no": "SIBP25160A",
+            "expiry": "2027-02",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 121.88,
+            "sale_rate": 116.08,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 92.86,
+            "cgst": 2.32,
+            "sgst": 2.32,
+            "igst": 0,
+            "total_amount": 97.5
+          }
+        ]
+      },
+      "created_at": "2027-01-01 15:44:24"
+    }
+  ]
+}
