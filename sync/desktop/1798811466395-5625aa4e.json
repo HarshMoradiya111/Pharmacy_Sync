@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798811466395-5625aa4e",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T13:51:06.395Z",
+  "changes": [
+    {
+      "sync_uuid": "614bb6a6-10a4-449d-bf3d-c85d1da54b75",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322012",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 193.92,
+        "discount_amount": 35.36,
+        "cgst": 3.78,
+        "sgst": 3.78,
+        "igst": 0,
+        "round_off": 0.44,
+        "other_amount": 0,
+        "net_amount": 159,
+        "payment_mode": "cash",
+        "paid_amount": 159,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "90720181-a6da-4149-a9be-4fe2ea7f1e2b",
+            "item": {
+              "name": "ZERODOL-SPAS TAB",
+              "company": "IPCA LAB.LTD.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 174.5
+            },
+            "batch_no": "BSB1025020 (164.02)",
+            "expiry": "2028-11",
+            "qty_packs": 0,
+            "units_sold": 6,
+            "mrp": 164.02,
+            "sale_rate": 156.21,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 74.98,
+            "cgst": 1.87,
+            "sgst": 1.87,
+            "igst": 0,
+            "total_amount": 78.73
+          },
+          {
+            "item_sync_uuid": "0a0ddad9-9756-4512-9cbe-bd4829be121b",
+            "item": {
+              "name": "STEMETIL-MD TAB",
+              "company": "NICHOLAS PIRAMAL INDIA LIMITED",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 15,
+              "mrp": 195.91
+            },
+            "batch_no": "SEA24042",
+            "expiry": "2027-09",
+            "qty_packs": 0,
+            "units_sold": 6,
+            "mrp": 195.91,
+            "sale_rate": 195.91,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 59.71,
+            "cgst": 1.49,
+            "sgst": 1.49,
+            "igst": 0,
+            "total_amount": 62.69
+          },
+          {
+            "item_sync_uuid": "177e6f70-efbe-4497-a734-7faa416522fe",
+            "item": {
+              "name": "ACILOC-300 MG TAB",
+              "company": "CADILA PHARMACEUTICALS",
+              "pack": "15TAB",
+              "gst_percent": 5,
+              "units_per_pack": 20,
+              "mrp": 60
+            },
+            "batch_no": "STORE",
+            "expiry": "2029-12",
+            "qty_packs": 0,
+            "units_sold": 6,
+            "mrp": 57.14,
+            "sale_rate": 57.14,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 16.33,
+            "cgst": 0.41,
+            "sgst": 0.41,
+            "igst": 0,
+            "total_amount": 17.14
+          }
+        ]
+      },
+      "created_at": "2027-01-01 13:51:04"
+    }
+  ]
+}
