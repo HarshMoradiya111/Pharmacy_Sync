@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798805163443-5bee0351",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T12:06:03.443Z",
+  "changes": [
+    {
+      "sync_uuid": "bf430e7b-3ba2-40e7-8cb7-d951e6aa2e32",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321994",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 613.79,
+        "discount_amount": 122.76,
+        "cgst": 11.69,
+        "sgst": 11.69,
+        "igst": 0,
+        "round_off": -0.03,
+        "other_amount": 0,
+        "net_amount": 491,
+        "payment_mode": "cash",
+        "paid_amount": 491,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "bddf198a-f223-4c9d-aeb8-33bd3ab6fa60",
+            "item": {
+              "name": "LEVOCET-M TAB",
+              "company": "LYKA HETERO HEALTHCARE LIMITED",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 112
+            },
+            "batch_no": "OPENING",
+            "expiry": "2029-04",
+            "qty_packs": 2,
+            "units_sold": 20,
+            "mrp": 112,
+            "sale_rate": 106.67,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 170.67,
+            "cgst": 4.27,
+            "sgst": 4.27,
+            "igst": 0,
+            "total_amount": 179.2
+          },
+          {
+            "item_sync_uuid": "8926bf4a-3b06-4d22-b0e2-1bd147642452",
+            "item": {
+              "name": "FLIPTEL AM TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 72
+            },
+            "batch_no": "PFLBK01",
+            "expiry": "2028-03",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 72,
+            "sale_rate": 68.57,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 164.57,
+            "cgst": 4.11,
+            "sgst": 4.11,
+            "igst": 0,
+            "total_amount": 172.8
+          },
+          {
+            "item_sync_uuid": "fd6742fa-17cc-4358-8238-55f9a42f78e2",
+            "item": {
+              "name": "GLIMIGEM-M1 TAB",
+              "company": "STERLING LAB",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 57.93
+            },
+            "batch_no": "DT2145",
+            "expiry": "2028-03",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 57.93,
+            "sale_rate": 55.17,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 132.41,
+            "cgst": 3.31,
+            "sgst": 3.31,
+            "igst": 0,
+            "total_amount": 139.03
+          }
+        ]
+      },
+      "created_at": "2027-01-01 12:06:01"
+    }
+  ]
+}
