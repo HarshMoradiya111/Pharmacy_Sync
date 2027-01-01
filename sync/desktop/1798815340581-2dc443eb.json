@@ -1,0 +1,181 @@
+{
+  "batch_id": "1798815340581-2dc443eb",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T14:55:40.581Z",
+  "changes": [
+    {
+      "sync_uuid": "c7fd0430-81c3-462a-ac22-6a3b52adb7c3",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322027",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 7958.02,
+        "discount_amount": 1591.6,
+        "cgst": 151.58,
+        "sgst": 151.58,
+        "igst": 0,
+        "round_off": -0.42,
+        "other_amount": 0,
+        "net_amount": 6366,
+        "payment_mode": "cash",
+        "paid_amount": 6366,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "2e269426-d978-41cc-9305-e42d45d4ca8c",
+            "item": {
+              "name": "ROSULESS C 10 CAP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 164.28
+            },
+            "batch_no": "02260494",
+            "expiry": "2028-04",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 164.28,
+            "sale_rate": 156.46,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 375.5,
+            "cgst": 9.39,
+            "sgst": 9.39,
+            "igst": 0,
+            "total_amount": 394.27
+          },
+          {
+            "item_sync_uuid": "08ca898d-5e35-49a7-89fc-13c4712da3e9",
+            "item": {
+              "name": "SITASON M 50/500 TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 56.4
+            },
+            "batch_no": "250510540",
+            "expiry": "2028-04",
+            "qty_packs": 6,
+            "units_sold": 6,
+            "mrp": 56.4,
+            "sale_rate": 53.71,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 257.83,
+            "cgst": 6.45,
+            "sgst": 6.45,
+            "igst": 0,
+            "total_amount": 270.72
+          },
+          {
+            "item_sync_uuid": "df0341ce-ea7f-4374-916a-89b24bd22cde",
+            "item": {
+              "name": "CORBIS 2.5 TAB",
+              "company": "TORR",
+              "pack": "1*15",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 115.59
+            },
+            "batch_no": "DFW326005A",
+            "expiry": "2029-08",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 115.59,
+            "sale_rate": 110.09,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 176.14,
+            "cgst": 4.4,
+            "sgst": 4.4,
+            "igst": 0,
+            "total_amount": 184.94
+          },
+          {
+            "item_sync_uuid": "292d89f6-6051-4e15-a854-31b744c63aab",
+            "item": {
+              "name": "GLUCOBAY-50MG TAB",
+              "company": "BAYER INDIA LTD.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 180
+            },
+            "batch_no": "PB22131",
+            "expiry": "2029-03",
+            "qty_packs": 9,
+            "units_sold": 9,
+            "mrp": 180,
+            "sale_rate": 171.43,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 1234.29,
+            "cgst": 30.86,
+            "sgst": 30.86,
+            "igst": 0,
+            "total_amount": 1296
+          },
+          {
+            "item_sync_uuid": "d746df7d-169d-43ad-815f-55e17961f30e",
+            "item": {
+              "name": "HUMALOG 100IU CART",
+              "company": "",
+              "pack": "1*5*3ML",
+              "gst_percent": 5,
+              "units_per_pack": 5,
+              "mrp": 5989
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-01",
+            "qty_packs": 0,
+            "units_sold": 2,
+            "mrp": 5989,
+            "sale_rate": 5703.81,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 1825.22,
+            "cgst": 45.63,
+            "sgst": 45.63,
+            "igst": 0,
+            "total_amount": 1916.48
+          },
+          {
+            "item_sync_uuid": "16545790-bc79-4601-8ea2-340a5c8e3048",
+            "item": {
+              "name": "TRESIBA-3ML FLEXTOUCH",
+              "company": "NOVO NORDISK INDIA PVT. LTD.",
+              "pack": "3ML",
+              "gst_percent": 5,
+              "units_per_pack": 5,
+              "mrp": 7200
+            },
+            "batch_no": "RS6MW23",
+            "expiry": "2027-11",
+            "qty_packs": 0,
+            "units_sold": 2,
+            "mrp": 7200,
+            "sale_rate": 6857.14,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 2194.29,
+            "cgst": 54.86,
+            "sgst": 54.86,
+            "igst": 0,
+            "total_amount": 2304
+          }
+        ]
+      },
+      "created_at": "2027-01-01 14:55:38"
+    }
+  ]
+}
