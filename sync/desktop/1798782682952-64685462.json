@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798782682952-64685462",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T05:51:22.952Z",
+  "changes": [
+    {
+      "sync_uuid": "2409c399-7179-40fb-a848-f2b6f884fca4",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321963",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 123.2,
+        "discount_amount": 24.64,
+        "cgst": 2.35,
+        "sgst": 2.35,
+        "igst": 0,
+        "round_off": 0.44,
+        "other_amount": 0,
+        "net_amount": 99,
+        "payment_mode": "cash",
+        "paid_amount": 99,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "f1769078-ab16-4219-b1c3-455467d17c89",
+            "item": {
+              "name": "ZUKAMIN COLD DROP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 58.1
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-04",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 58.1,
+            "sale_rate": 55.33,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 44.27,
+            "cgst": 1.11,
+            "sgst": 1.11,
+            "igst": 0,
+            "total_amount": 46.48
+          },
+          {
+            "item_sync_uuid": "f06dc5c3-7b3f-4866-8b78-3e20734aa5b6",
+            "item": {
+              "name": "CLAVAM BID SYRUP",
+              "company": "ALKEM LAB.LTD.",
+              "pack": "30 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 65.1
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-05",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 65.1,
+            "sale_rate": 62,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 49.6,
+            "cgst": 1.24,
+            "sgst": 1.24,
+            "igst": 0,
+            "total_amount": 52.08
+          }
+        ]
+      },
+      "created_at": "2027-01-01 05:51:20"
+    }
+  ]
+}
