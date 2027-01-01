@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798823650659-a30c340b",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T17:14:10.659Z",
+  "changes": [
+    {
+      "sync_uuid": "adb0667e-819b-4e8b-937a-3bb26cab213a",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322068",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 176,
+        "discount_amount": 35.2,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0.2,
+        "other_amount": 0,
+        "net_amount": 141,
+        "payment_mode": "cash",
+        "paid_amount": 141,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "2d905af2-a9a7-40c6-ae71-7be109618db9",
+            "item": {
+              "name": "SWASTIK ISABGOL 100GM 176",
+              "company": "",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 176
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 176,
+            "sale_rate": 176,
+            "discount_percent": 20,
+            "gst_percent": 0,
+            "taxable_amount": 140.8,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 140.8
+          }
+        ]
+      },
+      "created_at": "2027-01-01 17:14:07"
+    }
+  ]
+}
