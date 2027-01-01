@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798826200571-45dfaf19",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T17:56:40.571Z",
+  "changes": [
+    {
+      "sync_uuid": "d1a47863-6df5-41cc-9b28-8995f01f9c2d",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322074",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 45,
+        "discount_amount": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 45,
+        "payment_mode": "cash",
+        "paid_amount": 45,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "7b662f3e-d106-4dcf-95a8-72c6b6eed837",
+            "item": {
+              "name": "FLYING TIGER BALM (SMALL)",
+              "company": "RANGOON C.WORKS (P) LTD.",
+              "pack": "10 GM",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 45
+            },
+            "batch_no": "MRP-45",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 45,
+            "sale_rate": 45,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 45,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 45
+          }
+        ]
+      },
+      "created_at": "2027-01-01 17:56:38"
+    }
+  ]
+}
