@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798818635932-bd6da9c6",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T15:50:35.932Z",
+  "changes": [
+    {
+      "sync_uuid": "2fc100fa-5d9d-4941-89a3-262306b4c046",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322044",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 3300,
+        "discount_amount": 660,
+        "cgst": 62.86,
+        "sgst": 62.86,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 2640,
+        "payment_mode": "cash",
+        "paid_amount": 2640,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "3442565b-10d5-4f3b-8582-b03f173ef171",
+            "item": {
+              "name": "EPIGLOW 30 GUMMIES",
+              "company": "SANKA",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 1650
+            },
+            "batch_no": "SL260030",
+            "expiry": "2028-02",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 1650,
+            "sale_rate": 1571.43,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 2514.29,
+            "cgst": 62.86,
+            "sgst": 62.86,
+            "igst": 0,
+            "total_amount": 2640
+          }
+        ]
+      },
+      "created_at": "2027-01-01 15:50:33"
+    }
+  ]
+}
