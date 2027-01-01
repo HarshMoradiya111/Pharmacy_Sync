@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798812425744-2f1e7b6b",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T14:07:05.744Z",
+  "changes": [
+    {
+      "sync_uuid": "34f1387f-fd28-4cad-bfa8-06174064b6a2",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322017",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 49.59,
+        "discount_amount": 9.92,
+        "cgst": 0.94,
+        "sgst": 0.94,
+        "igst": 0,
+        "round_off": 0.33,
+        "other_amount": 0,
+        "net_amount": 40,
+        "payment_mode": "cash",
+        "paid_amount": 40,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "7d9b86a7-6abb-44e4-8d0e-89d6df9d873c",
+            "item": {
+              "name": "VOGLYSON-GM 2",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 49.59
+            },
+            "batch_no": "240710573",
+            "expiry": "2028-05",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 49.59,
+            "sale_rate": 47.23,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 37.78,
+            "cgst": 0.94,
+            "sgst": 0.94,
+            "igst": 0,
+            "total_amount": 39.67
+          }
+        ]
+      },
+      "created_at": "2027-01-01 14:07:03"
+    }
+  ]
+}
