@@ -1,0 +1,176 @@
+{
+  "batch_id": "1798816044231-f53acc33",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T15:07:24.231Z",
+  "changes": [
+    {
+      "sync_uuid": "59aa5d00-1a47-4efe-ac93-c92bf142b7c6",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "CHL-PUR-47762",
+        "supplier": {
+          "name": "BALAJI SALES",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "non_gst",
+        "supplier_bill_no": "I/5155",
+        "bill_date": "2026-12-31",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 2012,
+        "discount_amount": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "net_amount": 2012,
+        "items": [
+          {
+            "item_sync_uuid": "4024d11e-3ec5-4343-8bfc-889f2e6bb9c5",
+            "item": {
+              "name": "NAIL CUTEER V9 (818 GOLD)",
+              "company": "",
+              "pack": "001",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 12,
+            "free_qty": 0,
+            "mrp": 100,
+            "purchase_rate": 25,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 300,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 300
+          },
+          {
+            "item_sync_uuid": "8eb7a51f-d454-4487-b0fb-3f563dd5ee75",
+            "item": {
+              "name": "NAIL CUTTER V9 (808 CROSS)",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 12,
+            "free_qty": 0,
+            "mrp": 80,
+            "purchase_rate": 25,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 300,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 300
+          },
+          {
+            "item_sync_uuid": "90074f91-c355-44d2-aa5c-20908677630f",
+            "item": {
+              "name": "HOT AND COOL PACK",
+              "company": "ROMSON SURGICAL LTD",
+              "pack": "1PC",
+              "gst_percent": 0,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 4,
+            "free_qty": 0,
+            "mrp": 399,
+            "purchase_rate": 120,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 480,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 480
+          },
+          {
+            "item_sync_uuid": "f0d34922-1a99-435d-95d5-06952d3ef418",
+            "item": {
+              "name": "BE HAIR WAX 50GM(BLUE)",
+              "company": "",
+              "pack": "0",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 225,
+            "purchase_rate": 225,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 225,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 225
+          },
+          {
+            "item_sync_uuid": "13fabf1b-b712-4a42-9838-de133b67d3f3",
+            "item": {
+              "name": "CH SOAP 100GM",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 119,
+            "purchase_rate": 119,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 357,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 357
+          },
+          {
+            "item_sync_uuid": "6fabc373-d3ec-4c92-a6c9-6fe45761c7ef",
+            "item": {
+              "name": "BE ULTRA GLOW FWASH",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 350,
+            "purchase_rate": 350,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 350,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 350
+          }
+        ]
+      },
+      "created_at": "2027-01-01 15:07:22"
+    }
+  ]
+}
