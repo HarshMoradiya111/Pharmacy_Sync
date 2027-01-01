@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798788978388-ee39589a",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T07:36:18.389Z",
+  "changes": [
+    {
+      "sync_uuid": "e5224065-ff65-4b7f-8109-f0cf88d3debc",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321974",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 202,
+        "discount_amount": 30.8,
+        "cgst": 2.93,
+        "sgst": 2.93,
+        "igst": 0,
+        "round_off": -0.2,
+        "other_amount": 0,
+        "net_amount": 171,
+        "payment_mode": "cash",
+        "paid_amount": 171,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "26732728-d2dc-4115-a7f2-4773fb675cf4",
+            "item": {
+              "name": "K-GLIM-M 2MG TAB",
+              "company": "BLUE CROSS LAB.LTD.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 77
+            },
+            "batch_no": "ZUZ2563",
+            "expiry": "2027-12",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 77,
+            "sale_rate": 73.33,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 117.33,
+            "cgst": 2.93,
+            "sgst": 2.93,
+            "igst": 0,
+            "total_amount": 123.2
+          },
+          {
+            "item_sync_uuid": "c31fca6b-9e82-49cf-9860-2ef6c0cb2a25",
+            "item": {
+              "name": "WHITE TOME CREAM MINI",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 48
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 48,
+            "sale_rate": 48,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 48,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 48
+          }
+        ]
+      },
+      "created_at": "2027-01-01 07:36:16"
+    }
+  ]
+}
