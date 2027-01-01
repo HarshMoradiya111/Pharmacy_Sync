@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798799693872-8b5f340b",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T10:34:53.872Z",
+  "changes": [
+    {
+      "sync_uuid": "1aecafb4-1943-482a-9805-e840ab04be34",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321980",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 238.6,
+        "discount_amount": 47.72,
+        "cgst": 4.54,
+        "sgst": 4.54,
+        "igst": 0,
+        "round_off": 0.12,
+        "other_amount": 0,
+        "net_amount": 191,
+        "payment_mode": "cash",
+        "paid_amount": 191,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "3dd472a1-3d9d-4f2f-a1c4-554aec56ec0f",
+            "item": {
+              "name": "ECOTOR AS 10/75",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 61.6
+            },
+            "batch_no": "LGP1209602",
+            "expiry": "2027-05",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 56,
+            "sale_rate": 53.33,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 42.67,
+            "cgst": 1.07,
+            "sgst": 1.07,
+            "igst": 0,
+            "total_amount": 44.8
+          },
+          {
+            "item_sync_uuid": "babf3dfd-d815-4673-9561-3e92fbb6e939",
+            "item": {
+              "name": "PREGASON TOTAL XR TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 120
+            },
+            "batch_no": "24L3GTA066",
+            "expiry": "2027-07",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 112.5,
+            "sale_rate": 107.14,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 85.71,
+            "cgst": 2.14,
+            "sgst": 2.14,
+            "igst": 0,
+            "total_amount": 90
+          },
+          {
+            "item_sync_uuid": "11d55ffb-a315-41da-9381-40ab77283964",
+            "item": {
+              "name": "DULENZA 20 CAP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 70.1
+            },
+            "batch_no": "DT8044",
+            "expiry": "2028-04",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 70.1,
+            "sale_rate": 66.76,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 53.41,
+            "cgst": 1.34,
+            "sgst": 1.34,
+            "igst": 0,
+            "total_amount": 56.08
+          }
+        ]
+      },
+      "created_at": "2027-01-01 10:34:51"
+    }
+  ]
+}
