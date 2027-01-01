@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798824685851-2b3302e2",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T17:31:25.851Z",
+  "changes": [
+    {
+      "sync_uuid": "782a0366-aa86-4d0c-9954-1f721ee83e69",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322070",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 130,
+        "discount_amount": 26,
+        "cgst": 2.48,
+        "sgst": 2.48,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 104,
+        "payment_mode": "cash",
+        "paid_amount": 104,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "33cb9fb8-0eb6-4f5f-9339-c5ef02bceada",
+            "item": {
+              "name": "TARA-W.F.I. 10ML",
+              "company": "49",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 2.6
+            },
+            "batch_no": "T2203L6",
+            "expiry": "2031-10",
+            "qty_packs": 50,
+            "units_sold": 50,
+            "mrp": 2.6,
+            "sale_rate": 2.48,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 99.05,
+            "cgst": 2.48,
+            "sgst": 2.48,
+            "igst": 0,
+            "total_amount": 104
+          }
+        ]
+      },
+      "created_at": "2027-01-01 17:31:23"
+    }
+  ]
+}
