@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798812354429-e44dce96",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T14:05:54.429Z",
+  "changes": [
+    {
+      "sync_uuid": "d0a75ae6-1a43-45de-8a32-51459355566e",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322016",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 575.54,
+        "discount_amount": 115.11,
+        "cgst": 22.29,
+        "sgst": 22.29,
+        "igst": 0,
+        "round_off": -0.43,
+        "other_amount": 0,
+        "net_amount": 460,
+        "payment_mode": "cash",
+        "paid_amount": 460,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "54385020-9424-4b85-89e1-64f3953a7b58",
+            "item": {
+              "name": "CALCIGEN D3 SOFTGEL CAP",
+              "company": "CADILA GENERIC",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 4,
+              "mrp": 132
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-11",
+            "qty_packs": 1,
+            "units_sold": 4,
+            "mrp": 131,
+            "sale_rate": 124.76,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 99.81,
+            "cgst": 2.5,
+            "sgst": 2.5,
+            "igst": 0,
+            "total_amount": 104.8
+          },
+          {
+            "item_sync_uuid": "058cfc34-c818-4ddf-9013-ed6ad6b1e0d3",
+            "item": {
+              "name": "CODISTAR NF COUGH S",
+              "company": "MMAN",
+              "pack": "100",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 174.54
+            },
+            "batch_no": "Y9ALZ028",
+            "expiry": "2028-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 174.54,
+            "sale_rate": 166.23,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 132.98,
+            "cgst": 3.32,
+            "sgst": 3.32,
+            "igst": 0,
+            "total_amount": 139.63
+          },
+          {
+            "item_sync_uuid": "270b951c-acf9-44fc-ab4e-f7315a50e2f8",
+            "item": {
+              "name": "CARNICOM 10 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 270
+            },
+            "batch_no": "AK15056",
+            "expiry": "2027-11",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 270,
+            "sale_rate": 228.81,
+            "discount_percent": 20,
+            "gst_percent": 18,
+            "taxable_amount": 183.05,
+            "cgst": 16.47,
+            "sgst": 16.47,
+            "igst": 0,
+            "total_amount": 216
+          }
+        ]
+      },
+      "created_at": "2027-01-01 14:05:51"
+    }
+  ]
+}
