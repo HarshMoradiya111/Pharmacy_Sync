@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798817362984-529fc6c3",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T15:29:22.984Z",
+  "changes": [
+    {
+      "sync_uuid": "331b2646-fb2c-46da-a8bd-4542eb9ce52c",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47774",
+        "supplier": {
+          "name": "AARCHI DISTRIBUTOR",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "T-137314",
+        "bill_date": "2027-01-01",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 247.6,
+        "discount_amount": 12.38,
+        "cgst": 5.88,
+        "sgst": 5.88,
+        "igst": 0,
+        "round_off": 0.02,
+        "net_amount": 247,
+        "items": [
+          {
+            "item_sync_uuid": "a1cbea99-cfdc-46ef-bee2-132d492779b7",
+            "item": {
+              "name": "GBLISS M1 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 12,
+              "units_per_pack": 1
+            },
+            "batch_no": "LTA-56022A",
+            "expiry": "2029-08",
+            "qty": 5,
+            "free_qty": 0,
+            "mrp": 64.99,
+            "purchase_rate": 49.52,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 235.22,
+            "cgst": 5.88,
+            "sgst": 5.88,
+            "igst": 0,
+            "total_amount": 246.98
+          }
+        ]
+      },
+      "created_at": "2027-01-01 15:29:20"
+    }
+  ]
+}
