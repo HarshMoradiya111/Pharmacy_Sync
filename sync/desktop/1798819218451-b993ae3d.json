@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798819218451-b993ae3d",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T16:00:18.451Z",
+  "changes": [
+    {
+      "sync_uuid": "72556ba8-6517-487e-a33a-ad3ee5637877",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322049",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 34.9,
+        "discount_amount": 6.98,
+        "cgst": 0.66,
+        "sgst": 0.66,
+        "igst": 0,
+        "round_off": 0.08,
+        "other_amount": 0,
+        "net_amount": 28,
+        "payment_mode": "cash",
+        "paid_amount": 28,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "4c0ba91f-5a1a-497e-9307-ec9ce7bbba30",
+            "item": {
+              "name": "MEFTAL P SYP",
+              "company": "BLU",
+              "pack": "60M",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 34.9
+            },
+            "batch_no": "PZ2657",
+            "expiry": "2028-07",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 34.9,
+            "sale_rate": 33.24,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 26.59,
+            "cgst": 0.66,
+            "sgst": 0.66,
+            "igst": 0,
+            "total_amount": 27.92
+          }
+        ]
+      },
+      "created_at": "2027-01-01 16:00:15"
+    }
+  ]
+}
