@@ -1,0 +1,84 @@
+{
+  "batch_id": "1798817317856-eacb8bfb",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T15:28:37.856Z",
+  "changes": [
+    {
+      "sync_uuid": "15cd5684-ba2e-4263-88d3-68457ca9fcbd",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47769",
+        "supplier": {
+          "name": "A.B.C. AGENCIES",
+          "type": "supplier",
+          "phone": "9825861920",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "210685 /Cash",
+        "bill_date": "2027-01-01",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 495.99,
+        "discount_amount": 9.92,
+        "cgst": 12.15,
+        "sgst": 12.15,
+        "igst": 0,
+        "round_off": -0.37,
+        "net_amount": 510,
+        "items": [
+          {
+            "item_sync_uuid": "92195cd3-9aa5-4a57-aad8-a11f316b6be3",
+            "item": {
+              "name": "ACBRITE C GEL",
+              "company": "BRIS",
+              "pack": "1*15G",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "I1704",
+            "expiry": "2028-08",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 165,
+            "purchase_rate": 125.71,
+            "discount_percent": 2,
+            "gst_percent": 5,
+            "taxable_amount": 123.2,
+            "cgst": 3.08,
+            "sgst": 3.08,
+            "igst": 0,
+            "total_amount": 129.36
+          },
+          {
+            "item_sync_uuid": "2b63fd87-e0f3-46d0-b4cc-b82704f1fae6",
+            "item": {
+              "name": "SITAPRIDE DM 500 TAB",
+              "company": "MICR",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "SDP50010",
+            "expiry": "2028-09",
+            "qty": 2,
+            "free_qty": 0,
+            "mrp": 243,
+            "purchase_rate": 185.14,
+            "discount_percent": 2,
+            "gst_percent": 5,
+            "taxable_amount": 362.87,
+            "cgst": 9.07,
+            "sgst": 9.07,
+            "igst": 0,
+            "total_amount": 381.02
+          }
+        ]
+      },
+      "created_at": "2027-01-01 15:28:35"
+    }
+  ]
+}
