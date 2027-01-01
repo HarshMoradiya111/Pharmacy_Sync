@@ -1,0 +1,84 @@
+{
+  "batch_id": "1798817390095-c41b5c01",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T15:29:50.095Z",
+  "changes": [
+    {
+      "sync_uuid": "0bdff2cb-609e-4f0d-9b39-9447fb5ab656",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47777",
+        "supplier": {
+          "name": "BLISS MEDICAL AGENCY",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "BMA045057 /Credit",
+        "bill_date": "2026-12-31",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 344.68,
+        "discount_amount": 10.34,
+        "cgst": 8.36,
+        "sgst": 8.36,
+        "igst": 0,
+        "round_off": -0.06,
+        "net_amount": 351,
+        "items": [
+          {
+            "item_sync_uuid": "75591a3b-ed95-4b4f-9ad4-12b9970665c2",
+            "item": {
+              "name": "RIDOL TAB",
+              "company": "GUFIC LTD.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10
+            },
+            "batch_no": "LPM2T6005",
+            "expiry": "2029-02",
+            "qty": 10,
+            "free_qty": 0,
+            "mrp": 21.68,
+            "purchase_rate": 16.69,
+            "discount_percent": 3,
+            "gst_percent": 5,
+            "taxable_amount": 161.89,
+            "cgst": 4.05,
+            "sgst": 4.05,
+            "igst": 0,
+            "total_amount": 169.99
+          },
+          {
+            "item_sync_uuid": "4d4f7cdd-548e-4b3c-9bf3-4f25c7740a4a",
+            "item": {
+              "name": "ORANGE CS JUNIOR SYP 60ML",
+              "company": "ANH",
+              "pack": "60ML",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "L260205",
+            "expiry": "2028-07",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 77,
+            "purchase_rate": 59.26,
+            "discount_percent": 3,
+            "gst_percent": 5,
+            "taxable_amount": 172.45,
+            "cgst": 4.31,
+            "sgst": 4.31,
+            "igst": 0,
+            "total_amount": 181.07
+          }
+        ]
+      },
+      "created_at": "2027-01-01 15:29:46"
+    }
+  ]
+}
