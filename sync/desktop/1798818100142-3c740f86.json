@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798818100142-3c740f86",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T15:41:40.142Z",
+  "changes": [
+    {
+      "sync_uuid": "23e53955-7fee-4789-aeac-26c0f62afef6",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322041",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 170,
+        "discount_amount": 6.25,
+        "cgst": 2.41,
+        "sgst": 2.41,
+        "igst": 0,
+        "round_off": 0.25,
+        "other_amount": 0,
+        "net_amount": 164,
+        "payment_mode": "cash",
+        "paid_amount": 164,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "c490bc99-0406-4d7b-98ea-915915fdf81a",
+            "item": {
+              "name": "MAMAEARTH FASH WASH",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 125
+            },
+            "batch_no": "MRP-125",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 125,
+            "sale_rate": 125,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 118.75,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 118.75
+          },
+          {
+            "item_sync_uuid": "6c63fec3-c403-4c61-8e97-aa70c58fe086",
+            "item": {
+              "name": "GAR COLOR 45 MRP 3 BB",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 45
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 45,
+            "sale_rate": 40.18,
+            "discount_percent": 0,
+            "gst_percent": 12,
+            "taxable_amount": 40.18,
+            "cgst": 2.41,
+            "sgst": 2.41,
+            "igst": 0,
+            "total_amount": 45
+          }
+        ]
+      },
+      "created_at": "2027-01-01 15:41:38"
+    }
+  ]
+}
