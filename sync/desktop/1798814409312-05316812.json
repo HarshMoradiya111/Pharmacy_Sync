@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798814409312-05316812",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T14:40:09.312Z",
+  "changes": [
+    {
+      "sync_uuid": "3f466ac0-3ccf-4216-8720-be34bb7db9b0",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322025",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 167.03,
+        "discount_amount": 33.41,
+        "cgst": 3.18,
+        "sgst": 3.18,
+        "igst": 0,
+        "round_off": 0.38,
+        "other_amount": 0,
+        "net_amount": 134,
+        "payment_mode": "cash",
+        "paid_amount": 134,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "f92fbc7b-2d08-416a-a27b-ceb3522744bb",
+            "item": {
+              "name": "DABIGO 150 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 167.03
+            },
+            "batch_no": "DFF0986A",
+            "expiry": "2028-05",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 167.03,
+            "sale_rate": 159.08,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 127.26,
+            "cgst": 3.18,
+            "sgst": 3.18,
+            "igst": 0,
+            "total_amount": 133.62
+          }
+        ]
+      },
+      "created_at": "2027-01-01 14:40:07"
+    }
+  ]
+}
