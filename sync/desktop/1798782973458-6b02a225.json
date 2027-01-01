@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798782973458-6b02a225",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T05:56:13.458Z",
+  "changes": [
+    {
+      "sync_uuid": "e2a9f59e-0d6d-47a9-ad55-99156962fd59",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321964",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 173.05,
+        "discount_amount": 14.61,
+        "cgst": 1.39,
+        "sgst": 1.39,
+        "igst": 0,
+        "round_off": -0.44,
+        "other_amount": 0,
+        "net_amount": 158,
+        "payment_mode": "cash",
+        "paid_amount": 158,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "a5bb76ce-0fd1-481f-b507-85f2148624ef",
+            "item": {
+              "name": "FOLVITE TAB",
+              "company": "PFIZ",
+              "pack": "1*30",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 73.05
+            },
+            "batch_no": "RH5447",
+            "expiry": "2027-10",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 73.05,
+            "sale_rate": 69.57,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 55.66,
+            "cgst": 1.39,
+            "sgst": 1.39,
+            "igst": 0,
+            "total_amount": 58.44
+          },
+          {
+            "item_sync_uuid": "21de70a3-2142-4652-922a-d7d3ff2dfcb7",
+            "item": {
+              "name": "LOTUS BRUS",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 50
+            },
+            "batch_no": "123",
+            "expiry": "2028-01",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 50,
+            "sale_rate": 50,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 100,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 100
+          }
+        ]
+      },
+      "created_at": "2027-01-01 05:56:11"
+    }
+  ]
+}
