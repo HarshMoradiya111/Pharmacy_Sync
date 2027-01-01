@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798817028892-0dbb617f",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T15:23:48.892Z",
+  "changes": [
+    {
+      "sync_uuid": "2ce04197-8874-4620-be9f-957df3041f93",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322038",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 78,
+        "discount_amount": 15.6,
+        "cgst": 1.49,
+        "sgst": 1.49,
+        "igst": 0,
+        "round_off": -0.4,
+        "other_amount": 0,
+        "net_amount": 62,
+        "payment_mode": "cash",
+        "paid_amount": 62,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "190dbd77-5e57-4480-851f-c833637e12d8",
+            "item": {
+              "name": "OPOX-50 DRY SYRUP",
+              "company": "GENX PHARMA LTD",
+              "pack": "30ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 78
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-10",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 78,
+            "sale_rate": 74.29,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 59.43,
+            "cgst": 1.49,
+            "sgst": 1.49,
+            "igst": 0,
+            "total_amount": 62.4
+          }
+        ]
+      },
+      "created_at": "2027-01-01 15:23:46"
+    }
+  ]
+}
