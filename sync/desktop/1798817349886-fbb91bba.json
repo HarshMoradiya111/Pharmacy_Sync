@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798817349886-fbb91bba",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T15:29:09.886Z",
+  "changes": [
+    {
+      "sync_uuid": "ff7a4f0d-1da9-4bb6-96d2-8c944baf1e42",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47773",
+        "supplier": {
+          "name": "NILKANTH MEDICAL AGENCY",
+          "type": "supplier",
+          "phone": "9825492203",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "133277/Cash",
+        "bill_date": "2027-01-01",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 49.5,
+        "discount_amount": 0,
+        "cgst": 1.24,
+        "sgst": 1.24,
+        "igst": 0,
+        "round_off": 0.03,
+        "net_amount": 52,
+        "items": [
+          {
+            "item_sync_uuid": "a310a3cd-f5c7-408f-a4b8-ee80b11b4ccf",
+            "item": {
+              "name": "ROZASCUT 10 1X10",
+              "company": "",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "DT6A036",
+            "expiry": "2027-12",
+            "qty": 3,
+            "free_qty": 0,
+            "mrp": 129,
+            "purchase_rate": 16.5,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 49.5,
+            "cgst": 1.24,
+            "sgst": 1.24,
+            "igst": 0,
+            "total_amount": 51.98
+          }
+        ]
+      },
+      "created_at": "2027-01-01 15:29:08"
+    }
+  ]
+}
