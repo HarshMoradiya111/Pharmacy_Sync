@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798812175453-1675373e",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T14:02:55.453Z",
+  "changes": [
+    {
+      "sync_uuid": "3dbd6ccd-7a2a-4231-9462-371688b48135",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322015",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 2100,
+        "discount_amount": 1155,
+        "cgst": 22.5,
+        "sgst": 22.5,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 945,
+        "payment_mode": "cash",
+        "paid_amount": 945,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "07341b57-9f9a-46c2-9c1c-e63a254bb1ec",
+            "item": {
+              "name": "NEBULIZER MASK",
+              "company": "COMMON PRODUCT",
+              "pack": "1*1PCS",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 490
+            },
+            "batch_no": "MRP-2100",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 2100,
+            "sale_rate": 2000,
+            "discount_percent": 55,
+            "gst_percent": 5,
+            "taxable_amount": 900,
+            "cgst": 22.5,
+            "sgst": 22.5,
+            "igst": 0,
+            "total_amount": 945
+          }
+        ]
+      },
+      "created_at": "2027-01-01 14:02:53"
+    }
+  ]
+}
