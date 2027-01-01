@@ -1,0 +1,107 @@
+{
+  "batch_id": "1798815946234-89de07dc",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T15:05:46.234Z",
+  "changes": [
+    {
+      "sync_uuid": "720479c0-5b4c-469e-aeae-3a996066bc5b",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47758",
+        "supplier": {
+          "name": "BALAJI SALES",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "A/8410",
+        "bill_date": "2026-12-31",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 1220,
+        "discount_amount": 0,
+        "cgst": 30.5,
+        "sgst": 30.5,
+        "igst": 0,
+        "round_off": 0,
+        "net_amount": 1281,
+        "items": [
+          {
+            "item_sync_uuid": "e484cd5e-825b-4f40-82d0-8456386d5df2",
+            "item": {
+              "name": "MEDIGRIP BAND AID(R",
+              "company": "74",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "342C9436",
+            "expiry": "2000-01",
+            "qty": 5,
+            "free_qty": 0,
+            "mrp": 250,
+            "purchase_rate": 70,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 350,
+            "cgst": 8.75,
+            "sgst": 8.75,
+            "igst": 0,
+            "total_amount": 367.5
+          },
+          {
+            "item_sync_uuid": "c8d05e9f-e86a-430f-94b1-6c5f7bb8fe39",
+            "item": {
+              "name": "MEDIGRIP ROUND BANDA",
+              "company": "74",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "343C9427",
+            "expiry": "2029-07",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 250,
+            "purchase_rate": 70,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 70,
+            "cgst": 1.75,
+            "sgst": 1.75,
+            "igst": 0,
+            "total_amount": 73.5
+          },
+          {
+            "item_sync_uuid": "36e7a1b3-c155-48e4-b7be-06ad22aa87ff",
+            "item": {
+              "name": "EZ-NEBULIZER(105)",
+              "company": "106",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "2100",
+            "expiry": "2000-01",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 2100,
+            "purchase_rate": 800,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 800,
+            "cgst": 20,
+            "sgst": 20,
+            "igst": 0,
+            "total_amount": 840
+          }
+        ]
+      },
+      "created_at": "2027-01-01 15:05:43"
+    }
+  ]
+}
