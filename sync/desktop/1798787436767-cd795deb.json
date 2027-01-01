@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798787436767-cd795deb",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T07:10:36.767Z",
+  "changes": [
+    {
+      "sync_uuid": "55059e10-6192-485c-860a-6a3a1321aa6d",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321973",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 97.4,
+        "discount_amount": 19.48,
+        "cgst": 1.86,
+        "sgst": 1.86,
+        "igst": 0,
+        "round_off": 0.08,
+        "other_amount": 0,
+        "net_amount": 78,
+        "payment_mode": "cash",
+        "paid_amount": 78,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "3696fb1c-161b-432f-868e-646237ba7ae6",
+            "item": {
+              "name": "CONCOR COR 2.5MG TAB",
+              "company": "MERCK INDIA LTD.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 97.4
+            },
+            "batch_no": "0228",
+            "expiry": "2028-02",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 97.4,
+            "sale_rate": 92.76,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 74.21,
+            "cgst": 1.86,
+            "sgst": 1.86,
+            "igst": 0,
+            "total_amount": 77.92
+          }
+        ]
+      },
+      "created_at": "2027-01-01 07:10:34"
+    }
+  ]
+}
