@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798779302699-b5ac9df3",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T04:55:02.699Z",
+  "changes": [
+    {
+      "sync_uuid": "7d523d9c-279b-4f3a-8da6-5ff8ef123d3c",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321954",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 145.5,
+        "discount_amount": 29.1,
+        "cgst": 2.77,
+        "sgst": 2.77,
+        "igst": 0,
+        "round_off": -0.4,
+        "other_amount": 0,
+        "net_amount": 116,
+        "payment_mode": "cash",
+        "paid_amount": 116,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "46675e46-aa8c-4fe0-becd-b8eb572ad04c",
+            "item": {
+              "name": "TELMIRIDE CH 12.5 TAB",
+              "company": "UNISO",
+              "pack": "1*5",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 48.5
+            },
+            "batch_no": "260911042",
+            "expiry": "2028-08",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 48.5,
+            "sale_rate": 46.19,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 110.86,
+            "cgst": 2.77,
+            "sgst": 2.77,
+            "igst": 0,
+            "total_amount": 116.4
+          }
+        ]
+      },
+      "created_at": "2027-01-01 04:55:00"
+    }
+  ]
+}
