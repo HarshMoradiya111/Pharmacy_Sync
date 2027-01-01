@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798796812422-34a2b41e",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T09:46:52.422Z",
+  "changes": [
+    {
+      "sync_uuid": "ffdedefa-0fa7-47fb-9478-3a33c5565bea",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321978",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 132.3,
+        "discount_amount": 29.11,
+        "cgst": 2.46,
+        "sgst": 2.46,
+        "igst": 0,
+        "round_off": -0.19,
+        "other_amount": 0,
+        "net_amount": 103,
+        "payment_mode": "cash",
+        "paid_amount": 103,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "6afcb4fd-a8c0-42ac-9b09-ed743a332f0b",
+            "item": {
+              "name": "BETADINE OINTMENT 15GM",
+              "company": "WIN-MEDICARE LTD.",
+              "pack": "15 GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 132.3
+            },
+            "batch_no": "PH0074",
+            "expiry": "2028-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 132.3,
+            "sale_rate": 126,
+            "discount_percent": 22,
+            "gst_percent": 5,
+            "taxable_amount": 98.28,
+            "cgst": 2.46,
+            "sgst": 2.46,
+            "igst": 0,
+            "total_amount": 103.19
+          }
+        ]
+      },
+      "created_at": "2027-01-01 09:46:49"
+    }
+  ]
+}
