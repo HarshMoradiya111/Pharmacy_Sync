@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798780912698-188053e8",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T05:21:52.698Z",
+  "changes": [
+    {
+      "sync_uuid": "f817a420-4bd8-470d-84f5-f1868bcdb9a8",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321957",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 522.42,
+        "discount_amount": 104.48,
+        "cgst": 9.95,
+        "sgst": 9.95,
+        "igst": 0,
+        "round_off": 0.06,
+        "other_amount": 0,
+        "net_amount": 418,
+        "payment_mode": "cash",
+        "paid_amount": 418,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "e3cf71fd-0453-4a23-b2a9-c5797f0def8a",
+            "item": {
+              "name": "ROSUSON-40MG TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 131.25
+            },
+            "batch_no": "230310162",
+            "expiry": "2027-04",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 131.25,
+            "sale_rate": 125,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 200,
+            "cgst": 5,
+            "sgst": 5,
+            "igst": 0,
+            "total_amount": 210
+          },
+          {
+            "item_sync_uuid": "e35f30c5-6c9e-45af-9ff2-0ec6ef08365c",
+            "item": {
+              "name": "VALPARIN-500MG TAB",
+              "company": "SANOFI SYSTHELABO LTD",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 138.62
+            },
+            "batch_no": "5NG016",
+            "expiry": "2028-03",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 129.96,
+            "sale_rate": 123.77,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 198.03,
+            "cgst": 4.95,
+            "sgst": 4.95,
+            "igst": 0,
+            "total_amount": 207.94
+          }
+        ]
+      },
+      "created_at": "2027-01-01 05:21:50"
+    }
+  ]
+}
