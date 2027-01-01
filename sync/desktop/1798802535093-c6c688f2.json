@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798802535093-c6c688f2",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T11:22:15.093Z",
+  "changes": [
+    {
+      "sync_uuid": "cf820fd6-a4f2-45f5-9c8a-232f932cfaa8",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321984",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 35,
+        "discount_amount": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 35,
+        "payment_mode": "cash",
+        "paid_amount": 35,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "ce23e096-a2ae-46da-a9b8-634ec3173fca",
+            "item": {
+              "name": "VASMOL 33",
+              "company": "VASMOL 33",
+              "pack": "50 ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 35
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 35,
+            "sale_rate": 35,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 35,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 35
+          }
+        ]
+      },
+      "created_at": "2027-01-01 11:22:13"
+    }
+  ]
+}
