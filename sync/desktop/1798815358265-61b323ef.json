@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798815358265-61b323ef",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T14:55:58.265Z",
+  "changes": [
+    {
+      "sync_uuid": "70a4d31f-c481-4cfb-95c5-6566eb26977c",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322030",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 64.48,
+        "discount_amount": 12.9,
+        "cgst": 1.23,
+        "sgst": 1.23,
+        "igst": 0,
+        "round_off": 0.42,
+        "other_amount": 0,
+        "net_amount": 52,
+        "payment_mode": "cash",
+        "paid_amount": 52,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "985a6736-c3c9-49cd-b9b0-7d7e1bc55288",
+            "item": {
+              "name": "ORS LIQ.",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 32.24
+            },
+            "batch_no": "DRO30511",
+            "expiry": "2027-10",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 32.24,
+            "sale_rate": 30.7,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 49.13,
+            "cgst": 1.23,
+            "sgst": 1.23,
+            "igst": 0,
+            "total_amount": 51.58
+          }
+        ]
+      },
+      "created_at": "2027-01-01 14:55:56"
+    }
+  ]
+}
