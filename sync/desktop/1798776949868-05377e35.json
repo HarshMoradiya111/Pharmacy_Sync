@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798776949868-05377e35",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T04:15:49.868Z",
+  "changes": [
+    {
+      "sync_uuid": "7a4992ec-554b-4352-be79-15d685109453",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321949",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 34.82,
+        "discount_amount": 6.96,
+        "cgst": 0.66,
+        "sgst": 0.66,
+        "igst": 0,
+        "round_off": 0.14,
+        "other_amount": 0,
+        "net_amount": 28,
+        "payment_mode": "cash",
+        "paid_amount": 28,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "e2c674e5-9ecc-4263-a84a-aedf10859967",
+            "item": {
+              "name": "XYLOCAINE 2% JELLY",
+              "company": "ASTRAZENECA  PHARMA INDIA LTD.",
+              "pack": "30 GM",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 34.82
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-05",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 34.82,
+            "sale_rate": 33.16,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 26.53,
+            "cgst": 0.66,
+            "sgst": 0.66,
+            "igst": 0,
+            "total_amount": 27.86
+          }
+        ]
+      },
+      "created_at": "2027-01-01 04:15:47"
+    }
+  ]
+}
