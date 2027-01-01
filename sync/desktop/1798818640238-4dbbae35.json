@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798818640238-4dbbae35",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T15:50:40.238Z",
+  "changes": [
+    {
+      "sync_uuid": "f2cfb95a-b072-44c0-8168-aa731a15473a",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322045",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 150,
+        "discount_amount": 30,
+        "cgst": 2.86,
+        "sgst": 2.86,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 120,
+        "payment_mode": "cash",
+        "paid_amount": 120,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "de38a882-9b02-4940-8cd6-7673803347cf",
+            "item": {
+              "name": "KETOSCORE SHAMPOO",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 10
+            },
+            "batch_no": "MRP-150",
+            "expiry": "2028-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 150,
+            "sale_rate": 142.86,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 114.29,
+            "cgst": 2.86,
+            "sgst": 2.86,
+            "igst": 0,
+            "total_amount": 120
+          }
+        ]
+      },
+      "created_at": "2027-01-01 15:50:38"
+    }
+  ]
+}
