@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798783160910-72784abf",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T05:59:20.910Z",
+  "changes": [
+    {
+      "sync_uuid": "9faa455a-4e76-4ffa-b687-13f770858cdc",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321966",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 482.46,
+        "discount_amount": 96.49,
+        "cgst": 9.19,
+        "sgst": 9.19,
+        "igst": 0,
+        "round_off": 0.03,
+        "other_amount": 0,
+        "net_amount": 386,
+        "payment_mode": "cash",
+        "paid_amount": 386,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "891af592-0f2a-46ca-999d-866b7e76b09e",
+            "item": {
+              "name": "TRIGLYNASE 2 TAB",
+              "company": "USV",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 102.4
+            },
+            "batch_no": "48021838",
+            "expiry": "2028-02",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 102.4,
+            "sale_rate": 97.52,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 234.06,
+            "cgst": 5.85,
+            "sgst": 5.85,
+            "igst": 0,
+            "total_amount": 245.76
+          },
+          {
+            "item_sync_uuid": "eaf800c4-caad-42ed-ba34-d79c928b017c",
+            "item": {
+              "name": "RAMITORVA CAP",
+              "company": "CADILA PHARMACEUTICALS",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 58.42
+            },
+            "batch_no": "ARA5C5005",
+            "expiry": "2027-07",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 58.42,
+            "sale_rate": 55.64,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 133.53,
+            "cgst": 3.34,
+            "sgst": 3.34,
+            "igst": 0,
+            "total_amount": 140.21
+          }
+        ]
+      },
+      "created_at": "2027-01-01 05:59:20"
+    }
+  ]
+}
