@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798822508810-b0cf396c",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T16:55:08.810Z",
+  "changes": [
+    {
+      "sync_uuid": "52b9e317-e51c-4ae6-b64c-db2f7da9219d",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322061",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 250.95,
+        "discount_amount": 50.19,
+        "cgst": 4.78,
+        "sgst": 4.78,
+        "igst": 0,
+        "round_off": 0.24,
+        "other_amount": 0,
+        "net_amount": 201,
+        "payment_mode": "cash",
+        "paid_amount": 201,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "0089ec95-d4df-4e7b-8b74-ebfa05cfd844",
+            "item": {
+              "name": "TORVASON-10MG TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 26.09
+            },
+            "batch_no": "230830108",
+            "expiry": "2029-07",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 26.09,
+            "sale_rate": 24.85,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 59.63,
+            "cgst": 1.49,
+            "sgst": 1.49,
+            "igst": 0,
+            "total_amount": 62.62
+          },
+          {
+            "item_sync_uuid": "e9eca627-97aa-4c91-b6f3-25c6f7f599ed",
+            "item": {
+              "name": "TELMIRIDE-20MG TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 16.4
+            },
+            "batch_no": "260410436",
+            "expiry": "2028-03",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 16.4,
+            "sale_rate": 15.62,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 37.49,
+            "cgst": 0.94,
+            "sgst": 0.94,
+            "igst": 0,
+            "total_amount": 39.36
+          },
+          {
+            "item_sync_uuid": "be98cc00-906d-44c2-b534-7de81c43d293",
+            "item": {
+              "name": "OMEE-20MG CAP",
+              "company": "ALKEM GENERIC",
+              "pack": "20CAP",
+              "gst_percent": 5,
+              "units_per_pack": 20,
+              "mrp": 61.32
+            },
+            "batch_no": "26860328",
+            "expiry": "2028-06",
+            "qty_packs": 2,
+            "units_sold": 40,
+            "mrp": 61.74,
+            "sale_rate": 58.8,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 94.08,
+            "cgst": 2.35,
+            "sgst": 2.35,
+            "igst": 0,
+            "total_amount": 98.78
+          }
+        ]
+      },
+      "created_at": "2027-01-01 16:55:06"
+    }
+  ]
+}
