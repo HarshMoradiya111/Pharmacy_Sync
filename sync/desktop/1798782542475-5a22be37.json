@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798782542475-5a22be37",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T05:49:02.475Z",
+  "changes": [
+    {
+      "sync_uuid": "17b95255-f550-4314-a01d-a8112e81152c",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321962",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 274.8,
+        "discount_amount": 54.96,
+        "cgst": 12.4,
+        "sgst": 12.4,
+        "igst": 0,
+        "round_off": 0.16,
+        "other_amount": 0,
+        "net_amount": 220,
+        "payment_mode": "cash",
+        "paid_amount": 220,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "3679f2bc-04d7-4e73-ba29-d91fd07acc3a",
+            "item": {
+              "name": "BETADINE SOLUTION",
+              "company": "WIN",
+              "pack": "100 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 103.95
+            },
+            "batch_no": "GJ02526",
+            "expiry": "2028-07",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 103.95,
+            "sale_rate": 99,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 79.2,
+            "cgst": 1.98,
+            "sgst": 1.98,
+            "igst": 0,
+            "total_amount": 83.16
+          },
+          {
+            "item_sync_uuid": "04da14b6-ddfb-495b-a6bc-9c837bbc2957",
+            "item": {
+              "name": "A TO Z TAB",
+              "company": "ALKEM LAB.LTD.",
+              "pack": "15TAB",
+              "gst_percent": 18,
+              "units_per_pack": 15,
+              "mrp": 170.85
+            },
+            "batch_no": "24490657",
+            "expiry": "2027-02",
+            "qty_packs": 1,
+            "units_sold": 15,
+            "mrp": 170.85,
+            "sale_rate": 144.79,
+            "discount_percent": 20,
+            "gst_percent": 18,
+            "taxable_amount": 115.83,
+            "cgst": 10.42,
+            "sgst": 10.42,
+            "igst": 0,
+            "total_amount": 136.68
+          }
+        ]
+      },
+      "created_at": "2027-01-01 05:48:59"
+    }
+  ]
+}
