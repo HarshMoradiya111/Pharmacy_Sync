@@ -1,0 +1,133 @@
+{
+  "batch_id": "1798808647089-29458afb",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T13:04:07.089Z",
+  "changes": [
+    {
+      "sync_uuid": "73c352e6-f56d-45cf-8b8c-e1333936e55f",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321998",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "8141639726",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 7482.25,
+        "discount_amount": 1646.1,
+        "cgst": 138.96,
+        "sgst": 138.96,
+        "igst": 0,
+        "round_off": -0.15,
+        "other_amount": 0,
+        "net_amount": 5836,
+        "payment_mode": "cash",
+        "paid_amount": 5836,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "7f333da3-5bb3-444e-b6c5-fcb0ab09e100",
+            "item": {
+              "name": "EMPACREST-L TAB.",
+              "company": "SPECT",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 118.55
+            },
+            "batch_no": "MT263099B",
+            "expiry": "2028-06",
+            "qty_packs": 15,
+            "units_sold": 15,
+            "mrp": 118.55,
+            "sale_rate": 112.9,
+            "discount_percent": 22,
+            "gst_percent": 5,
+            "taxable_amount": 1320.99,
+            "cgst": 33.02,
+            "sgst": 33.02,
+            "igst": 0,
+            "total_amount": 1387.04
+          },
+          {
+            "item_sync_uuid": "9194fcd4-1792-432e-b3f9-67c9bfe633d2",
+            "item": {
+              "name": "RABICIP D",
+              "company": "CIPL",
+              "pack": "1*15",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 345.25
+            },
+            "batch_no": "G25RDP009",
+            "expiry": "2027-07",
+            "qty_packs": 10,
+            "units_sold": 10,
+            "mrp": 334.8,
+            "sale_rate": 318.86,
+            "discount_percent": 22,
+            "gst_percent": 5,
+            "taxable_amount": 2487.09,
+            "cgst": 62.18,
+            "sgst": 62.18,
+            "igst": 0,
+            "total_amount": 2611.44
+          },
+          {
+            "item_sync_uuid": "b0aee0f6-99f3-4c05-9397-b4d774a28b56",
+            "item": {
+              "name": "TELMIPIL-CTM 25 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 113.4
+            },
+            "batch_no": "CMT251889",
+            "expiry": "2027-11",
+            "qty_packs": 15,
+            "units_sold": 15,
+            "mrp": 113.4,
+            "sale_rate": 108,
+            "discount_percent": 22,
+            "gst_percent": 5,
+            "taxable_amount": 1263.6,
+            "cgst": 31.59,
+            "sgst": 31.59,
+            "igst": 0,
+            "total_amount": 1326.78
+          },
+          {
+            "item_sync_uuid": "6677fb7b-6997-4e15-a3a3-28e7d4ed517d",
+            "item": {
+              "name": "ECOSPRIN AV-75MG.CAP",
+              "company": "USV",
+              "pack": "15`S",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 65.5
+            },
+            "batch_no": "28028995",
+            "expiry": "2028-02",
+            "qty_packs": 10,
+            "units_sold": 10,
+            "mrp": 65.5,
+            "sale_rate": 62.38,
+            "discount_percent": 22,
+            "gst_percent": 5,
+            "taxable_amount": 486.57,
+            "cgst": 12.16,
+            "sgst": 12.16,
+            "igst": 0,
+            "total_amount": 510.9
+          }
+        ]
+      },
+      "created_at": "2027-01-01 13:04:05"
+    }
+  ]
+}
