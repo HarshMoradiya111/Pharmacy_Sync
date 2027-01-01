@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798803522883-92604b23",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T11:38:42.883Z",
+  "changes": [
+    {
+      "sync_uuid": "03f7504b-3d92-4097-872b-8ffc6ed2d960",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321986",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 64,
+        "discount_amount": 3.2,
+        "cgst": 4.64,
+        "sgst": 4.64,
+        "igst": 0,
+        "round_off": 0.2,
+        "other_amount": 0,
+        "net_amount": 61,
+        "payment_mode": "cash",
+        "paid_amount": 61,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "9c7ba210-0084-4a59-a5d5-038d5a70ab38",
+            "item": {
+              "name": "LIPSY LIPGAURD",
+              "company": "CURETE",
+              "pack": "1*10GM",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 64
+            },
+            "batch_no": "BCC6923",
+            "expiry": "2029-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 64,
+            "sale_rate": 54.24,
+            "discount_percent": 5,
+            "gst_percent": 18,
+            "taxable_amount": 51.53,
+            "cgst": 4.64,
+            "sgst": 4.64,
+            "igst": 0,
+            "total_amount": 60.8
+          }
+        ]
+      },
+      "created_at": "2027-01-01 11:38:40"
+    }
+  ]
+}
