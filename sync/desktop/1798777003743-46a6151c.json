@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798777003743-46a6151c",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T04:16:43.743Z",
+  "changes": [
+    {
+      "sync_uuid": "adc860c2-fc11-44c5-8e94-8d35d7d34e68",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321950",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 127.8,
+        "discount_amount": 25.56,
+        "cgst": 2.43,
+        "sgst": 2.43,
+        "igst": 0,
+        "round_off": -0.24,
+        "other_amount": 0,
+        "net_amount": 102,
+        "payment_mode": "cash",
+        "paid_amount": 102,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "ea4e077a-8b24-42e3-b92b-ccba380123c9",
+            "item": {
+              "name": "MAXTRA SYP",
+              "company": "ZUVE",
+              "pack": "1*60M",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 127.8
+            },
+            "batch_no": "Z06AD26005",
+            "expiry": "2028-07",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 127.8,
+            "sale_rate": 121.71,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 97.37,
+            "cgst": 2.43,
+            "sgst": 2.43,
+            "igst": 0,
+            "total_amount": 102.24
+          }
+        ]
+      },
+      "created_at": "2027-01-01 04:16:41"
+    }
+  ]
+}
