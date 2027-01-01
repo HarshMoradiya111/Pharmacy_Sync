@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798785457498-7a2f567d",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T06:37:37.498Z",
+  "changes": [
+    {
+      "sync_uuid": "9a19fcd2-4a51-41cd-aec1-4b883cce68e5",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321970",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 99,
+        "discount_amount": 4.95,
+        "cgst": 7.17,
+        "sgst": 7.17,
+        "igst": 0,
+        "round_off": -0.05,
+        "other_amount": 0,
+        "net_amount": 94,
+        "payment_mode": "cash",
+        "paid_amount": 94,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "dfc6197f-2eee-486d-a08d-3e7a67bd0a85",
+            "item": {
+              "name": "MAMY POKO WIPES",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 99
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 99,
+            "sale_rate": 83.9,
+            "discount_percent": 5,
+            "gst_percent": 18,
+            "taxable_amount": 79.7,
+            "cgst": 7.17,
+            "sgst": 7.17,
+            "igst": 0,
+            "total_amount": 94.05
+          }
+        ]
+      },
+      "created_at": "2027-01-01 06:37:34"
+    }
+  ]
+}
