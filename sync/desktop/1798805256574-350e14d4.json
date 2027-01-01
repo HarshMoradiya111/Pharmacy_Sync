@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798805256574-350e14d4",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T12:07:36.574Z",
+  "changes": [
+    {
+      "sync_uuid": "4e2af060-60b8-40f7-b0f1-668e594e1287",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321995",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 220,
+        "discount_amount": 44,
+        "cgst": 5.98,
+        "sgst": 5.98,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 176,
+        "payment_mode": "cash",
+        "paid_amount": 176,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "559c9f58-794a-4884-935c-b74920adb8ca",
+            "item": {
+              "name": "ETORO 90 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 145
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 145,
+            "sale_rate": 138.1,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 110.48,
+            "cgst": 2.76,
+            "sgst": 2.76,
+            "igst": 0,
+            "total_amount": 116
+          },
+          {
+            "item_sync_uuid": "4071ca62-fdfc-456c-94af-4629f8e2bcee",
+            "item": {
+              "name": "CRUEZ MR TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 12,
+              "units_per_pack": 10,
+              "mrp": 75
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-06",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 75,
+            "sale_rate": 66.96,
+            "discount_percent": 20,
+            "gst_percent": 12,
+            "taxable_amount": 53.57,
+            "cgst": 3.21,
+            "sgst": 3.21,
+            "igst": 0,
+            "total_amount": 60
+          }
+        ]
+      },
+      "created_at": "2027-01-01 12:07:35"
+    }
+  ]
+}
