@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798815209428-f47bb670",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T14:53:29.428Z",
+  "changes": [
+    {
+      "sync_uuid": "059bdc1f-0fe3-4952-afbc-630ccd907186",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322029",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 77.35,
+        "discount_amount": 15.47,
+        "cgst": 1.47,
+        "sgst": 1.47,
+        "igst": 0,
+        "round_off": 0.12,
+        "other_amount": 0,
+        "net_amount": 62,
+        "payment_mode": "cash",
+        "paid_amount": 62,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "c1ca5542-cdae-49f0-959a-3d6e710b8f53",
+            "item": {
+              "name": "ASTHAKIND-P DROPS",
+              "company": "MANKIND PHARMACEUTICALS",
+              "pack": "15ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 77.35
+            },
+            "batch_no": "A0FZX038",
+            "expiry": "2027-05",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 77.35,
+            "sale_rate": 73.67,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 58.93,
+            "cgst": 1.47,
+            "sgst": 1.47,
+            "igst": 0,
+            "total_amount": 61.88
+          }
+        ]
+      },
+      "created_at": "2027-01-01 14:53:27"
+    }
+  ]
+}
