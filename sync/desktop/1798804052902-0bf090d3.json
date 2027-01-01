@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798804052902-0bf090d3",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T11:47:32.903Z",
+  "changes": [
+    {
+      "sync_uuid": "8be5d5d5-6828-43c6-be43-948adc0f9a90",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321988",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 66.99,
+        "discount_amount": 16.75,
+        "cgst": 1.2,
+        "sgst": 1.2,
+        "igst": 0,
+        "round_off": -0.24,
+        "other_amount": 0,
+        "net_amount": 50,
+        "payment_mode": "cash",
+        "paid_amount": 50,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "941be870-3dd0-45b9-861a-6e707a64b535",
+            "item": {
+              "name": "UTHRAL 250MG TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "6TAB",
+              "gst_percent": 5,
+              "units_per_pack": 6,
+              "mrp": 66.99
+            },
+            "batch_no": "250110061",
+            "expiry": "2028-03",
+            "qty_packs": 1,
+            "units_sold": 6,
+            "mrp": 66.99,
+            "sale_rate": 63.8,
+            "discount_percent": 25,
+            "gst_percent": 5,
+            "taxable_amount": 47.85,
+            "cgst": 1.2,
+            "sgst": 1.2,
+            "igst": 0,
+            "total_amount": 50.24
+          }
+        ]
+      },
+      "created_at": "2027-01-01 11:47:30"
+    }
+  ]
+}
