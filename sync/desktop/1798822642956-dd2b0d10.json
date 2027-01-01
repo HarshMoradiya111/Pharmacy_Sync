@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798822642956-dd2b0d10",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T16:57:22.956Z",
+  "changes": [
+    {
+      "sync_uuid": "fde9e8bd-b74a-41ca-919f-7b6425e9ef3c",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322063",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 30,
+        "discount_amount": 0,
+        "cgst": 2.29,
+        "sgst": 2.29,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 30,
+        "payment_mode": "cash",
+        "paid_amount": 30,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "ad823e12-3b07-4560-8206-9c07d0c6f39d",
+            "item": {
+              "name": "EVER YUTH PUCH",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 15
+            },
+            "batch_no": "213",
+            "expiry": "2027-01",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 15,
+            "sale_rate": 12.71,
+            "discount_percent": 0,
+            "gst_percent": 18,
+            "taxable_amount": 25.42,
+            "cgst": 2.29,
+            "sgst": 2.29,
+            "igst": 0,
+            "total_amount": 30
+          }
+        ]
+      },
+      "created_at": "2027-01-01 16:57:20"
+    }
+  ]
+}
