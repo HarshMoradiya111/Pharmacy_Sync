@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798804243017-487eb436",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T11:50:43.017Z",
+  "changes": [
+    {
+      "sync_uuid": "8a16c953-721e-41ee-bd8c-90a2d0cbcc40",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321989",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 118.85,
+        "discount_amount": 23.77,
+        "cgst": 2.26,
+        "sgst": 2.26,
+        "igst": 0,
+        "round_off": -0.08,
+        "other_amount": 0,
+        "net_amount": 95,
+        "payment_mode": "cash",
+        "paid_amount": 95,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "a72d756a-c653-4f53-86cd-7c1ddc270aea",
+            "item": {
+              "name": "DOXY-1LDR FORTE CAP",
+              "company": "USV LTD.",
+              "pack": "10CAP",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 118.85
+            },
+            "batch_no": "DXLF24092",
+            "expiry": "2028-07",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 118.85,
+            "sale_rate": 113.19,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 90.55,
+            "cgst": 2.26,
+            "sgst": 2.26,
+            "igst": 0,
+            "total_amount": 95.08
+          }
+        ]
+      },
+      "created_at": "2027-01-01 11:50:39"
+    }
+  ]
+}
