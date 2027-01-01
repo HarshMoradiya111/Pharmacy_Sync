@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798802696037-de8d9f19",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T11:24:56.037Z",
+  "changes": [
+    {
+      "sync_uuid": "0f8826da-6ecc-44ab-b343-2f5cae78c026",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321985",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 60,
+        "discount_amount": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 60,
+        "payment_mode": "cash",
+        "paid_amount": 60,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "6053b601-cb4c-4ac0-91c2-c2300314865c",
+            "item": {
+              "name": "NAILCUTTER BIG BELL",
+              "company": "GENARAL PRODUCT",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 60
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 60,
+            "sale_rate": 60,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 60,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 60
+          }
+        ]
+      },
+      "created_at": "2027-01-01 11:24:53"
+    }
+  ]
+}
