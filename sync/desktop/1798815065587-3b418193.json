@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798815065587-3b418193",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T14:51:05.587Z",
+  "changes": [
+    {
+      "sync_uuid": "be25763c-a632-4823-970b-ac032633fd64",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322028",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 140,
+        "discount_amount": 28,
+        "cgst": 2.67,
+        "sgst": 2.67,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 112,
+        "payment_mode": "cash",
+        "paid_amount": 112,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "05c7f8b4-8f99-4abc-9549-e6bf55e1cd1e",
+            "item": {
+              "name": "KETOSCORE 6 CREAM",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 100
+            },
+            "batch_no": "MRP-140",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 140,
+            "sale_rate": 133.33,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 106.67,
+            "cgst": 2.67,
+            "sgst": 2.67,
+            "igst": 0,
+            "total_amount": 112
+          }
+        ]
+      },
+      "created_at": "2027-01-01 14:51:03"
+    }
+  ]
+}
