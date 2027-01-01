@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798784592579-f88abe50",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T06:23:12.579Z",
+  "changes": [
+    {
+      "sync_uuid": "f23c6162-cdb9-4cea-9118-ae6f61064214",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321969",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 100,
+        "discount_amount": 5,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 95,
+        "payment_mode": "cash",
+        "paid_amount": 95,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "e0bef420-6015-411d-af71-83ba91f8c18a",
+            "item": {
+              "name": "JASMINE BOTTLE 200ML",
+              "company": "MARICO INDUSTRIES LTD.",
+              "pack": "200 ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 100
+            },
+            "batch_no": "MRP-100",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 100,
+            "sale_rate": 100,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 95,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 95
+          }
+        ]
+      },
+      "created_at": "2027-01-01 06:23:10"
+    }
+  ]
+}
