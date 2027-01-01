@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798817396752-008fb8d7",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T15:29:56.752Z",
+  "changes": [
+    {
+      "sync_uuid": "e0f62eb8-f9d0-4ffa-886b-65695c0763fe",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47778",
+        "supplier": {
+          "name": "GLOBAL PHARMA AND SPECIALITY",
+          "type": "supplier",
+          "phone": "",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "1690 /Credit",
+        "bill_date": "2027-01-01",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 341.57,
+        "discount_amount": 27.33,
+        "cgst": 28.28,
+        "sgst": 28.28,
+        "igst": 0,
+        "round_off": 0.19,
+        "net_amount": 371,
+        "items": [
+          {
+            "item_sync_uuid": "1a654195-34fd-468b-aa25-44e8a8276f03",
+            "item": {
+              "name": "NICOTEX 4 MINT BIG TIN",
+              "company": "CIPL",
+              "pack": "40TAB",
+              "gst_percent": 18,
+              "units_per_pack": 1
+            },
+            "batch_no": "6M50456",
+            "expiry": "2028-04",
+            "qty": 1,
+            "free_qty": 0,
+            "mrp": 503.81,
+            "purchase_rate": 341.57,
+            "discount_percent": 8,
+            "gst_percent": 18,
+            "taxable_amount": 314.24,
+            "cgst": 28.28,
+            "sgst": 28.28,
+            "igst": 0,
+            "total_amount": 370.81
+          }
+        ]
+      },
+      "created_at": "2027-01-01 15:29:54"
+    }
+  ]
+}
