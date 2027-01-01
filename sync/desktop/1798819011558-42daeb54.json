@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798819011558-42daeb54",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T15:56:51.558Z",
+  "changes": [
+    {
+      "sync_uuid": "a0c29dc5-0648-44c6-bfcf-e2b8454b6921",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322047",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 92.9,
+        "discount_amount": 10.58,
+        "cgst": 3.15,
+        "sgst": 3.15,
+        "igst": 0,
+        "round_off": -0.32,
+        "other_amount": 0,
+        "net_amount": 82,
+        "payment_mode": "cash",
+        "paid_amount": 82,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "306234dc-e84d-4a42-b0da-c59bf5ff9941",
+            "item": {
+              "name": "DAN MR TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 54.47
+            },
+            "batch_no": "240530075",
+            "expiry": "2027-04",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 52.9,
+            "sale_rate": 50.38,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 40.3,
+            "cgst": 1.01,
+            "sgst": 1.01,
+            "igst": 0,
+            "total_amount": 42.32
+          },
+          {
+            "item_sync_uuid": "a2438cb0-1134-4b32-9701-525d7f95e346",
+            "item": {
+              "name": "GO RICH 3 NO BB",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 40
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 40,
+            "sale_rate": 35.71,
+            "discount_percent": 0,
+            "gst_percent": 12,
+            "taxable_amount": 35.71,
+            "cgst": 2.14,
+            "sgst": 2.14,
+            "igst": 0,
+            "total_amount": 40
+          }
+        ]
+      },
+      "created_at": "2027-01-01 15:56:49"
+    }
+  ]
+}
