@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798781927480-1c78aa9a",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T05:38:47.480Z",
+  "changes": [
+    {
+      "sync_uuid": "a3bb6a44-f88d-4081-a80c-17cf026d2d68",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321961",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 185.16,
+        "discount_amount": 37.03,
+        "cgst": 7.94,
+        "sgst": 7.94,
+        "igst": 0,
+        "round_off": -0.13,
+        "other_amount": 0,
+        "net_amount": 148,
+        "payment_mode": "cash",
+        "paid_amount": 148,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "daa53ad7-4b7e-4621-b641-74afbdffe2ca",
+            "item": {
+              "name": "THYRONORM 75",
+              "company": "ABB",
+              "pack": "1*10",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 185.16
+            },
+            "batch_no": "TMF26114",
+            "expiry": "2028-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 185.16,
+            "sale_rate": 165.32,
+            "discount_percent": 20,
+            "gst_percent": 12,
+            "taxable_amount": 132.26,
+            "cgst": 7.94,
+            "sgst": 7.94,
+            "igst": 0,
+            "total_amount": 148.13
+          }
+        ]
+      },
+      "created_at": "2027-01-01 05:38:44"
+    }
+  ]
+}
