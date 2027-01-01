@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798809574925-4e13c499",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T13:19:34.925Z",
+  "changes": [
+    {
+      "sync_uuid": "6196095b-236f-4d9b-9c82-5cd72c4c0561",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322009",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 164,
+        "discount_amount": 32.8,
+        "cgst": 3.12,
+        "sgst": 3.12,
+        "igst": 0,
+        "round_off": -0.2,
+        "other_amount": 0,
+        "net_amount": 131,
+        "payment_mode": "cash",
+        "paid_amount": 131,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "d7f2632f-310f-4283-99fd-f8b458657b98",
+            "item": {
+              "name": "ULTRABRITE-CREAM",
+              "company": "LEEFORD H.CARE",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 164
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-08",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 164,
+            "sale_rate": 156.19,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 124.95,
+            "cgst": 3.12,
+            "sgst": 3.12,
+            "igst": 0,
+            "total_amount": 131.2
+          }
+        ]
+      },
+      "created_at": "2027-01-01 13:19:32"
+    }
+  ]
+}
