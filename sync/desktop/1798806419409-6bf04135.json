@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798806419409-6bf04135",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T12:26:59.409Z",
+  "changes": [
+    {
+      "sync_uuid": "4693ebea-c0e9-4e47-91ae-5cd142a2273b",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322001",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 252,
+        "discount_amount": 75.6,
+        "cgst": 4.2,
+        "sgst": 4.2,
+        "igst": 0,
+        "round_off": -0.4,
+        "other_amount": 0,
+        "net_amount": 176,
+        "payment_mode": "cash",
+        "paid_amount": 176,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "1f36041b-3161-499e-9582-c3e90d6a0e0e",
+            "item": {
+              "name": "ITRALYX 200 CAP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 252
+            },
+            "batch_no": "EC25062",
+            "expiry": "2027-06",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 252,
+            "sale_rate": 240,
+            "discount_percent": 30,
+            "gst_percent": 5,
+            "taxable_amount": 168,
+            "cgst": 4.2,
+            "sgst": 4.2,
+            "igst": 0,
+            "total_amount": 176.4
+          }
+        ]
+      },
+      "created_at": "2027-01-01 12:26:57"
+    }
+  ]
+}
