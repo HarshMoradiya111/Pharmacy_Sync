@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798814178186-0a82ff1c",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T14:36:18.186Z",
+  "changes": [
+    {
+      "sync_uuid": "dc71084f-2415-4ee7-8c21-80c873729cb5",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322022",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 4520.6,
+        "discount_amount": 904.12,
+        "cgst": 86.11,
+        "sgst": 86.11,
+        "igst": 0,
+        "round_off": -0.48,
+        "other_amount": 0,
+        "net_amount": 3616,
+        "payment_mode": "cash",
+        "paid_amount": 3616,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "1ed4aaf7-77cb-41f6-b4d6-70b37d78c9d1",
+            "item": {
+              "name": "SHELCAL HD TAB",
+              "company": "TORRE",
+              "pack": "1*15",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 170.9
+            },
+            "batch_no": "DMB526082A",
+            "expiry": "2028-08",
+            "qty_packs": 4,
+            "units_sold": 4,
+            "mrp": 170.9,
+            "sale_rate": 162.76,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 520.84,
+            "cgst": 13.02,
+            "sgst": 13.02,
+            "igst": 0,
+            "total_amount": 546.88
+          },
+          {
+            "item_sync_uuid": "033f687e-6d7a-408e-a871-e2b748c70530",
+            "item": {
+              "name": ".ESOROL-LS CAP",
+              "company": "tri",
+              "pack": "1X10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 195
+            },
+            "batch_no": "UC-260536C",
+            "expiry": "2028-05",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 195,
+            "sale_rate": 185.71,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 445.71,
+            "cgst": 11.14,
+            "sgst": 11.14,
+            "igst": 0,
+            "total_amount": 468
+          },
+          {
+            "item_sync_uuid": "1badff4e-93da-431e-9933-a79b71e147fe",
+            "item": {
+              "name": "TEPENDOL-50 TAB",
+              "company": "GM",
+              "pack": "10X10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 271
+            },
+            "batch_no": "341AB03",
+            "expiry": "2028-08",
+            "qty_packs": 12,
+            "units_sold": 12,
+            "mrp": 271,
+            "sale_rate": 258.1,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 2477.71,
+            "cgst": 61.94,
+            "sgst": 61.94,
+            "igst": 0,
+            "total_amount": 2601.6
+          }
+        ]
+      },
+      "created_at": "2027-01-01 14:36:15"
+    }
+  ]
+}
