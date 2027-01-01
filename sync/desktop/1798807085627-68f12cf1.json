@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798807085627-68f12cf1",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T12:38:05.627Z",
+  "changes": [
+    {
+      "sync_uuid": "85d49f10-bf8a-48f8-ad80-89437fb4165f",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322005",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 61.03,
+        "discount_amount": 12.21,
+        "cgst": 1.16,
+        "sgst": 1.16,
+        "igst": 0,
+        "round_off": 0.18,
+        "other_amount": 0,
+        "net_amount": 49,
+        "payment_mode": "cash",
+        "paid_amount": 49,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "3f09415a-7cc7-44bc-9747-349c93ce1fa9",
+            "item": {
+              "name": "NICIP PLUS TAB",
+              "company": "CIPLA GENERIC",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 67.13
+            },
+            "batch_no": "4P1031",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 61.03,
+            "sale_rate": 58.12,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 46.5,
+            "cgst": 1.16,
+            "sgst": 1.16,
+            "igst": 0,
+            "total_amount": 48.82
+          }
+        ]
+      },
+      "created_at": "2027-01-01 12:38:03"
+    }
+  ]
+}
