@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798790875112-2e0a0392",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T08:07:55.112Z",
+  "changes": [
+    {
+      "sync_uuid": "92962e79-fda2-4232-bcef-03c0abc4fdea",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321975",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 1220.64,
+        "discount_amount": 244.13,
+        "cgst": 23.25,
+        "sgst": 23.25,
+        "igst": 0,
+        "round_off": 0.49,
+        "other_amount": 0,
+        "net_amount": 977,
+        "payment_mode": "cash",
+        "paid_amount": 977,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "b326fabb-a5cf-4a88-8830-151e2c6b476a",
+            "item": {
+              "name": "URITIN D",
+              "company": "OVE",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 328.88
+            },
+            "batch_no": "UTD140",
+            "expiry": "2027-11",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 328.88,
+            "sale_rate": 313.22,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 751.73,
+            "cgst": 18.79,
+            "sgst": 18.79,
+            "igst": 0,
+            "total_amount": 789.31
+          },
+          {
+            "item_sync_uuid": "01197870-a62b-4ced-a199-b75a0d28b7c1",
+            "item": {
+              "name": "NASOPIL PEDIATRIC NASAL DROP",
+              "company": "PILL",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 46.92
+            },
+            "batch_no": "AJG29008",
+            "expiry": "2027-07",
+            "qty_packs": 5,
+            "units_sold": 5,
+            "mrp": 46.8,
+            "sale_rate": 44.57,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 178.29,
+            "cgst": 4.46,
+            "sgst": 4.46,
+            "igst": 0,
+            "total_amount": 187.2
+          }
+        ]
+      },
+      "created_at": "2027-01-01 08:07:53"
+    }
+  ]
+}
