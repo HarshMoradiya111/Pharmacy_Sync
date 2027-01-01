@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798812122226-1ee4858f",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T14:02:02.226Z",
+  "changes": [
+    {
+      "sync_uuid": "b3e2c860-6498-4fa9-838b-680074d034f8",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322014",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 49.11,
+        "discount_amount": 0,
+        "cgst": 1.17,
+        "sgst": 1.17,
+        "igst": 0,
+        "round_off": -0.11,
+        "other_amount": 0,
+        "net_amount": 49,
+        "payment_mode": "cash",
+        "paid_amount": 49,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "9006b583-67a9-48f1-ae98-8cde09ed9e03",
+            "item": {
+              "name": "ZERODOL SP TAB",
+              "company": "IPCA",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 150.85
+            },
+            "batch_no": "FND0726049BH",
+            "expiry": "2028-12",
+            "qty_packs": 0.2,
+            "units_sold": 0.2,
+            "mrp": 150.85,
+            "sale_rate": 143.67,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 28.73,
+            "cgst": 0.72,
+            "sgst": 0.72,
+            "igst": 0,
+            "total_amount": 30.17
+          },
+          {
+            "item_sync_uuid": "957fb770-1ab1-4c53-b986-1b61daff37a7",
+            "item": {
+              "name": "ACILOC RD TAB",
+              "company": "CAD",
+              "pack": "15",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 94.69
+            },
+            "batch_no": "JKAD26033",
+            "expiry": "2028-06",
+            "qty_packs": 0.2,
+            "units_sold": 0.2,
+            "mrp": 94.69,
+            "sale_rate": 90.18,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 18.04,
+            "cgst": 0.45,
+            "sgst": 0.45,
+            "igst": 0,
+            "total_amount": 18.94
+          }
+        ]
+      },
+      "created_at": "2027-01-01 14:01:59"
+    }
+  ]
+}
