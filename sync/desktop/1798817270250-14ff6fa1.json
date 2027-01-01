@@ -1,0 +1,84 @@
+{
+  "batch_id": "1798817270250-14ff6fa1",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T15:27:50.250Z",
+  "changes": [
+    {
+      "sync_uuid": "897332b8-9e38-4b65-bd69-64eadc21f3e2",
+      "entity_type": "purchase",
+      "action": "create",
+      "payload": {
+        "bill_no": "PUR-47765",
+        "supplier": {
+          "name": "KIRAN MEDICINE",
+          "type": "supplier",
+          "phone": "9825196265",
+          "gstin": "",
+          "state_code": "24"
+        },
+        "bill_type": "gst",
+        "supplier_bill_no": "91471 /Cash",
+        "bill_date": "2027-01-01",
+        "payment_mode": "credit",
+        "paid_amount": 0,
+        "notes": "",
+        "subtotal": 94,
+        "discount_amount": 0,
+        "cgst": 2.35,
+        "sgst": 2.35,
+        "igst": 0,
+        "round_off": 0.3,
+        "net_amount": 99,
+        "items": [
+          {
+            "item_sync_uuid": "82a82854-5ff4-40a0-ba4d-4f82d70dacd4",
+            "item": {
+              "name": "METOL-XL 25 TAB",
+              "company": "BIO",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "SPA261546",
+            "expiry": "2028-08",
+            "qty": 5,
+            "free_qty": 0,
+            "mrp": 45.64,
+            "purchase_rate": 10,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 50,
+            "cgst": 1.25,
+            "sgst": 1.25,
+            "igst": 0,
+            "total_amount": 52.5
+          },
+          {
+            "item_sync_uuid": "e4d1eb7a-b966-4091-9cbb-a506618696fb",
+            "item": {
+              "name": "METOPOLE-AM TAB",
+              "company": "KNO",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1
+            },
+            "batch_no": "MTAM25007",
+            "expiry": "2027-10",
+            "qty": 4,
+            "free_qty": 0,
+            "mrp": 74.5,
+            "purchase_rate": 11,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 44,
+            "cgst": 1.1,
+            "sgst": 1.1,
+            "igst": 0,
+            "total_amount": 46.2
+          }
+        ]
+      },
+      "created_at": "2027-01-01 15:27:48"
+    }
+  ]
+}
