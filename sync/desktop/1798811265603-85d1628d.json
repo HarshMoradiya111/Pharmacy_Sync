@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798811265603-85d1628d",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T13:47:45.603Z",
+  "changes": [
+    {
+      "sync_uuid": "24212f9d-abb6-4003-a490-34123535e4e1",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322011",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 298,
+        "discount_amount": 59.6,
+        "cgst": 5.68,
+        "sgst": 5.68,
+        "igst": 0,
+        "round_off": -0.4,
+        "other_amount": 0,
+        "net_amount": 238,
+        "payment_mode": "cash",
+        "paid_amount": 238,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "a76215ea-136a-497c-9bc2-eb1344636f83",
+            "item": {
+              "name": "GLYCOMET GP2 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 189
+            },
+            "batch_no": "6001807",
+            "expiry": "2028-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 189,
+            "sale_rate": 180,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 144,
+            "cgst": 3.6,
+            "sgst": 3.6,
+            "igst": 0,
+            "total_amount": 151.2
+          },
+          {
+            "item_sync_uuid": "b29a4cae-760d-4468-98c2-3628e95e95b2",
+            "item": {
+              "name": "KETOFIGHT-5X CREAM",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 109
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-04",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 109,
+            "sale_rate": 103.81,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 83.05,
+            "cgst": 2.08,
+            "sgst": 2.08,
+            "igst": 0,
+            "total_amount": 87.2
+          }
+        ]
+      },
+      "created_at": "2027-01-01 13:47:43"
+    }
+  ]
+}
