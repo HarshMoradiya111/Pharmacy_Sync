@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798779588515-3dff07f5",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T04:59:48.515Z",
+  "changes": [
+    {
+      "sync_uuid": "0dfaa98c-afd1-4b6f-b53e-da8bee605973",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-321955",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 173.2,
+        "discount_amount": 86.6,
+        "cgst": 2.06,
+        "sgst": 2.06,
+        "igst": 0,
+        "round_off": 0.4,
+        "other_amount": 0,
+        "net_amount": 87,
+        "payment_mode": "cash",
+        "paid_amount": 87,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "26e0ef96-e0bb-43c5-a607-e95b94fcaf0a",
+            "item": {
+              "name": "GLIDUM MF 2/1000 SR TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 86.6
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-06",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 86.6,
+            "sale_rate": 82.48,
+            "discount_percent": 50,
+            "gst_percent": 5,
+            "taxable_amount": 82.48,
+            "cgst": 2.06,
+            "sgst": 2.06,
+            "igst": 0,
+            "total_amount": 86.6
+          }
+        ]
+      },
+      "created_at": "2027-01-01 04:59:46"
+    }
+  ]
+}
