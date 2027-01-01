@@ -1,0 +1,133 @@
+{
+  "batch_id": "1798814121906-017a0a49",
+  "device_id": "desktop",
+  "created_at": "2027-01-01T14:35:21.906Z",
+  "changes": [
+    {
+      "sync_uuid": "4a0a0453-9c5d-44e8-ac06-8741405825f9",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322021",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-01",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 267.72,
+        "discount_amount": 51.86,
+        "cgst": 6.87,
+        "sgst": 6.87,
+        "igst": 0,
+        "round_off": 0.14,
+        "other_amount": 0,
+        "net_amount": 216,
+        "payment_mode": "cash",
+        "paid_amount": 216,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "22bb657e-5534-43d1-92a7-7311b8c583ce",
+            "item": {
+              "name": "VERTIN-16MG TAB",
+              "company": "SOLVAY PHARMA INDIA LTD.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 15,
+              "mrp": 405.94
+            },
+            "batch_no": "RBIB24004",
+            "expiry": "2029-01",
+            "qty_packs": 0,
+            "units_sold": 5,
+            "mrp": 405.94,
+            "sale_rate": 386.61,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 103.1,
+            "cgst": 2.58,
+            "sgst": 2.58,
+            "igst": 0,
+            "total_amount": 108.25
+          },
+          {
+            "item_sync_uuid": "d8b626d0-0b52-4fbf-a13d-211eebd1ae40",
+            "item": {
+              "name": "PANTOLYX DSR CAP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "10",
+              "gst_percent": 12,
+              "units_per_pack": 10,
+              "mrp": 145
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-09",
+            "qty_packs": 0,
+            "units_sold": 5,
+            "mrp": 145,
+            "sale_rate": 129.46,
+            "discount_percent": 20,
+            "gst_percent": 12,
+            "taxable_amount": 51.79,
+            "cgst": 3.11,
+            "sgst": 3.11,
+            "igst": 0,
+            "total_amount": 58
+          },
+          {
+            "item_sync_uuid": "0a1c7c1b-364c-4133-adbb-cab6bc77ba29",
+            "item": {
+              "name": "RABICOR  DSR CAP",
+              "company": "A.S. ATTARWALA & SONS",
+              "pack": "10",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 113
+            },
+            "batch_no": "123",
+            "expiry": "2027-01",
+            "qty_packs": 0,
+            "units_sold": 5,
+            "mrp": 103,
+            "sale_rate": 98.1,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 39.24,
+            "cgst": 0.98,
+            "sgst": 0.98,
+            "igst": 0,
+            "total_amount": 41.2
+          },
+          {
+            "item_sync_uuid": "e455d65c-679e-4dd8-b38b-4ce5291b606c",
+            "item": {
+              "name": "ACILOC-150 MG TAB",
+              "company": "CADILA PHARMACEUTICALS",
+              "pack": "15 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 30,
+              "mrp": 50.44
+            },
+            "batch_no": "LD24353",
+            "expiry": "2027-01",
+            "qty_packs": 0,
+            "units_sold": 5,
+            "mrp": 50.44,
+            "sale_rate": 48.04,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 8.01,
+            "cgst": 0.2,
+            "sgst": 0.2,
+            "igst": 0,
+            "total_amount": 8.41
+          }
+        ]
+      },
+      "created_at": "2027-01-01 14:35:17"
+    }
+  ]
+}
