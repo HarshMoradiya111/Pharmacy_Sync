@@ -1,0 +1,133 @@
+{
+  "batch_id": "1798893671101-4d7d160b",
+  "device_id": "desktop",
+  "created_at": "2027-01-02T12:41:11.101Z",
+  "changes": [
+    {
+      "sync_uuid": "e82e021a-b564-42b4-ab64-5201d454fbcf",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322123",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-02",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 304.82,
+        "discount_amount": 60.96,
+        "cgst": 5.81,
+        "sgst": 5.81,
+        "igst": 0,
+        "round_off": 0.14,
+        "other_amount": -4,
+        "net_amount": 240,
+        "payment_mode": "cash",
+        "paid_amount": 240,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "95ab06a5-44a0-4867-8412-72ee778c4fb0",
+            "item": {
+              "name": "OFLOX OZ TAB",
+              "company": "PROTEC (CIPLA)",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 206.39
+            },
+            "batch_no": "5SA0156",
+            "expiry": "2028-01",
+            "qty_packs": 0,
+            "units_sold": 6,
+            "mrp": 206.39,
+            "sale_rate": 196.56,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 94.35,
+            "cgst": 2.36,
+            "sgst": 2.36,
+            "igst": 0,
+            "total_amount": 99.07
+          },
+          {
+            "item_sync_uuid": "8aa6029d-952f-442b-8db8-301dfb30130e",
+            "item": {
+              "name": "RBSON-D CAP",
+              "company": "UNISON PHARMA.",
+              "pack": "10CAP",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 44.7
+            },
+            "batch_no": "240330029",
+            "expiry": "2027-11",
+            "qty_packs": 0,
+            "units_sold": 6,
+            "mrp": 44.7,
+            "sale_rate": 42.57,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 20.43,
+            "cgst": 0.51,
+            "sgst": 0.51,
+            "igst": 0,
+            "total_amount": 21.46
+          },
+          {
+            "item_sync_uuid": "c7d5fdaf-4bbf-4e6f-9ab6-9f981de63818",
+            "item": {
+              "name": "SPORLAC DS TAB",
+              "company": "J B CH",
+              "pack": "1*20",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 246.46
+            },
+            "batch_no": "BDS26023",
+            "expiry": "2028-09",
+            "qty_packs": 0.5,
+            "units_sold": 0.5,
+            "mrp": 246.46,
+            "sale_rate": 234.72,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 93.89,
+            "cgst": 2.35,
+            "sgst": 2.35,
+            "igst": 0,
+            "total_amount": 98.58
+          },
+          {
+            "item_sync_uuid": "4033611b-294c-4d84-b1de-84638abafcbd",
+            "item": {
+              "name": "MEFTAL-SPAS TAB",
+              "company": "BLUE CROSS LAB.LTD.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 51.56
+            },
+            "batch_no": "YMS2455",
+            "expiry": "2028-02",
+            "qty_packs": 0,
+            "units_sold": 6,
+            "mrp": 51.56,
+            "sale_rate": 49.1,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 23.57,
+            "cgst": 0.59,
+            "sgst": 0.59,
+            "igst": 0,
+            "total_amount": 24.75
+          }
+        ]
+      },
+      "created_at": "2027-01-02 12:41:08"
+    }
+  ]
+}
