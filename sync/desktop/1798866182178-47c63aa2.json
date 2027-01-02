@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798866182178-47c63aa2",
+  "device_id": "desktop",
+  "created_at": "2027-01-02T05:03:02.178Z",
+  "changes": [
+    {
+      "sync_uuid": "a50c3ec9-5065-43e6-9819-f116219bf29c",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322087",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-02",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 280,
+        "discount_amount": 112,
+        "cgst": 9,
+        "sgst": 9,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 168,
+        "payment_mode": "cash",
+        "paid_amount": 168,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "e9d7c095-1bd3-4c50-9ca0-921c598439a5",
+            "item": {
+              "name": "CALCIQUICK MCB TABLET",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 280
+            },
+            "batch_no": "MRP-280",
+            "expiry": "2027-03",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 280,
+            "sale_rate": 250,
+            "discount_percent": 40,
+            "gst_percent": 12,
+            "taxable_amount": 150,
+            "cgst": 9,
+            "sgst": 9,
+            "igst": 0,
+            "total_amount": 168
+          }
+        ]
+      },
+      "created_at": "2027-01-02 05:03:00"
+    }
+  ]
+}
