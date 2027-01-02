@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798868908359-95267be8",
+  "device_id": "desktop",
+  "created_at": "2027-01-02T05:48:28.359Z",
+  "changes": [
+    {
+      "sync_uuid": "406720d0-18b0-4eea-9fe2-7dc893955751",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322091",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-02",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 229.74,
+        "discount_amount": 45.95,
+        "cgst": 4.38,
+        "sgst": 4.38,
+        "igst": 0,
+        "round_off": 0.21,
+        "other_amount": 0,
+        "net_amount": 184,
+        "payment_mode": "cash",
+        "paid_amount": 184,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "f1321b6e-538a-4e49-a931-08543e092c3c",
+            "item": {
+              "name": "AZEE-250MG TAB",
+              "company": "PROTEC (CIPLA)",
+              "pack": "6 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 125.46
+            },
+            "batch_no": "2SN1163",
+            "expiry": "2027-03",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 124.63,
+            "sale_rate": 118.7,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 94.96,
+            "cgst": 2.37,
+            "sgst": 2.37,
+            "igst": 0,
+            "total_amount": 99.7
+          },
+          {
+            "item_sync_uuid": "50c0cbff-d590-46ee-b4f9-5b6db572d724",
+            "item": {
+              "name": "ZIFI-200MG TAB",
+              "company": "FDC LTD.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 105.11
+            },
+            "batch_no": "0126B043",
+            "expiry": "2027-09",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 105.11,
+            "sale_rate": 100.1,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 80.08,
+            "cgst": 2,
+            "sgst": 2,
+            "igst": 0,
+            "total_amount": 84.09
+          }
+        ]
+      },
+      "created_at": "2027-01-02 05:48:26"
+    }
+  ]
+}
