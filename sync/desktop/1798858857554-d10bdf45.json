@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798858857554-d10bdf45",
+  "device_id": "desktop",
+  "created_at": "2027-01-02T03:00:57.555Z",
+  "changes": [
+    {
+      "sync_uuid": "f268713f-3e67-4c29-945b-2561b6c91478",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322076",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-02",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 103,
+        "discount_amount": 20.6,
+        "cgst": 1.96,
+        "sgst": 1.96,
+        "igst": 0,
+        "round_off": -0.4,
+        "other_amount": 0,
+        "net_amount": 82,
+        "payment_mode": "cash",
+        "paid_amount": 82,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "d70240b2-f811-4f38-a51c-e888c7e31377",
+            "item": {
+              "name": "CYCLOPAM SYRUP",
+              "company": "INDOCO REMEDIES LTD.",
+              "pack": "30 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 101.5
+            },
+            "batch_no": "CEA4EDC2",
+            "expiry": "2027-08",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 103,
+            "sale_rate": 98.1,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 78.48,
+            "cgst": 1.96,
+            "sgst": 1.96,
+            "igst": 0,
+            "total_amount": 82.4
+          }
+        ]
+      },
+      "created_at": "2027-01-02 03:00:55"
+    }
+  ]
+}
