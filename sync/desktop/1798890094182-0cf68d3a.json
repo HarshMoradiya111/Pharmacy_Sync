@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798890094182-0cf68d3a",
+  "device_id": "desktop",
+  "created_at": "2027-01-02T11:41:34.182Z",
+  "changes": [
+    {
+      "sync_uuid": "15288767-d8a5-42a6-9679-976838694f5f",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322117",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-02",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 70,
+        "discount_amount": 0,
+        "cgst": 1.67,
+        "sgst": 1.67,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 70,
+        "payment_mode": "cash",
+        "paid_amount": 74,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "5fae6f98-6b95-47bd-9f89-af3de3106267",
+            "item": {
+              "name": "SN-15 TAB",
+              "company": "SERUM INTERNATIONAL LTD.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 10,
+              "mrp": 73.5
+            },
+            "batch_no": "STORE",
+            "expiry": "2029-12",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 70,
+            "sale_rate": 70,
+            "discount_percent": 0,
+            "gst_percent": 5,
+            "taxable_amount": 66.67,
+            "cgst": 1.67,
+            "sgst": 1.67,
+            "igst": 0,
+            "total_amount": 70
+          }
+        ]
+      },
+      "created_at": "2027-01-02 11:41:32"
+    }
+  ]
+}
