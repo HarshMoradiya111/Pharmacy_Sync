@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798894924871-ec2fedbd",
+  "device_id": "desktop",
+  "created_at": "2027-01-02T13:02:04.871Z",
+  "changes": [
+    {
+      "sync_uuid": "0c66630c-71c5-4ae4-b044-11f2dd2e6ca1",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322126",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-02",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 174,
+        "discount_amount": 34.8,
+        "cgst": 3.31,
+        "sgst": 3.31,
+        "igst": 0,
+        "round_off": -0.2,
+        "other_amount": 0,
+        "net_amount": 139,
+        "payment_mode": "cash",
+        "paid_amount": 139,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "2eb22b60-aa95-451b-bb37-1b5079c808b9",
+            "item": {
+              "name": "HUMINSULIN R 40IU",
+              "company": "ELI LILLY PHARMA",
+              "pack": "10 ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 174
+            },
+            "batch_no": "A0010051",
+            "expiry": "2027-02",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 174,
+            "sale_rate": 165.71,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 132.57,
+            "cgst": 3.31,
+            "sgst": 3.31,
+            "igst": 0,
+            "total_amount": 139.2
+          }
+        ]
+      },
+      "created_at": "2027-01-02 13:02:02"
+    }
+  ]
+}
