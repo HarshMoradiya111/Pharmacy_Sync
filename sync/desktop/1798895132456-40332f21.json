@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798895132456-40332f21",
+  "device_id": "desktop",
+  "created_at": "2027-01-02T13:05:32.456Z",
+  "changes": [
+    {
+      "sync_uuid": "b469b336-50d6-405a-8a76-a2acd287affe",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322129",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-02",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 1590,
+        "discount_amount": 397.5,
+        "cgst": 28.39,
+        "sgst": 28.39,
+        "igst": 0,
+        "round_off": 0.5,
+        "other_amount": 0,
+        "net_amount": 1193,
+        "payment_mode": "cash",
+        "paid_amount": 1193,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "d3e997b2-71c3-491a-9039-4244fe71cde9",
+            "item": {
+              "name": "GLUCO ONE BLOOD GLUCOSE MACHIN",
+              "company": "MOREPEN LABORATORIES LTD",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 795
+            },
+            "batch_no": "0125 (795)",
+            "expiry": "2028-01",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 795,
+            "sale_rate": 757.14,
+            "discount_percent": 25,
+            "gst_percent": 5,
+            "taxable_amount": 1135.71,
+            "cgst": 28.39,
+            "sgst": 28.39,
+            "igst": 0,
+            "total_amount": 1192.5
+          }
+        ]
+      },
+      "created_at": "2027-01-02 13:05:30"
+    }
+  ]
+}
