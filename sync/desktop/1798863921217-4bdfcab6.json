@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798863921217-4bdfcab6",
+  "device_id": "desktop",
+  "created_at": "2027-01-02T04:25:21.217Z",
+  "changes": [
+    {
+      "sync_uuid": "a41591ee-4b07-47d4-9373-16b510d5625d",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322083",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-02",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 366,
+        "discount_amount": 73.2,
+        "cgst": 6.97,
+        "sgst": 6.97,
+        "igst": 0,
+        "round_off": 0.2,
+        "other_amount": 0,
+        "net_amount": 293,
+        "payment_mode": "cash",
+        "paid_amount": 293,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "672f7365-71d8-4987-9887-0d479d2857ff",
+            "item": {
+              "name": "GLICDUO XR 60/500",
+              "company": "N LI",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 108
+            },
+            "batch_no": "ST-31270",
+            "expiry": "2028-09",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 108,
+            "sale_rate": 102.86,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 164.57,
+            "cgst": 4.11,
+            "sgst": 4.11,
+            "igst": 0,
+            "total_amount": 172.8
+          },
+          {
+            "item_sync_uuid": "536564ab-965f-4624-9e65-fbdd38248137",
+            "item": {
+              "name": "LINESITA-M 50/500 TAB 15S",
+              "company": "N LI",
+              "pack": "15",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 150
+            },
+            "batch_no": "LNE26002",
+            "expiry": "2028-09",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 150,
+            "sale_rate": 142.86,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 114.29,
+            "cgst": 2.86,
+            "sgst": 2.86,
+            "igst": 0,
+            "total_amount": 120
+          }
+        ]
+      },
+      "created_at": "2027-01-02 04:25:19"
+    }
+  ]
+}
