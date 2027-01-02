@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798865807244-85fc32d9",
+  "device_id": "desktop",
+  "created_at": "2027-01-02T04:56:47.244Z",
+  "changes": [
+    {
+      "sync_uuid": "54a496f4-c443-4943-b703-57f844a585c8",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322086",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-02",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 51.26,
+        "discount_amount": 10.25,
+        "cgst": 0.98,
+        "sgst": 0.98,
+        "igst": 0,
+        "round_off": -0.01,
+        "other_amount": 0,
+        "net_amount": 41,
+        "payment_mode": "cash",
+        "paid_amount": 41,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "b93f861d-cdb1-4281-a203-1689895e2c09",
+            "item": {
+              "name": "DERIPHYLLIN TAB",
+              "company": "GERMAN REMEDIES LTD.",
+              "pack": "10 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 30,
+              "mrp": 24.86
+            },
+            "batch_no": "I500267",
+            "expiry": "2030-04",
+            "qty_packs": 2,
+            "units_sold": 60,
+            "mrp": 25.63,
+            "sale_rate": 24.41,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 39.06,
+            "cgst": 0.98,
+            "sgst": 0.98,
+            "igst": 0,
+            "total_amount": 41.01
+          }
+        ]
+      },
+      "created_at": "2027-01-02 04:56:44"
+    }
+  ]
+}
