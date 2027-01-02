@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798890312062-c8e76630",
+  "device_id": "desktop",
+  "created_at": "2027-01-02T11:45:12.062Z",
+  "changes": [
+    {
+      "sync_uuid": "a2e88b2d-1522-4b45-b1ce-8ac01a3dc227",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322119",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-02",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 99,
+        "discount_amount": 4.95,
+        "cgst": 2.24,
+        "sgst": 2.24,
+        "igst": 0,
+        "round_off": -0.05,
+        "other_amount": 0,
+        "net_amount": 94,
+        "payment_mode": "cash",
+        "paid_amount": 94,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "2df5b6c1-74b3-43d6-bcd6-2d40058d6eb8",
+            "item": {
+              "name": "WOWPER PANTS M-8 (99MRP)",
+              "company": "",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 99
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 99,
+            "sale_rate": 94.29,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 89.57,
+            "cgst": 2.24,
+            "sgst": 2.24,
+            "igst": 0,
+            "total_amount": 94.05
+          }
+        ]
+      },
+      "created_at": "2027-01-02 11:45:09"
+    }
+  ]
+}
