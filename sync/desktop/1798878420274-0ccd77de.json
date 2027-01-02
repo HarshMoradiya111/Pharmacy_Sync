@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798878420274-0ccd77de",
+  "device_id": "desktop",
+  "created_at": "2027-01-02T08:27:00.274Z",
+  "changes": [
+    {
+      "sync_uuid": "ee369f0e-02d0-48f6-b0ca-71cee183bbc1",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322107",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-02",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 404.31,
+        "discount_amount": 80.86,
+        "cgst": 7.7,
+        "sgst": 7.7,
+        "igst": 0,
+        "round_off": -0.45,
+        "other_amount": 0,
+        "net_amount": 323,
+        "payment_mode": "cash",
+        "paid_amount": 323,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "5744f7d4-b4cf-4d78-acfa-a7fa88b227e5",
+            "item": {
+              "name": "LEEZOLE VAGINAL GEL",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 112
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 112,
+            "sale_rate": 106.67,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 85.33,
+            "cgst": 2.13,
+            "sgst": 2.13,
+            "igst": 0,
+            "total_amount": 89.6
+          },
+          {
+            "item_sync_uuid": "c52db3a4-ff79-4e2c-9b83-cba4a6423a7c",
+            "item": {
+              "name": "CILACAR T",
+              "company": "J.B.",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 292.31
+            },
+            "batch_no": "A4T26019",
+            "expiry": "2028-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 292.31,
+            "sale_rate": 278.39,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 222.71,
+            "cgst": 5.57,
+            "sgst": 5.57,
+            "igst": 0,
+            "total_amount": 233.85
+          }
+        ]
+      },
+      "created_at": "2027-01-02 08:26:58"
+    }
+  ]
+}
