@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798892737203-037082b0",
+  "device_id": "desktop",
+  "created_at": "2027-01-02T12:25:37.203Z",
+  "changes": [
+    {
+      "sync_uuid": "8f06084a-f3fb-426a-a13f-8a477c5cff08",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322121",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-02",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 140,
+        "discount_amount": 28,
+        "cgst": 2.67,
+        "sgst": 2.67,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 112,
+        "payment_mode": "cash",
+        "paid_amount": 112,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "a73cf534-68ed-441e-a971-53006ab401ab",
+            "item": {
+              "name": "MOXIGEN-LP EYE DROPS",
+              "company": "RENOVA HEALTHCARE",
+              "pack": "5ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 140
+            },
+            "batch_no": "24E631B",
+            "expiry": "2027-11",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 140,
+            "sale_rate": 133.33,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 106.67,
+            "cgst": 2.67,
+            "sgst": 2.67,
+            "igst": 0,
+            "total_amount": 112
+          }
+        ]
+      },
+      "created_at": "2027-01-02 12:25:35"
+    }
+  ]
+}
