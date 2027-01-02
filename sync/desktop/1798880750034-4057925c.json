@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798880750034-4057925c",
+  "device_id": "desktop",
+  "created_at": "2027-01-02T09:05:50.034Z",
+  "changes": [
+    {
+      "sync_uuid": "33eac2b0-e2d9-441c-a2aa-0d07643f2cae",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322111",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-02",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 205.54,
+        "discount_amount": 41.11,
+        "cgst": 3.92,
+        "sgst": 3.92,
+        "igst": 0,
+        "round_off": -0.43,
+        "other_amount": 0,
+        "net_amount": 164,
+        "payment_mode": "cash",
+        "paid_amount": 164,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "2b5da098-71ff-4980-994c-87a2c63dd108",
+            "item": {
+              "name": "KIDRICH-D3 DROPS",
+              "company": "DR.REDDY'S  LABORATORIES LTD.",
+              "pack": "15ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 205.54
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-07",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 205.54,
+            "sale_rate": 195.75,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 156.6,
+            "cgst": 3.92,
+            "sgst": 3.92,
+            "igst": 0,
+            "total_amount": 164.43
+          }
+        ]
+      },
+      "created_at": "2027-01-02 09:05:47"
+    }
+  ]
+}
