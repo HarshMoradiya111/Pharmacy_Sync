@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798891924285-10979adb",
+  "device_id": "desktop",
+  "created_at": "2027-01-02T12:12:04.285Z",
+  "changes": [
+    {
+      "sync_uuid": "63b426af-5aae-41e3-aa4f-5b8c6f669019",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "FY25-INV-3-33817",
+        "customer": null,
+        "customer_name": "HARESH BHAI SURANI",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2026-02-23",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 1866.54,
+        "discount_amount": 373.31,
+        "cgst": 35.55,
+        "sgst": 35.55,
+        "igst": 0,
+        "round_off": -0.23,
+        "other_amount": 0,
+        "net_amount": 1493,
+        "payment_mode": "cash",
+        "paid_amount": 1493,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "59aaf7e8-dabc-488f-8e70-2e64bf284785",
+            "item": {
+              "name": "CITAPEACE FORTE TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 140.59
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-01",
+            "qty_packs": 6,
+            "units_sold": 6,
+            "mrp": 139.69,
+            "sale_rate": 133.04,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 638.58,
+            "cgst": 15.96,
+            "sgst": 15.96,
+            "igst": 0,
+            "total_amount": 670.51
+          },
+          {
+            "item_sync_uuid": "c85a4d6e-ba61-48e8-98b3-72a0ae00d412",
+            "item": {
+              "name": "AZTOGOLD 20 TAB",
+              "company": "SUN",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 92.4
+            },
+            "batch_no": "BFD0087",
+            "expiry": "2028-04",
+            "qty_packs": 6,
+            "units_sold": 6,
+            "mrp": 92.4,
+            "sale_rate": 88,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 422.4,
+            "cgst": 10.56,
+            "sgst": 10.56,
+            "igst": 0,
+            "total_amount": 443.52
+          },
+          {
+            "item_sync_uuid": "296677b3-243a-4218-82a3-81296f3dccd5",
+            "item": {
+              "name": "INUBLOC 2.5 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 79
+            },
+            "batch_no": "MHT260278A",
+            "expiry": "2028-06",
+            "qty_packs": 6,
+            "units_sold": 6,
+            "mrp": 79,
+            "sale_rate": 75.24,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 361.14,
+            "cgst": 9.03,
+            "sgst": 9.03,
+            "igst": 0,
+            "total_amount": 379.2
+          }
+        ]
+      },
+      "created_at": "2027-01-02 12:12:02"
+    }
+  ]
+}
