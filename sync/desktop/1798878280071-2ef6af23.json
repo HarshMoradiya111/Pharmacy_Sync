@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798878280071-2ef6af23",
+  "device_id": "desktop",
+  "created_at": "2027-01-02T08:24:40.072Z",
+  "changes": [
+    {
+      "sync_uuid": "57cb9640-7d63-4060-b3ee-4640a12a144f",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322103",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-02",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 133.8,
+        "discount_amount": 26.76,
+        "cgst": 3.61,
+        "sgst": 3.61,
+        "igst": 0,
+        "round_off": -0.04,
+        "other_amount": 0,
+        "net_amount": 107,
+        "payment_mode": "cash",
+        "paid_amount": 107,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "5c388980-3ff4-4633-8617-e51442dab188",
+            "item": {
+              "name": "LTK H TAB",
+              "company": "UNISO",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 44.7
+            },
+            "batch_no": "260911018",
+            "expiry": "2029-08",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 44.7,
+            "sale_rate": 42.57,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 68.11,
+            "cgst": 1.7,
+            "sgst": 1.7,
+            "igst": 0,
+            "total_amount": 71.52
+          },
+          {
+            "item_sync_uuid": "eb5fb333-ff51-41c6-9dff-57a7260095d7",
+            "item": {
+              "name": "TELMIRIDE AMH TAB",
+              "company": "UNISON PHARMA",
+              "pack": "1*10",
+              "gst_percent": 12,
+              "units_per_pack": 10,
+              "mrp": 44.4
+            },
+            "batch_no": "261011118",
+            "expiry": "2028-09",
+            "qty_packs": 1,
+            "units_sold": 10,
+            "mrp": 44.4,
+            "sale_rate": 39.64,
+            "discount_percent": 20,
+            "gst_percent": 12,
+            "taxable_amount": 31.71,
+            "cgst": 1.9,
+            "sgst": 1.9,
+            "igst": 0,
+            "total_amount": 35.52
+          }
+        ]
+      },
+      "created_at": "2027-01-02 08:24:37"
+    }
+  ]
+}
