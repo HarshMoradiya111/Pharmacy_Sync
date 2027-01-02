@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798894948561-f5ef0c02",
+  "device_id": "desktop",
+  "created_at": "2027-01-02T13:02:28.561Z",
+  "changes": [
+    {
+      "sync_uuid": "7424ede4-576b-49bf-a5d4-c83e5c21ad31",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322127",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-02",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 191.25,
+        "discount_amount": 38.25,
+        "cgst": 3.64,
+        "sgst": 3.64,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 153,
+        "payment_mode": "cash",
+        "paid_amount": 153,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "acc31764-c4ec-461e-9e73-f8dde971ec95",
+            "item": {
+              "name": "BRIMOTAS T EYE DROPS",
+              "company": "INTA",
+              "pack": "1*",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 191.25
+            },
+            "batch_no": "VI26008",
+            "expiry": "2028-03",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 191.25,
+            "sale_rate": 182.14,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 145.71,
+            "cgst": 3.64,
+            "sgst": 3.64,
+            "igst": 0,
+            "total_amount": 153
+          }
+        ]
+      },
+      "created_at": "2027-01-02 13:02:25"
+    }
+  ]
+}
