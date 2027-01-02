@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798893269395-51f66b69",
+  "device_id": "desktop",
+  "created_at": "2027-01-02T12:34:29.395Z",
+  "changes": [
+    {
+      "sync_uuid": "2b529773-07fd-481e-ae00-5c9516d9818d",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322122",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-02",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 96.36,
+        "discount_amount": 19.27,
+        "cgst": 1.84,
+        "sgst": 1.84,
+        "igst": 0,
+        "round_off": -0.09,
+        "other_amount": 0,
+        "net_amount": 77,
+        "payment_mode": "cash",
+        "paid_amount": 77,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "7cf0bc56-8038-4e6f-bbdc-de0f031e1ece",
+            "item": {
+              "name": "ALLERZON L TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 50
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-10",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 50,
+            "sale_rate": 47.62,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 38.1,
+            "cgst": 0.95,
+            "sgst": 0.95,
+            "igst": 0,
+            "total_amount": 40
+          },
+          {
+            "item_sync_uuid": "60bc25b4-a106-4a94-a396-aadbfebab3f8",
+            "item": {
+              "name": "OCID-QRS-20MG  TAB",
+              "company": "ZYDUS CADILA",
+              "pack": "15TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 92.72
+            },
+            "batch_no": "S401782",
+            "expiry": "2027-09",
+            "qty_packs": 0.5,
+            "units_sold": 0.5,
+            "mrp": 92.72,
+            "sale_rate": 88.3,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 35.32,
+            "cgst": 0.88,
+            "sgst": 0.88,
+            "igst": 0,
+            "total_amount": 37.09
+          }
+        ]
+      },
+      "created_at": "2027-01-02 12:34:26"
+    }
+  ]
+}
