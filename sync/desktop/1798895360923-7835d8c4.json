@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798895360923-7835d8c4",
+  "device_id": "desktop",
+  "created_at": "2027-01-02T13:09:20.923Z",
+  "changes": [
+    {
+      "sync_uuid": "b469b336-50d6-405a-8a76-a2acd287affe",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322129",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-02",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 2600,
+        "discount_amount": 599.5,
+        "cgst": 47.63,
+        "sgst": 47.63,
+        "igst": 0,
+        "round_off": 0.5,
+        "other_amount": 0,
+        "net_amount": 2001,
+        "payment_mode": "cash",
+        "paid_amount": 2001,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "d3e997b2-71c3-491a-9039-4244fe71cde9",
+            "item": {
+              "name": "GLUCO ONE BLOOD GLUCOSE MACHIN",
+              "company": "MOREPEN LABORATORIES LTD",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 795
+            },
+            "batch_no": "0125 (795)",
+            "expiry": "2028-01",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 795,
+            "sale_rate": 757.14,
+            "discount_percent": 25,
+            "gst_percent": 5,
+            "taxable_amount": 1135.71,
+            "cgst": 28.39,
+            "sgst": 28.39,
+            "igst": 0,
+            "total_amount": 1192.5
+          },
+          {
+            "item_sync_uuid": "0364dad7-3b2f-43da-b575-2579f8cd291a",
+            "item": {
+              "name": "BD  CONNECTION (SMALL)",
+              "company": "BD (BECTION DIKITION) SURGICAL LTD",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 101
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 10,
+            "units_sold": 10,
+            "mrp": 101,
+            "sale_rate": 96.19,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 769.52,
+            "cgst": 19.24,
+            "sgst": 19.24,
+            "igst": 0,
+            "total_amount": 808
+          }
+        ]
+      },
+      "created_at": "2027-01-02 13:09:18"
+    }
+  ]
+}
