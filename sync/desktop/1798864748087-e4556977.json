@@ -1,0 +1,133 @@
+{
+  "batch_id": "1798864748087-e4556977",
+  "device_id": "desktop",
+  "created_at": "2027-01-02T04:39:08.087Z",
+  "changes": [
+    {
+      "sync_uuid": "02458190-1bb1-4d84-8e34-e8937ee56c65",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322084",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-02",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 2972.4,
+        "discount_amount": 594.48,
+        "cgst": 56.62,
+        "sgst": 56.62,
+        "igst": 0,
+        "round_off": 0.08,
+        "other_amount": 0,
+        "net_amount": 2378,
+        "payment_mode": "cash",
+        "paid_amount": 2383,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "642b91c6-0ade-461d-b5be-e437e028681c",
+            "item": {
+              "name": "MESACOL OD CD05%",
+              "company": "SUN",
+              "pack": "1*10",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 571.88
+            },
+            "batch_no": "GKH1706A",
+            "expiry": "2028-08",
+            "qty_packs": 4,
+            "units_sold": 4,
+            "mrp": 571.88,
+            "sale_rate": 544.65,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 1742.87,
+            "cgst": 43.57,
+            "sgst": 43.57,
+            "igst": 0,
+            "total_amount": 1830.02
+          },
+          {
+            "item_sync_uuid": "b60251a7-ce4a-4c4c-b8ae-453edae21cf8",
+            "item": {
+              "name": "AZORAN 50MG (20 TAB)",
+              "company": "RPG LI",
+              "pack": "1X20-TAE",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 241.87
+            },
+            "batch_no": "39A26014",
+            "expiry": "2029-06",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 241.87,
+            "sale_rate": 230.35,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 368.56,
+            "cgst": 9.21,
+            "sgst": 9.21,
+            "igst": 0,
+            "total_amount": 386.99
+          },
+          {
+            "item_sync_uuid": "e923e095-7905-44f7-ba3d-e5e2420659f5",
+            "item": {
+              "name": "ROSUSON-5MG TAB",
+              "company": "UNISON PHARMA.",
+              "pack": "10TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 33.9
+            },
+            "batch_no": "OPENING",
+            "expiry": "2029-05",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 33.9,
+            "sale_rate": 32.29,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 51.66,
+            "cgst": 1.29,
+            "sgst": 1.29,
+            "igst": 0,
+            "total_amount": 54.24
+          },
+          {
+            "item_sync_uuid": "f6e5bbd3-67b3-45bb-9070-f631c2ca94df",
+            "item": {
+              "name": "GLIMBLIST M1 TAB",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 70
+            },
+            "batch_no": "STORE",
+            "expiry": "2029-12",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 66.67,
+            "sale_rate": 66.67,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 101.59,
+            "cgst": 2.54,
+            "sgst": 2.54,
+            "igst": 0,
+            "total_amount": 106.67
+          }
+        ]
+      },
+      "created_at": "2027-01-02 04:39:05"
+    }
+  ]
+}
