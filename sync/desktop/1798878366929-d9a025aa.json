@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798878366929-d9a025aa",
+  "device_id": "desktop",
+  "created_at": "2027-01-02T08:26:06.929Z",
+  "changes": [
+    {
+      "sync_uuid": "8d8e861b-d0ee-4c7f-9b0e-e40c45aaebe8",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322106",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-02",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 200,
+        "discount_amount": 0,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 200,
+        "payment_mode": "cash",
+        "paid_amount": 200,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "f9fdcdca-f97f-4b77-ba5d-49d4903ea925",
+            "item": {
+              "name": "MASK 23",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 20
+            },
+            "batch_no": "MRP-20",
+            "expiry": "1000-01",
+            "qty_packs": 10,
+            "units_sold": 10,
+            "mrp": 20,
+            "sale_rate": 20,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 200,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 200
+          }
+        ]
+      },
+      "created_at": "2027-01-02 08:26:04"
+    }
+  ]
+}
