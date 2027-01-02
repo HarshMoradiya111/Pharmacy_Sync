@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798866239708-ccf81a7d",
+  "device_id": "desktop",
+  "created_at": "2027-01-02T05:03:59.708Z",
+  "changes": [
+    {
+      "sync_uuid": "fdf10db7-afad-4aaf-b854-622915db3744",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322089",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-02",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 65,
+        "discount_amount": 3.25,
+        "cgst": 1.47,
+        "sgst": 1.47,
+        "igst": 0,
+        "round_off": 0.25,
+        "other_amount": 0,
+        "net_amount": 62,
+        "payment_mode": "cash",
+        "paid_amount": 62,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "af71bbb9-bd36-423f-b095-b82874d7547f",
+            "item": {
+              "name": "SARSAV TAIL 100ML",
+              "company": "D & K PHARMACY",
+              "pack": "100ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 65
+            },
+            "batch_no": "MRP-65",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 65,
+            "sale_rate": 61.9,
+            "discount_percent": 5,
+            "gst_percent": 5,
+            "taxable_amount": 58.81,
+            "cgst": 1.47,
+            "sgst": 1.47,
+            "igst": 0,
+            "total_amount": 61.75
+          }
+        ]
+      },
+      "created_at": "2027-01-02 05:03:57"
+    }
+  ]
+}
