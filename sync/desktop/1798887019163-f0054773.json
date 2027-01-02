@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798887019163-f0054773",
+  "device_id": "desktop",
+  "created_at": "2027-01-02T10:50:19.163Z",
+  "changes": [
+    {
+      "sync_uuid": "d2b5681e-1dd7-402e-b3b3-ac0dcf36d39c",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322114",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-02",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 462.14,
+        "discount_amount": 92.43,
+        "cgst": 8.8,
+        "sgst": 8.8,
+        "igst": 0,
+        "round_off": 0.29,
+        "other_amount": 0,
+        "net_amount": 370,
+        "payment_mode": "cash",
+        "paid_amount": 370,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "6a39fb74-ffef-43eb-93e4-c033f955f1ed",
+            "item": {
+              "name": "RAMIPRES 2.5 CAP",
+              "company": "CARMINO COSMETICS",
+              "pack": "10 CAP",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 55.96
+            },
+            "batch_no": "5BA1253",
+            "expiry": "2028-04",
+            "qty_packs": 3,
+            "units_sold": 3,
+            "mrp": 55.96,
+            "sale_rate": 53.3,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 127.91,
+            "cgst": 3.2,
+            "sgst": 3.2,
+            "igst": 0,
+            "total_amount": 134.3
+          },
+          {
+            "item_sync_uuid": "541c15fa-6ecb-43b3-928c-c339895c13f2",
+            "item": {
+              "name": "ECOSPRIN-AV-150MG CAP",
+              "company": "USV LTD.",
+              "pack": "15CAP",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 61.97
+            },
+            "batch_no": "APB24010",
+            "expiry": "2027-07",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 61.97,
+            "sale_rate": 59.02,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 94.43,
+            "cgst": 2.36,
+            "sgst": 2.36,
+            "igst": 0,
+            "total_amount": 99.15
+          },
+          {
+            "item_sync_uuid": "36c81f3f-3d31-4aea-b618-a2071a1a7a3d",
+            "item": {
+              "name": "METOLAR-XR 25 CAP",
+              "company": "CIPLA LTD",
+              "pack": "10CAP",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 90.84
+            },
+            "batch_no": "4BA15121",
+            "expiry": "2028-02",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 85.16,
+            "sale_rate": 81.1,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 129.77,
+            "cgst": 3.24,
+            "sgst": 3.24,
+            "igst": 0,
+            "total_amount": 136.26
+          }
+        ]
+      },
+      "created_at": "2027-01-02 10:50:12"
+    }
+  ]
+}
