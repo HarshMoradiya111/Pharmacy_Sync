@@ -1,0 +1,133 @@
+{
+  "batch_id": "1798894798673-34bf60a5",
+  "device_id": "desktop",
+  "created_at": "2027-01-02T12:59:58.673Z",
+  "changes": [
+    {
+      "sync_uuid": "09a25f76-7900-40b2-bad4-a1bff9944c52",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322124",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-02",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 599.54,
+        "discount_amount": 72.61,
+        "cgst": 13.83,
+        "sgst": 13.83,
+        "igst": 0,
+        "round_off": 0.07,
+        "other_amount": 0,
+        "net_amount": 527,
+        "payment_mode": "cash",
+        "paid_amount": 527,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "2b5da098-71ff-4980-994c-87a2c63dd108",
+            "item": {
+              "name": "KIDRICH-D3 DROPS",
+              "company": "DR.REDDY'S  LABORATORIES LTD.",
+              "pack": "15ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 205.54
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-07",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 205.54,
+            "sale_rate": 195.75,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 156.6,
+            "cgst": 3.92,
+            "sgst": 3.92,
+            "igst": 0,
+            "total_amount": 164.43
+          },
+          {
+            "item_sync_uuid": "d021b371-5687-48f4-8be5-66ceb2cfa1f8",
+            "item": {
+              "name": "PARACHUTE 50 ML",
+              "company": "MARICO INDUSTRIES LTD.",
+              "pack": "50 ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 20
+            },
+            "batch_no": "OPENING",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 20,
+            "sale_rate": 20,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 20,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 20
+          },
+          {
+            "item_sync_uuid": "688dea53-fa09-4d90-b565-54bffb8c338d",
+            "item": {
+              "name": "VICKS BABY 10 G",
+              "company": "",
+              "pack": "",
+              "gst_percent": 12,
+              "units_per_pack": 1,
+              "mrp": 59
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 59,
+            "sale_rate": 52.68,
+            "discount_percent": 0,
+            "gst_percent": 12,
+            "taxable_amount": 52.68,
+            "cgst": 3.16,
+            "sgst": 3.16,
+            "igst": 0,
+            "total_amount": 59
+          },
+          {
+            "item_sync_uuid": "8db6844b-1069-46a5-b39d-a4187a571e85",
+            "item": {
+              "name": "MOMLEYLACT 100 GM POWDER",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 315
+            },
+            "batch_no": "OPENING",
+            "expiry": "2029-09",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 315,
+            "sale_rate": 300,
+            "discount_percent": 10,
+            "gst_percent": 5,
+            "taxable_amount": 270,
+            "cgst": 6.75,
+            "sgst": 6.75,
+            "igst": 0,
+            "total_amount": 283.5
+          }
+        ]
+      },
+      "created_at": "2027-01-02 12:59:56"
+    }
+  ]
+}
