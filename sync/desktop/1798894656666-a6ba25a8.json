@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798894656666-a6ba25a8",
+  "device_id": "desktop",
+  "created_at": "2027-01-02T12:57:36.666Z",
+  "changes": [
+    {
+      "sync_uuid": "09a25f76-7900-40b2-bad4-a1bff9944c52",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322124",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-02",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 8147.72,
+        "discount_amount": 1629.54,
+        "cgst": 155.19,
+        "sgst": 155.19,
+        "igst": 0,
+        "round_off": -0.18,
+        "other_amount": 0,
+        "net_amount": 6518,
+        "payment_mode": "cash",
+        "paid_amount": 6518,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "98202d47-2f0a-4db4-9a4b-6910f5750d85",
+            "item": {
+              "name": "FIASP PENEFIL",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 5,
+              "mrp": 4073.86
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-02",
+            "qty_packs": 2,
+            "units_sold": 10,
+            "mrp": 4073.86,
+            "sale_rate": 3879.87,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 6207.79,
+            "cgst": 155.19,
+            "sgst": 155.19,
+            "igst": 0,
+            "total_amount": 6518.18
+          },
+          {
+            "item_sync_uuid": "e3abe4b4-3c1f-4c0b-9b81-afb24df0aa7a",
+            "item": {
+              "name": "FLATUS TUBE",
+              "company": "SURGICAL PRODUCTS",
+              "pack": "1 PICS",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 0
+            },
+            "batch_no": "STORE",
+            "expiry": "2029-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 0,
+            "sale_rate": 0,
+            "discount_percent": 0,
+            "gst_percent": 18,
+            "taxable_amount": 0,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 0
+          }
+        ]
+      },
+      "created_at": "2027-01-02 12:57:34"
+    }
+  ]
+}
