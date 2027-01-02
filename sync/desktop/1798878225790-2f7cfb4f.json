@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798878225790-2f7cfb4f",
+  "device_id": "desktop",
+  "created_at": "2027-01-02T08:23:45.790Z",
+  "changes": [
+    {
+      "sync_uuid": "08d4ba5f-3123-4328-8d55-700c79a02976",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322101",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-02",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 186,
+        "discount_amount": 37.2,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0.2,
+        "other_amount": 0,
+        "net_amount": 149,
+        "payment_mode": "cash",
+        "paid_amount": 149,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "6e3a3a15-3aa0-4e38-a41c-541798284607",
+            "item": {
+              "name": "VICKS BABYRUB 50ML",
+              "company": "PROCTER & GEMBLE LTD.",
+              "pack": "50ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 186
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 186,
+            "sale_rate": 186,
+            "discount_percent": 20,
+            "gst_percent": 0,
+            "taxable_amount": 148.8,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 148.8
+          }
+        ]
+      },
+      "created_at": "2027-01-02 08:23:43"
+    }
+  ]
+}
