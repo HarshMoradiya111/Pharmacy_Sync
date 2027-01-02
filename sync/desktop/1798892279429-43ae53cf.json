@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798892279429-43ae53cf",
+  "device_id": "desktop",
+  "created_at": "2027-01-02T12:17:59.429Z",
+  "changes": [
+    {
+      "sync_uuid": "05d3ae13-67fd-43a2-b787-1284d67fa11e",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322120",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-02",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 352.5,
+        "discount_amount": 70.5,
+        "cgst": 21.51,
+        "sgst": 21.51,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 282,
+        "payment_mode": "cash",
+        "paid_amount": 282,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "ed009c37-f6bb-4cb3-8daa-f2cb08451ba6",
+            "item": {
+              "name": "KERAGLO EVA TAB",
+              "company": "IPCA LAB.LTD.",
+              "pack": "TAB",
+              "gst_percent": 18,
+              "units_per_pack": 1,
+              "mrp": 352.5
+            },
+            "batch_no": "KNT25027",
+            "expiry": "2027-09",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 352.5,
+            "sale_rate": 298.73,
+            "discount_percent": 20,
+            "gst_percent": 18,
+            "taxable_amount": 238.98,
+            "cgst": 21.51,
+            "sgst": 21.51,
+            "igst": 0,
+            "total_amount": 282
+          }
+        ]
+      },
+      "created_at": "2027-01-02 12:17:57"
+    }
+  ]
+}
