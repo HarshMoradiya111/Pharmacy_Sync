@@ -1,0 +1,61 @@
+{
+  "batch_id": "1798880277997-6e60f523",
+  "device_id": "desktop",
+  "created_at": "2027-01-02T08:57:57.997Z",
+  "changes": [
+    {
+      "sync_uuid": "31ced16c-ebff-4cbe-a72a-4a585fc5caff",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322110",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-02",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 798,
+        "discount_amount": 399,
+        "cgst": 9.5,
+        "sgst": 9.5,
+        "igst": 0,
+        "round_off": 0,
+        "other_amount": 0,
+        "net_amount": 399,
+        "payment_mode": "cash",
+        "paid_amount": 399,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "160d5605-cd11-417d-9a60-aa52eb4b40fd",
+            "item": {
+              "name": "SOFT COMFONT XXXXL",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 399
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 2,
+            "units_sold": 2,
+            "mrp": 399,
+            "sale_rate": 380,
+            "discount_percent": 50,
+            "gst_percent": 5,
+            "taxable_amount": 380,
+            "cgst": 9.5,
+            "sgst": 9.5,
+            "igst": 0,
+            "total_amount": 399
+          }
+        ]
+      },
+      "created_at": "2027-01-02 08:57:55"
+    }
+  ]
+}
