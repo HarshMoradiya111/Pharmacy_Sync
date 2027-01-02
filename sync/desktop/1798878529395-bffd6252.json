@@ -1,0 +1,133 @@
+{
+  "batch_id": "1798878529395-bffd6252",
+  "device_id": "desktop",
+  "created_at": "2027-01-02T08:28:49.396Z",
+  "changes": [
+    {
+      "sync_uuid": "6c3885be-a8b4-463a-9c42-921cbc181ff2",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322108",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-02",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 839.45,
+        "discount_amount": 167.89,
+        "cgst": 11.94,
+        "sgst": 11.94,
+        "igst": 0,
+        "round_off": 0.44,
+        "other_amount": 0,
+        "net_amount": 672,
+        "payment_mode": "cash",
+        "paid_amount": 672,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "ca0b0080-a7cd-482f-b9d0-967955aa02ec",
+            "item": {
+              "name": "AMODEP-5MG TAB",
+              "company": "FDC LTD.",
+              "pack": "14 TAB",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 37
+            },
+            "batch_no": "073E016",
+            "expiry": "2029-06",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 37,
+            "sale_rate": 35.24,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 28.19,
+            "cgst": 0.7,
+            "sgst": 0.7,
+            "igst": 0,
+            "total_amount": 29.6
+          },
+          {
+            "item_sync_uuid": "b71fbf4e-b791-4acb-8016-96ad907d486e",
+            "item": {
+              "name": "LOVAX OD-600MG TAB",
+              "company": "LUPIN LTD.",
+              "pack": "10TAB",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 212.45
+            },
+            "batch_no": "OPENING",
+            "expiry": "2029-04",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 212.45,
+            "sale_rate": 212.45,
+            "discount_percent": 20,
+            "gst_percent": 0,
+            "taxable_amount": 169.96,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 169.96
+          },
+          {
+            "item_sync_uuid": "315c0891-f9d8-462e-9c87-f375c3912dca",
+            "item": {
+              "name": "BRIMONIX BR DROP",
+              "company": "4CARE(DIVISION OF CORONA)",
+              "pack": "1",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 328
+            },
+            "batch_no": "BNBPR002",
+            "expiry": "2028-04",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 360,
+            "sale_rate": 342.86,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 274.29,
+            "cgst": 6.86,
+            "sgst": 6.86,
+            "igst": 0,
+            "total_amount": 288
+          },
+          {
+            "item_sync_uuid": "1b13ee13-6543-43a8-8fc3-1aa4131437b8",
+            "item": {
+              "name": "TRAVOSIGN-T EYE DROPS",
+              "company": "SUNWAYS INDIA PVT.LTD.",
+              "pack": "3ML",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 230
+            },
+            "batch_no": "OPENING",
+            "expiry": "2028-05",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 230,
+            "sale_rate": 219.05,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 175.24,
+            "cgst": 4.38,
+            "sgst": 4.38,
+            "igst": 0,
+            "total_amount": 184
+          }
+        ]
+      },
+      "created_at": "2027-01-02 08:28:47"
+    }
+  ]
+}
