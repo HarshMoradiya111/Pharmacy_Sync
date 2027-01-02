@@ -1,0 +1,85 @@
+{
+  "batch_id": "1798865343897-0d3a1cb6",
+  "device_id": "desktop",
+  "created_at": "2027-01-02T04:49:03.898Z",
+  "changes": [
+    {
+      "sync_uuid": "42325a89-b28c-4410-8c1b-57b8f33ec1c0",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322085",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-02",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 107,
+        "discount_amount": 4.25,
+        "cgst": 0,
+        "sgst": 0,
+        "igst": 0,
+        "round_off": 0.25,
+        "other_amount": 0,
+        "net_amount": 103,
+        "payment_mode": "cash",
+        "paid_amount": 103,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "b2e24247-4b1b-450a-8262-b2c6e385d3b0",
+            "item": {
+              "name": "NIVEA BO.LOT.EX.WHT.CELL.RE(75ML)",
+              "company": "NIVEA INDIA PVT. LTD.",
+              "pack": "75ML",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 115
+            },
+            "batch_no": "123",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 85,
+            "sale_rate": 85,
+            "discount_percent": 5,
+            "gst_percent": 0,
+            "taxable_amount": 80.75,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 80.75
+          },
+          {
+            "item_sync_uuid": "7447b8b3-a991-4ae5-bd35-25974535f399",
+            "item": {
+              "name": "STREAX HAIR COLOUR (COPPER BROWN)",
+              "company": "HYGIENIC RESEARCH INST.",
+              "pack": "1*1",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 22
+            },
+            "batch_no": "MRP-22",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 22,
+            "sale_rate": 22,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 22,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 22
+          }
+        ]
+      },
+      "created_at": "2027-01-02 04:49:01"
+    }
+  ]
+}
