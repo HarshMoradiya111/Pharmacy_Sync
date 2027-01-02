@@ -1,0 +1,109 @@
+{
+  "batch_id": "1798860281778-2b986dc1",
+  "device_id": "desktop",
+  "created_at": "2027-01-02T03:24:41.778Z",
+  "changes": [
+    {
+      "sync_uuid": "5b7fb934-28f9-4c90-8692-3b4bc663f1b2",
+      "entity_type": "sale",
+      "action": "upsert",
+      "payload": {
+        "bill_no": "INV-322078",
+        "customer": null,
+        "customer_name": "Walk-in Customer",
+        "customer_phone": "",
+        "doctor": null,
+        "doctor_name": "",
+        "bill_date": "2027-01-02",
+        "bill_type": "gst",
+        "tax_mode": "inclusive",
+        "subtotal": 99.52,
+        "discount_amount": 6.9,
+        "cgst": 0.66,
+        "sgst": 0.66,
+        "igst": 0,
+        "round_off": 0.38,
+        "other_amount": 0,
+        "net_amount": 93,
+        "payment_mode": "cash",
+        "paid_amount": 93,
+        "notes": "",
+        "items": [
+          {
+            "item_sync_uuid": "93ee605b-0d21-4497-9909-c10edfe33aa8",
+            "item": {
+              "name": "COSVATE G CREAM",
+              "company": "CFL PHARMA.LTD.",
+              "pack": "",
+              "gst_percent": 5,
+              "units_per_pack": 1,
+              "mrp": 34.52
+            },
+            "batch_no": "01250",
+            "expiry": "2027-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 34.52,
+            "sale_rate": 32.88,
+            "discount_percent": 20,
+            "gst_percent": 5,
+            "taxable_amount": 26.3,
+            "cgst": 0.66,
+            "sgst": 0.66,
+            "igst": 0,
+            "total_amount": 27.62
+          },
+          {
+            "item_sync_uuid": "d3b93ede-75bc-4249-8444-db215c5ca80c",
+            "item": {
+              "name": "COLGATE MAXFRESH LEMON 40GM",
+              "company": "COLGATE PALMOLIVE (INDIA) LTD.",
+              "pack": "40GM",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 20
+            },
+            "batch_no": "OPENING",
+            "expiry": "1000-01",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 20,
+            "sale_rate": 20,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 20,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 20
+          },
+          {
+            "item_sync_uuid": "8819497b-8c57-472b-80ff-0157233b0239",
+            "item": {
+              "name": "BORO PLUS CREAM 45",
+              "company": "",
+              "pack": "",
+              "gst_percent": 0,
+              "units_per_pack": 1,
+              "mrp": 45
+            },
+            "batch_no": "IMP",
+            "expiry": "2028-12",
+            "qty_packs": 1,
+            "units_sold": 1,
+            "mrp": 45,
+            "sale_rate": 45,
+            "discount_percent": 0,
+            "gst_percent": 0,
+            "taxable_amount": 45,
+            "cgst": 0,
+            "sgst": 0,
+            "igst": 0,
+            "total_amount": 45
+          }
+        ]
+      },
+      "created_at": "2027-01-02 03:24:39"
+    }
+  ]
+}
